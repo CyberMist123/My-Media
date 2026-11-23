@@ -4,7 +4,10 @@ $ErrorActionPreference = 'Stop'
 $script = 'D:\My Media\scripts\mount-ler-media.ps1'
 $action = New-ScheduledTaskAction -Execute 'powershell.exe' `
     -Argument "-NoProfile -ExecutionPolicy Bypass -File `"$script`""
-$trigger = New-ScheduledTaskTrigger -AtStartup
+# Boot + every 10 min: the VHDX has been seen detaching mid-session (2026-11-23),
+# leaving M:\ and Z:\LER-MEDIA empty. The mount script is idempotent.
+$repeat = New-ScheduledTaskTrigger -Once -At (Get-Date) -RepetitionInterval (New-TimeSpan -Minutes 10)
+$trigger = @((New-ScheduledTaskTrigger -AtStartup), $repeat)
 $principal = New-ScheduledTaskPrincipal -UserId 'SYSTEM' -LogonType ServiceAccount -RunLevel Highest
 $settings = New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries `
     -ExecutionTimeLimit (New-TimeSpan -Minutes 5)

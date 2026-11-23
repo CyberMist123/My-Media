@@ -51,8 +51,16 @@ try {
         Say "mounted at $MountDir"
     }
 
-    $vol = Get-Volume -FileSystemLabel $Label
-    Say ("OK {0} size={1} free={2}" -f $vol.UniqueId, $vol.Size, $vol.SizeRemaining)
+    if (-not $attached) {
+        $vol = Get-Volume -FileSystemLabel $Label
+        Say ("OK {0} size={1} free={2}" -f $vol.UniqueId, $vol.Size, $vol.SizeRemaining)
+        # Re-attach mid-session leaves Docker's M: binds stale ("Invalid argument");
+        # only a container restart picks the volume up again. No-op at boot (Docker not up yet).
+        if (Get-Process 'Docker Desktop' -ErrorAction SilentlyContinue) {
+            docker compose -f 'D:\My Media\compose.yaml' restart 2>&1 | Out-Null
+            Say "docker compose restart (exit $LASTEXITCODE)"
+        }
+    }
     exit 0
 } catch {
     Say "FAIL $($_.Exception.Message)"

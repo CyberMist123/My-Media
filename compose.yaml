@@ -44,6 +44,19 @@ services:
     volumes:
       - prowlarr-config:/config
 
+  flaresolverr:
+    image: ghcr.io/flaresolverr/flaresolverr:v3.5.2
+    restart: unless-stopped
+    environment:
+      TZ: Australia/Sydney
+      LOG_LEVEL: info
+      HTTP_PROXY: http://host.docker.internal:7897
+      HTTPS_PROXY: http://host.docker.internal:7897
+      NO_PROXY: localhost,127.0.0.1
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    ports: ["127.0.0.1:8191:8191"]
+
   seerr:
     <<: *common
     image: ghcr.io/seerr-team/seerr:v3.5.1

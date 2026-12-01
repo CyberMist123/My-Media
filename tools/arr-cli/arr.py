@@ -206,8 +206,12 @@ def cmd_queue(a):
 
 
 def cmd_torrents(a):
-    return [{"name": t["name"], "state": t["state"], "progress": round(t["progress"], 3),
-             "size": t["size"], "savePath": t["save_path"]} for t in qb("/torrents/info")]
+    return [{"name": t["name"], "state": t["state"], "progress": round(t["progress"], 4),
+             "size": t["size"], "completed": t.get("completed", 0),
+             "dlspeed": t.get("dlspeed", 0), "eta": t.get("eta", 8640000),
+             "numSeeds": t.get("num_seeds", 0), "numLeechs": t.get("num_leechs", 0),
+             "addedOn": t.get("added_on", 0), "hash": t.get("hash", ""),
+             "savePath": t["save_path"]} for t in qb("/torrents/info")]
 
 
 def cmd_space(a):

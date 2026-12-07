@@ -64,6 +64,8 @@ def parse_episode(stem: str):
 
 def sub_lang(name: str) -> str:
     n = name.lower()
+    if re.search(r"(中英|简英|繁英|双语|雙語|chs[&_.\-]*eng|eng[&_.\-]*chs|cht[&_.\-]*eng)", n):
+        return "中英双语.chi"
     if re.search(r"(sc|chs|gb|简|zh-?hans|zh-?cn)", n):
         return "简体.chi"
     if re.search(r"(tc|cht|big5|繁|zh-?hant|zh-?tw)", n):
@@ -189,10 +191,37 @@ def fix_series(series: Path, apply: bool, prefer_pack: bool = False):
     return log
 
 
+def fix_movie(mdir: Path, apply: bool):
+    """If a movie folder has a pack sub-folder containing main movie + Tokuten extras, link main movie & hide pack."""
+    log = []
+    if any(f.is_file() and f.suffix.lower() in VIDEO for f in mdir.iterdir()):
+        return log
+    subdirs = [d for d in mdir.iterdir() if d.is_dir() and not _dir_ignored(d)]
+    for pdir in subdirs:
+        vids = [p for p in pdir.rglob("*") if p.is_file() and p.suffix.lower() in VIDEO
+                and not EXTRA.search(p.stem)
+                and not any(EXTRA_DIR.match(x.name) for x in p.relative_to(pdir).parents if x.name)]
+        if not vids:
+            continue
+        main_vid = max(vids, key=lambda p: p.stat().st_size)
+        stem = mdir.name
+        log.append(f"[{mdir}]")
+        link(main_vid, mdir / f"{stem}{main_vid.suffix.lower()}", apply, log)
+        for s in main_vid.parent.iterdir():
+            if s.is_file() and s.suffix.lower() in SUBS and (s.name.startswith(main_vid.stem + ".") or s.stem == main_vid.stem):
+                mid = s.name[len(main_vid.stem):-len(s.suffix)].strip(".")
+                lang = sub_lang(mid) or mid
+                link(s, mdir / f"{stem}.{lang}{s.suffix.lower()}" if lang else mdir / f"{stem}{s.suffix.lower()}", apply, log)
+        log.append(f"  hide dir  {pdir.name}")
+        if apply:
+            (pdir / ".ignore").write_text("", encoding="utf-8")
+    return log
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("series", nargs="*", help="series folder(s)")
-    ap.add_argument("--all", action="store_true", help="every series under media\\anime and media\\tv")
+    ap.add_argument("--all", action="store_true", help="every series under media\\anime, media\\tv, and movie packs")
     ap.add_argument("--apply", action="store_true", help="make the links (default: dry run)")
     ap.add_argument("--prefer-pack", action="store_true", help="use the pack sub-folder even where a SxxEyy file exists (hides that file)")
     a = ap.parse_args()
@@ -202,6 +231,13 @@ def main():
     for s in targets:
         for line in fix_series(s, a.apply, a.prefer_pack):
             print(line)
+    if a.all:
+        mroot = Path(r"Z:\LER-MEDIA\media\movies")
+        if mroot.is_dir():
+            for m in mroot.iterdir():
+                if m.is_dir():
+                    for line in fix_movie(m, a.apply):
+                        print(line)
     if not a.apply:
         print("(dry run; add --apply)")
 

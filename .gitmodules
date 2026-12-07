@@ -1,0 +1,24 @@
+[submodule "co-watch/refs/open-watch-cinema"]
+	path = co-watch/refs/open-watch-cinema
+	url = https://github.com/wynsyl1014/open-watch-cinema
+[submodule "co-watch/refs/cineisle"]
+	path = co-watch/refs/cineisle
+	url = https://github.com/linzhi-524/cineisle
+[submodule "co-watch/refs/InternalBeyond-Mobile"]
+	path = co-watch/refs/InternalBeyond-Mobile
+	url = https://github.com/Sui-IB/InternalBeyond-Mobile
+[submodule "co-watch/refs/cove-sensory-mcp"]
+	path = co-watch/refs/cove-sensory-mcp
+	url = https://github.com/moonlin1213/cove-sensory-mcp
+[submodule "co-watch/refs/Izumiko_jellyfin-danmaku"]
+	path = co-watch/refs/Izumiko_jellyfin-danmaku
+	url = https://github.com/Izumiko/jellyfin-danmaku
+[submodule "co-watch/refs/chen3861229_dd-danmaku"]
+	path = co-watch/refs/chen3861229_dd-danmaku
+	url = https://github.com/chen3861229/dd-danmaku
+[submodule "co-watch/refs/cxfksword_jellyfin-plugin-danmu"]
+	path = co-watch/refs/cxfksword_jellyfin-plugin-danmu
+	url = https://github.com/cxfksword/jellyfin-plugin-danmu
+[submodule "co-watch/refs/n00bcodr_Jellyfin-JavaScript-Injector"]
+	path = co-watch/refs/n00bcodr_Jellyfin-JavaScript-Injector
+	url = https://github.com/n00bcodr/Jellyfin-JavaScript-Injector

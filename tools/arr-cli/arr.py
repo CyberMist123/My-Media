@@ -9,6 +9,7 @@ import argparse
 import datetime as _dt
 import json
 import os
+import re
 import shutil
 import sys
 import time
@@ -50,7 +51,9 @@ def die(msg):
 
 
 def call(base, path, key=None, method="GET", body=None, headers=None, opener=None, form=False, timeout=20, key_header="X-Api-Key"):
-    url = base.rstrip("/") + path
+    # Local services bind IPv4 127.0.0.1 only; avoid Windows 2s ::1 SYN timeout on 'localhost'.
+    norm_base = re.sub(r"^http://localhost(?=[:/]|$)", "http://127.0.0.1", base.rstrip("/"), flags=re.I)
+    url = norm_base + path
     h = dict(headers or {})
     if key:
         h[key_header] = key
@@ -328,11 +331,20 @@ def cmd_prowlarr_grab(a):
 
     # Attempt 2: fallback via Prowlarr downloadclient -> qBittorrent (category=prowlarr).
     op = qb_opener()
-    before = {t.get("hash", "").lower() for t in (qb_call("/torrents/info", opener=op) or [])}
+    cur0 = qb_call("/torrents/info", opener=op) or []
+    before = {t.get("hash", "").lower() for t in cur0}
+    target_ih = (a.info_hash or "").strip().lower()
+    # 1203：第一段推 Sonarr/Radarr 常是「其实已入队、回话超时被当失败」，再经 Prowlarr 推 qB 会 409 重复。
+    # 推之前先看 qB 里是不是已经有这个种子（按 infohash 或同名），有就当成功。
+    tl0 = (a.title or "").strip().lower()
+    dup = next((t for t in cur0 if (target_ih and t.get("hash", "").lower() == target_ih)
+                or (not target_ih and tl0 and t.get("name", "").strip().lower() == tl0)), None)
+    if dup:
+        return {"method": "already-in-qb", "accepted": True, "torrentHash": dup.get("hash", "").lower(),
+                "release": dup.get("name"), "savePath": dup.get("save_path"), "pushRejections": rejections}
     arr("prowlarr", "/search", method="POST", body={"guid": a.guid, "indexerId": a.indexer_id}, timeout=30)
 
     matched_hash = None
-    target_ih = (a.info_hash or "").strip().lower()
     for _ in range(6):
         time.sleep(1)
         cur = qb_call("/torrents/info", opener=op) or []
@@ -342,11 +354,9 @@ def cmd_prowlarr_grab(a):
             if exact:
                 matched_hash = exact[0]["hash"].lower()
                 break
-        if new_items:
-            if a.title:
-                tl = a.title.lower()
-                new_items.sort(key=lambda t: (t.get("name", "").lower() in tl or tl in t.get("name", "").lower()), reverse=True)
-            matched_hash = new_items[0]["hash"].lower()
+        exact_title = [t for t in new_items if not target_ih and tl0 and t.get("name", "").strip().lower() == tl0]
+        if len(exact_title) == 1:
+            matched_hash = exact_title[0]["hash"].lower()
             break
 
     if matched_hash:
@@ -362,13 +372,106 @@ def cmd_prowlarr_grab(a):
             qb_call("/torrents/setLocation", method="POST", form_body={"hashes": matched_hash, "location": norm_save_path}, opener=op)
         elif a.category:
             qb_call("/torrents/setCategory", method="POST", form_body={"hashes": matched_hash, "category": a.category}, opener=op)
+        _prioritize_qb_torrent(matched_hash, op)
 
     return {
-        "method": "prowlarr-grab",
+        "method": "prowlarr-grab" if matched_hash else "pending-confirmation",
+        "accepted": bool(matched_hash),
         "torrentHash": matched_hash,
         "savePath": norm_save_path or "Z:/LER-MEDIA/downloads/completed/prowlarr",
         "pushRejections": rejections,
     }
+
+
+# 1203 她定：电影/电视剧不要特典。电影包/剧集包里的花絮、无字 OP/ED、PV、菜单、Booklet/扫图、音轨 CD 一律不下（priority 0）；
+# 字幕和字体包保留（.ass 渲染要字体）。动漫剧集不受影响。永远不会把全部视频都关掉。
+SKIP_EXTRA_RE = re.compile(
+    r"(?i)(?:(?:^|[\W_])(nc ?op\d*|nc ?ed\d*|nc\.ver|pv\d*|cm\d*|menu\d*|preview|trailers?|tokuten(?:_?\d+)?|samples?|bonus|extras?|"
+    r"featurettes?|behind[ ._-]the[ ._-]scenes|deleted[ ._-]scenes|making[ ._-]of|booklet|scans?|cds?\d*|discs?\d*)(?=[\W_]|$)"
+    r"|特典|映像特典|菜单|预告|花絮)"
+)
+SKIP_EXTRA_VIDEO_EXTS = (".mkv", ".mp4", ".avi", ".ts", ".m2ts", ".mov", ".wmv", ".rmvb")
+SKIP_EXTRA_PACK_EXTS = (".rar", ".zip", ".7z", ".flac", ".mka", ".ape", ".wav", ".jpg", ".png", ".webp", ".pdf")
+
+
+def wants_no_extras(save_path="", category=""):
+    sp = str(save_path or "").replace("/", "\\").lower()
+    cat = str(category or "").lower()
+    return "\\media\\movies\\" in sp or "\\media\\tv\\" in sp or cat in ("radarr", "tv-sonarr")
+
+
+def skip_extras_files(torrent_hash, files=None, opener=None):
+    """把特典类文件设为不下载；返回被关掉的文件名列表。"""
+    op = opener or qb_opener()
+    files = files if files is not None else (qb_call(f"/torrents/files?hash={torrent_hash}", opener=op) or [])
+    vids, extra_ids, names = [], [], []
+    for idx, f in enumerate(files):
+        fn = f.get("name") or ""
+        ext = os.path.splitext(fn)[1].lower()
+        if "font" in fn.lower() or ext in (".ass", ".ssa", ".srt", ".vtt", ".sup"):
+            continue
+        is_extra = bool(SKIP_EXTRA_RE.search("/" + fn.replace("\\", "/")))
+        if ext in SKIP_EXTRA_VIDEO_EXTS:
+            vids.append(is_extra)
+        elif not (ext in SKIP_EXTRA_PACK_EXTS and is_extra):
+            continue
+        if is_extra and int(f.get("priority", 1)) != 0:
+            extra_ids.append(str(f.get("index", idx)))
+            names.append(fn)
+    if not extra_ids or (vids and all(vids)):
+        return []
+    qb_call("/torrents/filePrio", method="POST", form_body={"hash": torrent_hash, "id": "|".join(extra_ids), "priority": "0"}, opener=op)
+    return names
+
+
+def _prioritize_qb_torrent(torrent_hash: str, opener=None):
+    """Enable sequential + first/last piece priority, and prioritize early episodes & subtitles over extras."""
+    op = opener or qb_opener()
+    try:
+        rows = qb_call(f"/torrents/info?hashes={torrent_hash}", opener=op) or []
+        if rows:
+            info = rows[0]
+            if not info.get("seq_dl"):
+                qb_call("/torrents/toggleSequentialDownload", method="POST", form_body={"hashes": torrent_hash}, opener=op)
+            if not info.get("f_l_piece_prio"):
+                qb_call("/torrents/toggleFirstLastPiecePrio", method="POST", form_body={"hashes": torrent_hash}, opener=op)
+        files = []
+        for _ in range(4):
+            files = qb_call(f"/torrents/files?hash={torrent_hash}", opener=op) or []
+            if files:
+                break
+            time.sleep(1)
+        if not files:
+            return
+        if rows and wants_no_extras(rows[0].get("save_path"), rows[0].get("category")):
+            skip_extras_files(torrent_hash, files, op)
+        sub_ids, top_vid_ids = [], []
+        extra_re = re.compile(r"(?i)(?:\b|_|\[)(nc ?op\d*|nc ?ed\d*|nc\.ver|pv\d*|cm\d*|menu\d*|preview|trailer|tokuten|sample|特典|映像特典|菜单|预告)(?:\b|_|\])")
+        vids = []
+        for idx, f in enumerate(files):
+            fid = f.get("index", idx)
+            fn = f.get("name") or ""
+            ext = os.path.splitext(fn)[1].lower()
+            if ext in (".ass", ".ssa", ".srt", ".vtt", ".sup"):
+                sub_ids.append(str(fid))
+            elif ext in (".mkv", ".mp4", ".avi", ".ts", ".m2ts") and not extra_re.search(fn):
+                vids.append((fid, fn, int(f.get("size") or 0)))
+        if sub_ids:
+            qb_call("/torrents/filePrio", method="POST", form_body={"hash": torrent_hash, "id": "|".join(sub_ids), "priority": "7"}, opener=op)
+        if len(vids) >= 2:
+            # Multi-episode pack: prioritize the first 2 episodes at 7 and episodes 3-5 at 6 so ep 1 finishes first.
+            vids.sort(key=lambda x: x[1].lower())
+            top_vid_ids = [str(x[0]) for x in vids[:2]]
+            mid_vid_ids = [str(x[0]) for x in vids[2:5]]
+            if top_vid_ids:
+                qb_call("/torrents/filePrio", method="POST", form_body={"hash": torrent_hash, "id": "|".join(top_vid_ids), "priority": "7"}, opener=op)
+            if mid_vid_ids:
+                qb_call("/torrents/filePrio", method="POST", form_body={"hash": torrent_hash, "id": "|".join(mid_vid_ids), "priority": "6"}, opener=op)
+        elif len(vids) == 1 and len(files) > 2:
+            # Movie pack with bonus videos (e.g. Tokuten): prioritize the main feature film first.
+            qb_call("/torrents/filePrio", method="POST", form_body={"hash": torrent_hash, "id": str(vids[0][0]), "priority": "7"}, opener=op)
+    except Exception:
+        pass
 
 
 def _match_query(item, q_low):

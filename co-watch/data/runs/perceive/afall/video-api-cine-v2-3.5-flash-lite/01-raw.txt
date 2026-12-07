@@ -1,0 +1,279 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "dialogue",
+      "text": "[原声] Let's not take stock of life, please.",
+      "end": "2.4",
+      "who": "P2"
+    },
+    {
+      "t": "0.0",
+      "type": "action",
+      "text": "[画面] P2手持酒杯在房间内走动。",
+      "end": "5.0"
+    },
+    {
+      "t": "3.5",
+      "type": "dialogue",
+      "text": "[原声] Let's Chill.",
+      "end": "4.7",
+      "who": "P2"
+    },
+    {
+      "t": "11.5",
+      "type": "dialogue",
+      "text": "[原声] I love you.",
+      "end": "12.7",
+      "who": "P2"
+    },
+    {
+      "t": "19.5",
+      "type": "dialogue",
+      "text": "[原声] When you decided to teach Daniel at home,",
+      "end": "22.4",
+      "who": "P2"
+    },
+    {
+      "t": "22.4",
+      "type": "dialogue",
+      "text": "[原声] I told you to be careful.",
+      "end": "24.1",
+      "who": "P2"
+    },
+    {
+      "t": "24.8",
+      "type": "dialogue",
+      "text": "[原声] It's a beautiful and generous choice. I am grateful for that,",
+      "end": "27.6",
+      "who": "P2"
+    },
+    {
+      "t": "27.6",
+      "type": "dialogue",
+      "text": "[原声] but you didn't have to.",
+      "end": "30.6",
+      "who": "P2"
+    },
+    {
+      "t": "30.6",
+      "type": "dialogue",
+      "text": "[原声] What? Spending more time with my son?",
+      "end": "33.7",
+      "who": "P1"
+    },
+    {
+      "t": "35.4",
+      "type": "dialogue",
+      "text": "[原声] I'm happy with this choice.",
+      "end": "36.9",
+      "who": "P1"
+    },
+    {
+      "t": "37.8",
+      "type": "dialogue",
+      "text": "[原声] Or I wouldn't have the relationship that I have with him today.",
+      "end": "40.9",
+      "who": "P1"
+    },
+    {
+      "t": "44.0",
+      "type": "dialogue",
+      "text": "[原声] The relationship I don't have with him, to mean?",
+      "end": "47.2",
+      "who": "P2"
+    },
+    {
+      "t": "47.2",
+      "type": "dialogue",
+      "text": "[原声] - I did not say that. - No.",
+      "end": "49.2",
+      "who": "P1"
+    },
+    {
+      "t": "53.8",
+      "type": "dialogue",
+      "text": "[原声] I'm saying maybe,",
+      "end": "55.3",
+      "who": "P2"
+    },
+    {
+      "t": "55.7",
+      "type": "dialogue",
+      "text": "[原声] who knows things will be a little unbalanced between us.",
+      "end": "60.1",
+      "who": "P2"
+    },
+    {
+      "t": "60.1",
+      "type": "dialogue",
+      "text": "[原声] And I want you to look at this. Why is it so difficult to discuss?",
+      "end": "63.1",
+      "who": "P2"
+    },
+    {
+      "t": "63.1",
+      "type": "dialogue",
+      "text": "[原声] I don't believe in the notion of reciprocity between couples.",
+      "end": "65.8",
+      "who": "P2"
+    },
+    {
+      "t": "65.8",
+      "type": "dialogue",
+      "text": "[原声] It's naive and frankly, depressing.",
+      "end": "68.0",
+      "who": "P2"
+    },
+    {
+      "t": "68.0",
+      "type": "dialogue",
+      "text": "[原声] That's right.",
+      "end": "69.3",
+      "who": "P1"
+    },
+    {
+      "t": "69.3",
+      "type": "dialogue",
+      "text": "[原声] And I think discussing this It's a waste of time,",
+      "end": "72.5",
+      "who": "P2"
+    },
+    {
+      "t": "72.5",
+      "type": "dialogue",
+      "text": "[原声] considering your mood, sincerely.",
+      "end": "74.7",
+      "who": "P2"
+    },
+    {
+      "t": "75.2",
+      "type": "dialogue",
+      "text": "[原声] All this blah-blah-blah and time passes.",
+      "end": "78.2",
+      "who": "P2"
+    },
+    {
+      "t": "79.3",
+      "type": "dialogue",
+      "text": "[原声] All this time of small talk",
+      "end": "80.9",
+      "who": "P2"
+    },
+    {
+      "t": "80.9",
+      "type": "dialogue",
+      "text": "[原声] could be spent in silence doing whatever you wanted,",
+      "end": "83.6",
+      "who": "P2"
+    },
+    {
+      "t": "83.6",
+      "type": "dialogue",
+      "text": "[原声] If you knew what you wanted.",
+      "end": "85.1",
+      "who": "P2"
+    },
+    {
+      "t": "85.1",
+      "type": "dialogue",
+      "text": "[原声] I want time to write. The same as you.",
+      "end": "87.8",
+      "who": "P1"
+    },
+    {
+      "t": "88.4",
+      "type": "dialogue",
+      "text": "[原声] Write.",
+      "end": "89.7",
+      "who": "P2"
+    },
+    {
+      "t": "89.7",
+      "type": "dialogue",
+      "text": "[原声] Writers don't stop because they have children,",
+      "end": "91.7",
+      "who": "P2"
+    },
+    {
+      "t": "91.7",
+      "type": "dialogue",
+      "text": "[原声] a house and market purchases.",
+      "end": "93.2",
+      "who": "P2"
+    },
+    {
+      "t": "93.2",
+      "type": "dialogue",
+      "text": "[原声] Stop complaining your lack of time",
+      "end": "95.8",
+      "who": "P2"
+    },
+    {
+      "t": "95.8",
+      "type": "dialogue",
+      "text": "[原声] and stop blaming me for what he did or didn't do.",
+      "end": "99.8",
+      "who": "P2"
+    },
+    {
+      "t": "99.8",
+      "type": "dialogue",
+      "text": "[原声] I live with you. I plan my life with you.",
+      "end": "102.8",
+      "who": "P1"
+    },
+    {
+      "t": "104.1",
+      "type": "dialogue",
+      "text": "[原声] If I imposed on you what you impose on me,",
+      "end": "107.4",
+      "who": "P1"
+    },
+    {
+      "t": "107.7",
+      "type": "dialogue",
+      "text": "[原声] none of us could write.",
+      "end": "109.6",
+      "who": "P1"
+    },
+    {
+      "t": "109.6",
+      "type": "dialogue",
+      "text": "[原声] Don't worry, I always find a way to write.",
+      "end": "112.0",
+      "who": "P2"
+    },
+    {
+      "t": "112.5",
+      "type": "dialogue",
+      "text": "[原声] Excellent.",
+      "end": "113.8",
+      "who": "P1"
+    },
+    {
+      "t": "114.3",
+      "type": "dialogue",
+      "text": "[原声] Perfect. If you guarantee yourself so much, adapt, that's all I ask.",
+      "end": "117.6",
+      "who": "P1"
+    },
+    {
+      "t": "117.6",
+      "type": "dialogue",
+      "text": "[原声] I adapt. I take Daniel to school.",
+      "end": "119.9",
+      "who": "P2"
+    }
+  ],
+  "roster": [
+    {
+      "label": "P1",
+      "look": "中长发男性，身穿红棕色毛衣"
+    },
+    {
+      "label": "P2",
+      "look": "短金发女性，戴眼镜，身穿粉色衬衫内搭白色T恤"
+    }
+  ]
+}

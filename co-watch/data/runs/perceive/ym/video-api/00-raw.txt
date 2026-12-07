@@ -1,0 +1,354 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "黑屏亮起，远景俯拍夜间的市政厅阳台，挂着彩色三角旗，一群人站在阳台上。"
+    },
+    {
+      "t": "1.5",
+      "type": "sound",
+      "text": "扩音喇叭里传来主持官宣读选票的声音，伴随人群的喧闹背景声。"
+    },
+    {
+      "t": "2.5",
+      "type": "dialogue",
+      "text": "And here at Birmingham East, the Returning Officer is just declaring the result.（电视解说：在东伯明翰，选举主任正在宣布结果。）",
+      "who": "电视解说员"
+    },
+    {
+      "t": "6.0",
+      "type": "dialogue",
+      "text": "James George Hacker: 21,793.（詹姆斯·乔治·哈克：21793票。）",
+      "who": "选举官员"
+    },
+    {
+      "t": "8.5",
+      "type": "sound",
+      "text": "人群中爆发热烈的欢呼声和掌声。"
+    },
+    {
+      "t": "11.0",
+      "type": "dialogue",
+      "text": "Arthur William Gaunt: 19,321.（亚瑟·威廉·冈特：19321票。）",
+      "who": "选举官员"
+    },
+    {
+      "t": "13.5",
+      "type": "action",
+      "text": "戴白色胸花的哈克转过身，抱住身旁的妻子安妮并亲吻她，周围的人走上前与他握手祝贺。"
+    },
+    {
+      "t": "14.0",
+      "type": "dialogue",
+      "text": "So Jim Hacker's back with an increased majority, and after many years as a Shadow Minister, seems almost certain to get a post in the new Government.（电视解说：哈克带着更多多数票回来了，在当了多年影子大臣后，似乎肯定会在新政府中获得一席之地。）",
+      "who": "电视解说员"
+    },
+    {
+      "t": "19.0",
+      "type": "shot",
+      "text": "切到哈克的特写，他在麦克风前笑容满面地向台下挥动右手致意。"
+    },
+    {
+      "t": "21.5",
+      "type": "action",
+      "text": "哈克挥手的画面定格，随后转变为黑白钢笔速写漫画风格。"
+    },
+    {
+      "t": "22.5",
+      "type": "music",
+      "text": "轻快、典雅的铜管与管弦乐片头主题曲响起（伴随威斯敏斯特钟声风格的音型）。"
+    },
+    {
+      "t": "24.5",
+      "type": "text",
+      "text": "画面上出现漫画风格标题文字：YES MINISTER"
+    },
+    {
+      "t": "26.0",
+      "type": "text",
+      "text": "标题下方出现：Written by ANTONY JAY and JONATHAN LYNN"
+    },
+    {
+      "t": "28.0",
+      "type": "shot",
+      "text": "漫画动画：哈克手提公文包，迈着大步自右向左走过大本钟和议会大厦前。屏幕左上方字幕：STARRING PAUL EDDINGTON"
+    },
+    {
+      "t": "31.5",
+      "type": "shot",
+      "text": "漫画动画：办公室场景，汉弗莱等官员在空办公桌旁看表。字幕：WITH NIGEL HAWTHORNE / JOHN NETTLETON"
+    },
+    {
+      "t": "35.0",
+      "type": "shot",
+      "text": "漫画动画：伯纳德拿着一叠文件走到桌前。字幕：DEREK FOWLDS / EDWARD JEWESBURY"
+    },
+    {
+      "t": "39.0",
+      "type": "shot",
+      "text": "漫画动画：哈克在小圆凳上愁眉苦脸地打电话，安妮端着茶走过。字幕：AND DIANA HODDINOTT / NEIL FITZWILLIAM"
+    },
+    {
+      "t": "43.0",
+      "type": "shot",
+      "text": "漫画动画：一只手举起一份印有英国皇家徽章的白皮书，封面上写着 OPEN GOVERNMENT，四周几位官员惊愕注视。镜头推近文件封面。"
+    },
+    {
+      "t": "47.0",
+      "type": "shot",
+      "text": "切入正片。特写桌上的一部黑色转盘式电话机，后景虚化处是哈克的双手和身躯。"
+    },
+    {
+      "t": "47.5",
+      "type": "scene",
+      "text": "哈克家中客厅，白天，窗外光线柔和室内陈设朴素。"
+    },
+    {
+      "t": "49.5",
+      "type": "shot",
+      "text": "镜头微微上摇并拉开成中景，哈克坐在写字台前，身穿棕色针织开衫，一手抚摸下巴，目光紧盯着黑色电话。"
+    },
+    {
+      "t": "51.0",
+      "type": "action",
+      "text": "背景中，安妮穿着几何花纹的高领毛衣和黑裤子，在书架和餐桌间走动整理杂物。"
+    },
+    {
+      "t": "55.0",
+      "type": "gaze",
+      "text": "哈克转过头，看向后方走动的安妮。"
+    },
+    {
+      "t": "56.0",
+      "type": "dialogue",
+      "text": "I haven't had a call yet.（我到现在都没接到电话。）语气透着焦躁与不安。",
+      "who": "哈克"
+    },
+    {
+      "t": "57.5",
+      "type": "dialogue",
+      "text": "Who from?（谁的电话？）安妮背对着他，边收拾东西边随口问，语调平淡。",
+      "who": "安妮"
+    },
+    {
+      "t": "58.5",
+      "type": "dialogue",
+      "text": "Our new Prime Minister, of course! Who do you think?（当然是我们的新首相！你以为是谁？）音量拔高，带着几分难以置信的烦躁。",
+      "who": "哈克"
+    },
+    {
+      "t": "60.0",
+      "type": "dialogue",
+      "text": "Well, what do you expect? The car's only just got back from the Palace, I saw it on the news.（那你指望怎样？车队才刚从王宫回来，我在新闻上看到的。）",
+      "who": "安妮"
+    },
+    {
+      "t": "63.5",
+      "type": "action",
+      "text": "哈克轻轻咽了口气，把右手托在脸颊上，视线重新移回桌上的黑色电话机。"
+    },
+    {
+      "t": "65.0",
+      "type": "dialogue",
+      "text": "Any moment now, then.（那随时都会打来了。）哈克自言自语般喃喃道，眉头深锁。",
+      "who": "哈克"
+    },
+    {
+      "t": "67.0",
+      "type": "action",
+      "text": "安妮端着托盘走向写字台旁，托盘上放着茶具。"
+    },
+    {
+      "t": "68.0",
+      "type": "dialogue",
+      "text": "So who was on the phone?（那刚才是谁打电话来的？）",
+      "who": "安妮"
+    },
+    {
+      "t": "69.5",
+      "type": "dialogue",
+      "text": "Frank Weisel. He's coming right over.（弗兰克·魏瑟尔。他马上过来。）哈克手托着下巴，头也不抬地回答。",
+      "who": "哈克"
+    },
+    {
+      "t": "72.0",
+      "type": "dialogue",
+      "text": "Why doesn't he just move in?（他干嘛不直接搬过来住？）安妮双手抱胸站在哈克身旁，面无表情，语气带着几分讽刺。",
+      "who": "安妮"
+    },
+    {
+      "t": "74.0",
+      "type": "shot",
+      "text": "切到哈克的中近景正拍。"
+    },
+    {
+      "t": "74.5",
+      "type": "dialogue",
+      "text": "Annie, sometimes I don't understand you. He's my political adviser, I depend on him more than anyone!（安妮，有时我真不理解你。他是我的政治顾问，我比依赖谁都依赖他！）哈克神情严肃地解释。",
+      "who": "哈克"
+    },
+    {
+      "t": "77.5",
+      "type": "shot",
+      "text": "切回双人全景，哈克坐着，安妮抱臂站在一旁。"
+    },
+    {
+      "t": "78.0",
+      "type": "dialogue",
+      "text": "Why don't you marry him?（那你干嘛不和他结婚？）安妮冷冷反问。",
+      "who": "安妮"
+    },
+    {
+      "t": "79.5",
+      "type": "action",
+      "text": "哈克无奈地仰头笑了一下，从椅子上站起身换了个坐姿，端起桌上的茶杯。"
+    },
+    {
+      "t": "80.5",
+      "type": "dialogue",
+      "text": "Oh darling, you do over-react to everything so.（噢亲爱的，你对什么事都太小题大做了。）",
+      "who": "哈克"
+    },
+    {
+      "t": "82.5",
+      "type": "sound",
+      "text": "黑色转盘电话急促地打起铃声（清脆的双铃声响）。"
+    },
+    {
+      "t": "83.0",
+      "type": "action",
+      "text": "哈克脸色骤变，立刻放下茶杯，脱口而出：“Here we are!（来了！）”，神速抓起话筒贴在耳边。"
+    },
+    {
+      "t": "84.5",
+      "type": "dialogue",
+      "text": "Jim Hacker... yes?（我是吉姆·哈克……请讲？）哈克起初声音洪亮端庄，随后表情瞬间垮下来，声音变平淡：“Oh, it's you.（哦，是你啊。）”",
+      "who": "哈克"
+    },
+    {
+      "t": "87.0",
+      "type": "expression",
+      "text": "哈克眼神里的兴奋褪去，眉头耷拉下来，安妮在后方冷眼看着他。"
+    },
+    {
+      "t": "88.0",
+      "type": "dialogue",
+      "text": "Yes... was a good party, wasn't it?（是的……昨天的聚会挺棒的，不是吗？）哈克漫不经心地应酬着。",
+      "who": "哈克"
+    },
+    {
+      "t": "90.0",
+      "type": "dialogue",
+      "text": "Yes, I've got a bit of a headache too.（是的，我最后也有点头疼……）",
+      "who": "哈克"
+    },
+    {
+      "t": "91.5",
+      "type": "action",
+      "text": "安妮转身走开去书柜旁整理杯碟。"
+    },
+    {
+      "t": "92.0",
+      "type": "dialogue",
+      "text": "Look, do you mind if I ring you back? I'm waiting for a rather important call. Yes... bye-bye.（听着，你介意我稍后打给你吗？我正在等一个相当重要的电话。好的……再见。）哈克语速加快，急切地打断对方。",
+      "who": "哈克"
+    },
+    {
+      "t": "96.5",
+      "type": "sound",
+      "text": "哈克用力将话筒挂回到电话座上，发出清脆的塑料撞击声。"
+    },
+    {
+      "t": "98.0",
+      "type": "dialogue",
+      "text": "Alderman Spottiswood.（斯波蒂斯伍德市议员。）哈克语气厌烦地向安妮交代打来的人是谁。",
+      "who": "哈克"
+    },
+    {
+      "t": "100.0",
+      "type": "action",
+      "text": "哈克端起茶杯和茶碟，从办公桌前站起身，踱步走到客厅正中的单人沙发椅坐下。"
+    },
+    {
+      "t": "101.5",
+      "type": "dialogue",
+      "text": "I wish people wouldn't keep ringing me up to congratulate me. Don't they realise I'm waiting for the call?（我真希望人们别老打电话来恭喜我。他们难道不知道我在等电话吗？）",
+      "who": "哈克"
+    },
+    {
+      "t": "105.5",
+      "type": "shot",
+      "text": "中景，哈克陷在单人扶手椅里，安妮从书架处转过身，朝他走来。"
+    },
+    {
+      "t": "106.5",
+      "type": "dialogue",
+      "text": "You sound as if you're about to enter the Ministry.（你听上去就像是要入教当牧师一样。）安妮嘲弄道。",
+      "who": "安妮"
+    },
+    {
+      "t": "108.0",
+      "type": "dialogue",
+      "text": "Yes, but which Ministry? That's the whole point!（是的，但进哪个部？这才是关键！）哈克神色极为认真地纠正，完全没听出双关讽刺。",
+      "who": "哈克"
+    },
+    {
+      "t": "110.0",
+      "type": "action",
+      "text": "安妮走到沙发旁，弯腰抓起沙发上的靠垫用力拍打整形。"
+    },
+    {
+      "t": "111.0",
+      "type": "dialogue",
+      "text": "It was a joke!（那是个笑话！）安妮提高嗓门，无奈地瞪了他一眼。",
+      "who": "安妮"
+    },
+    {
+      "t": "112.5",
+      "type": "dialogue",
+      "text": "Oh, I see.（哦，这样啊。）哈克端着茶杯顿了顿，语气讷讷的。",
+      "who": "哈克"
+    },
+    {
+      "t": "114.0",
+      "type": "action",
+      "text": "哈克低头抿了一小口茶，眼神仍不时往远处写字台上的电话瞥去。"
+    },
+    {
+      "t": "115.0",
+      "type": "shot",
+      "text": "切换侧面双人景，安妮弯腰在茶几旁收拾杂物，哈克靠在椅背上喝茶。"
+    },
+    {
+      "t": "117.5",
+      "type": "dialogue",
+      "text": "You're very tense?（你很紧张吗？）哈克侧头问安妮。",
+      "who": "哈克"
+    },
+    {
+      "t": "119.0",
+      "type": "dialogue",
+      "text": "No, I'm not.（不，我不紧张。）安妮立刻直起身，干脆利落地否认。",
+      "who": "安妮"
+    }
+  ],
+  "roster": [
+    {
+      "label": "哈克",
+      "look": "中年男子，深色短发微秃，身穿卡其棕色拉链针织开衫与浅色西裤，外貌神态略显神经质与焦虑。"
+    },
+    {
+      "label": "安妮",
+      "look": "短发女人，哈克的妻子，身穿棕白相间花纹的高领毛衣与深色长裤，神情干练冷淡。"
+    },
+    {
+      "label": "电视解说员",
+      "look": "未在画面露脸，仅有旁白画外音，口音纯正标准。"
+    },
+    {
+      "label": "选举官员",
+      "look": "穿深色西装戴领结的政务官员，在阳台手持麦克风宣读选票结果。"
+    }
+  ]
+}

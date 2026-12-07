@@ -1,0 +1,499 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "中景，大头坐在红色砖墙前的轮椅上，戴浅色夹克男子从前景走过。"
+    },
+    {
+      "t": "0.0",
+      "type": "dialogue",
+      "text": "Gotta do something to fill the day, right?（总得找点事做  对吧）",
+      "who": "戴浅色夹克男子"
+    },
+    {
+      "t": "1.8",
+      "type": "shot",
+      "text": "切到后院泳池旁。隔着厨房窗户的木格架和碗碟架向外看，埃利希与理查德相对而立争吵。"
+    },
+    {
+      "t": "2.0",
+      "type": "dialogue",
+      "text": "I was drunk! You took advantage of me!（我当时喝醉了  你借机利用我）",
+      "who": "理查德"
+    },
+    {
+      "t": "2.5",
+      "type": "action",
+      "text": "理查德双手摊开，神情激动地对着埃利希大声喊叫。",
+      "who": "理查德"
+    },
+    {
+      "t": "3.8",
+      "type": "shot",
+      "text": "室内中景。吉尔弗约尔、迪尼希和贾里德站在洗碗槽窗前，透过碗碟架往外看。"
+    },
+    {
+      "t": "4.5",
+      "type": "dialogue",
+      "text": "Man, they are really going at it.（他俩真是火力全开啊）",
+      "who": "吉尔弗约尔"
+    },
+    {
+      "t": "5.5",
+      "type": "gaze",
+      "text": "迪尼希扒着沥水架下沿，眼睛睁大紧盯着窗外后院。",
+      "who": "迪尼希"
+    },
+    {
+      "t": "6.8",
+      "type": "shot",
+      "text": "贾里德的近景侧拍，穿着墨绿色马甲，转头望向旁边的迪尼希和吉尔弗约尔。"
+    },
+    {
+      "t": "7.2",
+      "type": "dialogue",
+      "text": "So, um... last night, what was the girl situation?（这个  昨晚上的姑娘们如何）",
+      "who": "贾里德"
+    },
+    {
+      "t": "10.5",
+      "type": "shot",
+      "text": "特写，迪尼希趴在碗架缝隙间，扭头对着镜头方向快速说了一句，眼神不耐烦。"
+    },
+    {
+      "t": "11.0",
+      "type": "sound",
+      "text": "迪尼希发出轻微的嘘声，让贾里德闭嘴别打扰看热闹。"
+    },
+    {
+      "t": "11.8",
+      "type": "shot",
+      "text": "切回窗内视角看后院，埃利希面对理查德抬手比划。",
+      "who": "埃利希"
+    },
+    {
+      "t": "12.0",
+      "type": "dialogue",
+      "text": "And after all I've given up for this company.（我为你这公司做了那么大的牺牲）",
+      "who": "埃利希"
+    },
+    {
+      "t": "13.5",
+      "type": "dialogue",
+      "text": "Oh, what have you given up?（你倒说说你牺牲什么了）",
+      "who": "理查德"
+    },
+    {
+      "t": "15.0",
+      "type": "shot",
+      "text": "切到后院泳池边过肩中景。埃利希在左侧侧身，理查德在右侧正对镜头，身后是蓝色泳池。"
+    },
+    {
+      "t": "15.5",
+      "type": "dialogue",
+      "text": "I owned ten percent of Dinesh's app,（迪尼希的软件我占一成股份）",
+      "who": "埃利希"
+    },
+    {
+      "t": "16.8",
+      "type": "dialogue",
+      "text": "ten percent of Gilfoyle's app.（吉尔弗约尔的软件也一样）",
+      "who": "埃利希"
+    },
+    {
+      "t": "18.5",
+      "type": "dialogue",
+      "text": "Multiple potential streams of income.（这都是潜在的收入来源）",
+      "who": "埃利希"
+    },
+    {
+      "t": "20.5",
+      "type": "dialogue",
+      "text": "Not to mention that a hundred percent of the team that you have, were all guys that I recruited for this house.（更别提你公司里所有的员工  全都是我招进这间房子里的）",
+      "who": "埃利希"
+    },
+    {
+      "t": "22.0",
+      "type": "expression",
+      "text": "理查德双手叉腰，抿着嘴唇，翻了一下白眼，眼神向下瞥。",
+      "who": "理查德"
+    },
+    {
+      "t": "26.5",
+      "type": "dialogue",
+      "text": "That must be worth something to me.（我没功劳也有苦劳吧）",
+      "who": "埃利希"
+    },
+    {
+      "t": "27.5",
+      "type": "dialogue",
+      "text": "It is! Ten percent of Pied Piper!（你有回报啊  就是魔笛手的一成股份）",
+      "who": "理查德"
+    },
+    {
+      "t": "28.0",
+      "type": "action",
+      "text": "理查德双手在身侧摊开，向前迈了半步反驳。",
+      "who": "理查德"
+    },
+    {
+      "t": "30.8",
+      "type": "dialogue",
+      "text": "For which I forewent, yes, that's a real word, one million dollars.（我为此放弃了  对  就是如此  整整一百万美元）",
+      "who": "埃利希"
+    },
+    {
+      "t": "34.0",
+      "type": "expression",
+      "text": "理查德双臂交叉抱胸，嘴角微微上挑，露出一丝冷笑。",
+      "who": "理查德"
+    },
+    {
+      "t": "36.0",
+      "type": "dialogue",
+      "text": "I supported you, Richard. I bet on you.（我一直在支持你  理查德  我相信你）",
+      "who": "埃利希"
+    },
+    {
+      "t": "38.5",
+      "type": "dialogue",
+      "text": "And now you're just gonna give me a seat on the board, only to retract that offer?!（而你的回报却是许诺我进入董事会之后  现在又反悔了）",
+      "who": "埃利希"
+    },
+    {
+      "t": "41.5",
+      "type": "shot",
+      "text": "特写理查德，过埃利希肩膀。理查德双手举起抱头又甩开。",
+      "who": "理查德"
+    },
+    {
+      "t": "42.5",
+      "type": "dialogue",
+      "text": "I can't even remember doing that!（我根本就不记得那么说过）",
+      "who": "理查德"
+    },
+    {
+      "t": "44.5",
+      "type": "dialogue",
+      "text": "Oh, really? Well, do you remember this particular dick-bag I got on video?（是吗  那你记得  我录下来的这个混蛋说过的话吗）",
+      "who": "埃利希"
+    },
+    {
+      "t": "46.0",
+      "type": "action",
+      "text": "埃利希伸手从棕色灯芯绒西装口袋里掏出一部黑色智能手机。",
+      "who": "埃利希"
+    },
+    {
+      "t": "48.5",
+      "type": "dialogue",
+      "text": "Because you did.（你就是说过）",
+      "who": "埃利希"
+    },
+    {
+      "t": "50.0",
+      "type": "action",
+      "text": "埃利希把手机屏幕递到理查德眼前滑动操作。",
+      "who": "埃利希"
+    },
+    {
+      "t": "51.5",
+      "type": "dialogue",
+      "text": "Put it away.（没完了你）",
+      "who": "理查德"
+    },
+    {
+      "t": "53.0",
+      "type": "dialogue",
+      "text": "It's right here.（马上就找到了）",
+      "who": "埃利希"
+    },
+    {
+      "t": "55.5",
+      "type": "dialogue",
+      "text": "Goddammit. I've seen the video.（该死  视频我看过了）",
+      "who": "理查德"
+    },
+    {
+      "t": "57.5",
+      "type": "dialogue",
+      "text": "It's the wrong album, just give me a sec...（我进错文件夹了  你等一下）",
+      "who": "埃利希"
+    },
+    {
+      "t": "59.5",
+      "type": "dialogue",
+      "text": "You know what? Fuck it!（可恶  去你妈的）",
+      "who": "埃利希"
+    },
+    {
+      "t": "60.0",
+      "type": "action",
+      "text": "埃利希收起手机，恼怒地挥手。",
+      "who": "埃利希"
+    },
+    {
+      "t": "60.5",
+      "type": "dialogue",
+      "text": "You offering me a position on this board and reneging it is a perfect example of you having no vision, no balls and no game.（你说过让我进董事会  现在又出尔反尔  这充分证明了你既没眼界  也没种  更没戏）",
+      "who": "埃利希"
+    },
+    {
+      "t": "64.0",
+      "type": "action",
+      "text": "埃利希指着理查德的脸和耳朵，步步紧逼。",
+      "who": "埃利希"
+    },
+    {
+      "t": "68.0",
+      "type": "shot",
+      "text": "切回室内，吉尔弗约尔的近景侧脸。",
+      "who": "吉尔弗约尔"
+    },
+    {
+      "t": "68.5",
+      "type": "dialogue",
+      "text": "Maybe he did blow him.（也许他确实给他吹箫了）",
+      "who": "吉尔弗约尔"
+    },
+    {
+      "t": "70.5",
+      "type": "shot",
+      "text": "切到贾里德的近景。贾里德正理了理自己的领口。",
+      "who": "贾里德"
+    },
+    {
+      "t": "71.0",
+      "type": "dialogue",
+      "text": "Well, love and hate... it's all passion.（好一出爱恨情仇  太有张力了）",
+      "who": "贾里德"
+    },
+    {
+      "t": "73.5",
+      "type": "shot",
+      "text": "切回后院泳池边，埃利希背对镜头，面对理查德。",
+      "who": "埃利希"
+    },
+    {
+      "t": "74.0",
+      "type": "dialogue",
+      "text": "And if that's the kind of company you wanna run, well, then, fine.（如果你要开的就是这种破公司  那随你便）",
+      "who": "埃利希"
+    },
+    {
+      "t": "76.5",
+      "type": "dialogue",
+      "text": "God help you. 'Cause I sure as hell ain't.（自求多福吧  我才不会帮你）",
+      "who": "埃利希"
+    },
+    {
+      "t": "76.0",
+      "type": "action",
+      "text": "埃利希猛地脱下棕色西装外套甩在一旁。",
+      "who": "埃利希"
+    },
+    {
+      "t": "79.0",
+      "type": "action",
+      "text": "埃利希双手抓住黑色高领套头衫下摆，试图将衣服从头上扯下来，但衣服卡在头上拉不下来。",
+      "who": "埃利希"
+    },
+    {
+      "t": "80.5",
+      "type": "dialogue",
+      "text": "Uh, what are you doing?（你干什么呢）",
+      "who": "理查德"
+    },
+    {
+      "t": "81.5",
+      "type": "dialogue",
+      "text": "You give your loyalty to somebody...（你对我表了忠心  却又）",
+      "who": "埃利希"
+    },
+    {
+      "t": "82.5",
+      "type": "dialogue",
+      "text": "Let me help you.（我帮你脱）",
+      "who": "理查德"
+    },
+    {
+      "t": "83.0",
+      "type": "action",
+      "text": "理查德上前想要帮埃利希扯下套头衫。",
+      "who": "理查德"
+    },
+    {
+      "t": "83.5",
+      "type": "dialogue",
+      "text": "Don't touch!（手拿开）",
+      "who": "埃利希"
+    },
+    {
+      "t": "84.5",
+      "type": "dialogue",
+      "text": "I can do it myself.（我自己脱的下来）",
+      "who": "埃利希"
+    },
+    {
+      "t": "86.5",
+      "type": "dialogue",
+      "text": "All right.（好吧）",
+      "who": "理查德"
+    },
+    {
+      "t": "87.0",
+      "type": "action",
+      "text": "理查德退后，埃利希整张脸被黑色毛衣蒙住，双手在空中胡乱拉扯挣扎，露出半截光着的肚子。",
+      "who": "埃利希"
+    },
+    {
+      "t": "90.5",
+      "type": "action",
+      "text": "埃利希猛力一拉，衣服反倒套回了头上重新穿了回去，头发蓬乱地露出来。",
+      "who": "埃利希"
+    },
+    {
+      "t": "91.0",
+      "type": "dialogue",
+      "text": "I just put it back on. Goddammit!（老子不脱了  该死）",
+      "who": "埃利希"
+    },
+    {
+      "t": "94.0",
+      "type": "shot",
+      "text": "全景空镜头。屋外全景，白天日光，平房前停着黄色面包车和蓝色小车。"
+    },
+    {
+      "t": "94.5",
+      "type": "music",
+      "text": "过场吉他扫弦伴奏响起。"
+    },
+    {
+      "t": "96.0",
+      "type": "shot",
+      "text": "室内客厅中景。贾里德与理查德并排坐在餐桌前各自对着笔记本电脑打字。理查德换穿了浅绿色毛衣内搭格子衬衫，贾里德穿浅蓝色衬衫。"
+    },
+    {
+      "t": "96.8",
+      "type": "dialogue",
+      "text": "OK. Read that back to me.（麻烦你再念一遍）",
+      "who": "理查德"
+    },
+    {
+      "t": "98.0",
+      "type": "dialogue",
+      "text": "\"Pied Piper's mission is to bring its unique compression algorithm to a variety...\"（'魔笛手'的使命就是  以其独一无二的压缩算法  应对各种）",
+      "who": "贾里德"
+    },
+    {
+      "t": "100.5",
+      "type": "shot",
+      "text": "移镜头，埃利希换上黑开衫和彩色印花T恤，领着一名金发年轻男子（尤根）从客厅走廊走进来。"
+    },
+    {
+      "t": "101.0",
+      "type": "dialogue",
+      "text": "One thing you should know about living in this house is I do not tolerate substance abuse.（想住在我这  有件事你得清楚  那就是我绝对禁止嗑药过量）",
+      "who": "埃利希"
+    },
+    {
+      "t": "104.0",
+      "type": "gaze",
+      "text": "理查德和贾里德停下打字，转过头看着走进来的埃利希和新租客。"
+    },
+    {
+      "t": "104.5",
+      "type": "dialogue",
+      "text": "There's no drinking and lying in this house.（也不准酗酒和背叛兄弟）",
+      "who": "埃利希"
+    },
+    {
+      "t": "107.5",
+      "type": "dialogue",
+      "text": "I should have made that more clear to some of the current residents.（我本该把这一点  跟现在住在这里的某些人说得更清楚些）",
+      "who": "埃利希"
+    },
+    {
+      "t": "110.5",
+      "type": "shot",
+      "text": "特写理查德。理查德低头用手托着下巴，眼神疲惫。",
+      "who": "理查德"
+    },
+    {
+      "t": "111.0",
+      "type": "dialogue",
+      "text": "Like this one. Don't mind him.（比如这位  不用管他）",
+      "who": "埃利希"
+    },
+    {
+      "t": "112.5",
+      "type": "shot",
+      "text": "切回埃利希和尤根站在桌旁。埃利希抬手指向桌前的理查德。",
+      "who": "埃利希"
+    },
+    {
+      "t": "113.0",
+      "type": "dialogue",
+      "text": "He'll be gone soon when his company cakes its pants.（等他的公司一败涂地后  他很快就会搬走了）",
+      "who": "埃利希"
+    },
+    {
+      "t": "115.5",
+      "type": "shot",
+      "text": "切到理查德和贾里德的近景。理查德单手撑着脸颊，满脸无奈；贾里德神情严肃看着埃利希。"
+    },
+    {
+      "t": "116.0",
+      "type": "dialogue",
+      "text": "Hopefully, Jurgen, you'll be able to bring a more positive element to the house.（尤根  希望你能给这家里带来些正能量）",
+      "who": "埃利希"
+    },
+    {
+      "t": "118.0",
+      "type": "shot",
+      "text": "特写埃利希侧脸，神态自信，转头向后指示方向。",
+      "who": "埃利希"
+    },
+    {
+      "t": "119.5",
+      "type": "dialogue",
+      "text": "Let me show you the room I'm offering.（让我带你看看房间）",
+      "who": "埃利希"
+    }
+  ],
+  "roster": [
+    {
+      "label": "理查德",
+      "look": "卷发瘦削程序员，身穿深蓝色长袖衬衫/浅绿色针织毛衣搭格子衬衫、卡其色长裤"
+    },
+    {
+      "label": "贾里德",
+      "look": "高瘦白人男子，留整齐偏分深发，穿墨绿色抓绒马甲/浅蓝色衬衫"
+    },
+    {
+      "label": "埃利希",
+      "look": "卷曲长发配落腮胡，身穿棕色灯芯绒西装外套、黑色高领内搭，后换为黑色针织开衫与彩色印花T恤"
+    },
+    {
+      "label": "吉尔弗约尔",
+      "look": "留及肩棕发、戴黑框眼镜与络腮胡，身穿黑灰格子长袖衬衫"
+    },
+    {
+      "label": "迪尼希",
+      "look": "南亚裔面孔程序员，黑色短发，身穿红粉白条纹翻领针织衫"
+    },
+    {
+      "label": "大头",
+      "look": "留棕色微卷及颈短发，穿红灰拼色插肩长袖T恤和工装裤，戴Hooli胸卡"
+    },
+    {
+      "label": "戴浅色夹克男子",
+      "look": "短棕发男子，穿浅卡其色连帽夹克与深色长裤"
+    },
+    {
+      "label": "尤根",
+      "look": "金发年轻男子，身穿黑白横条纹T恤和浅灰色拉链夹克"
+    }
+  ]
+}

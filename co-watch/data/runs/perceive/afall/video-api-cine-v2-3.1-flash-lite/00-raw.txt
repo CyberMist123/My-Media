@@ -1,0 +1,257 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "[画面] 中景，法庭内部，一名戴眼镜的女性（P1）坐在桌前，面对电脑屏幕，屏幕上显示着波形图。"
+    },
+    {
+      "t": "0.0",
+      "type": "dialogue",
+      "text": "[原声] P1（画外，语气平稳）: You need to reorganize yourself."
+    },
+    {
+      "t": "1.9",
+      "type": "dialogue",
+      "text": "[原声] P2（画外，男性，语气急促）: I'm not cancelling."
+    },
+    {
+      "t": "3.3",
+      "type": "dialogue",
+      "text": "[原声] P1（画外）: How can I organize myself?"
+    },
+    {
+      "t": "5.4",
+      "type": "dialogue",
+      "text": "[原声] P1（画外）: You know we need plan things together."
+    },
+    {
+      "t": "10.2",
+      "type": "dialogue",
+      "text": "[原声] P2（画外）: I won't leave Daniel alone because you have to go."
+    },
+    {
+      "t": "13.1",
+      "type": "dialogue",
+      "text": "[原声] P1（画外）: Leave him with Monica, What's the problem?"
+    },
+    {
+      "t": "16.1",
+      "type": "dialogue",
+      "text": "[原声] P2（画外）: Three days a week? We would have to pay it."
+    },
+    {
+      "t": "19.4",
+      "type": "dialogue",
+      "text": "[原声] P1（画外）: We have no conditions."
+    },
+    {
+      "t": "23.8",
+      "type": "dialogue",
+      "text": "[原声] P2（画外）: I need time."
+    },
+    {
+      "t": "25.4",
+      "type": "dialogue",
+      "text": "[原声] P2（画外）: Not just a few hours."
+    },
+    {
+      "t": "27.9",
+      "type": "dialogue",
+      "text": "[原声] P2（画外）: And yes, take time for me throughout the year."
+    },
+    {
+      "t": "31.7",
+      "type": "dialogue",
+      "text": "[原声] P1（画外）: For me it doesn't work like that anymore."
+    },
+    {
+      "t": "37.7",
+      "type": "dialogue",
+      "text": "[原声] P1（画外）: Organize your time appropriately different, it depends on you."
+    },
+    {
+      "t": "40.5",
+      "type": "dialogue",
+      "text": "[原声] P2（画外）: When was the last time Who helped you with your homework?"
+    },
+    {
+      "t": "43.4",
+      "type": "dialogue",
+      "text": "[原声] P2（画外）: There are so many things that you don't care,"
+    },
+    {
+      "t": "45.4",
+      "type": "dialogue",
+      "text": "[原声] P2（画外）: but it's at that time what I'm referring to."
+    },
+    {
+      "t": "48.2",
+      "type": "dialogue",
+      "text": "[原声] P1（画外）: Baby, the book just came out. You know well it's just this once."
+    },
+    {
+      "t": "51.9",
+      "type": "dialogue",
+      "text": "[原声] P2（画外）: It's always \"just this once.\""
+    },
+    {
+      "t": "56.6",
+      "type": "dialogue",
+      "text": "[原声] P1（画外）: Whether you launched a book or are writing,"
+    },
+    {
+      "t": "59.9",
+      "type": "dialogue",
+      "text": "[原声] P1（画外）: or do you need space to think about what to write."
+    },
+    {
+      "t": "65.4",
+      "type": "dialogue",
+      "text": "[原声] P2（画外）: I've been following your lead for years!"
+    },
+    {
+      "t": "68.9",
+      "type": "dialogue",
+      "text": "[原声] P2（画外）: I can't do anything with my time."
+    },
+    {
+      "t": "71.5",
+      "type": "dialogue",
+      "text": "[原声] P1（画外）: He understands?"
+    },
+    {
+      "t": "76.5",
+      "type": "dialogue",
+      "text": "[原声] P2（画外）: It's not my time, it's yours!"
+    },
+    {
+      "t": "83.4",
+      "type": "dialogue",
+      "text": "[原声] P1（画外）: Do I force you to be a teacher?"
+    },
+    {
+      "t": "87.9",
+      "type": "dialogue",
+      "text": "[原声] P1（画外）: I force you to teach at home for Daniel?"
+    },
+    {
+      "t": "91.6",
+      "type": "dialogue",
+      "text": "[原声] P1（画外）: Nobody forces you to do anything."
+    },
+    {
+      "t": "93.5",
+      "type": "dialogue",
+      "text": "[原声] P1（画外）: If you want more time for yourself, I never stopped it."
+    },
+    {
+      "t": "95.7",
+      "type": "dialogue",
+      "text": "[原声] P2（画外）: Damn, are you serious?"
+    },
+    {
+      "t": "98.2",
+      "type": "dialogue",
+      "text": "[原声] P2（画外）: I cut my workload in half to have more time"
+    },
+    {
+      "t": "101.3",
+      "type": "dialogue",
+      "text": "[原声] P2（画外）: and it's still not enough."
+    },
+    {
+      "t": "102.9",
+      "type": "dialogue",
+      "text": "[原声] P2（画外）: I have to finish the renovation"
+    },
+    {
+      "t": "104.7",
+      "type": "dialogue",
+      "text": "[原声] P2（画外）: and I still have to take care from everything else!"
+    },
+    {
+      "t": "108.3",
+      "type": "dialogue",
+      "text": "[原声] P2（画外）: Why do you refuse talking about it?"
+    },
+    {
+      "t": "110.9",
+      "type": "dialogue",
+      "text": "[原声] P2（画外）: Why don't you admit that this is How do we divide things?"
+    },
+    {
+      "t": "114.6",
+      "type": "dialogue",
+      "text": "[原声] P1（画外）: Because you are wrong."
+    },
+    {
+      "t": "116.0",
+      "type": "dialogue",
+      "text": "[原声] P1（画外）: I don't owe you any time. I do my part."
+    },
+    {
+      "t": "119.4",
+      "type": "dialogue",
+      "text": "[原声] P2（画外）: Let's not take stock of life, please."
+    },
+    {
+      "t": "2.1",
+      "type": "shot",
+      "text": "[画面] 切换至法庭大厅，两块大屏幕显示着“TRADUCTION DE L'ÉCHANGE ENTRE M. MALESKI ET MME VOYTER”等文字。"
+    },
+    {
+      "t": "5.9",
+      "type": "shot",
+      "text": "[画面] 切换至法庭全景，法官席、陪审团、旁听席。"
+    },
+    {
+      "t": "16.1",
+      "type": "shot",
+      "text": "[画面] 切换至法庭内，一名女性（P3，短发，穿深色西装）和一名男性（P4，灰发，穿法袍）坐在桌前。"
+    },
+    {
+      "t": "24.5",
+      "type": "shot",
+      "text": "[画面] 切换至室内厨房，一名男子（P2，深色毛衣）正在切菜，旁边放着一瓶酒。"
+    },
+    {
+      "t": "31.1",
+      "type": "shot",
+      "text": "[画面] 切换至室内，一名女子（P1，浅色衬衫）坐在桌前，正在写字，桌上放着一杯酒。"
+    },
+    {
+      "t": "43.1",
+      "type": "shot",
+      "text": "[画面] 切换至厨房，P2正在吃碗里的食物。"
+    },
+    {
+      "t": "55.1",
+      "type": "shot",
+      "text": "[画面] 切换至P1，她正在吃东西，随后喝了一口酒。"
+    },
+    {
+      "t": "113.1",
+      "type": "shot",
+      "text": "[画面] 切换至P2，他用手捂住额头，表情痛苦。"
+    }
+  ],
+  "roster": [
+    {
+      "label": "P1",
+      "look": "女性，短发，戴眼镜，身穿浅色衬衫。"
+    },
+    {
+      "label": "P2",
+      "look": "男性，深色毛衣，灰发。"
+    },
+    {
+      "label": "P3",
+      "look": "女性，短发，穿深色西装。"
+    },
+    {
+      "label": "P4",
+      "look": "男性，灰发，穿法袍。"
+    }
+  ]
+}

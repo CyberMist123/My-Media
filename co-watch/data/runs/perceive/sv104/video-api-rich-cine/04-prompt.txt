@@ -1,0 +1,78 @@
+你是一部影片的「眼睛和耳朵」。另一位观众之后会按顺序读你的记录来看这部片，她要自己产生兴趣、判断和情绪——所以你只负责把这段里能直接看到、听到的东西尽量具体、细密地记下来，不替她下结论。
+
+片名：硅谷 S01E04《诚信义务》（Fiduciary Duties）
+这一段：影片 08:00 – 10:00（120 秒）
+附件是这一段的低清视频（含原声）。视频内 0 秒 = 影片 08:00。「t」请填视频内的秒数（数字，如 "37.5"），我会换算。
+
+逐时刻记录，大约每 2–4 秒至少一条，同一时刻可以有多条。type 用这些：
+- dialogue：谁说的、原话（外语保留原文，后面括号附中文）、语气/音量/语速/停顿（如「声音压低」「抢话」「说到一半停住」）
+- action：手、身体、走位、拿起放下什么
+- expression：脸上具体的变化（嘴角、眉、眼眶、下巴、吞咽、视线下垂…），写看得见的样子，不要只写情绪标签；实在要说，写成「看上去像…」
+- gaze：谁在看谁/看哪里、对视还是避开、看了多久
+- proximity：两人之间的距离、朝向、有无触碰、谁靠近谁后退
+- shot：景别、机位、运镜、构图、焦点、剪辑节奏（如「从中景切到她的特写，手持轻晃」）
+- scene：地点或时间的变化、光线
+- music / sound / silence：配乐的有无和性质、环境声、动作声、明显的沉默有多长
+- text：画面里出现的文字
+
+规矩：
+1. 只写有证据的。看不清、听不清、拿不准就照实写（「可能是…」「看不清他手里是什么」），保留歧义，不要替它选一个解释。
+2. 不写剧情摘要，不评价人物，不判断两人关系或谁对谁错，不解读这段的意义或象征。
+3. 人物：画面或对白里叫出了名字才用名字，否则用稳定的外观称呼（如「金发女人」「戴眼镜的男人」）。下面是前几段已用过的称呼，沿用：
+- 加里·欧文：短发整齐，穿浅白色长袖衬衫，桌前有名牌，表情职业礼貌
+- 大头：留棕色微卷及颈短发，穿红底几何图案T恤外搭蓝灰条纹拉链卫衣连帽衫，神情木讷迟缓
+- 理查德：程序员，卷发瘦削，上半身赤裸披裹单薄的白色床单结，神情局促狼狈
+- 丹尼什：深发浓眉，身披白色简短托加长袍，神态喜欢吐槽讽刺
+- 吉尔弗约尔：留及肩棕黑色长直发、络腮胡，戴黑框眼镜，穿黑色皮质无袖罗马战袍长服
+- 艾利希：微胖络腮胡，头戴金色橄榄枝桂冠，穿短款罗马托加长袍，动作夸张
+- 莫妮卡：身材纤细的高挑女性，盘发戴金色王冠，穿古希腊白色高腰无袖礼服裙，佩戴金色臂环与手镯
+- 红发女子：留卷曲棕红长发，佩戴金色头带，穿白色古希腊褶皱低胸长裙
+4. 下面是这一段的字幕，台词以它为准对时；字幕没有、但你听到/看到的话也要记。字幕有翻译错误时以原声为准并注明。
+[08:00] 我床上 / Uh, my bed.
+[08:01] 你真逗 / You're funny!
+[08:04] 我叫布鲁克  这是我朋友阿纳斯塔西娅 / I'm Brooke and this is my friend Anastasia.
+[08:09] -你好  -你们好吗 / - Hi. - What's up, guys?
+[08:12] 所以  你们是怎么认识彼得·格里高利的 / So-so-so, how do you know Peter Gregory?
+[08:15] 因为工作的关系 / Oh, through work.
+[08:17] 我们是演员 / We're actresses.
+[08:19] -真酷  -哪一种演员呢 / - Cool. - Uh, what type of actressing you work?
+[08:22] 我们现在就在工作 / Oh, we're working right now.
+[08:23] 我们公司为派对提供暖场演员 / Our startup sources actors to parties to liven things up
+[08:27] 主动跟来宾搭讪  并对他们表示好感 / and get into conversations with guests and be interested in them.
+[08:32] 真不赖 / Oh. Neat.
+[08:34] 那这里还有谁是被雇来的 / So, uh, who else is paid to be here?
+[08:36] 长相七分以上的基本都是我们的人 / Pretty much anyone that's over a seven is with us,
+[08:39] 三分以下的都是来宾 / and anyone that's under a three is a guest.
+[08:42] 这工作很有意思  而且 / It's a really fun job. Plus,
+[08:44] 我能跟我男朋友一块儿工作 / um, I get to work with my boyfriend.
+[08:50] 各位来宾  准备好狂欢了吗 / Yo, yo, party people, y'all ready to get crazy?
+[08:52] 那是佛罗·里达吗 / Is that Flo Rida?
+[08:54] 不清楚 / No idea.
+[08:55] 你们准备好进入高潮了吗 / Y'all ready to take this party to a whole 'nother level?
+[08:59] 现在是时候跟我们的流氓头子 / It's time to meet the original OG Gangster,
+[09:02] 吸金大亨见面了 / cash money mobster.
+[09:03] 热烈欢迎我的拜把子 / Y'all put your hands together for my brother!
+[09:05] 最屌爆  最炫酷的 / The illest, the chillest,
+[09:07] 彼得·格里高利大帝 / Emperor of Rome, big Pete Gregory!
+[09:19] 他最屌爆最炫酷吗 / He is the illest and the chillest?
+[09:26] 彼得·格里高利大帝 / Big Pete Gregory!
+[09:35] 谢谢  佛罗·里达 / Thank you, Florida.
+[09:38] 欢迎来到彼得·格里高利基金会 / Welcome to the Peter Gregory Foundation's
+[09:41] 第四次年度慈善狂欢派对 / Fourth Annual Orgy of Caring.
+[09:44] 前三次都还不错 / The first three were fine.
+[09:48] 希望你们玩得开心 / I hope that you enjoy the party.
+[09:52] 后面还有个吧台 / There is a second bar in back
+[09:57] 排队的人少点 / where the line is much shorter.
+[10:00] 谢谢  我说完了 / Thank you. I'm finished.
+
+5. 密度要求（重要）：台词只是一部分。每个 10 秒窗口里，只要画面上有人脸，至少写一条 expression 和一条 gaze；
+   两人同框时写 proximity（距离、朝向、谁动了）；每次切镜写 shot；说话者以外的人在听时的反应（脸、手、身体）也要写；
+   配乐进出、环境声、超过 2 秒的停顿写 music/sound/silence。宁可多写具体细节，不要合并成概括句。
+6. 镜头语言（按镜头写，不按秒写）：每次切镜时写一条 shot，把这个镜头看得见的拍法写全——
+   景别与机位（俯仰、正侧、过肩）；构图（人在画面哪一侧、前景遮挡、门框窗框这类框中框、留白、两人同框还是被剪成各自的单人镜头）；
+   光（光源方向、明暗对比、谁的脸在暗处、色温冷暖、光线有没有变化）；焦点（谁实谁虚、焦点有没有转移）；
+   运镜（推拉摇移、手持晃动、固定不动）；剪辑（正反打的快慢、长时间不切、跳切）。镜头里没变的就别重复写。
+   声音设计并入 music/sound/silence：配乐何时进何时出、环境声的变化、静默多长。
+   只写看得见听得见的样子，不写它「象征」「暗示」「营造了什么氛围」——那是观众自己的事。
+
+输出 JSON：{"entries":[{"t":时间,"end":结束时间(可省),"type":类型,"who":人物(可省),"text":内容}...], "roster":[{"label":称呼,"look":外观要点}...]}

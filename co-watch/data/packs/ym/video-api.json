@@ -1,0 +1,2743 @@
+{
+ "version": 1,
+ "clip": "ym",
+ "title": "是，大臣 S01E01《公开政府》",
+ "mode": "video",
+ "backend": "api",
+ "model": "gemini-3.8-flash",
+ "rich": false,
+ "start": 0,
+ "end": 600,
+ "entries": [
+  {
+   "t": 0.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "黑屏亮起，远景俯拍夜间的市政厅阳台，挂着彩色三角旗，一群人站在阳台上。"
+  },
+  {
+   "t": 1.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "扩音喇叭里传来主持官宣读选票的声音，伴随人群的喧闹背景声。"
+  },
+  {
+   "t": 2.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "电视解说员",
+   "text": "And here at Birmingham East, the Returning Officer is just declaring the result.（电视解说：在东伯明翰，选举主任正在宣布结果。）"
+  },
+  {
+   "t": 6.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "选举官员",
+   "text": "James George Hacker: 21,793.（詹姆斯·乔治·哈克：21793票。）"
+  },
+  {
+   "t": 8.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "人群中爆发热烈的欢呼声和掌声。"
+  },
+  {
+   "t": 11.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "选举官员",
+   "text": "Arthur William Gaunt: 19,321.（亚瑟·威廉·冈特：19321票。）"
+  },
+  {
+   "t": 13.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "戴白色胸花的哈克转过身，抱住身旁的妻子安妮并亲吻她，周围的人走上前与他握手祝贺。"
+  },
+  {
+   "t": 14.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "电视解说员",
+   "text": "So Jim Hacker's back with an increased majority, and after many years as a Shadow Minister, seems almost certain to get a post in the new Government.（电视解说：哈克带着更多多数票回来了，在当了多年影子大臣后，似乎肯定会在新政府中获得一席之地。）"
+  },
+  {
+   "t": 19.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到哈克的特写，他在麦克风前笑容满面地向台下挥动右手致意。"
+  },
+  {
+   "t": 21.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "哈克挥手的画面定格，随后转变为黑白钢笔速写漫画风格。"
+  },
+  {
+   "t": 22.5,
+   "end": null,
+   "type": "music",
+   "who": "",
+   "text": "轻快、典雅的铜管与管弦乐片头主题曲响起（伴随威斯敏斯特钟声风格的音型）。"
+  },
+  {
+   "t": 24.5,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "画面上出现漫画风格标题文字：YES MINISTER"
+  },
+  {
+   "t": 26.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "标题下方出现：Written by ANTONY JAY and JONATHAN LYNN"
+  },
+  {
+   "t": 28.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "漫画动画：哈克手提公文包，迈着大步自右向左走过大本钟和议会大厦前。屏幕左上方字幕：STARRING PAUL EDDINGTON"
+  },
+  {
+   "t": 31.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "漫画动画：办公室场景，汉弗莱等官员在空办公桌旁看表。字幕：WITH NIGEL HAWTHORNE / JOHN NETTLETON"
+  },
+  {
+   "t": 35.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "漫画动画：伯纳德拿着一叠文件走到桌前。字幕：DEREK FOWLDS / EDWARD JEWESBURY"
+  },
+  {
+   "t": 39.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "漫画动画：哈克在小圆凳上愁眉苦脸地打电话，安妮端着茶走过。字幕：AND DIANA HODDINOTT / NEIL FITZWILLIAM"
+  },
+  {
+   "t": 43.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "漫画动画：一只手举起一份印有英国皇家徽章的白皮书，封面上写着 OPEN GOVERNMENT，四周几位官员惊愕注视。镜头推近文件封面。"
+  },
+  {
+   "t": 47.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切入正片。特写桌上的一部黑色转盘式电话机，后景虚化处是哈克的双手和身躯。"
+  },
+  {
+   "t": 47.5,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "哈克家中客厅，白天，窗外光线柔和室内陈设朴素。"
+  },
+  {
+   "t": 49.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "镜头微微上摇并拉开成中景，哈克坐在写字台前，身穿棕色针织开衫，一手抚摸下巴，目光紧盯着黑色电话。"
+  },
+  {
+   "t": 51.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "背景中，安妮穿着几何花纹的高领毛衣和黑裤子，在书架和餐桌间走动整理杂物。"
+  },
+  {
+   "t": 55.0,
+   "end": null,
+   "type": "gaze",
+   "who": "",
+   "text": "哈克转过头，看向后方走动的安妮。"
+  },
+  {
+   "t": 56.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "I haven't had a call yet.（我到现在都没接到电话。）语气透着焦躁与不安。"
+  },
+  {
+   "t": 57.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "Who from?（谁的电话？）安妮背对着他，边收拾东西边随口问，语调平淡。"
+  },
+  {
+   "t": 58.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Our new Prime Minister, of course! Who do you think?（当然是我们的新首相！你以为是谁？）音量拔高，带着几分难以置信的烦躁。"
+  },
+  {
+   "t": 60.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "Well, what do you expect? The car's only just got back from the Palace, I saw it on the news.（那你指望怎样？车队才刚从王宫回来，我在新闻上看到的。）"
+  },
+  {
+   "t": 63.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "哈克轻轻咽了口气，把右手托在脸颊上，视线重新移回桌上的黑色电话机。"
+  },
+  {
+   "t": 65.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Any moment now, then.（那随时都会打来了。）哈克自言自语般喃喃道，眉头深锁。"
+  },
+  {
+   "t": 67.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "安妮端着托盘走向写字台旁，托盘上放着茶具。"
+  },
+  {
+   "t": 68.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "So who was on the phone?（那刚才是谁打电话来的？）"
+  },
+  {
+   "t": 69.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Frank Weisel. He's coming right over.（弗兰克·魏瑟尔。他马上过来。）哈克手托着下巴，头也不抬地回答。"
+  },
+  {
+   "t": 72.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "Why doesn't he just move in?（他干嘛不直接搬过来住？）安妮双手抱胸站在哈克身旁，面无表情，语气带着几分讽刺。"
+  },
+  {
+   "t": 74.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到哈克的中近景正拍。"
+  },
+  {
+   "t": 74.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Annie, sometimes I don't understand you. He's my political adviser, I depend on him more than anyone!（安妮，有时我真不理解你。他是我的政治顾问，我比依赖谁都依赖他！）哈克神情严肃地解释。"
+  },
+  {
+   "t": 77.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回双人全景，哈克坐着，安妮抱臂站在一旁。"
+  },
+  {
+   "t": 78.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "Why don't you marry him?（那你干嘛不和他结婚？）安妮冷冷反问。"
+  },
+  {
+   "t": 79.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "哈克无奈地仰头笑了一下，从椅子上站起身换了个坐姿，端起桌上的茶杯。"
+  },
+  {
+   "t": 80.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Oh darling, you do over-react to everything so.（噢亲爱的，你对什么事都太小题大做了。）"
+  },
+  {
+   "t": 82.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "黑色转盘电话急促地打起铃声（清脆的双铃声响）。"
+  },
+  {
+   "t": 83.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "哈克脸色骤变，立刻放下茶杯，脱口而出：“Here we are!（来了！）”，神速抓起话筒贴在耳边。"
+  },
+  {
+   "t": 84.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Jim Hacker... yes?（我是吉姆·哈克……请讲？）哈克起初声音洪亮端庄，随后表情瞬间垮下来，声音变平淡：“Oh, it's you.（哦，是你啊。）”"
+  },
+  {
+   "t": 87.0,
+   "end": null,
+   "type": "expression",
+   "who": "",
+   "text": "哈克眼神里的兴奋褪去，眉头耷拉下来，安妮在后方冷眼看着他。"
+  },
+  {
+   "t": 88.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Yes... was a good party, wasn't it?（是的……昨天的聚会挺棒的，不是吗？）哈克漫不经心地应酬着。"
+  },
+  {
+   "t": 90.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Yes, I've got a bit of a headache too.（是的，我最后也有点头疼……）"
+  },
+  {
+   "t": 91.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "安妮转身走开去书柜旁整理杯碟。"
+  },
+  {
+   "t": 92.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Look, do you mind if I ring you back? I'm waiting for a rather important call. Yes... bye-bye.（听着，你介意我稍后打给你吗？我正在等一个相当重要的电话。好的……再见。）哈克语速加快，急切地打断对方。"
+  },
+  {
+   "t": 96.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "哈克用力将话筒挂回到电话座上，发出清脆的塑料撞击声。"
+  },
+  {
+   "t": 98.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Alderman Spottiswood.（斯波蒂斯伍德市议员。）哈克语气厌烦地向安妮交代打来的人是谁。"
+  },
+  {
+   "t": 100.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "哈克端起茶杯和茶碟，从办公桌前站起身，踱步走到客厅正中的单人沙发椅坐下。"
+  },
+  {
+   "t": 101.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "I wish people wouldn't keep ringing me up to congratulate me. Don't they realise I'm waiting for the call?（我真希望人们别老打电话来恭喜我。他们难道不知道我在等电话吗？）"
+  },
+  {
+   "t": 105.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，哈克陷在单人扶手椅里，安妮从书架处转过身，朝他走来。"
+  },
+  {
+   "t": 106.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "You sound as if you're about to enter the Ministry.（你听上去就像是要入教当牧师一样。）安妮嘲弄道。"
+  },
+  {
+   "t": 108.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Yes, but which Ministry? That's the whole point!（是的，但进哪个部？这才是关键！）哈克神色极为认真地纠正，完全没听出双关讽刺。"
+  },
+  {
+   "t": 110.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "安妮走到沙发旁，弯腰抓起沙发上的靠垫用力拍打整形。"
+  },
+  {
+   "t": 111.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "It was a joke!（那是个笑话！）安妮提高嗓门，无奈地瞪了他一眼。"
+  },
+  {
+   "t": 112.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Oh, I see.（哦，这样啊。）哈克端着茶杯顿了顿，语气讷讷的。"
+  },
+  {
+   "t": 114.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "哈克低头抿了一小口茶，眼神仍不时往远处写字台上的电话瞥去。"
+  },
+  {
+   "t": 115.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切换侧面双人景，安妮弯腰在茶几旁收拾杂物，哈克靠在椅背上喝茶。"
+  },
+  {
+   "t": 117.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "You're very tense?（你很紧张吗？）哈克侧头问安妮。"
+  },
+  {
+   "t": 119.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "No, I'm not.（不，我不紧张。）安妮立刻直起身，干脆利落地否认。"
+  },
+  {
+   "t": 120.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "特写安妮的面部，景框自胸部以上，她微仰着脸，背景为米色墙面与门把手。"
+  },
+  {
+   "t": 120.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "I'm just a politician's wife, I'm not allowed to have feelings.（我只是个不准闹情绪的政治家的妻子。）语速平稳带讽刺。"
+  },
+  {
+   "t": 122.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "A happy, carefree politician's wife.（一个快乐的、无忧无虑的政治家妻子。）重音落在happy和carefree上。"
+  },
+  {
+   "t": 124.5,
+   "end": null,
+   "type": "action",
+   "who": "安妮",
+   "text": "安妮说完低下头并迅速弯腰蹲下身去。"
+  },
+  {
+   "t": 125.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "全景镜头。哈克坐在左侧的单人扶手椅里端着茶杯，安妮跪趴在茶几旁的深色地毯上，双手在茶几下层翻找杂物。"
+  },
+  {
+   "t": 126.5,
+   "end": null,
+   "type": "action",
+   "who": "哈克",
+   "text": "哈克端起黄色花纹茶杯抿了一口茶，低头看着跪在地上翻找的安妮。"
+  },
+  {
+   "t": 128.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "What are you looking for?（你在找什么？）随口询问的语调。"
+  },
+  {
+   "t": 129.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "A cigarette, I can't find any.（烟。我一根都找不到。）一边翻找一边匆忙回答。"
+  },
+  {
+   "t": 131.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Try the cigarette box.（看看烟盒。）"
+  },
+  {
+   "t": 131.8,
+   "end": null,
+   "type": "action",
+   "who": "安妮",
+   "text": "安妮从茶几下拿起一个深色小盒站起身，打开查看。"
+  },
+  {
+   "t": 132.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，哈克在左侧坐着，安妮跪在他右侧，双手捧着打开的烟盒伸向哈克眼前。"
+  },
+  {
+   "t": 132.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "It's empty.（是空的。）短促而生硬。"
+  },
+  {
+   "t": 133.6,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Take a librium.（吃片安定药。）哈克放下茶杯淡淡地说。"
+  },
+  {
+   "t": 134.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "I can't find the librium, that's why I'm looking for a cigarette.（我找不到安定片，所以我才找烟。）语调逐渐拔高且焦躁。"
+  },
+  {
+   "t": 137.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "画外传来现场观众的阵阵笑声。"
+  },
+  {
+   "t": 138.2,
+   "end": null,
+   "type": "action",
+   "who": "安妮",
+   "text": "哈克继续端起茶杯喝茶，安妮把烟盒放回茶几并站起身走向右侧的沙发。"
+  },
+  {
+   "t": 139.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "Oh, Jim, I've had it. Would you pop out and get some?（哦，吉姆，我受够了。你能不能出去买点？）"
+  },
+  {
+   "t": 142.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "近景切至哈克，哈克端着茶杯茶托，面容僵硬，眉头微蹙看着前方。"
+  },
+  {
+   "t": 143.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Sorry, love. Daren't leave the phone.（抱歉，亲爱的，我可不敢离开电话。）"
+  },
+  {
+   "t": 146.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景切至安妮，她坐在米色条纹沙发扶手边，背后是落地灯和墙壁。"
+  },
+  {
+   "t": 146.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "Look, if the PM wants you to be in the stupid cabinet, the PM will phone back if you're out. Or you can phone back.（听着，如果首相想让你进什么愚蠢内阁的话，如果你不在他会再打来的。或者你可以给他回过去。）语速飞快，带着不满。"
+  },
+  {
+   "t": 151.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "近景切回哈克，他一手托着茶托，一手端着茶杯，表情严肃认真。"
+  },
+  {
+   "t": 152.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Darling, the whole point is that I ran the campaign against the PM for the leadership.（亲爱的，关键在于我曾在党首选举中组织过反对首相的竞选运动。）声音放低且语重心长。"
+  },
+  {
+   "t": 155.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "If I'm out, well, who knows.（如果我出去了，谁知道呢。）哈克耸耸肩并端起茶杯喝了一口。"
+  },
+  {
+   "t": 157.5,
+   "end": null,
+   "type": "shot",
+   "who": "安妮",
+   "text": "近景切至安妮，她直视哈克方向。"
+  },
+  {
+   "t": 157.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "I could take a message.（我可以转话。）"
+  },
+  {
+   "t": 158.8,
+   "end": null,
+   "type": "shot",
+   "who": "哈克",
+   "text": "近景切至哈克，他将茶杯放在唇边正要喝。"
+  },
+  {
+   "t": 159.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "尖锐清脆的双铃电话铃声骤然响起两声。"
+  },
+  {
+   "t": 160.2,
+   "end": null,
+   "type": "gaze",
+   "who": "哈克",
+   "text": "哈克眼睛瞬间瞪大，视线猛地转向左下方的书桌方向。"
+  },
+  {
+   "t": 160.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "全景镜头。哈克整个人从扶手椅中弹跳起来，把茶杯茶托直接扔在茶几的托盘上。"
+  },
+  {
+   "t": 161.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "There it is!（来了！）语气极其兴奋与急促。"
+  },
+  {
+   "t": 162.0,
+   "end": null,
+   "type": "action",
+   "who": "哈克",
+   "text": "哈克步履匆匆甚至有些踉跄地绕过椅子快步奔向左侧书桌。"
+  },
+  {
+   "t": 163.5,
+   "end": null,
+   "type": "action",
+   "who": "哈克",
+   "text": "哈克冲到书桌前，一把抓起桌上的黑色转盘电话听筒贴在耳边。"
+  },
+  {
+   "t": 164.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Hello... yes, speaking...（你好……是的，请讲……）语调庄重平缓下来。"
+  },
+  {
+   "t": 165.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中近景切至哈克侧身站着打电话，背景是书架和各类书籍、酒瓶。"
+  },
+  {
+   "t": 166.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Oh, it's you, Michael...（哦，是你啊，迈克尔……）声调明显低沉下挫，眼神有些泄气。"
+  },
+  {
+   "t": 167.2,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "画外现场观众发出哄堂大笑。"
+  },
+  {
+   "t": 169.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "No, I haven't had a call, have you had a call?（没有，我还没接到电话呢，你接到了吗？）快速追问。"
+  },
+  {
+   "t": 171.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Bill's had a call?（比尔接到电话了？）哈克眉毛挑起，满脸难以置信。"
+  },
+  {
+   "t": 172.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "What's he got? Europe?（他得到什么差事了？欧洲？）"
+  },
+  {
+   "t": 174.5,
+   "end": null,
+   "type": "action",
+   "who": "哈克",
+   "text": "哈克转头看向客厅另一侧的安妮，拿下听筒捂着话筒说话。"
+  },
+  {
+   "t": 175.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Bill's got Europe.（比尔得了欧洲。）压低声音告诉安妮。"
+  },
+  {
+   "t": 175.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至安妮中景，她坐在沙发上，手里端着哈克刚才留下的茶杯和托盘。"
+  },
+  {
+   "t": 176.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "Lucky Europe.（幸运的欧洲。）语气平淡带有冷嘲。"
+  },
+  {
+   "t": 177.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "画外观众轻笑。"
+  },
+  {
+   "t": 178.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "I didn't know Bill could speak French.（我都不知道比尔会说法语。）安妮端着茶杯说。"
+  },
+  {
+   "t": 179.8,
+   "end": null,
+   "type": "shot",
+   "who": "哈克",
+   "text": "切回哈克中景，哈克重新把听筒放回耳边。"
+  },
+  {
+   "t": 180.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "He can hardly speak English.（他连英语都说不好。）哈克撇了撇嘴回答。"
+  },
+  {
+   "t": 181.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "观众席发出大笑声。"
+  },
+  {
+   "t": 183.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Yeah, I'll call you back if I hear anything. Right... Bye.（好的，我一有消息就给你打过去。行……再见。）"
+  },
+  {
+   "t": 186.0,
+   "end": null,
+   "type": "action",
+   "who": "哈克",
+   "text": "哈克按断电话并把听筒扣回座机上。"
+  },
+  {
+   "t": 187.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "全景镜头。哈克叹了口气，背着手在客厅中央缓缓走回他的单人扶手椅。"
+  },
+  {
+   "t": 189.5,
+   "end": null,
+   "type": "action",
+   "who": "哈克",
+   "text": "哈克正准备弯腰坐进椅子里，双手刚扶住椅臂。"
+  },
+  {
+   "t": 190.2,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "电话铃声再次尖锐地响起。"
+  },
+  {
+   "t": 190.8,
+   "end": null,
+   "type": "action",
+   "who": "哈克",
+   "text": "哈克屁股还没碰到底，整个人受惊似的一跃而起，右手高高挥起向后伸展。"
+  },
+  {
+   "t": 191.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Fingers crossed!（祷告吧！）语速极快地对安妮喊道。"
+  },
+  {
+   "t": 192.2,
+   "end": null,
+   "type": "action",
+   "who": "哈克",
+   "text": "哈克再次猛扑到书桌前，抓起听筒接听。"
+  },
+  {
+   "t": 193.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Hello... Yes, speaking...（你好……是的，请讲……）尽量控制语气的沉稳。"
+  },
+  {
+   "t": 194.8,
+   "end": null,
+   "type": "expression",
+   "who": "哈克",
+   "text": "哈克的脸色迅速沉了下来，眼角下垂，神色变得极度失望与错愕。"
+  },
+  {
+   "t": 196.0,
+   "end": null,
+   "type": "action",
+   "who": "哈克",
+   "text": "哈克将听筒从耳边移开，侧过头低声对着安妮的方向。"
+  },
+  {
+   "t": 196.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "The Gas Board.（气暖部。）低语。"
+  },
+  {
+   "t": 197.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "观众爆发出笑声。"
+  },
+  {
+   "t": 199.5,
+   "end": null,
+   "type": "action",
+   "who": "哈克",
+   "text": "哈克恼怒地把听筒放回耳边。"
+  },
+  {
+   "t": 200.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Good Lord, man, that was weeks ago!（上帝啊，那都是几周前的事了！）声音提高，带着怒火与焦躁。"
+  },
+  {
+   "t": 202.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Yeah, well, would you mind, I'm waiting for a rather important call...（你介意的话……我在等一个非常重要的电话……）"
+  },
+  {
+   "t": 206.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Look, Mr. Franklin, there happened to be a general election yesterday...（听着，弗兰克林先生，昨天恰好举行了一场大选……）哈克开始语带讥讽地辩解。"
+  },
+  {
+   "t": 210.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Oh, you voted for the other side, did you?（哦，你投的是另一方，是吗？）表情充满轻蔑。"
+  },
+  {
+   "t": 213.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "How on earth did you manage to get to the polling booth on the right day?（你究竟是怎么在正确的日子摸到投票点的？）"
+  },
+  {
+   "t": 216.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "With two assistants, three return visits for spare parts?（带着两个助手，为了找备件来回跑了三次？）"
+  },
+  {
+   "t": 218.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "观众大声哄笑。"
+  },
+  {
+   "t": 220.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Look, Mr. Franklin... Frankly Franklin, I don't care if the whole central heating system collapses in ruins!（听着，弗兰克林先生……坦白讲弗兰克林，我才不关心整个中央供暖系统会不会彻底瘫痪坍塌！）哈克越说越愤怒，语速极快。"
+  },
+  {
+   "t": 225.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "I have got to get off this phone, goodbye!（我必须挂掉这个电话了，再见！）"
+  },
+  {
+   "t": 227.0,
+   "end": null,
+   "type": "action",
+   "who": "哈克",
+   "text": "哈克重重地将听筒砸在座机上扣死。"
+  },
+  {
+   "t": 228.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景切至安妮，她一手撑着侧脸，眼神淡漠地看着哈克。"
+  },
+  {
+   "t": 228.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "They won't come now.（他们现在不会过来了。）语气毫无波澜。"
+  },
+  {
+   "t": 229.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至哈克中近景，他从桌前走出来，双手抓挠着自己的后脑勺与头发，神情烦躁不安。"
+  },
+  {
+   "t": 230.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "If the PM gives me Consumer Affairs, they'll come!（如果首相任命我为消费者事务部长，他们就会来的！）哈克大声反驳。"
+  },
+  {
+   "t": 232.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "一声清脆的“叮咚”声响起（疑似门铃声）。"
+  },
+  {
+   "t": 233.0,
+   "end": null,
+   "type": "action",
+   "who": "哈克",
+   "text": "哈克猛地转身扑回书桌，再次一把抓起电话听筒贴在耳边。"
+  },
+  {
+   "t": 234.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "全景镜头，哈克俯身在书桌前抓着电话听筒，安妮坐在远处的沙发上。"
+  },
+  {
+   "t": 234.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Hello?（喂？）"
+  },
+  {
+   "t": 235.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Hello? Hello!（喂？喂？！）哈克不断用手指按压电话机叉簧，焦急万分。"
+  },
+  {
+   "t": 236.5,
+   "end": null,
+   "type": "action",
+   "who": "安妮",
+   "text": "安妮从沙发上站起身走向房门方向，中途停步回头看哈克。"
+  },
+  {
+   "t": 237.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "Darling, that was the front doorbell.（亲爱的，那是正门门铃响。）平静地指出。"
+  },
+  {
+   "t": 238.5,
+   "end": null,
+   "type": "action",
+   "who": "哈克",
+   "text": "哈克握着听筒愣住，缓缓转过头看向身后的安妮，眼神发呆。"
+  },
+  {
+   "t": 239.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "观众席响起响亮的笑声。"
+  },
+  {
+   "t": 240.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，哈克坐在书桌前，一手拿着黑色电话听筒放到耳边，安妮背对镜头走向内门。"
+  },
+  {
+   "t": 240.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "It'll be Frank.（应该是弗兰克。）"
+  },
+  {
+   "t": 242.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "哈克把黑色电话听筒放回座机上，安妮走出房间。"
+  },
+  {
+   "t": 243.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至哈克近景，他坐在桌前，微微抬头看向前方，眼神显得有些疲惫与紧张。"
+  },
+  {
+   "t": 245.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "哈克抬起左手揉了揉太阳穴，转头看向门口方向。"
+  },
+  {
+   "t": 245.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至门厅门口中景，弗兰克穿着深色风衣快步推门走进来，手里拿着手套。"
+  },
+  {
+   "t": 246.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "弗兰克",
+   "text": "Did you know Martin's got the Foreign Office?（你知道马丁得了外交部吗？）"
+  },
+  {
+   "t": 247.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Has he?（真的吗？）"
+  },
+  {
+   "t": 248.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "弗兰克",
+   "text": "Jack's got Health and Fred's got Energy.（杰克得了卫生部，弗雷德得了资源部。）"
+  },
+  {
+   "t": 249.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "弗兰克边说边脱下大衣，安妮跟在他身后走进来。"
+  },
+  {
+   "t": 251.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "三人全景，哈克站在左侧，安妮居中，弗兰克站在右侧脱下大衣。"
+  },
+  {
+   "t": 251.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "Has anyone got Brains?（有人得了大脑吗？）"
+  },
+  {
+   "t": 252.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Do you mean Education?（你是说教育部吗？）"
+  },
+  {
+   "t": 254.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "No, I know what I mean.（不，我知道我什么意思。）"
+  },
+  {
+   "t": 254.8,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "弗兰克把脱下的大衣递给安妮，安妮接过大衣抱在胸前。"
+  },
+  {
+   "t": 256.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "What's left? What have I got?（还剩下什么了？我还有什么？）"
+  },
+  {
+   "t": 257.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "Rhythm?（节奏？）"
+  },
+  {
+   "t": 258.8,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "安妮转身向后方门厅走去，把大衣拿走；哈克和弗兰克留在客厅。"
+  },
+  {
+   "t": 259.2,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "画外观众笑声。"
+  },
+  {
+   "t": 260.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Frank, I have heard absolutely nothing,（弗兰克，我一点消息都没有，）"
+  },
+  {
+   "t": 263.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "not that it's surprising.（一点也不奇怪。）"
+  },
+  {
+   "t": 264.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "哈克转身走向单人扶手沙发坐下，弗兰克走到茶几旁准备坐下。"
+  },
+  {
+   "t": 265.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至哈克坐姿中近景，他身子前倾，两手按在扶手上，情绪激动地抱怨。"
+  },
+  {
+   "t": 266.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "My whole career is going down the drain and up the spout（我的整个职业生涯都在走下坡路，彻底泡汤了，）"
+  },
+  {
+   "t": 267.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "because the Prime Minister of England is totally unable to reach me on the electric telephone.（因为英国首相完全没法通过这部该死的电话联系上我。）"
+  },
+  {
+   "t": 270.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "哈克抬手用力向电话的方向指了一下。"
+  },
+  {
+   "t": 271.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回全景，哈克坐在沙发上，弗兰克坐在茶几旁，后方门厅门打开，安妮端着托盘正要出来。"
+  },
+  {
+   "t": 272.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "电话铃声清脆地响了起来。"
+  },
+  {
+   "t": 273.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "You get it, would you, darling?（你接吧，好吗，亲爱的？）"
+  },
+  {
+   "t": 274.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "哈克右手按着额头，颓然靠在沙发背上，懒得起身。"
+  },
+  {
+   "t": 276.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "安妮把托盘放在桌上，快步走向书桌上的电话。"
+  },
+  {
+   "t": 277.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中近景，安妮伸手拿起听筒接听。"
+  },
+  {
+   "t": 278.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "Hello.（喂。）"
+  },
+  {
+   "t": 279.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至BBC制作人办公室中近景，一位穿西装打领带、头发略稀疏的中年男人手握听筒。"
+  },
+  {
+   "t": 279.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "BBC制作人",
+   "text": "Hello, this is the BBC. We were wondering if Mr. Hacker would like to be interviewed on the PM program this afternoon?（你好，这里是BBC。我们想知道哈克先生今天下午是否愿意接受PM节目的采访？）"
+  },
+  {
+   "t": 284.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回安妮特写，她神色平静地重复对方的话。"
+  },
+  {
+   "t": 285.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "PM?（PM？）"
+  },
+  {
+   "t": 285.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至客厅全景，安妮在前景左侧讲电话，哈克和弗兰克坐在沙发上。"
+  },
+  {
+   "t": 286.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "PM?!（首相？！）"
+  },
+  {
+   "t": 286.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "哈克听到“PM”立刻双眼圆睁，像弹簧一样从沙发上跳起，弗兰克也跟着站了起来。"
+  },
+  {
+   "t": 287.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "哈克几步冲到安妮跟前，一把将听筒从安妮手里抢了过来。"
+  },
+  {
+   "t": 288.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Hello, yes, Jim Hacker here...（喂，是的，我是吉姆·哈克……）"
+  },
+  {
+   "t": 289.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至BBC制作人特写，他微笑着讲电话。"
+  },
+  {
+   "t": 290.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "BBC制作人",
+   "text": "Are you available this afternoon?（你今天下午有空吗？）"
+  },
+  {
+   "t": 292.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回客厅三人镜头，哈克侧身贴紧听筒，脸上堆起谄媚热情的笑容，安妮和弗兰克站在他旁边看着他。"
+  },
+  {
+   "t": 293.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Yes, anytime you like. Anytime you like.（是的，什么时候都行。只要您方便。）"
+  },
+  {
+   "t": 294.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至BBC制作人特写。"
+  },
+  {
+   "t": 295.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "BBC制作人",
+   "text": "We were wondering if perhaps we could interview you?（我们想知道能否对您进行采访？）"
+  },
+  {
+   "t": 297.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回哈克中景，他神情谄媚而急切。"
+  },
+  {
+   "t": 297.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "I've been hoping you'd call.（我一直在盼着您的电话呢。）"
+  },
+  {
+   "t": 299.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至BBC制作人特写，神情自然且带着职业采访语气。"
+  },
+  {
+   "t": 300.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "BBC制作人",
+   "text": "Tell me, what job do you think you're likely to get?（告诉我，您觉得自己最可能获得什么职位？）"
+  },
+  {
+   "t": 302.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至哈克近景，他脸上的笑容瞬间僵住，表情转为困惑和愣怔。"
+  },
+  {
+   "t": 303.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "I beg your pardon?（请再说一遍？）"
+  },
+  {
+   "t": 304.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "画外观众轻笑声。"
+  },
+  {
+   "t": 304.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至BBC制作人近景，他握着听筒耐心重复问题。"
+  },
+  {
+   "t": 306.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "BBC制作人",
+   "text": "Tell me, what job do you think you're likely to get?（告诉我，您认为您可能会得到什么职位？）"
+  },
+  {
+   "t": 309.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回哈克近景，哈克眉心紧缩，尴尬地陪着干笑。"
+  },
+  {
+   "t": 310.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Hardly for me to say, isn't it? That's for you to tell me.（这哪轮得到我来说呢，对吧？这得由您告诉我啊。）"
+  },
+  {
+   "t": 311.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至BBC制作人近景，一脸错愕。"
+  },
+  {
+   "t": 312.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "BBC制作人",
+   "text": "What?（什么？）"
+  },
+  {
+   "t": 312.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回哈克近景，哈克结结巴巴地解释。"
+  },
+  {
+   "t": 313.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "What? I mean, well, it's not up to me to say. I mean, that's for the PM to say. I mean, you're the PM's office...（什么？我是说，这不由我决定啊。我是说，这该由首相说了算。我是说，你们是首相办公室……）"
+  },
+  {
+   "t": 318.8,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "哈克握着电话突然停顿，眼睛眨了眨，表情瞬间从慌乱转为僵直恍悟。"
+  },
+  {
+   "t": 320.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Oh, I see. The, er... the BBC PM office!（哦，我明白了。是……BBC的《PM》节目组！）"
+  },
+  {
+   "t": 322.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "哈克发出极为尴尬生硬的干笑，低头抚弄头发掩饰窘迫。"
+  },
+  {
+   "t": 324.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "How silly, what a silly mistake. Yes... yes. Good bye.（太蠢了，多么愚蠢的误会啊。是的……好的，再见。）"
+  },
+  {
+   "t": 327.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "哈克尴尬地挂断电话，低下头叹了口气。"
+  },
+  {
+   "t": 328.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至安妮和弗兰克两人中景，安妮手里端着茶托盘，弗兰克站在一旁愣愣地看着哈克。"
+  },
+  {
+   "t": 330.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "I did try and tell you.（我刚才试着告诉过你来着。）"
+  },
+  {
+   "t": 331.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至哈克近景，他低着头，满脸恼羞成怒。"
+  },
+  {
+   "t": 332.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "电话铃声突然再次急促地响了起来。"
+  },
+  {
+   "t": 333.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "You answer the bloody thing!（你去接这该死的东西！）"
+  },
+  {
+   "t": 334.8,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "哈克气急败坏地从安妮身旁走过，径直走回客厅里屋。"
+  },
+  {
+   "t": 336.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至安妮中近景，安妮放下茶盘，微笑着伸手拿起电话听筒。"
+  },
+  {
+   "t": 338.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "Hello.（喂。）"
+  },
+  {
+   "t": 340.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "Mrs. Hacker speaking.（哈克夫人接听。）"
+  },
+  {
+   "t": 341.5,
+   "end": null,
+   "type": "expression",
+   "who": "",
+   "text": "安妮听着电话，原本冷淡平缓的脸色忽然惊喜大绽，眼睛一亮，露出开朗的笑容。"
+  },
+  {
+   "t": 342.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "Oh, congratulations, \"Prime Minister\". It's Annie here.（噢，恭喜您，“首相先生”。我是安妮。）"
+  },
+  {
+   "t": 345.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "画外观众热烈大笑与鼓掌。"
+  },
+  {
+   "t": 346.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "哈克从后方门厅猛然刹住脚，转身以极快的速度飞扑回来。"
+  },
+  {
+   "t": 347.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Give me that phone!（把电话给我！）"
+  },
+  {
+   "t": 348.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "哈克一把抢过安妮手中的电话，安妮笑着拍了拍手，满脸欢喜。"
+  },
+  {
+   "t": 349.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Hello... Yes... Prime Minister.（喂……是的……首相先生。）"
+  },
+  {
+   "t": 352.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Yes, of course... Yes, I...（是的，当然……是的，我……）"
+  },
+  {
+   "t": 354.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Righto.（好的。）"
+  },
+  {
+   "t": 356.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "I'll be on the next train.（我会搭下一班火车过去。）"
+  },
+  {
+   "t": 357.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "哈克挂上电话，转头看向安妮，两人目光相对，安妮双手按在哈克胸前，激动地注视着他。"
+  },
+  {
+   "t": 360.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，哈克与安妮在室内相拥。"
+  },
+  {
+   "t": 360.6,
+   "end": null,
+   "type": "action",
+   "who": "哈克",
+   "text": "哈克用力抱紧安妮，两人脸上堆满笑容，兴奋地互相搂抱。"
+  },
+  {
+   "t": 361.7,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "全景切至火车站台，人群在行走，列车停在右侧。"
+  },
+  {
+   "t": 363.0,
+   "end": null,
+   "type": "action",
+   "who": "哈克",
+   "text": "身穿灰大衣的哈克与弗兰克手提公文包并肩快步穿过站台。"
+  },
+  {
+   "t": 364.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "BBC制作人",
+   "text": "Top tip for The Department of Administrative Affairs is Jim Hacker.（行政部的一把手是吉姆·哈克。）"
+  },
+  {
+   "t": 367.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "全景切至车站地下通道/出租车候车点，长队排在右侧，出租车驶过。"
+  },
+  {
+   "t": 368.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "BBC制作人",
+   "text": "Kenneth, isn't he on the young side for a Cabinet post?（肯尼斯，他对于内阁职位来说难道不是很年轻吗？）"
+  },
+  {
+   "t": 370.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景切至哈克与弗兰克在人群中走动，哈克穿着格纹大衣系围巾，正低头看手表。"
+  },
+  {
+   "t": 372.7,
+   "end": null,
+   "type": "dialogue",
+   "who": "BBC制作人",
+   "text": "Yes, well, he's in his late forties.（是啊，不过他已经快步入五十了。）"
+  },
+  {
+   "t": 373.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "全景切至唐宁街10号门前，聚集着记者与摄影师，一辆黑色出租车驶入停下。"
+  },
+  {
+   "t": 376.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "BBC制作人",
+   "text": "But it's certainly a jump up for him. On the other hand, this department's been a bit of a political graveyard recently.（不过这对他来说绝对是一个飞跃。话又说回来，这个部门最近已经快成为政治坟墓了。）"
+  },
+  {
+   "t": 379.0,
+   "end": null,
+   "type": "action",
+   "who": "哈克",
+   "text": "哈克从出租车后座弯腰下车，手拿文件夹，周围记者围上拍照记录。"
+  },
+  {
+   "t": 382.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "仰角特写唐宁街10号门牌号及上方的白色半圆形雕花窗。"
+  },
+  {
+   "t": 385.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "特写一辆黑色官方轿车的车头，车牌为 NMK 420L。"
+  },
+  {
+   "t": 387.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景拉开，哈克从唐宁街10号大门走出，向轿车走来，弗兰克走在前面拉开车门。"
+  },
+  {
+   "t": 388.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "BBC制作人",
+   "text": "A further group of Cabinet appointments has now been announced from Number Ten.（10号宣布了一组新的内阁职位。）"
+  },
+  {
+   "t": 391.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "BBC制作人",
+   "text": "The post of the Ministry of Administrative Affairs goes to Jim Hacker, the former Shadow Minister for Agriculture.（行政部大臣的职位给了吉姆·哈克，原影子内阁农业大臣。）"
+  },
+  {
+   "t": 392.2,
+   "end": null,
+   "type": "action",
+   "who": "哈克",
+   "text": "哈克弯腰坐进轿车后座。"
+  },
+  {
+   "t": 395.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "车内双人中景，哈克与弗兰克坐在后座并排，哈克面露得意的笑容，弗兰克笑着向窗外挥手。"
+  },
+  {
+   "t": 399.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "远景，雾气朦胧的伦敦街头，骑马雕像前两辆红色双层巴士和黑色官方轿车驶过。"
+  },
+  {
+   "t": 404.5,
+   "end": null,
+   "type": "action",
+   "who": "伯纳",
+   "text": "轿车停在行政部大楼前，身穿深蓝色西装三件套的伯纳从右侧快步上前，拉开后车门。"
+  },
+  {
+   "t": 406.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳",
+   "text": "Good afternoon, Minister.（下午好，大臣。）"
+  },
+  {
+   "t": 407.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Good afternoon.（下午好。）"
+  },
+  {
+   "t": 409.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳",
+   "text": "Bernard Woolley, Principal Private Secretary.（伯纳·伍列，首席私人秘书。）"
+  },
+  {
+   "t": 411.3,
+   "end": null,
+   "type": "action",
+   "who": "哈克",
+   "text": "哈克走出轿车，转头向伯纳微笑致意。"
+  },
+  {
+   "t": 411.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳",
+   "text": "And this is Mr. Lloyd Pritchard, Assistant Private Secretary.（这是副私人秘书，普雷查德先生。）"
+  },
+  {
+   "t": 413.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "普雷查德",
+   "text": "Minister, sir.（大臣，先生。）"
+  },
+  {
+   "t": 414.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Hello. And this is my political adviser...（你好。这是我的政治顾问……）"
+  },
+  {
+   "t": 416.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳",
+   "text": "Oh yes, of course, Mr. Weasel.（噢是的，当然，威瑟尔先生。）"
+  },
+  {
+   "t": 419.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "弗兰克",
+   "text": "Wiesel.（埃瑟尔。）"
+  },
+  {
+   "t": 420.0,
+   "end": null,
+   "type": "action",
+   "who": "伯纳",
+   "text": "伯纳微笑着伸手示意哈克往楼内走，哈克、伯纳、弗兰克与普雷查德一同走上台阶进门。"
+  },
+  {
+   "t": 426.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "特写哈克的侧脸，他步履匆匆地迈进大门。"
+  },
+  {
+   "t": 429.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "门边木牌特写，上面黑字写着“DEPARTMENT OF ADMINISTRATIVE AFFAIRS”。"
+  },
+  {
+   "t": 431.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "走廊长镜头全景，哈克与伯纳并排走在前，弗兰克跟在稍后。走廊铺着长地毯。"
+  },
+  {
+   "t": 432.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳",
+   "text": "I was the Minister's Principal Private Secretary in the last government.（我是上一届大臣的首席私人秘书。）"
+  },
+  {
+   "t": 436.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳",
+   "text": "However, if you, uh...（不过如果您……）"
+  },
+  {
+   "t": 438.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "I'm sure you'll be just the thing.（我相信你会很合适的。）"
+  },
+  {
+   "t": 440.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳",
+   "text": "Thank you, Minister, how kind.（非常感谢，大臣，您真好。）"
+  },
+  {
+   "t": 444.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Where are we all going to?（我们这是要去哪儿？）"
+  },
+  {
+   "t": 446.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳",
+   "text": "You are going to your office, Minister.（您是去您的办公室，大臣。）"
+  },
+  {
+   "t": 450.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "What about Frank?（弗兰克呢？）"
+  },
+  {
+   "t": 451.5,
+   "end": null,
+   "type": "action",
+   "who": "伯纳",
+   "text": "哈克停下脚步转过身张望，伯纳顺势伸出一只手轻揽在哈克后背引导他继续前行。"
+  },
+  {
+   "t": 452.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Where's Frank?（弗兰克在哪？）"
+  },
+  {
+   "t": 453.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳",
+   "text": "Oh, he's being taken care of, Minister.（噢，他会被照顾好的，大臣。）"
+  },
+  {
+   "t": 455.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "内景切至等待室，普雷查德推开门，示意弗兰克进去。"
+  },
+  {
+   "t": 456.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "普雷查德",
+   "text": "Would you wait here?（您能在这里等一下吗？）"
+  },
+  {
+   "t": 457.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "弗兰克",
+   "text": "This is the Waiting Room.（这是等待室。）"
+  },
+  {
+   "t": 458.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "普雷查德",
+   "text": "Precisely, sir.（完全正确，先生。）"
+  },
+  {
+   "t": 460.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "弗兰克",
+   "text": "But I'm Jim Hacker's special adviser.（但我是吉姆·哈克的特别顾问。）"
+  },
+  {
+   "t": 461.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "普雷查德",
+   "text": "The Minister now has a whole department to advise him, sir.（大臣现在有整个部门为他提供咨询了，先生。）"
+  },
+  {
+   "t": 463.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "弗兰克",
+   "text": "Look, he needs me.（听着，他需要我。）"
+  },
+  {
+   "t": 464.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "普雷查德",
+   "text": "Of course he does, sir. But until the Minister sends for you, would you be so good as to wait?（他当然需要，先生。但在大臣召见您之前，能否请您在这里稍候？）"
+  },
+  {
+   "t": 467.5,
+   "end": null,
+   "type": "action",
+   "who": "普雷查德",
+   "text": "普雷查德微微欠身，走出等待室并将房门关上，弗兰克追到门边拉开门查看。"
+  },
+  {
+   "t": 471.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至大臣宽敞气派的办公室，大扇弧形飘窗，皮质扶手椅。哈克脱去大衣身穿黑色西装走进室内，伯纳跟在身后。"
+  },
+  {
+   "t": 472.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳",
+   "text": "A sherry, Minister?（来杯雪利酒吗，大臣？）"
+  },
+  {
+   "t": 474.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Jim.（吉姆。）"
+  },
+  {
+   "t": 475.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳",
+   "text": "Oh, Gin.（噢，金酒。）"
+  },
+  {
+   "t": 477.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "No, no. Jim, Jim. Call me Jim.（不，不。吉姆，吉姆。叫我吉姆就好。）"
+  },
+  {
+   "t": 479.5,
+   "end": null,
+   "type": "expression",
+   "who": "哈克",
+   "text": "哈克双手比画着指向自己胸口，满脸热情笑容，伯纳站在门口有些犹豫地干笑。"
+  },
+  {
+   "t": 480.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中远景，伯纳站在大臣办公室进门处，侧身走向右侧的酒水柜台。"
+  },
+  {
+   "t": 481.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳",
+   "text": "Well I think if it means all the same to you, I would prefer to call you Minister, Minister.（我想如果对于您来说都是一样的话，我还是更愿意叫你大臣，大臣。）"
+  },
+  {
+   "t": 482.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "伯纳走到柜子旁，拿起一个透明玻璃酒瓶和两个玻璃酒杯倒酒。"
+  },
+  {
+   "t": 485.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到哈克的中景特写，哈克侧身站着，脸上带着疑惑微笑转头。"
+  },
+  {
+   "t": 485.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Minister, Minister?（大臣，大臣？）"
+  },
+  {
+   "t": 487.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Oh quite, quite. I see what you mean.（哦，是的，是的，我明白你的意思了。）"
+  },
+  {
+   "t": 489.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Does that mean I have to call you Private Secretary, Private Secretary?（那我得叫你私人秘书，私人秘书吗？）"
+  },
+  {
+   "t": 492.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回全景，哈克站在皮沙发旁，伯纳端着两杯酒走过来。"
+  },
+  {
+   "t": 493.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳",
+   "text": "No. Do call me Bernard.（不，请叫我伯纳。）"
+  },
+  {
+   "t": 493.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Thank you, Bernard.（谢谢，伯纳。）"
+  },
+  {
+   "t": 494.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "伯纳将其中一杯酒递给哈克，哈克伸手接过。"
+  },
+  {
+   "t": 495.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳",
+   "text": "You're most welcome. Your health, Minister.（不客气。祝您健康，大臣。）"
+  },
+  {
+   "t": 496.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Cheers, Bernard.（干杯，伯纳。）"
+  },
+  {
+   "t": 497.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "两人举杯碰杯，各自抿了一口酒。"
+  },
+  {
+   "t": 500.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到哈克中景，哈克放下酒杯，环视房间。"
+  },
+  {
+   "t": 501.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Well, what now?（那现在该做什么？）"
+  },
+  {
+   "t": 502.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回全景，后方侧门被推开，一位面带微笑、略微秃顶的男子夹着白色文件夹走入。"
+  },
+  {
+   "t": 503.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳",
+   "text": "Ah, Minister, allow me to present Sir Humphrey Appleby,（啊，大臣，请允许我介绍汉弗莱·阿博柏爵士，）"
+  },
+  {
+   "t": 506.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳",
+   "text": "Permanent Under-Secretary of State and Head of the D.A.A.（常务次长兼行政事务部主管。）"
+  },
+  {
+   "t": 509.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "汉弗莱快步走入，微笑着向哈克伸出右手。"
+  },
+  {
+   "t": 509.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Hello, Sir Humphrey.（你好，汉弗莱爵士。）"
+  },
+  {
+   "t": 510.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱",
+   "text": "Hello, and welcome.（你好，欢迎。）"
+  },
+  {
+   "t": 511.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "哈克与汉弗莱热情握手。"
+  },
+  {
+   "t": 512.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Thank you.（谢谢。）"
+  },
+  {
+   "t": 512.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳",
+   "text": "I believe you know each other.（我相信你们认识。）"
+  },
+  {
+   "t": 514.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱",
+   "text": "Yes, we did cross swords in the Public Accounts Committee, when the Minister gave me a grilling over the estimates in the Public Accounts Committee, yes.（是的，我们确实在公共账目委员会上交锋过，当时大臣在预算问题上对我步步紧逼。）"
+  },
+  {
+   "t": 519.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "I wouldn't say that.（我可不会这么说。）"
+  },
+  {
+   "t": 520.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱",
+   "text": "You came up with all the questions I hoped nobody would ask.（你问的全是我希望谁都别问的问题。）"
+  },
+  {
+   "t": 523.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到哈克近景，神情自得带笑。"
+  },
+  {
+   "t": 523.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Well, Opposition's about asking awkward questions.（哎，反对党的职责就是提出刁钻问题。）"
+  },
+  {
+   "t": 524.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到汉弗莱近景，嘴角带着礼貌优雅的微笑。"
+  },
+  {
+   "t": 525.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱",
+   "text": "And Government's about not answering them.（而政府的职责就是不回答它们。）"
+  },
+  {
+   "t": 527.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回哈克近景，哈克笑了起来。"
+  },
+  {
+   "t": 527.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Well, you answered all mine, anyway.（不管怎样，我的问题你全都回答了。）"
+  },
+  {
+   "t": 528.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回汉弗莱近景，汉弗莱微笑着注视哈克。"
+  },
+  {
+   "t": 529.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱",
+   "text": "I'm glad you thought so, Minister.（我很高兴您这么想，大臣。）"
+  },
+  {
+   "t": 531.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回全景，伯纳从酒柜端来一杯酒递给汉弗莱。"
+  },
+  {
+   "t": 532.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "汉弗莱接过酒杯，三人举杯碰了一下。"
+  },
+  {
+   "t": 533.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱",
+   "text": "Good luck.（祝你好运。）"
+  },
+  {
+   "t": 535.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到哈克特写，哈克举杯抿了一口酒后放下。"
+  },
+  {
+   "t": 535.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Now, who else is in this Department?（那么，这个部里还有谁？）"
+  },
+  {
+   "t": 537.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到三人中景，汉弗莱夹着文件夹，开始如数家珍般陈述。"
+  },
+  {
+   "t": 537.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱",
+   "text": "Well, briefly sir, I am the Permanent Under-Secretary of State, known as the Permanent Secretary.（简单来说，先生，我是常务次长，即常任秘书。）"
+  },
+  {
+   "t": 541.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱",
+   "text": "Woolley here is your Principal Private Secretary.（这里的伍列是您的首席私人秘书。）"
+  },
+  {
+   "t": 543.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱",
+   "text": "I too have a Principal Private Secretary,（我也有一个首席私人秘书，）"
+  },
+  {
+   "t": 545.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱",
+   "text": "and he is the Principal Private Secretary to the Permanent Secretary.（他是常任秘书的首席私人秘书。）"
+  },
+  {
+   "t": 548.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到哈克近景，哈克略显迟疑但听得认真。"
+  },
+  {
+   "t": 549.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱",
+   "text": "Directly responsible to me are 10 Deputy Secretaries,（直接对我负责的有10位副常务次长，）"
+  },
+  {
+   "t": 551.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到汉弗莱近景，汉弗莱流畅快速地背诵官衔体系。"
+  },
+  {
+   "t": 551.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱",
+   "text": "87 Under-Secretaries, and 219 Assistant Secretaries.（87位助理次长，以及219位助理秘书。）"
+  },
+  {
+   "t": 556.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱",
+   "text": "Directly responsible to the Principal Private Secretaries are Parliamentary Private Secretaries.（直接对首席私人秘书负责的是国会私人秘书。）"
+  },
+  {
+   "t": 560.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱",
+   "text": "The Prime Minister will be appointing two Parliamentary Under-Secretaries,（首相将会任命两位政务次长，）"
+  },
+  {
+   "t": 563.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱",
+   "text": "and you will be appointing your own Parliamentary Private Secretary.（而您将会任命您自己的国会私人秘书。）"
+  },
+  {
+   "t": 566.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回三人中景，汉弗莱说完看向哈克。"
+  },
+  {
+   "t": 567.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Can they all type?（他们都会打字吗？）"
+  },
+  {
+   "t": 568.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "伯纳和哈克忍不住笑出声。"
+  },
+  {
+   "t": 569.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到汉弗莱近景，汉弗莱微微收敛笑意，一本正经地回答。"
+  },
+  {
+   "t": 570.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱",
+   "text": "None of us can type, Minister.（大臣，我们都不会打字。）"
+  },
+  {
+   "t": 572.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱",
+   "text": "Mrs. McKay types.（麦凯夫人会打。）"
+  },
+  {
+   "t": 574.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱",
+   "text": "She is the Secretary.（她是真正的秘书/打字员。）"
+  },
+  {
+   "t": 576.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到哈克近景，举着酒杯开玩笑。"
+  },
+  {
+   "t": 576.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Pity, we could have opened an agency.（真可惜，不然我们都能开个打字中介所了。）"
+  },
+  {
+   "t": 578.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回三人中景，汉弗莱和伯纳配合地笑起来。"
+  },
+  {
+   "t": 578.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱",
+   "text": "Very droll, sir.（非常幽默，先生。）"
+  },
+  {
+   "t": 579.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳",
+   "text": "Yes, very, very amusing, sir.（是的，非常非常有趣，先生。）"
+  },
+  {
+   "t": 581.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到哈克近景，挑眉看着两人。"
+  },
+  {
+   "t": 581.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "I suppose they all say that, do they?（我想他们新上任时都这么说，对吧？）"
+  },
+  {
+   "t": 582.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到汉弗莱近景，汉弗莱一本正经地否认。"
+  },
+  {
+   "t": 583.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱",
+   "text": "Certainly not, Minister.（当然不是，大臣。）"
+  },
+  {
+   "t": 584.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱",
+   "text": "Not quite all.（不完全是所有人都说。）"
+  },
+  {
+   "t": 585.8,
+   "end": null,
+   "type": "expression",
+   "who": "",
+   "text": "汉弗莱嘴角抿起一抹意味深长的微笑。"
+  },
+  {
+   "t": 586.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回全景，哈克放下酒杯，提起地上的手提公文包走向办公桌。"
+  },
+  {
+   "t": 587.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Right, now then, to business.（好了，言归正传，谈正事。）"
+  },
+  {
+   "t": 589.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Now you'll have to forgive me if I'm a bit blunt,（如果我说话太直率，你们得原谅我，）"
+  },
+  {
+   "t": 592.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "perhaps that's the sort of chap I am...（也许我就是这种人……）"
+  },
+  {
+   "t": 593.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "哈克走到办公桌后，将公文包放在桌角，准备在转椅上坐下。"
+  },
+  {
+   "t": 594.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Frankly, this depart...（坦白讲，这个部……）"
+  },
+  {
+   "t": 595.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到哈克正面近景，哈克刚坐下，身体突然向下猛沉了一大截。"
+  },
+  {
+   "t": 596.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "This chair's a bit...（这椅子有点……）"
+  },
+  {
+   "t": 597.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "哈克用手抓着桌沿，低头看了看矮陷下去的转椅。"
+  },
+  {
+   "t": 598.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到汉弗莱和伯纳站在桌前看着陷在桌后的哈克。"
+  },
+  {
+   "t": 598.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳",
+   "text": "Oh, we can change it, Minister.（噢，我们可以给您换一把，大臣。）"
+  },
+  {
+   "t": 599.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "哈克",
+   "text": "Can you?（能换吗？）"
+  }
+ ],
+ "chunks": [
+  {
+   "chunk": 0,
+   "t0": 0,
+   "dur": 120,
+   "files": [
+    "v_0.mp4"
+   ],
+   "in": 12776,
+   "out": 4231,
+   "usd": 0.02545,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 61,
+   "secs": 34.6
+  },
+  {
+   "chunk": 1,
+   "t0": 120,
+   "dur": 120,
+   "files": [
+    "v_120.mp4"
+   ],
+   "in": 13339,
+   "out": 5479,
+   "usd": 0.03055,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 86,
+   "secs": 35.9
+  },
+  {
+   "chunk": 2,
+   "t0": 240,
+   "dur": 120,
+   "files": [
+    "v_240.mp4"
+   ],
+   "in": 12782,
+   "out": 5215,
+   "usd": 0.02914,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 88,
+   "secs": 38.8
+  },
+  {
+   "chunk": 3,
+   "t0": 360,
+   "dur": 120,
+   "files": [
+    "v_360.mp4"
+   ],
+   "in": 12878,
+   "out": 2679,
+   "usd": 0.0197,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 59,
+   "secs": 22.4
+  },
+  {
+   "chunk": 4,
+   "t0": 480,
+   "dur": 120,
+   "files": [
+    "v_480.mp4"
+   ],
+   "in": 13234,
+   "out": 4944,
+   "usd": 0.02847,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 83,
+   "secs": 55.4
+  }
+ ],
+ "roster": [
+  {
+   "label": "哈克",
+   "look": "中年男子，深色短发微秃，身穿黑色正统三件套西装系深色领带与白色衬衫。"
+  },
+  {
+   "label": "伯纳",
+   "look": "首席私人秘书，三十余岁男子，梳整齐偏分深色短发，身材修长，身穿深蓝色条纹三件套西装，神情恭敬内敛。"
+  },
+  {
+   "label": "汉弗莱",
+   "look": "常务次长，五十余岁男子，发际线偏高呈地中海式卷发，身穿深色西装系暗蓝色领带，手持白色档案夹，神情沉稳敏锐带笑。"
+  }
+ ]
+}

@@ -1,0 +1,2577 @@
+{
+ "version": 2,
+ "clip": "afall",
+ "title": "坠落的审判（Anatomie d'une chute, 2023）",
+ "mode": "frames",
+ "backend": "agy",
+ "model": "gemini-4-neon-low",
+ "rich": false,
+ "cine": false,
+ "start": 5220,
+ "end": 5850,
+ "entries": [
+  {
+   "t": 5220.0,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "[画面] 室内木质墙面与绿色软包背景的房间内，P1坐在木桌前，右手放在黑色笔记本电脑键盘区域，视线朝向屏幕；P2坐在P1左侧后方，部分被显示器遮挡。"
+  },
+  {
+   "t": 5220.0,
+   "end": 5222.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「You need to reorganize yourself. / 你需要重新调整自己。」"
+  },
+  {
+   "t": 5222.0,
+   "end": 5224.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 01:27:00至01:27:02之间切镜至仰拍的两块并排大屏幕，01:27:04画面无明显变化。"
+  },
+  {
+   "t": 5222.0,
+   "end": 5224.0,
+   "type": "text",
+   "who": "",
+   "text": "[画面] 右侧主屏幕上可读法语标题「TRADUCTION DE L'ÉCHANGE ENTRE M. MALESKI ET MME VOYTER / DU 04 MARS 2018」，下方为标注「SANDRA :」与「SAMUEL :」的分段法语对话文本，文中可见人名「Daniel」「Monica」（无法仅凭此画面对应到具体人物）。"
+  },
+  {
+   "t": 5222.0,
+   "end": 5225.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「- I'm not cancelling. / - How can I organize myself? / - 我不会取消。 / - 我该如何组织自己？」"
+  },
+  {
+   "t": 5225.0,
+   "end": 5228.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「You know we need plan things together. / 你知道我们需要一起计划事情。」"
+  },
+  {
+   "t": 5226.0,
+   "end": 5228.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 01:27:04至01:27:06之间切镜至木质大厅的正面全景，两侧木质长椅上坐满面朝镜头方向的人群，01:27:08无明显变化。"
+  },
+  {
+   "t": 5230.0,
+   "end": 5234.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 01:27:08至01:27:10之间切镜至从人群后方拍摄大厅前方的远景，前方高台长桌后坐着一排穿黑袍的人员，上方墙面挂有大幅画作，左右两侧高处各有一块白底屏幕，01:27:10至01:27:14无明显变化。"
+  },
+  {
+   "t": 5230.0,
+   "end": 5233.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「I won't leave Daniel alone because you have to go. / 我不会丢下丹尼尔一个人，因为你必须走。」（提及名字Daniel/丹尼尔）"
+  },
+  {
+   "t": 5233.0,
+   "end": 5236.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「Leave him with Monica, What's the problem? / 把他留给莫妮卡，有什么问题吗？」（提及名字Monica/莫妮卡）"
+  },
+  {
+   "t": 5236.0,
+   "end": 5238.0,
+   "type": "shot",
+   "who": "P3",
+   "text": "[画面] 01:27:14至01:27:16之间切镜至大厅一侧木质护栏处的中景。P3双臂交叉抱在胸前站立，视线朝向左前方；P4坐在P3左前方，P5坐在P3右前方，P5视线朝向画面右侧偏上。"
+  },
+  {
+   "t": 5236.0,
+   "end": 5239.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「Three days a week? We would have to pay it. / 每周三天？我们必须付钱。」"
+  },
+  {
+   "t": 5239.0,
+   "end": 5241.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「We have no conditions. / 我们没有条件。」"
+  },
+  {
+   "t": 5240.0,
+   "end": 5244.0,
+   "type": "action",
+   "who": "P6",
+   "text": "[画面] 01:27:20 P6低头从画面左下角进入并经过P4左侧；01:27:22仅剩部分侧脸留在左边缘；01:27:24离开画面。"
+  },
+  {
+   "t": 5244.0,
+   "end": null,
+   "type": "gaze",
+   "who": "P4",
+   "text": "[画面] P4视线转向镜头方向，双唇微抿。"
+  },
+  {
+   "t": 5244.0,
+   "end": 5245.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「I need time. / 我需要时间。」"
+  },
+  {
+   "t": 5245.0,
+   "end": 5247.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「Not just a few hours. / 不只是几个小时。」"
+  },
+  {
+   "t": 5246.0,
+   "end": 5248.0,
+   "type": "scene",
+   "who": "P7",
+   "text": "[画面] 01:27:24至01:27:26之间切镜至室内厨房中景，背景为银色冰箱与浅黄色吊柜，台面上放着碗、食物和高脚杯。01:27:26 P7站在台面后，视线朝右，左手伸向右侧台面；01:27:28 P7左手持瓶向高脚杯倾倒液体，嘴微张。"
+  },
+  {
+   "t": 5248.0,
+   "end": 5251.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「And yes, take time for me throughout the year. / 是的，请给我时间，全年。」"
+  },
+  {
+   "t": 5250.0,
+   "end": 5254.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] 01:27:28至01:27:30之间切镜至室内木桌前的中近景，P3坐在木椅上，桌上放着高脚杯。01:27:30 P3低头看桌面，右手持餐具靠近食物；01:27:32抬头略向下看，右手举至胸前；01:27:34右手抬至嘴前，掌心朝内。"
+  },
+  {
+   "t": 5252.0,
+   "end": 5253.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「For me it doesn't work like that anymore. / 对我来说，它不再那样工作了。」"
+  },
+  {
+   "t": 5256.0,
+   "end": 5262.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] 01:27:36至01:27:40 P3双臂向两侧张开、掌心朝上；01:27:38嘴张开；01:27:40视线转向正前方，眉头微蹙，双唇收拢；01:27:42双手放回桌面方向，视线向下看。"
+  },
+  {
+   "t": 5258.0,
+   "end": 5261.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「Organize your time appropriately different, it depends on you. / 适当安排你的时间，不同，这取决于你。」"
+  },
+  {
+   "t": 5261.0,
+   "end": 5263.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「When was the last time Who helped you with your homework? / 最后一次是什么时候，谁帮助你做作业？」"
+  },
+  {
+   "t": 5263.0,
+   "end": 5265.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「There are so many things that you don't care, / 有很多事情你不在乎，」"
+  },
+  {
+   "t": 5264.0,
+   "end": 5272.0,
+   "type": "action",
+   "who": "P7",
+   "text": "[画面] 01:27:42至01:27:44之间切回厨房台面中景，P7身体前倾、双肘撑在台面上。01:27:44视线朝向左前方，右手持餐具；01:27:46右手将食物送入口中，嘴张开；01:27:48至01:27:52保持前倾姿态，视线先向下左方，01:27:52头向左转看向画面左侧。"
+  },
+  {
+   "t": 5265.0,
+   "end": 5267.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「but it's at that time what I'm referring to. / 但就在那时，我指的是什么。」"
+  },
+  {
+   "t": 5268.0,
+   "end": 5272.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「Baby, the book just came out. You know well it's just this once. / 宝贝，书刚刚出版。你很清楚，这只是一次。」"
+  },
+  {
+   "t": 5272.0,
+   "end": 5274.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「It's always \"just this once.\" / 总是“就这一次”。」"
+  },
+  {
+   "t": 5274.0,
+   "end": 5286.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] 01:27:52至01:27:54之间切回木桌前P3的中近景。01:27:54 P3低头用右手叉起食物；01:27:56俯身将食物送入口中；01:27:58至01:28:06持续低头看桌面，右手操作餐具后放下。"
+  },
+  {
+   "t": 5277.0,
+   "end": 5280.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「Whether you launched a book or are writing, / 无论你推出一本书或正在写作，」"
+  },
+  {
+   "t": 5280.0,
+   "end": 5283.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「or do you need space to think about what to write. / 或者你需要空间思考要写什么。」"
+  },
+  {
+   "t": 5285.0,
+   "end": 5288.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「I've been following your lead for years! / 多年来我一直遵循您的指导！」"
+  },
+  {
+   "t": 5288.0,
+   "end": 5290.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] 01:28:08 P3视线转向画面右侧，左手端起桌上高脚杯；01:28:10将杯子略微抬高。"
+  },
+  {
+   "t": 5289.0,
+   "end": 5291.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「I can't do anything with my time. / 我什么也做不了，用我的时间。」"
+  },
+  {
+   "t": 5292.0,
+   "end": 5298.0,
+   "type": "expression",
+   "who": "P7",
+   "text": "[画面] 01:28:10至01:28:12之间切镜至厨房内P7的近景。01:28:12 P7视线朝向画面右侧，右手抬起在胸前右侧；01:28:14闭眼低头；01:28:16闭眼或微眯眼，嘴张开，右手按在胸口锁骨处；01:28:18低头看下方，双唇闭合。"
+  },
+  {
+   "t": 5292.0,
+   "end": 5293.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「He understands? / 他明白吗？」"
+  },
+  {
+   "t": 5296.0,
+   "end": 5299.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「It's not my time, it's yours! / 这不是我的时间，这是你的时间！」"
+  },
+  {
+   "t": 5300.0,
+   "end": 5312.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] 01:28:18至01:28:20之间切回P3的中近景。01:28:20 P3身体后靠，视线朝左；01:28:22右手抬至胸前，嘴微张；01:28:24至01:28:32双臂向两侧张开抬起，右手立掌朝前，视线持续朝向画面左侧，01:28:24、01:28:28、01:28:32可见嘴微张。"
+  },
+  {
+   "t": 5303.0,
+   "end": 5306.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「Do I force you to be a teacher? / 我强迫你当老师吗？」"
+  },
+  {
+   "t": 5308.0,
+   "end": 5311.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「I force you to teach at home for Daniel? / 我强迫你在家教书为了丹尼尔？」（提及名字Daniel/丹尼尔）"
+  },
+  {
+   "t": 5312.0,
+   "end": 5313.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「Nobody forces you to do anything. / 没有人强迫你做任何事情。」"
+  },
+  {
+   "t": 5314.0,
+   "end": 5316.0,
+   "type": "gaze",
+   "who": "P3",
+   "text": "[画面] P3视线转向正前方偏右，双臂仍向两侧展开；01:28:34嘴微张，01:28:36双唇闭合。"
+  },
+  {
+   "t": 5314.0,
+   "end": 5316.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「If you want more time for yourself, I never stopped it. / 如果你想要更多属于自己的时间，我从来没有停止过。」"
+  },
+  {
+   "t": 5316.0,
+   "end": 5318.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「Damn, are you serious? / 该死的，你是认真的吗？」"
+  },
+  {
+   "t": 5318.0,
+   "end": 5324.0,
+   "type": "expression",
+   "who": "P7",
+   "text": "[画面] 01:28:36至01:28:38之间切回P7的近景。01:28:38 P7头部微仰，视线朝右上方，嘴微张；01:28:40身体前倾，视线朝右，张嘴露出牙齿；01:28:42嘴大张，眼神朝向右前方；01:28:44头部略仰，视线朝右上方，嘴微张。"
+  },
+  {
+   "t": 5318.0,
+   "end": 5321.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「I cut my workload in half to have more time / 我减少了工作量减半以获得更多时间」"
+  },
+  {
+   "t": 5321.0,
+   "end": 5323.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「and it's still not enough. / 但这还不够。」"
+  },
+  {
+   "t": 5323.0,
+   "end": 5325.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「I have to finish the renovation / 我必须完成装修」"
+  },
+  {
+   "t": 5325.0,
+   "end": 5327.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「and I still have to take care from everything else! / 我还得照顾其他一切！」"
+  },
+  {
+   "t": 5326.0,
+   "end": 5332.0,
+   "type": "gaze",
+   "who": "P3",
+   "text": "[画面] 01:28:44至01:28:46之间切回P3的中近景。01:28:46至01:28:50 P3侧身坐着，头转向左侧，视线朝左，双唇闭合，左手轻握放在桌边；01:28:52转头低眼看向右下方桌面。"
+  },
+  {
+   "t": 5328.0,
+   "end": 5331.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「Why do you refuse talking about it? / 你为什么拒绝谈论它吗？」"
+  },
+  {
+   "t": 5331.0,
+   "end": 5335.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「Why don't you admit that this is How do we divide things? / 你为什么不承认这是我们如何划分事物？」"
+  },
+  {
+   "t": 5334.0,
+   "end": 5336.0,
+   "type": "action",
+   "who": "P7",
+   "text": "[画面] 01:28:52至01:28:54之间切回P7的近景。01:28:54 P7视线朝向画面右侧，嘴微张；01:28:56低头，左手抬起覆在额头与左眼上方。"
+  },
+  {
+   "t": 5335.0,
+   "end": 5336.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「Because you are wrong. / 因为你错了。」"
+  },
+  {
+   "t": 5336.0,
+   "end": 5339.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「I don't owe you any time. I do my part. / 我不欠你任何时间。我尽自己的一份力量。」"
+  },
+  {
+   "t": 5338.0,
+   "end": null,
+   "type": "gaze",
+   "who": "P3",
+   "text": "[画面] 01:28:56至01:28:58之间切回P3的中近景。P3视线朝向画面左侧，双唇闭合。"
+  },
+  {
+   "t": 5339.0,
+   "end": 5340.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者未确认：「Let's not take stock of life, please. / 我们不要去估价生活，请。」"
+  },
+  {
+   "t": 5340.0,
+   "end": 5342.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「我们不要去估价生活， / 请。 / Let's not take stock of life, / please.」"
+  },
+  {
+   "t": 5340.0,
+   "end": null,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] 室内中近景，P3位于画面中央偏左，左手端着一只盛有浅黄色液体的高脚杯，头朝画面左侧看，嘴微张。"
+  },
+  {
+   "t": 5340.0,
+   "end": 5342.0,
+   "type": "shot",
+   "who": "P3",
+   "text": "[画面] 在01:29:00至01:29:02之间镜头位置变化，01:29:02时P3侧身朝左位于画面右侧，左侧背景为明亮的门洞或窗框。"
+  },
+  {
+   "t": 5343.0,
+   "end": 5345.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「让我们冷静一下。 / Let's Chill.」"
+  },
+  {
+   "t": 5344.0,
+   "end": null,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] 中景，P3位于窗前右侧，侧身朝左低头看向下方台面，双臂前伸向台面；左侧台面上立着一只绿色玻璃瓶。"
+  },
+  {
+   "t": 5346.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 逆光特写，深色人物剪影位于画面左中部，一只手举在头部附近，右侧为明亮窗光。"
+  },
+  {
+   "t": 5348.0,
+   "end": 5354.0,
+   "type": "action",
+   "who": "",
+   "text": "[画面] 逆光近景，窗前高脚杯内的浅黄色液体液面在01:29:08至01:29:10之间升高；01:29:08与01:29:14可见倾斜的绿色玻璃瓶口与手臂剪影，01:29:10至01:29:12有一只手扶在高脚杯旁。"
+  },
+  {
+   "t": 5352.0,
+   "end": 5353.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「我爱你。 / I love you.」"
+  },
+  {
+   "t": 5356.0,
+   "end": 5360.0,
+   "type": "action",
+   "who": "",
+   "text": "[画面] 逆光特写，01:29:16一只手臂剪影向右上方举起高脚杯；01:29:18画面左侧为高脚杯与深色剪影，右下角露出绿色玻璃瓶口；01:29:20左侧为高脚杯顶部，右侧为绿色玻璃瓶上半部分。"
+  },
+  {
+   "t": 5360.0,
+   "end": 5362.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「当你决定的时候 / 在家教丹尼尔， / When you decided / teach Daniel at home,」（字幕中出现名字「丹尼尔 / Daniel」，画面中未出现对应人物）"
+  },
+  {
+   "t": 5360.0,
+   "end": 5362.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 在01:29:20至01:29:22之间变为双人中近景：P7在画面左侧，低头朝右下方看；P3在画面右侧，朝左方看，嘴微张。"
+  },
+  {
+   "t": 5362.0,
+   "end": 5364.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「我告诉过你要小心。 / I told you to be careful.」"
+  },
+  {
+   "t": 5364.0,
+   "end": 5368.0,
+   "type": "expression",
+   "who": "P3",
+   "text": "[画面] 双人镜头持续。P7保持低头朝右下方看；P3在01:29:24闭眼低头，01:29:26至01:29:28睁眼朝左看，嘴微张。"
+  },
+  {
+   "t": 5365.0,
+   "end": 5368.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「这是一个美丽而慷慨的选择。 / 对此我深表感激， / It's a beautiful and generous choice. / I am gratefull for that,」"
+  },
+  {
+   "t": 5368.0,
+   "end": 5371.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「但你不必这样做。 / 我说这会强迫你... / but you didn't have to. / I said it would force you...」"
+  },
+  {
+   "t": 5370.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "[画面] P7转头朝右方看；P3低头朝左下方看、嘴张开，画面底部露出她抬起的右手。"
+  },
+  {
+   "t": 5371.0,
+   "end": 5374.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「什么？ / 花更多时间陪伴我的孩子？ / What? / Spending more time with my son?」"
+  },
+  {
+   "t": 5372.0,
+   "end": 5374.0,
+   "type": "proximity",
+   "who": "P7",
+   "text": "[画面] P7侧身转向右侧面对P3，01:29:32嘴微张，前景下方出现一只端着的高脚杯；P3朝左看，嘴闭着。"
+  },
+  {
+   "t": 5375.0,
+   "end": 5377.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「我对这个选择很满意。 / I'm happy with this choice.」"
+  },
+  {
+   "t": 5376.0,
+   "end": 5382.0,
+   "type": "gaze",
+   "who": "P3",
+   "text": "[画面] 双人镜头持续。P7身体前倾面向P3，01:29:38嘴张开；P3在01:29:36朝左看，01:29:38至01:29:40低头看下方，01:29:42抬眼朝左前方看。"
+  },
+  {
+   "t": 5378.0,
+   "end": 5381.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「不然我不会有这种关系 / 我今天和他在一起。 / Or I wouldn't have the relationship / that I have with him today.」"
+  },
+  {
+   "t": 5384.0,
+   "end": 5387.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「我和他没有关系， / 意思是？ / The relationship I don't have with him, / to mean?」"
+  },
+  {
+   "t": 5384.0,
+   "end": 5386.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] 01:29:44时P3转身朝右离开原位置、嘴微张，右下角出现绿色玻璃瓶；01:29:46镜头略拉宽，P7在画面左侧低头端着高脚杯，P3站在中右侧面向左前方、右手端着高脚杯。"
+  },
+  {
+   "t": 5387.0,
+   "end": 5389.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「- 我没那么说过。 / - 不。 / - I did not say that. / - No.」"
+  },
+  {
+   "t": 5388.0,
+   "end": 5392.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] 单人跟拍P3走动：01:29:48侧身朝右走过窗前；01:29:50经过贴满照片的木墙；01:29:52低头向左下方移动。"
+  },
+  {
+   "t": 5394.0,
+   "end": 5395.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「我是说也许， / I'm saying maybe,」"
+  },
+  {
+   "t": 5394.0,
+   "end": null,
+   "type": "shot",
+   "who": "P3",
+   "text": "[画面] 中近景，P3坐在木椅上，头略向右倾、微闭眼、嘴微张，背景为木柜、台灯与窗户。"
+  },
+  {
+   "t": 5396.0,
+   "end": 5400.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「谁知道事情会怎样 / 我们之间有点不平衡。 / who knows things will be / a little unbalanced between us.」"
+  },
+  {
+   "t": 5396.0,
+   "end": 5400.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] P3坐在椅上低头看右下方，01:29:58左臂向右前方伸出，01:30:00左手端起高脚杯。"
+  },
+  {
+   "t": 5400.0,
+   "end": 5403.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「我想让你看看这个。 / 为什么讨论这么难？ / And I want you to look at this. / Why is it so difficult to discuss?」"
+  },
+  {
+   "t": 5402.0,
+   "end": null,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] P3身体前倾低头，左手在画面右侧抬起摊开，嘴张开。"
+  },
+  {
+   "t": 5403.0,
+   "end": 5406.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「我不相信这个观念 / 夫妻之间的互惠互利。 / I don't believe in the notion / of reciprocity between couples.」"
+  },
+  {
+   "t": 5404.0,
+   "end": null,
+   "type": "gaze",
+   "who": "P3",
+   "text": "[画面] P3身体后靠，头偏向左侧，视线朝左前方看。"
+  },
+  {
+   "t": 5406.0,
+   "end": 5408.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「真是天真又坦率 / 压抑。 / It's naive and frankly, / depressing.」"
+  },
+  {
+   "t": 5406.0,
+   "end": null,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] P3头向右倾，微闭眼、嘴微张，右手在画面左下抬起、手掌朝内。"
+  },
+  {
+   "t": 5406.0,
+   "end": 5408.0,
+   "type": "shot",
+   "who": "P7",
+   "text": "[画面] 在01:30:06至01:30:08之间切至P7近景，P7位于画面中央，身体微前倾，视线朝右上方看，嘴闭着。"
+  },
+  {
+   "t": 5408.0,
+   "end": 5409.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「这是正确的。 / That's right.」"
+  },
+  {
+   "t": 5409.0,
+   "end": 5412.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「我认为讨论这个 / 这是浪费时间， / And I think discussing this / It's a waste of time,」"
+  },
+  {
+   "t": 5410.0,
+   "end": 5414.0,
+   "type": "expression",
+   "who": "P7",
+   "text": "[画面] P7保持近景姿态与朝右上方视线，01:30:14皱眉、眯眼、嘴角微动。"
+  },
+  {
+   "t": 5412.0,
+   "end": 5415.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「考虑到你的心情， / 真挚地。 / considering your mood, / sincerely.」"
+  },
+  {
+   "t": 5414.0,
+   "end": 5418.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] 在01:30:14至01:30:16之间切回P3中近景；01:30:16她右臂向画面左侧伸展摊手，朝左看，嘴张开；01:30:18右臂仍伸向左侧，嘴闭着、嘴角微收。"
+  },
+  {
+   "t": 5415.0,
+   "end": 5418.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「所有这些等等等等 / 时间流逝。 / All this blah-blah-blah / and time passes.」"
+  },
+  {
+   "t": 5419.0,
+   "end": 5421.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「一直以来 / 闲聊的 / All this time / of small talk」"
+  },
+  {
+   "t": 5420.0,
+   "end": 5422.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] P3朝左看，嘴张开，右手在画面左下微抬。"
+  },
+  {
+   "t": 5421.0,
+   "end": 5424.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「可以默默地度过 / 做任何你想做的事 / could be spent in silence / doing whatever you wanted,」"
+  },
+  {
+   "t": 5424.0,
+   "end": 5425.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「如果你知道自己想要什么。 / If you knew what you wanted.」"
+  },
+  {
+   "t": 5424.0,
+   "end": null,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] P3低头朝右下方看，双手在身前两侧抬起、掌心朝上。"
+  },
+  {
+   "t": 5424.0,
+   "end": 5426.0,
+   "type": "shot",
+   "who": "P7",
+   "text": "[画面] 在01:30:24至01:30:26之间切至厨房台面后方的中景，P7背对镜头弯腰俯身向下，露出酒红色毛衣背部与蓝色牛仔裤腰部；前景台面上有高脚杯、绿色玻璃瓶和蔬菜。"
+  },
+  {
+   "t": 5425.0,
+   "end": 5428.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「我想要时间写。 / 和你一样。 / I want time to write. / The same as you.」"
+  },
+  {
+   "t": 5428.0,
+   "end": 5430.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「写。 / Write.」"
+  },
+  {
+   "t": 5428.0,
+   "end": null,
+   "type": "action",
+   "who": "P7",
+   "text": "[画面] P7站直背对镜头，面对厨房吊柜。"
+  },
+  {
+   "t": 5428.0,
+   "end": 5432.0,
+   "type": "shot",
+   "who": "P3",
+   "text": "[画面] 在01:30:28至01:30:30之间切回P3中近景，她坐在桌前，右手放在桌面，桌上有高脚杯，头朝左侧看；01:30:30嘴微张，01:30:32嘴微闭。"
+  },
+  {
+   "t": 5430.0,
+   "end": 5432.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「作家们不停歇 / 因为他们有孩子， / Writers don't stop / because they have children,」"
+  },
+  {
+   "t": 5432.0,
+   "end": 5433.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「一个房子 / 和市场采购。 / a house / and market purchases.」"
+  },
+  {
+   "t": 5432.0,
+   "end": 5434.0,
+   "type": "shot",
+   "who": "P7",
+   "text": "[画面] 在01:30:32至01:30:34之间切至P7中近景，他位于画面左侧，侧身背对，头向右转并仰起，闭眼。"
+  },
+  {
+   "t": 5433.0,
+   "end": 5436.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「停止抱怨 / 你没时间 / Stop complaining / your lack of time」"
+  },
+  {
+   "t": 5436.0,
+   "end": 5440.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「别再责怪我了 / 对于他所做或没有做的事情。 / and stop blaming me / for what he did or didn't do.」"
+  },
+  {
+   "t": 5436.0,
+   "end": 5438.0,
+   "type": "action",
+   "who": "P7",
+   "text": "[画面] 01:30:36时P7转向右侧、闭眼；01:30:38转身面向右前方，微睁眼，嘴闭着。"
+  },
+  {
+   "t": 5440.0,
+   "end": 5443.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「我和你住在一起。 / 我和你一起规划我的人生。 / I live with you. / I plan my life with you.」"
+  },
+  {
+   "t": 5440.0,
+   "end": 5442.0,
+   "type": "expression",
+   "who": "P7",
+   "text": "[画面] P7身体前倾面向右前方，01:30:40嘴张开，01:30:42嘴闭着，视线朝右前方看。"
+  },
+  {
+   "t": 5444.0,
+   "end": 5447.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「如果我强加给你 / 你强加给我的， / If I imposed on you / what you impose on me,」"
+  },
+  {
+   "t": 5444.0,
+   "end": 5446.0,
+   "type": "expression",
+   "who": "P7",
+   "text": "[画面] P7保持身体前倾，头转向正前方偏右，01:30:44嘴微张，01:30:46嘴微闭。"
+  },
+  {
+   "t": 5448.0,
+   "end": 5450.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「我们没有人 / 可以写。 / none of us / could write.」"
+  },
+  {
+   "t": 5448.0,
+   "end": null,
+   "type": "gaze",
+   "who": "P7",
+   "text": "[画面] P7视线朝右前方看，嘴微张。"
+  },
+  {
+   "t": 5450.0,
+   "end": 5452.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「不用担心， / 我总能找到一种写作的方式。 / Don't worry, / I always find a way to write.」"
+  },
+  {
+   "t": 5450.0,
+   "end": 5452.0,
+   "type": "gaze",
+   "who": "P7",
+   "text": "[画面] P7保持前倾姿态，视线朝右上方看，嘴闭着。"
+  },
+  {
+   "t": 5452.0,
+   "end": 5454.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「出色的。 / Excellent.」"
+  },
+  {
+   "t": 5454.0,
+   "end": 5458.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「完美的。如果你对自己这么保证的话 / 适应，这就是我所要求的。 / Perfect. If you guarantee yourself so much, / adapt, that's all I ask.」"
+  },
+  {
+   "t": 5454.0,
+   "end": 5456.0,
+   "type": "action",
+   "who": "P7",
+   "text": "[画面] 01:30:54时P7仍前倾朝右前方看；01:30:56时P7直起身，低头朝右下方看，嘴微张。"
+  },
+  {
+   "t": 5456.0,
+   "end": 5458.0,
+   "type": "shot",
+   "who": "P3",
+   "text": "[画面] 在01:30:56至01:30:58之间切至P3近景，她位于画面中央偏右，朝左前方看，嘴微张。"
+  },
+  {
+   "t": 5458.0,
+   "end": 5460.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 说话者不确定：「我适应了。 / 我送丹尼尔去学校。 / I adapt. / I take Daniel to school.」（字幕中出现名字「丹尼尔 / Daniel」，画面中未出现对应人物）"
+  },
+  {
+   "t": 5460.0,
+   "end": 5466.0,
+   "type": "shot",
+   "who": "P3",
+   "text": "[画面] 室内近景，镜头对准 P3，背景为贴有纸张与照片的木门、台灯与植物。P3 面向画面左侧，01:31:00 与 01:31:02 闭唇看向左前方；01:31:04 嘴微张，镜头构图略微拉远露出右侧台灯；01:31:06 闭唇，右手抬起至胸前。"
+  },
+  {
+   "t": 5460.0,
+   "end": 5463.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「- 一个星期一次。 / - 周二我们有莫妮卡。 / - Once a week. / - We have Monica on Tuesdays.」（无音轨，说话者未确定；字幕中出现名字「Monica（莫妮卡）」，未对应到画面人物）"
+  },
+  {
+   "t": 5463.0,
+   "end": 5464.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「桑德拉，别不诚实。 / Sandra, don't be dishonest.」（无音轨，说话者未确定；字幕中出现名字「Sandra（桑德拉）」，画面中仅见 P3 与 P7 对话，未在画面文字中进一步确认对应）"
+  },
+  {
+   "t": 5465.0,
+   "end": 5467.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「- 你说得很详细。 / - 我放弃了太多。 / - You are very detailed. / - I gave too much away.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5466.0,
+   "end": 5472.0,
+   "type": "shot",
+   "who": "P7",
+   "text": "[画面] 在 01:31:06 与 01:31:08 之间切镜至 P7 近景，背景为浅色墙面与木框窗。P7 面向画面右侧，身体微前倾；01:31:08 皱眉、嘴微张露出牙齿，01:31:10 头部进一步向右前伸、嘴张开，01:31:12 嘴略收拢、视线仍朝右侧。"
+  },
+  {
+   "t": 5467.0,
+   "end": 5470.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「太多时间， / 太多的让步。 / Too much time, / too many concessions.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5470.0,
+   "end": 5471.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「我想要回到那段时光。 / I want that time back.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5471.0,
+   "end": 5473.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「而你欠我的。 / 平心而论！ / And you owe me. / Be fair!」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5472.0,
+   "end": 5476.0,
+   "type": "shot",
+   "who": "P3",
+   "text": "[画面] 在 01:31:12 与 01:31:14 之间切回 P3 近景。01:31:14 P3 双手抬起至肩前、掌心相对、手指张开，嘴角上扬露齿；01:31:16 双手放下离开画面，嘴角上扬幅度增大、露齿。"
+  },
+  {
+   "t": 5473.0,
+   "end": 5476.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「对不起，不行。 / 你疯了？ / Sorry but no. / You are crazy?」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5476.0,
+   "end": 5478.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「我不欠你什么。 / I don't owe you anything.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5478.0,
+   "end": 5479.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「严肃的。 / Serious.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5478.0,
+   "end": 5488.0,
+   "type": "expression",
+   "who": "P3",
+   "text": "[画面] 保持 P3 近景，视线始终朝画面左侧。01:31:18 嘴角仍上扬露齿；01:31:20–01:31:24 嘴角逐渐放平、口微张；01:31:26 嘴张开、眉微抬；01:31:28 嘴半张。"
+  },
+  {
+   "t": 5479.0,
+   "end": 5481.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「问题是 / 您与孩子的关系。 / The question is / your relationship with your child.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5481.0,
+   "end": 5482.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「还有自我保护和安慰， / And self-protection and comfort,」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5482.0,
+   "end": 5485.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「因为你害怕 / 把自己置于那个位置。 / because you fear / put yourself in that position.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5486.0,
+   "end": 5489.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「来到这里是你的选择 / 并启动这项改革。 / It was your choice to come here / and initiate this reform.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5489.0,
+   "end": 5491.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「这是你自己设下的陷阱！ / It's your own trap!」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5490.0,
+   "end": 5494.0,
+   "type": "expression",
+   "who": "P3",
+   "text": "[画面] 01:31:30 P3 皱眉、嘴张大；01:31:32 双眼闭合、头微向下低、嘴唇抿紧；01:31:34 睁眼抬头看向左前方，嘴张成圆形，画面左下角出现一只抬起的手臂。"
+  },
+  {
+   "t": 5491.0,
+   "end": 5494.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「- 可以，然后呢... / - 这是你自己的陷阱。不。 / - Okay, so... / - It's your own trap. No.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5494.0,
+   "end": 5496.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「我不会偷走你的时间 / 你这个浪费自己的人！ / I don't steal your time, / you who waste yours!」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5494.0,
+   "end": 5508.0,
+   "type": "shot",
+   "who": "P7",
+   "text": "[画面] 在 01:31:34 与 01:31:36 之间切镜至 P7 近景，面向画面右侧。01:31:36 嘴大张；01:31:38–01:31:42 嘴微张或闭合，视线朝右前方；01:31:44 双眼闭合；01:31:46 睁眼、头略向下倾；01:31:48 上身前倾、抬头看向右前方、嘴微张。"
+  },
+  {
+   "t": 5496.0,
+   "end": 5500.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「我现在希望事情能够改变。 / 我想有时间再写。 / I want things to change now. / I want time to write again.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5500.0,
+   "end": 5502.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「出色的。前进。 / Excellent. Go ahead.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5502.0,
+   "end": 5505.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「如果你需要我的建议， / 把你扔掉的东西拿回来。 / If you want my advice, / take back the one you threw away.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5506.0,
+   "end": 5507.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「这是你的建议吗？ / Is that your advice?」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5508.0,
+   "end": 5510.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「继续看书 / 你偷的？ / Resume the book / that you stole?」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5508.0,
+   "end": 5514.0,
+   "type": "shot",
+   "who": "P3",
+   "text": "[画面] 在 01:31:48 与 01:31:50 之间切回 P3 近景。01:31:50 P3 低头向下看，右肩与右臂向前探；01:31:52 抬头转向左侧，嘴微张；01:31:54 闭唇看向左前方。"
+  },
+  {
+   "t": 5510.0,
+   "end": 5512.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「现在它已被盗。 / Now it's been stolen.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5512.0,
+   "end": 5514.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「我们谈过。 / 你放弃了吗？ / We talked. / Did you give up.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5514.0,
+   "end": 5520.0,
+   "type": "shot",
+   "who": "P7",
+   "text": "[画面] 在 01:31:54 与 01:31:56 之间切至 P7 近景。01:31:56 P7 面向右侧，嘴角上扬露齿；01:31:58 双手抬至胸前、手指张开，双眼睁大看向右前方，嘴微张；01:32:00 双手离开画面，头微低、视线向下。"
+  },
+  {
+   "t": 5515.0,
+   "end": 5517.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「你抓住了 / 书中最好的主意。 / You caught / the best idea in the book.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5517.0,
+   "end": 5520.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「正如我 / 简单地恢复？ / As I / simply resume?」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5520.0,
+   "end": 5522.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「你发现 / 你怎么这么愤世嫉俗？ / You realize / How are you being cynical?」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5520.0,
+   "end": 5528.0,
+   "type": "shot",
+   "who": "P3",
+   "text": "[画面] 在 01:32:00 与 01:32:02 之间切回 P3 近景（构图略宽，可见背景木门与台灯）。01:32:02 与 01:32:04 P3 右手向左前方伸出、手掌摊开，01:32:04 嘴微张；01:32:06 手收回，头微仰、闭唇；01:32:08 皱眉、嘴张开露出牙齿。"
+  },
+  {
+   "t": 5522.0,
+   "end": 5525.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「发布您自己的版本。 / 告诉我你启发了我。 / Post your own version. / Tell me you inspired me.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5525.0,
+   "end": 5526.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「我承认。 / I admit.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5527.0,
+   "end": 5529.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「如果一定要写点什么的话 / 必须有人写。 / If something must be written, / Someone has to write.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5528.0,
+   "end": 5532.0,
+   "type": "shot",
+   "who": "P7",
+   "text": "[画面] 在 01:32:08 与 01:32:10 之间切至 P7 近景。01:32:10 P7 一只手举至面部前方（画面有运动模糊）；01:32:12 手放下，面向右前方、嘴张开。"
+  },
+  {
+   "t": 5530.0,
+   "end": 5533.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「你有动物视觉。 / 假装很高兴，但是…… / You have animal vision. / Pretends to be pleased, but...」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5532.0,
+   "end": 5548.0,
+   "type": "shot",
+   "who": "P3",
+   "text": "[画面] 在 01:32:12 与 01:32:14 之间切回 P3 近景。01:32:14–01:32:18 P3 右手抬起停在画面左侧、掌心向内或向上，嘴微张；01:32:20 右手放下；01:32:22–01:32:24 双眼闭合、嘴微张；01:32:26 睁眼看向左前方；01:32:28 嘴张开。"
+  },
+  {
+   "t": 5533.0,
+   "end": 5536.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「看着你。 / 甚至你的虚假道德主义... / Look at you. / Even your false moralism...」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5536.0,
+   "end": 5537.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「它所做的是虚假的道德主义。 / What it does is false moralism.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5537.0,
+   "end": 5541.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「是的，这是另一种方式。 / 你浪费了更多的时间。 / Yes. It's another way / of you wasting more time.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5541.0,
+   "end": 5544.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「你应该感到受宠若惊 / 为了激励我。 / You should feel flattered / for inspiring me.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5544.0,
+   "end": 5546.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「这就是生活， / 事物都在移动，你知道吗？ / This is life, / things move around, you know?」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5546.0,
+   "end": 5547.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「- 和。 / - 和？ / - AND. / - AND?」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5548.0,
+   "end": 5551.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「坦白说，我想要 / 他会因为偷我的东西而受到启发。 / And frankly, I wanted / that he would be inspired by stealing from me.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5550.0,
+   "end": 5552.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] 01:32:30 P3 双眼闭合、闭唇，右手抬起在胸前做出捏合手势；01:32:32 P3 向画面右侧移动，头部偏向右下角并低头，部分脸部移出右画框。"
+  },
+  {
+   "t": 5551.0,
+   "end": 5554.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「在丛林中，你并不孤单。 / 我生活在其中，但你强加了一切。 / You are not alone in your jungle. / I live in it, but you impose everything.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5552.0,
+   "end": 5564.0,
+   "type": "shot",
+   "who": "P7",
+   "text": "[画面] 在 01:32:32 与 01:32:34 之间切至 P7 近景，背景可见黑色烟囱状结构与架子上的瓶罐。01:32:34 P7 面向右前方、嘴微张；01:32:36–01:32:40 头部略微左右转动，嘴微张；01:32:42 嘴张开露齿、眉微皱；01:32:44 P7 转身背对镜头，露出后脑勺与背部。"
+  },
+  {
+   "t": 5554.0,
+   "end": 5559.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「你强加你的节奏， / 你对时间的使用，甚至你的语言。 / You impose your rhythm, / your use of time, even your language.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5559.0,
+   "end": 5561.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「即使在语言方面， / 我在你的草坪上吃草。 / Even when it comes to language, / I graze on your lawn.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5561.0,
+   "end": 5564.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「我们在家说英语。 / We speak English at home.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5564.0,
+   "end": 5578.0,
+   "type": "shot",
+   "who": "P3",
+   "text": "[画面] 在 01:32:44 与 01:32:46 之间切回 P3 近景。01:32:46 P3 面向左前方、嘴微张；01:32:48 低头向下看、闭唇；01:32:50–01:32:52 抬头看向左前方、嘴微张；01:32:54–01:32:56 双手抬至胸前向两侧展开、掌心相对，嘴张开；01:32:58 左手放下，右手仍停在画面左下角，闭唇看向左前方。"
+  },
+  {
+   "t": 5564.0,
+   "end": 5566.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「这不是我的草坪。 / 我不会说我的母语。 / It's not my lawn. / I don't speak my native language.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5566.0,
+   "end": 5568.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「也不是我的， / 尽管我住在这里。 / Neither mine, / even though I live here.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5568.0,
+   "end": 5571.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「这是中立领土 / 事实上。 / It's neutral territory, / in truth.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5571.0,
+   "end": 5574.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「因为我不是法国人 / 而且你不是德国人。 / Because I'm not French / and you are not German.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5574.0,
+   "end": 5578.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「所以我们创建了中立领土 / 以免去别人的草坪上。 / So we created neutral territory / to not go on someone else's lawn.」（无音轨，说话者未确定）"
+  },
+  {
+   "t": 5578.0,
+   "end": 5580.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「英语是一个交汇点。 / 别为此责怪我。 / English is a meeting point. / Don't blame me for this.」（无音轨，说话者未确定；参考字幕结束时间为 1:33:02，截断至本段终点 1:33:00）"
+  },
+  {
+   "t": 5580.0,
+   "end": 5582.0,
+   "type": "shot",
+   "who": "P3",
+   "text": "[画面] 近景，室内，P3面对画面左侧坐着，视线朝向画面左前方；01:33:00时嘴唇微抿、右手局部出现在画面左下角，01:33:02时嘴微张，右手不在画面内。"
+  },
+  {
+   "t": 5580.0,
+   "end": 5582.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定，字幕起于01:32:58）英语是一个交汇点。/ 别为此责怪我。/ English is a meeting point. / Don't blame me for this."
+  },
+  {
+   "t": 5582.0,
+   "end": 5585.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）但我们住在法国。/ 这就是我们的现实。/ But we live in France. / This is our reality."
+  },
+  {
+   "t": 5582.0,
+   "end": 5584.0,
+   "type": "shot",
+   "who": "P7",
+   "text": "[画面] 在01:33:02与01:33:04之间切镜至中近景，P7站在室内窗边，背景窗户可见雪山与亮光，P7身体朝向画面右侧，视线朝右前方，嘴微张。"
+  },
+  {
+   "t": 5585.0,
+   "end": 5588.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定，出现人名“丹尼尔 / Daniel”，本段无法对应到画面人物）丹尼尔听到一种语言 / 这与他的生活无关 / Daniel hears a language / that has nothing to do with his life,"
+  },
+  {
+   "t": 5586.0,
+   "end": 5592.0,
+   "type": "action",
+   "who": "P7",
+   "text": "[画面] P7保持朝向画面右侧站立：01:33:06双唇闭合；01:33:08右手抬至胸前、嘴微张；01:33:10手放下、嘴微合；01:33:12身体向画面右侧前倾、嘴张开。"
+  },
+  {
+   "t": 5588.0,
+   "end": 5591.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）因为这是你强加的，/ 就像其他一切一样。/ because it was your imposition, / like everything else."
+  },
+  {
+   "t": 5591.0,
+   "end": 5593.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）我们在你的草坪上，/ 每时每刻。/ We're on his lawn, / all the time."
+  },
+  {
+   "t": 5592.0,
+   "end": 5594.0,
+   "type": "shot",
+   "who": "P3",
+   "text": "[画面] 在01:33:12与01:33:14之间切镜至中景，P3坐在室内餐桌旁，桌上有高脚杯，P3视线朝向画面左侧，右臂向画面左侧伸出。"
+  },
+  {
+   "t": 5593.0,
+   "end": 5595.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）在你的国家！/ In your country!"
+  },
+  {
+   "t": 5596.0,
+   "end": 5601.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）每一天我都必须接受 / 我们住在你的家乡。/ Every day I have to accept / that we live in your hometown."
+  },
+  {
+   "t": 5596.0,
+   "end": 5602.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] P3坐在桌旁，右臂持续向画面左侧伸展并有抬高与手掌变化：01:33:16至01:33:18嘴张开、头转向左侧；01:33:20嘴唇闭合；01:33:22右手握半拳状伸向左侧，眉头微皱。"
+  },
+  {
+   "t": 5601.0,
+   "end": 5606.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）和你一起长大的人 / 他们贬低我 / 当我不尝试的时候 / 对他们微笑。/ The people you grew up with / they belittle me / when I don't try / to smile at them."
+  },
+  {
+   "t": 5604.0,
+   "end": 5610.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] P3在01:33:24头微仰、嘴张开、右掌摊开；01:33:26右臂搭在椅背或桌沿、嘴角上扬；01:33:28身体前倾、双手抬起在胸前张开、嘴张开；01:33:30坐直、嘴张开、视线朝左。"
+  },
+  {
+   "t": 5607.0,
+   "end": 5612.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）你不觉得住在这里 / 就像在你的草坪上一样吗？/ Don't you think living here / Is it like being on your lawn?"
+  },
+  {
+   "t": 5610.0,
+   "end": 5612.0,
+   "type": "shot",
+   "who": "P7",
+   "text": "[画面] 在01:33:30与01:33:32之间切镜至中近景，P7站在厨房橱柜前，右手拿着透明杯子，视线朝向画面右侧，嘴微张。"
+  },
+  {
+   "t": 5612.0,
+   "end": 5614.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）- 你从不对任何人微笑。/ - 和。/ - You never smile at anyone. / - AND."
+  },
+  {
+   "t": 5612.0,
+   "end": 5614.0,
+   "type": "shot",
+   "who": "P3",
+   "text": "[画面] 在01:33:32与01:33:34之间切回P3中景，P3低头看向画面右下方，左手抬起，嘴微张。"
+  },
+  {
+   "t": 5614.0,
+   "end": 5616.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）这就是为什么 / 你爱我，不是吗？/ That's why / that you love me, don't you?"
+  },
+  {
+   "t": 5616.0,
+   "end": 5618.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] 01:33:36时P3身体前倾起身，双手在桌面附近；01:33:38时P3已站立，背景变为明亮窗户与室内墙面，低头看向前下方。"
+  },
+  {
+   "t": 5616.0,
+   "end": 5622.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）如果你想要一个愚蠢的母狗 / 给他的朋友带来困难的人，/ 我会选择其他人。/ If you wanted a dumb bitch / who gives a hard time to his friends, / I would have chosen someone else."
+  },
+  {
+   "t": 5618.0,
+   "end": 5620.0,
+   "type": "shot",
+   "who": "P7",
+   "text": "[画面] 在01:33:38与01:33:40之间切镜至厨房中景，P7背侧身站在灶台与操作台旁，右手持高脚杯，头转向画面右侧。"
+  },
+  {
+   "t": 5620.0,
+   "end": 5622.0,
+   "type": "shot",
+   "who": "P3",
+   "text": "[画面] 在01:33:40与01:33:42之间切镜至室内全景，客厅光线较暗，P3背对镜头穿深色长裤走向房间深处的壁炉/木架方向。"
+  },
+  {
+   "t": 5624.0,
+   "end": 5630.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] P3在房间深处架子旁侧身站立：01:33:44至01:33:46面对架子，嘴边出现细长白色物体（似香烟）；01:33:48右手举至嘴边，可见火光亮点；01:33:50手离开嘴边，面向架子。"
+  },
+  {
+   "t": 5627.0,
+   "end": 5629.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）你确实不感到羞耻。/ You really aren't ashamed."
+  },
+  {
+   "t": 5629.0,
+   "end": 5632.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）这是一种超能力，可以让 / 你只看到你自己。/ It's a superpower that allows / that you only see yourself."
+  },
+  {
+   "t": 5632.0,
+   "end": 5636.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] 01:33:52至01:33:56，P3转身朝镜头方向走来，由远及近；01:33:52与01:33:54右手持香烟垂在身前，01:33:56右手将香烟送至嘴边，视线朝向画面右前方。"
+  },
+  {
+   "t": 5632.0,
+   "end": 5635.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）我看你很好。/ 只是不作为受害者。/ I see you very well. / Just not as a victim."
+  },
+  {
+   "t": 5636.0,
+   "end": 5640.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）你强加你的方式 / 去生活、去说话、/ You impose your way / to live, speak,"
+  },
+  {
+   "t": 5636.0,
+   "end": 5638.0,
+   "type": "shot",
+   "who": "P7",
+   "text": "[画面] 在01:33:56与01:33:58之间切镜至中近景，P7站在木柱与窗户右侧，朝向画面左侧，左手持透明杯子，右手抬至胸前，嘴微张。"
+  },
+  {
+   "t": 5638.0,
+   "end": 5640.0,
+   "type": "proximity",
+   "who": "",
+   "text": "[画面] 01:34:00时P3背影进入画面左侧前景，与画面右侧面对镜头的P7相对而立，P7视线朝向P3，嘴微张。"
+  },
+  {
+   "t": 5640.0,
+   "end": 5642.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）吃饭，甚至做爱。/ eating and even having sex."
+  },
+  {
+   "t": 5640.0,
+   "end": 5642.0,
+   "type": "shot",
+   "who": "P3",
+   "text": "[画面] 在01:34:00与01:34:02之间切镜至过肩近景，画面右侧前景为P7酒红色毛衣肩背，画面中央为P3正面近景；P3在01:34:02双眼闭合、嘴呈O形张开。"
+  },
+  {
+   "t": 5642.0,
+   "end": 5644.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）我从来没能让她发生性关系 / 其他方式。/ I never managed to get her to have sex / another way."
+  },
+  {
+   "t": 5644.0,
+   "end": 5648.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）你要我听从你的命令。/ 这就是你们心目中的情侣关系。/ You want me to follow your command. / It's your notion of a couple."
+  },
+  {
+   "t": 5644.0,
+   "end": 5646.0,
+   "type": "gaze",
+   "who": "P3",
+   "text": "[画面] 01:34:04至01:34:06，前景P7肩背移出画面右侧，镜头仅剩P3近景；P3睁眼看向画面右上方，嘴微闭。"
+  },
+  {
+   "t": 5648.0,
+   "end": 5650.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）我不这样做。/ I do not do this."
+  },
+  {
+   "t": 5648.0,
+   "end": 5650.0,
+   "type": "expression",
+   "who": "P3",
+   "text": "[画面] 01:34:08时P3皱眉闭眼、头微低，双手抬至肩部两侧张开，右手夹着香烟；01:34:10时睁眼、眉头紧锁、嘴微张，视线朝向画面右侧，双手仍抬起。"
+  },
+  {
+   "t": 5650.0,
+   "end": 5654.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）我不知道。/ 我根本不关心情侣！/ I don't have a clue. / I don't give a shit about couples!"
+  },
+  {
+   "t": 5652.0,
+   "end": 5654.0,
+   "type": "proximity",
+   "who": "",
+   "text": "[画面] 01:34:12至01:34:14，P7酒红色背影走入画面中央偏右前景，遮挡了P3大部分面部与身体；01:34:12可见P3右手持香烟抬起。"
+  },
+  {
+   "t": 5654.0,
+   "end": 5656.0,
+   "type": "proximity",
+   "who": "P3",
+   "text": "[画面] 在01:34:14与01:34:16之间，P7背影离开画面前景，画面重新完整显示P3近景，P3视线朝向画面右侧，嘴张开。"
+  },
+  {
+   "t": 5656.0,
+   "end": 5662.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）所以你是说 / 我阻止你 / 发生性行为 / 你想要的方式。/ So you're saying / that I stop you / to have sex / the way you want."
+  },
+  {
+   "t": 5658.0,
+   "end": 5662.0,
+   "type": "expression",
+   "who": "P3",
+   "text": "[画面] P3面部变化：01:34:18双眼微闭、嘴微张；01:34:20睁眼朝右看、嘴张开；01:34:22嘴角向两侧拉开露出上排牙齿。"
+  },
+  {
+   "t": 5662.0,
+   "end": 5663.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）- 严肃的？/ - 是的。/ - Serious? / - Yes."
+  },
+  {
+   "t": 5664.0,
+   "end": 5666.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）要真诚。谁拒绝 / 事故发生后有过性行为吗？/ Be sincere. Who refuses / having sex since the accident?"
+  },
+  {
+   "t": 5664.0,
+   "end": 5666.0,
+   "type": "expression",
+   "who": "P3",
+   "text": "[画面] 01:34:24时P3头微向右歪，嘴角下撇、视线朝向画面右侧；01:34:26时头略回正，嘴张开。"
+  },
+  {
+   "t": 5666.0,
+   "end": 5668.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）你知道我的意思 / 在那之前。/ You know what I mean / before that."
+  },
+  {
+   "t": 5666.0,
+   "end": 5668.0,
+   "type": "shot",
+   "who": "P7",
+   "text": "[画面] 在01:34:26与01:34:28之间切镜至P7近景，P7位于画面右侧、背光靠近亮窗，面朝画面左侧，嘴唇闭合。"
+  },
+  {
+   "t": 5668.0,
+   "end": 5672.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）我已经拒绝的 / 在性爱中做什么？/ What I have already refused / to do in sex?"
+  },
+  {
+   "t": 5670.0,
+   "end": 5674.0,
+   "type": "gaze",
+   "who": "P7",
+   "text": "[画面] 01:34:30至01:34:34，P7保持近景原位，视线持续朝向画面左侧，嘴唇闭合，无明显大幅度动作。"
+  },
+  {
+   "t": 5674.0,
+   "end": 5675.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）全部。/ All."
+  },
+  {
+   "t": 5676.0,
+   "end": 5678.0,
+   "type": "expression",
+   "who": "P7",
+   "text": "[画面] 01:34:36时P7嘴张开，视线仍朝左；01:34:38时P7头略转向正面并低眼，嘴微张。"
+  },
+  {
+   "t": 5677.0,
+   "end": 5680.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）全部。我还是不得不接受 / 您与其他人发生性关系。/ All. I still have to accept / that you have sex with other people."
+  },
+  {
+   "t": 5678.0,
+   "end": 5680.0,
+   "type": "shot",
+   "who": "P3",
+   "text": "[画面] 在01:34:38与01:34:40之间切镜至P3中近景，P3正面朝向镜头略偏右，视线朝前，嘴微张。"
+  },
+  {
+   "t": 5680.0,
+   "end": 5682.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）我没有性行为 / 没有其他人。/ I don't have sex / with no one else."
+  },
+  {
+   "t": 5682.0,
+   "end": 5683.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）- 别否认。/ - 就一次！/ - Don't deny it. / - Just once!"
+  },
+  {
+   "t": 5682.0,
+   "end": 5686.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] P3动作变化：01:34:42左手抬至肩侧、嘴呈圆形张开；01:34:44身体略前倾、左手握拳或指状抬至胸前、嘴张开露出牙齿；01:34:46双手在身前摊开，右手夹着香烟，嘴微张。"
+  },
+  {
+   "t": 5683.0,
+   "end": 5686.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）而你坚持下去 / 受苦！/ And you hold on to it / to suffer!"
+  },
+  {
+   "t": 5686.0,
+   "end": 5689.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）- 你作弊。几次。/ - 你扮演受害者！/ - You cheated. Several times. / - You play the victim!"
+  },
+  {
+   "t": 5688.0,
+   "end": 5692.0,
+   "type": "proximity",
+   "who": "P3",
+   "text": "[画面] 01:34:48时P3双手放下、双唇紧抿；01:34:50至01:34:52，P7酒红色肩背进入画面右侧边缘前景，P3面对镜头方向，嘴微张。"
+  },
+  {
+   "t": 5689.0,
+   "end": 5691.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）我不是受害者。/ I'm not a victim."
+  },
+  {
+   "t": 5691.0,
+   "end": 5694.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定）我是一个被背叛的人。/ 被抢劫和背叛。/ I am a man who was betrayed. / Robbed and betrayed."
+  },
+  {
+   "t": 5692.0,
+   "end": 5694.0,
+   "type": "shot",
+   "who": "P7",
+   "text": "[画面] 在01:34:52与01:34:54之间切镜至P7近景，P7位于画面右侧，面朝画面左侧，嘴微张。"
+  },
+  {
+   "t": 5696.0,
+   "end": 5698.0,
+   "type": "action",
+   "who": "P7",
+   "text": "[画面] 01:34:56时P7转为背对镜头、面向明亮窗户站立；01:34:58时P7背影向画面右侧移动。"
+  },
+  {
+   "t": 5699.0,
+   "end": 5700.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] （说话者未确定，字幕延续至01:35:02）没有性我也能活下去 / 但不会永远。/ I can live without sex, / but not forever."
+  },
+  {
+   "t": 5700.0,
+   "end": 5702.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「没有性我也能活下去 / 但不会永远。」（I can live without sex, / but not forever.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5700.0,
+   "end": 5704.0,
+   "type": "action",
+   "who": "P7",
+   "text": "[画面] 室内逆光中景，P7背对镜头位于明亮窗户前，窗外可见浅色山体轮廓。01:35:00至01:35:02，P7左手抬起贴近头部左侧；01:35:04，P7左手放下，头部略向左转。"
+  },
+  {
+   "t": 5703.0,
+   "end": 5706.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「所以这是我的错？ / 我让你失望了吗？」（So it's my fault? / Am I frustrating you?）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5704.0,
+   "end": 5706.0,
+   "type": "shot",
+   "who": "P3",
+   "text": "[画面] 01:35:04至01:35:06之间切镜为室内中近景，正面拍摄P3，背景为木质楼梯与浅色墙面。"
+  },
+  {
+   "t": 5706.0,
+   "end": 5709.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「问题不是谁， / 谁谁...」（The question is not who, / who who...）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5706.0,
+   "end": 5712.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] 01:35:06，P3右手举至面部前方、手指间夹着白色细长物，左手抬起五指张开，双眼微闭；01:35:08，P3双手下移至胸前，右手仍夹着白色细长物，双唇向前微噘，视线朝向画面右侧；01:35:10，P3双眼微闭，嘴微张露齿；01:35:12，P3头部微仰，嘴唇闭合，视线朝向画面右上方。"
+  },
+  {
+   "t": 5709.0,
+   "end": 5711.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「谁在责怪 / 或令对方沮丧。」（who is blaming / or frustrating the other.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5711.0,
+   "end": 5715.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「挫败感就在那里 / 我们正在处理这个问题。」（The frustration is there / and we are dealing with it.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5712.0,
+   "end": 5714.0,
+   "type": "shot",
+   "who": "P7",
+   "text": "[画面] 01:35:12至01:35:14之间切镜为室内逆光中景，P7站在明亮门窗前，右侧墙面贴有多张照片。"
+  },
+  {
+   "t": 5714.0,
+   "end": 5716.0,
+   "type": "gaze",
+   "who": "P7",
+   "text": "[画面] P7身体略背对镜头，头向左转呈侧脸，视线朝向画面左侧，两帧间姿态基本未变。"
+  },
+  {
+   "t": 5715.0,
+   "end": 5718.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「我个人来说， / 我拒绝在里面腐烂。」（I personally, / I refuse to rot inside.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5716.0,
+   "end": 5718.0,
+   "type": "shot",
+   "who": "P3",
+   "text": "[画面] 01:35:16至01:35:18之间切镜为P3近景，背景仍为木质楼梯。"
+  },
+  {
+   "t": 5718.0,
+   "end": 5720.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「所以，我寻找解决方案。」（So, I look for solutions.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5718.0,
+   "end": 5722.0,
+   "type": "expression",
+   "who": "P3",
+   "text": "[画面] P3面向画面右前方，嘴微张露齿，视线持续朝向画面右侧。"
+  },
+  {
+   "t": 5720.0,
+   "end": 5723.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「此时，性只是 / 个人卫生问题！」（At this point, sex was just / a matter of personal hygiene!）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5722.0,
+   "end": 5724.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 01:35:22至01:35:24之间切镜为过肩中景，前景左侧为P3的肩背轮廓，画面中右侧为P7。"
+  },
+  {
+   "t": 5723.0,
+   "end": 5725.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「是的，但你强加 / 您的解决方案」（Yes, but you impose / your solutions）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5724.0,
+   "end": 5726.0,
+   "type": "action",
+   "who": "P7",
+   "text": "[画面] P7身体前倾，双臂撑在前方放有水果盘的台面上，视线朝向画面左侧P3方向；01:35:26，P7左手手指略微抬起展开。"
+  },
+  {
+   "t": 5725.0,
+   "end": 5727.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「只为您服务。」（that serve only you.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5726.0,
+   "end": 5728.0,
+   "type": "shot",
+   "who": "P3",
+   "text": "[画面] 01:35:26至01:35:28之间切回P3中近景，背景为木质楼梯。"
+  },
+  {
+   "t": 5727.0,
+   "end": 5729.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「不在乎是否痛 / 我或丹尼尔。」（Don't care if it hurts / me or Daniel.）说话者仅凭画面与字幕无法确定；字幕中出现人名「丹尼尔 / Daniel」，无法对应到本段画面中的具体人物。"
+  },
+  {
+   "t": 5728.0,
+   "end": 5734.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] 01:35:28，P3嘴微张，视线朝向画面右侧；01:35:30至01:35:32，P3左手抬起、掌心向前，01:35:32嘴唇闭合、眉心微蹙；01:35:34，P3右手向前下方抬起，嘴张大露齿，视线仍朝向画面右侧。"
+  },
+  {
+   "t": 5729.0,
+   "end": 5732.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「把丹尼尔排除在外。 / 这与他无关。」（Leave Daniel out of this. / This has nothing to do with him.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5732.0,
+   "end": 5734.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「我不会强加任何东西给他。」（I don't impose anything on him.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5734.0,
+   "end": 5736.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「你让我们住在这里， / 在山羊旁边。」（You made us live here, / next to the goats.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5736.0,
+   "end": 5739.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「你抱怨生活 / 那是你自己选择的！」（You complain about life / that you chose yourself!）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5736.0,
+   "end": 5744.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] 镜头保持在P3中近景。01:35:36，P3嘴微张，视线朝向画面右侧；01:35:38，P3左手抬至胸前、食指指向画面左侧；01:35:40，P3嘴张大露齿，左手在身体左侧挥动；01:35:42，P3身体略前倾，左手伸向画面右下方、食指前指，双唇收圆；01:35:44，P3手放下，嘴张开。"
+  },
+  {
+   "t": 5739.0,
+   "end": 5740.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「你不是受害者。」（You are not a victim.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5740.0,
+   "end": 5742.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「一点也不！」（Not at all!）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5742.0,
+   "end": 5746.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「你的慷慨 / 隐藏腐烂和邪恶。」（Your generosity / hides rot and evil.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5746.0,
+   "end": 5752.0,
+   "type": "expression",
+   "who": "P3",
+   "text": "[画面] 01:35:46，P3嘴唇闭合；01:35:48，P3嘴张开露齿，视线朝向画面右侧；01:35:50，P3左手在画面下方抬起呈握拳状，画面略微动态模糊；01:35:52，P3张大嘴露齿。"
+  },
+  {
+   "t": 5747.0,
+   "end": 5750.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「无法面对自己的野心 / 他因此对我怀恨在心。」（Unable to face your ambitions / and he has a grudge against me for that.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5750.0,
+   "end": 5753.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「但我没有把它放在这里 / 你在哪。」（But I didn't put it here / where are you.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5753.0,
+   "end": 5755.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「我什么都没有 / 与此有关！」（I do not have anything / to do with this!）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5754.0,
+   "end": 5760.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] 镜头保持在P3中近景。01:35:54至01:35:56，P3嘴微张，视线朝向画面右侧；01:35:58，P3身体向右略倾、右臂向画面左侧伸展，嘴角向两侧拉开露齿；01:36:00，P3身体回正，双唇微张，眉毛微抬。"
+  },
+  {
+   "t": 5755.0,
+   "end": 5758.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「你并没有牺牲自己， / 你怎么说。」（You're not sacrificing yourself, / how do you say.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5758.0,
+   "end": 5761.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「你选择幕后 / 你为何害怕！」（You choose behind the scenes / why are you scared!）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5761.0,
+   "end": 5763.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「因为你的骄傲 / 让你的头爆炸」（Because your pride / makes your head explode）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5762.0,
+   "end": 5768.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] 01:36:02，P3双手抬至面部两侧、五指张开，右手仍夹着白色细长物，嘴微张露齿；01:36:04，P3双手合拢举至面部前方，头部略低；01:36:06，P3左手举至头部右侧、手指下指，双唇收圆；01:36:08，P3手放下，张大嘴露齿。"
+  },
+  {
+   "t": 5763.0,
+   "end": 5766.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「在得到之前 / 甚至没有形成一个想法。」（before getting / not even form an idea.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5766.0,
+   "end": 5769.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「现在你40岁起床 / 需要有人来责备。」（Now you wake up at 40 / needing someone to blame.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5768.0,
+   "end": 5770.0,
+   "type": "shot",
+   "who": "P7",
+   "text": "[画面] 01:36:08至01:36:10之间切镜为室内逆光中景，拍摄P7。"
+  },
+  {
+   "t": 5769.0,
+   "end": 5771.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「怪你自己！」（Blame yourself!）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5770.0,
+   "end": 5780.0,
+   "type": "gaze",
+   "who": "P7",
+   "text": "[画面] P7身体前倾，双臂撑在放有水果盘的台面上，嘴唇闭合，视线持续朝向画面左侧，六帧间姿态基本未变。"
+  },
+  {
+   "t": 5773.0,
+   "end": 5776.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「已经石化了 / 按照自己的标准」（It's petrified / by its own standards）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5776.0,
+   "end": 5777.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「和对失败的恐惧。」（and the fear of failure.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5777.0,
+   "end": 5779.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「这是事实。」（That's the truth.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5779.0,
+   "end": 5780.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「你很聪明。 / 你知道我是对的。」（You are smart. / You know I'm right.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5780.0,
+   "end": 5782.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「而丹尼尔没有」（And Daniel doesn't have）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5780.0,
+   "end": 5782.0,
+   "type": "scene",
+   "who": "",
+   "text": "[画面] 01:36:20至01:36:22之间场景与镜头切换至另一室内大厅的坐席区，背景为木质墙板，多排人员面向镜头方向就座。"
+  },
+  {
+   "t": 5782.0,
+   "end": 5783.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「与此无关！」（nothing to do with that!）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5782.0,
+   "end": 5784.0,
+   "type": "gaze",
+   "who": "P8",
+   "text": "[画面] 中近景聚焦前排的P8，P8面向前方，嘴唇闭合，视线朝向前方略偏右；其后排多名就座人员亦面朝前方，两帧间姿态基本未变。"
+  },
+  {
+   "t": 5783.0,
+   "end": 5785.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「停下来！」（Stop!）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5784.0,
+   "end": 5786.0,
+   "type": "shot",
+   "who": "P9",
+   "text": "[画面] 01:36:24至01:36:26之间切镜至同一坐席区的另一位置，中近景拍摄P9及其周边就座人员。"
+  },
+  {
+   "t": 5786.0,
+   "end": 5788.0,
+   "type": "gaze",
+   "who": "P9",
+   "text": "[画面] P9身体微前倾，嘴唇闭合，视线朝向正前方；其左侧戴眼镜的长发留胡须男性右手托住下巴。两帧间姿态基本未变。"
+  },
+  {
+   "t": 5788.0,
+   "end": 5790.0,
+   "type": "shot",
+   "who": "P10",
+   "text": "[画面] 01:36:28至01:36:30之间切镜至坐席区另一位置，中近景焦点落在中排的P10，前景左右两名女性处于虚焦。"
+  },
+  {
+   "t": 5789.0,
+   "end": 5791.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「你是一个怪物。」（You are a monster.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5790.0,
+   "end": 5792.0,
+   "type": "gaze",
+   "who": "P10",
+   "text": "[画面] P10面朝前方，嘴唇闭合，视线朝向正前方，两帧间姿态基本未变。"
+  },
+  {
+   "t": 5792.0,
+   "end": 5794.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「就连丹尼尔也这么说， / 用他的话说。」（Even Daniel says this, / in his words.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5792.0,
+   "end": 5794.0,
+   "type": "shot",
+   "who": "P11",
+   "text": "[画面] 01:36:32至01:36:34之间切镜为侧面近景，拍摄坐在木质长椅上的P11，周围及后方有其他就座人员。"
+  },
+  {
+   "t": 5794.0,
+   "end": 5796.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「收回我说过的话 / 你这个混蛋。」（Take back what he said, / you piece of shit.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5794.0,
+   "end": 5804.0,
+   "type": "gaze",
+   "who": "P11",
+   "text": "[画面] P11呈右侧面入画，低头垂眼，视线朝向下方，嘴唇闭合；01:36:34至01:36:44期间，P11在画面中占比略微增大，其低头姿态基本未变。"
+  },
+  {
+   "t": 5796.0,
+   "end": 5799.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「他告诉过我好几次了 / 你很严格。」（He told me several times / that you are very strict.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5799.0,
+   "end": 5802.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「他在说 / 你想听什么。」（He is saying / what you want to hear.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5802.0,
+   "end": 5805.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「他感到你有负罪感 / 并试图安慰你。」（He feels your guilt / and tries to comfort you.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5804.0,
+   "end": 5806.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 01:36:44至01:36:46之间切镜为仰拍镜头，画面中出现两块并排悬挂的白色显示屏幕，屏幕上显示黑色法语对话文本。"
+  },
+  {
+   "t": 5805.0,
+   "end": 5806.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「你不明白吗？」（Don't you understand?）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5806.0,
+   "end": 5808.0,
+   "type": "text",
+   "who": "",
+   "text": "[画面] 右侧屏幕上可辨识多行带人名标记的法语文本，交替出现「SANDRA :」与「SAMUEL :」；部分可读句子包括「SANDRA : Laisse Daniel en dehors de ça...」「SAMUEL : Tu es un monstre. Même Daniel le dit...」「SAMUEL : Tu es un monstre froid... tu n'as aucune pitié.」「SANDRA : Oui, je suis violente !」（其余小字部分模糊不清）。"
+  },
+  {
+   "t": 5806.0,
+   "end": 5809.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「从未离开过 / 为此责备自己。」（Never left / to blame yourself for it.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5808.0,
+   "end": 5810.0,
+   "type": "scene",
+   "who": "",
+   "text": "[画面] 01:36:48至01:36:50之间切镜为室内大厅全景，高机位从后方俯拍整个大厅：木质护墙板与多排木质坐席坐满人员，中央过道前方站立一名背对镜头的深色服装人物，面向前方弧形木质席位台，大厅两侧上方各悬挂一块亮起的白色屏幕，右侧高窗透入强光，正面墙上挂有大型油画。"
+  },
+  {
+   "t": 5809.0,
+   "end": 5812.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「你很冷。 / 没有怜悯。」（You are cold. / No mercy.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5810.0,
+   "end": 5818.0,
+   "type": "action",
+   "who": "",
+   "text": "[画面] 大厅全景中，中央站立者与各排就座人员在五帧间姿态基本未变。"
+  },
+  {
+   "t": 5812.0,
+   "end": 5814.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「你拥有太多的东西 / 靠你自己。」（Things you have too much of / by yourself.）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5814.0,
+   "end": 5817.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「我不能再接受你的冰块了 / 该死！」（I can't take your ice anymore / damn!）说话者仅凭画面与字幕无法确定。"
+  },
+  {
+   "t": 5819.0,
+   "end": 5820.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「- 你很暴力！ / - 我真的是！」（- You are violent! / - I really am!）说话者仅凭画面与字幕无法确定（参考字幕时间至01:37:01，本段截至于01:37:00）。"
+  },
+  {
+   "t": 5820.0,
+   "end": 5821.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「- 你很暴力！ / - 我真的是！ / - You are violent! / - I really am!」（无音轨，无法确认说话者）"
+  },
+  {
+   "t": 5820.0,
+   "end": 5828.0,
+   "type": "shot",
+   "who": "P3",
+   "text": "[画面] 中近景，固定机位。P3 位于画面中央，穿深灰色西装外套与深色内搭，背景为木质护墙板与深绿色墙面。"
+  },
+  {
+   "t": 5820.0,
+   "end": 5822.0,
+   "type": "gaze",
+   "who": "P3",
+   "text": "[画面] P3 头部微低，视线朝下，嘴唇闭合。"
+  },
+  {
+   "t": 5824.0,
+   "end": 5824.0,
+   "type": "expression",
+   "who": "P3",
+   "text": "[画面] P3 眼睑闭合，嘴唇仍闭合。"
+  },
+  {
+   "t": 5826.0,
+   "end": 5828.0,
+   "type": "expression",
+   "who": "P3",
+   "text": "[画面] P3 眼睑再次睁开，视线仍朝下，嘴唇闭合，姿态无明显变化。"
+  },
+  {
+   "t": 5828.0,
+   "end": 5830.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 01:37:08 至 01:37:10 之间切为中景，机位位于大厅木质围栏斜前方。P3 站在后排，前排木质长桌后坐着 P12（左）与 P13（右）。"
+  },
+  {
+   "t": 5830.0,
+   "end": 5840.0,
+   "type": "action",
+   "who": "",
+   "text": "[画面] P3 双臂交叉抱在胸前站立，面前有细长麦克风，视线朝下；P12 坐于前排左侧，视线朝向右前方；P13 坐于前排右侧，右手托在下巴处，视线朝下。01:37:10 至 01:37:20 间镜头略有横向移动，三人姿态与视线无明显变化。"
+  },
+  {
+   "t": 5840.0,
+   "end": 5844.0,
+   "type": "action",
+   "who": "P13",
+   "text": "[画面] 01:37:20 至 01:37:22 之间，P13 的右手从下巴处移至左脸颊侧下方支撑头部，视线仍朝下；01:37:24 维持该姿态。P3 与 P12 姿态和视线未见变化。"
+  },
+  {
+   "t": 5844.0,
+   "end": 5846.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 01:37:24 至 01:37:26 之间切为中全景，正对木质高台。高台后并排坐着 P15（左）、P14（中）和 P16（右），最右侧边缘另有一人但看不清全貌；前景与高台桌面摆放着多叠文件夹与纸张。"
+  },
+  {
+   "t": 5846.0,
+   "end": 5846.0,
+   "type": "expression",
+   "who": "P14",
+   "text": "[画面] P14 面向前方，嘴部微张；P15 与 P16 均面向前方坐于各自座位上。"
+  },
+  {
+   "t": 5846.0,
+   "end": 5848.0,
+   "type": "shot",
+   "who": "P14",
+   "text": "[画面] 01:37:26 至 01:37:28 之间切为 P14 的中近景。P14 坐在高台中间，背景为木质护墙板与深绿色墙面。"
+  },
+  {
+   "t": 5848.0,
+   "end": 5848.0,
+   "type": "action",
+   "who": "P14",
+   "text": "[画面] P14 低头看向桌面，双手放在桌面的红、绿色文件夹上，嘴唇闭合。"
+  },
+  {
+   "t": 5849.0,
+   "end": 5850.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 「然后... / Then...」（无音轨，无法确认说话者）"
+  }
+ ],
+ "chunks": [
+  {
+   "chunk": 0,
+   "t0": 5220,
+   "dur": 120,
+   "files": [
+    "f_5220_01.jpg",
+    "f_5220_02.jpg",
+    "f_5220_03.jpg",
+    "f_5220_04.jpg",
+    "f_5220_05.jpg",
+    "f_5220_06.jpg",
+    "f_5220_07.jpg"
+   ],
+   "in": 26848,
+   "out": 13928,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 58,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 87.1
+  },
+  {
+   "chunk": 1,
+   "t0": 5340,
+   "dur": 120,
+   "files": [
+    "f_5340_01.jpg",
+    "f_5340_02.jpg",
+    "f_5340_03.jpg",
+    "f_5340_04.jpg",
+    "f_5340_05.jpg",
+    "f_5340_06.jpg",
+    "f_5340_07.jpg"
+   ],
+   "in": 26955,
+   "out": 20976,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 71,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 133.4
+  },
+  {
+   "chunk": 2,
+   "t0": 5460,
+   "dur": 120,
+   "files": [
+    "f_5460_01.jpg",
+    "f_5460_02.jpg",
+    "f_5460_03.jpg",
+    "f_5460_04.jpg",
+    "f_5460_05.jpg",
+    "f_5460_06.jpg",
+    "f_5460_07.jpg"
+   ],
+   "in": 12509,
+   "out": 7553,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 61,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 70.7
+  },
+  {
+   "chunk": 3,
+   "t0": 5580,
+   "dur": 120,
+   "files": [
+    "f_5580_01.jpg",
+    "f_5580_02.jpg",
+    "f_5580_03.jpg",
+    "f_5580_04.jpg",
+    "f_5580_05.jpg",
+    "f_5580_06.jpg",
+    "f_5580_07.jpg"
+   ],
+   "in": 26929,
+   "out": 7624,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 65,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 78.4
+  },
+  {
+   "chunk": 4,
+   "t0": 5700,
+   "dur": 120,
+   "files": [
+    "f_5700_01.jpg",
+    "f_5700_02.jpg",
+    "f_5700_03.jpg",
+    "f_5700_04.jpg",
+    "f_5700_05.jpg",
+    "f_5700_06.jpg",
+    "f_5700_07.jpg"
+   ],
+   "in": 27158,
+   "out": 20113,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 75,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 124.7
+  },
+  {
+   "chunk": 5,
+   "t0": 5820,
+   "dur": 30,
+   "files": [
+    "f_5820_01.jpg",
+    "f_5820_02.jpg"
+   ],
+   "in": 6128,
+   "out": 5470,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 13,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 53.3
+  }
+ ],
+ "roster": [
+  {
+   "label": "P3",
+   "look": "金色短发向后梳的女性，本段穿深灰色西装外套、内搭深色衬衫，立于木质大厅后排席位"
+  },
+  {
+   "label": "P12",
+   "look": "深色头发扎在脑后、戴圆形细框眼镜的女性，穿黑色长袍、领口有白色领饰，坐于大厅前排左侧"
+  },
+  {
+   "label": "P13",
+   "look": "灰白色中短微卷发男性，穿黑色长袍、领口有白色领饰，坐于大厅前排右侧"
+  },
+  {
+   "label": "P14",
+   "look": "棕色长发女性，穿红黑相间长袍、领口有白色领饰，坐于木质高台中间座位"
+  },
+  {
+   "label": "P15",
+   "look": "金色波浪长发女性，穿黑色长袍、领口有白色领饰，坐于木质高台左侧座位"
+  },
+  {
+   "label": "P16",
+   "look": "光头男性，穿黑色长袍、领口有白色领饰，坐于木质高台右侧座位"
+  }
+ ],
+ "complete": true
+}

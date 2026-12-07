@@ -1,0 +1,61 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "expression",
+      "text": "[画面] P1低头，随后抬头，眼神聚焦。",
+      "end": "1.5",
+      "who": "P1"
+    },
+    {
+      "t": "1.5",
+      "type": "action",
+      "text": "[原声+画面] P1胸部剧烈起伏，发出沉重且急促的呼吸声。",
+      "end": "10.0",
+      "who": "P1"
+    },
+    {
+      "t": "10.5",
+      "type": "shot",
+      "text": "[画面] 镜头切换至法庭全景，P1站在被告席，P2坐在辩护席。",
+      "end": "10.5"
+    },
+    {
+      "t": "11.0",
+      "type": "action",
+      "text": "[原声+画面] P1双臂交叉抱胸，持续发出沉重、急促的呼吸声。",
+      "end": "25.0",
+      "who": "P1"
+    },
+    {
+      "t": "11.0",
+      "type": "action",
+      "text": "[画面] P2坐在桌前，低头，右手触碰下巴。",
+      "end": "25.0",
+      "who": "P2"
+    },
+    {
+      "t": "25.0",
+      "type": "shot",
+      "text": "[画面] 镜头切换至法官席，三位法官并排坐着。",
+      "end": "28.0"
+    },
+    {
+      "t": "28.5",
+      "type": "dialogue",
+      "text": "[原声] “Non.”",
+      "end": "29.5",
+      "who": "Judge"
+    }
+  ],
+  "roster": [
+    {
+      "label": "P1",
+      "look": "female, dark blazer, short hair"
+    },
+    {
+      "label": "P2",
+      "look": "male, dark sweater, gray hair"
+    }
+  ]
+}

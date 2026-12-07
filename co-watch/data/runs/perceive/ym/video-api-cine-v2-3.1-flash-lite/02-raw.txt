@@ -1,0 +1,319 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "[画面] 中景，P2坐在书桌前，手持电话听筒，P3站在背景处，背对镜头。"
+    },
+    {
+      "t": "0.0",
+      "type": "dialogue",
+      "text": "[原声] 亲爱的是门铃响 (Darling, that was the front doorbell.)",
+      "who": "P2"
+    },
+    {
+      "t": "1.0",
+      "type": "dialogue",
+      "text": "[原声] 应该是弗兰克 (It'll be Frank.)",
+      "who": "P2"
+    },
+    {
+      "t": "2.0",
+      "type": "action",
+      "text": "[画面] P2放下电话听筒，起身，看向门口。",
+      "end": "3.0"
+    },
+    {
+      "t": "5.5",
+      "type": "action",
+      "text": "[画面] 门打开，一名男性（P4，深色短发，穿深色大衣，内穿西装）走进房间，P3跟在后面。",
+      "end": "6.5"
+    },
+    {
+      "t": "7.0",
+      "type": "dialogue",
+      "text": "[原声] 你知道马丁得了外交部吗？ (Did you know Martin's got the Foreign Office.)",
+      "who": "P4"
+    },
+    {
+      "t": "8.0",
+      "type": "dialogue",
+      "text": "[原声] 真的吗？ (Has he?)",
+      "who": "P2"
+    },
+    {
+      "t": "9.5",
+      "type": "dialogue",
+      "text": "[原声] 杰克得了卫生部弗雷德得了资源部 (Jack's got Health and Fred's got Energy.)",
+      "who": "P4"
+    },
+    {
+      "t": "12.0",
+      "type": "dialogue",
+      "text": "[原声] 有人得了大脑吗？ (Has anyone got Brains?)",
+      "who": "P3"
+    },
+    {
+      "t": "13.0",
+      "type": "dialogue",
+      "text": "[原声] 你是说教育部吗？ (Do you mean Education?)",
+      "who": "P2"
+    },
+    {
+      "t": "14.0",
+      "type": "dialogue",
+      "text": "[原声] 不是我知道我什么意思 (No, I know what I mean.)",
+      "who": "P3"
+    },
+    {
+      "t": "16.0",
+      "type": "dialogue",
+      "text": "[原声] 还剩下什么了？我还有什么？ (What's left? What have I got?)",
+      "who": "P2"
+    },
+    {
+      "t": "18.0",
+      "type": "dialogue",
+      "text": "[原声] 韵律？ (Rhythm?)",
+      "who": "P3"
+    },
+    {
+      "t": "20.5",
+      "type": "dialogue",
+      "text": "[原声] 弗兰克我一点消息都没有 (Frank, I have heard absolutely nothing,)",
+      "who": "P2"
+    },
+    {
+      "t": "23.5",
+      "type": "dialogue",
+      "text": "[原声] 一点也不奇怪 (not that it's surprising.)",
+      "who": "P2"
+    },
+    {
+      "t": "25.5",
+      "type": "dialogue",
+      "text": "[原声] 我的职业开始走下坡路 (My whole career is going down the drain)",
+      "who": "P2"
+    },
+    {
+      "t": "28.0",
+      "type": "dialogue",
+      "text": "[原声] 因为首相打不进我的电话 (because the PM is unable to reach me on the telephone.)",
+      "who": "P2"
+    },
+    {
+      "t": "34.0",
+      "type": "dialogue",
+      "text": "[原声] 你接吧亲爱的 (You get it, darling.)",
+      "who": "P2"
+    },
+    {
+      "t": "36.0",
+      "type": "action",
+      "text": "[画面] P3走向电话，拿起听筒。",
+      "end": "38.0"
+    },
+    {
+      "t": "38.5",
+      "type": "dialogue",
+      "text": "[原声] 你好这是BBC (Hello, this is the BBC.)",
+      "who": "P5 (画外音)"
+    },
+    {
+      "t": "40.0",
+      "type": "dialogue",
+      "text": "[原声] 你好 (Hello.)",
+      "who": "P3"
+    },
+    {
+      "t": "41.0",
+      "type": "dialogue",
+      "text": "[原声] 不知哈克先生是否愿意在今天 (Would Mr. Hacker like to be)",
+      "who": "P5 (画外音)"
+    },
+    {
+      "t": "43.0",
+      "type": "dialogue",
+      "text": "[原声] 干接收我们的PM(Primetime黄金时间)节目的访 (interviewed on the PM program this afternoon?)",
+      "who": "P5 (画外音)"
+    },
+    {
+      "t": "45.5",
+      "type": "dialogue",
+      "text": "[原声] PM？ (PM?)",
+      "who": "P3"
+    },
+    {
+      "t": "47.0",
+      "type": "action",
+      "text": "[画面] P2从P3手中抢过电话听筒。",
+      "end": "48.0"
+    },
+    {
+      "t": "48.5",
+      "type": "dialogue",
+      "text": "[原声] 这是吉姆哈克 (Jim Hacker here...)",
+      "who": "P2"
+    },
+    {
+      "t": "50.0",
+      "type": "dialogue",
+      "text": "[原声] 你今天下午有空吗？ (Are you available this afternoon?)",
+      "who": "P5 (画外音)"
+    },
+    {
+      "t": "52.5",
+      "type": "dialogue",
+      "text": "[原声] 是的什么时间都可以 (Yes. Any time you like.)",
+      "who": "P2"
+    },
+    {
+      "t": "55.0",
+      "type": "dialogue",
+      "text": "[原声] 我们可以采访你吗？ (Could we interview you?)",
+      "who": "P5 (画外音)"
+    },
+    {
+      "t": "57.0",
+      "type": "dialogue",
+      "text": "[原声] 我一直在等您的电话 (I'd been hoping you'd call.)",
+      "who": "P2"
+    },
+    {
+      "t": "60.0",
+      "type": "dialogue",
+      "text": "[原声] 你认为你会得到什么职位? (What job do you think you're likely to get?)",
+      "who": "P5 (画外音)"
+    },
+    {
+      "t": "63.5",
+      "type": "dialogue",
+      "text": "[原声] 请您再说一遍？ (I beg your pardon?)",
+      "who": "P2"
+    },
+    {
+      "t": "66.5",
+      "type": "dialogue",
+      "text": "[原声] 你觉得你可能会得到哪个职位？ (What job do you think you're likely to get?)",
+      "who": "P5 (画外音)"
+    },
+    {
+      "t": "69.5",
+      "type": "dialogue",
+      "text": "[原声] 应该是你告诉我 (It's hard for me to say, isn't it? That's for you to tell me.)",
+      "who": "P2"
+    },
+    {
+      "t": "72.0",
+      "type": "dialogue",
+      "text": "[原声] 这不是我决定的事啊 (Well, it's not up to me to say.)",
+      "who": "P5 (画外音)"
+    },
+    {
+      "t": "73.5",
+      "type": "dialogue",
+      "text": "[原声] 什么? (What?)",
+      "who": "P2"
+    },
+    {
+      "t": "76.0",
+      "type": "dialogue",
+      "text": "[原声] 应该是PM决定的你是PM办公室的.. (That's for the PM to say. You're the PM's office...)",
+      "who": "P2"
+    },
+    {
+      "t": "80.0",
+      "type": "dialogue",
+      "text": "[原声] 哦我知道了是BBC的PM办公室 (Oh, I see. The BBC PM office!)",
+      "who": "P2"
+    },
+    {
+      "t": "84.0",
+      "type": "dialogue",
+      "text": "[原声] 多傻多傻的误会啊是的是的再见 (How silly, what a silly mistake, Yes... yes. Good bye.)",
+      "who": "P2"
+    },
+    {
+      "t": "90.5",
+      "type": "dialogue",
+      "text": "[原声] 我试着告诉过你了 (I did try and tell you.)",
+      "who": "P3"
+    },
+    {
+      "t": "94.0",
+      "type": "dialogue",
+      "text": "[原声] 你去接这该死的东西 (You answer the bloody thing.)",
+      "who": "P2"
+    },
+    {
+      "t": "98.0",
+      "type": "dialogue",
+      "text": "[原声] 你好 (Hello...)",
+      "who": "P3"
+    },
+    {
+      "t": "100.0",
+      "type": "dialogue",
+      "text": "[原声] 我是哈克夫人 (Mrs. Hacker speaking.)",
+      "who": "P3"
+    },
+    {
+      "t": "102.5",
+      "type": "dialogue",
+      "text": "[原声] 我是安妮首相手哦恭喜您 (Oh, congratulations, \"Prime Minister\". It's Annie here.)",
+      "who": "P6 (画外音)"
+    },
+    {
+      "t": "107.0",
+      "type": "action",
+      "text": "[画面] P2从P3手中抢过电话听筒。",
+      "end": "108.0"
+    },
+    {
+      "t": "109.5",
+      "type": "dialogue",
+      "text": "[原声] 你好是的首相 (Hello... Yes... Prime Minister.)",
+      "who": "P2"
+    },
+    {
+      "t": "112.5",
+      "type": "dialogue",
+      "text": "[原声] 当然了是的我.. (Yes, of course... Yes, I...)",
+      "who": "P2"
+    },
+    {
+      "t": "115.0",
+      "type": "dialogue",
+      "text": "[原声] 好的 (Righto.)",
+      "who": "P2"
+    },
+    {
+      "t": "116.5",
+      "type": "dialogue",
+      "text": "[原声] 我会坐下一班火车的 (I'll be on the next train.)",
+      "who": "P2"
+    }
+  ],
+  "roster": [
+    {
+      "label": "P2",
+      "look": "中年男性，深色头发，身穿棕色开衫，坐在书桌前。"
+    },
+    {
+      "label": "P3",
+      "look": "女性，深色短发，身穿花色上衣。"
+    },
+    {
+      "label": "P4",
+      "look": "男性，深色短发，穿深色大衣，内穿西装。"
+    },
+    {
+      "label": "P5",
+      "look": "BBC工作人员，画外音。"
+    },
+    {
+      "label": "P6",
+      "look": "安妮，画外音。"
+    }
+  ]
+}

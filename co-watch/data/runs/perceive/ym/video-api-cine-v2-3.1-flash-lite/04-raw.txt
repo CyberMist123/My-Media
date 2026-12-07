@@ -1,0 +1,306 @@
+{
+  "entries": [
+    {
+      "t": "0.5",
+      "type": "dialogue",
+      "text": "[原声] I think if it means all the same to you,",
+      "end": "2.0"
+    },
+    {
+      "t": "2.0",
+      "type": "dialogue",
+      "text": "[原声] I would prefer to call you Minister, Minister.",
+      "end": "4.0"
+    },
+    {
+      "t": "4.5",
+      "type": "dialogue",
+      "text": "[原声] Minister, Minister?",
+      "end": "6.0"
+    },
+    {
+      "t": "6.5",
+      "type": "dialogue",
+      "text": "[原声] Oh quite, quite. I see what you mean.",
+      "end": "8.5"
+    },
+    {
+      "t": "8.5",
+      "type": "dialogue",
+      "text": "[原声] Do I have to call you Private Secretary, Private Secretary?",
+      "end": "11.5"
+    },
+    {
+      "t": "12.5",
+      "type": "dialogue",
+      "text": "[原声] No. Do call me Bernard.",
+      "end": "14.5"
+    },
+    {
+      "t": "14.5",
+      "type": "dialogue",
+      "text": "[原声] Thank you, Bernard.",
+      "end": "15.5"
+    },
+    {
+      "t": "15.5",
+      "type": "dialogue",
+      "text": "[原声] You're most welcome. Your health, Minister.",
+      "end": "17.5"
+    },
+    {
+      "t": "17.5",
+      "type": "dialogue",
+      "text": "[原声] Cheers, Bernard.",
+      "end": "18.5"
+    },
+    {
+      "t": "18.5",
+      "type": "dialogue",
+      "text": "[原声] Your health, Minister.",
+      "end": "19.5"
+    },
+    {
+      "t": "20.5",
+      "type": "dialogue",
+      "text": "[原声] Well, what now?",
+      "end": "21.5"
+    },
+    {
+      "t": "23.5",
+      "type": "dialogue",
+      "text": "[原声] Minister, allow me to present Sir Humphrey Appleby.",
+      "end": "26.0"
+    },
+    {
+      "t": "26.0",
+      "type": "dialogue",
+      "text": "[原声] Permanent Undersecretary of State and Head of the D.A.A.",
+      "end": "29.0"
+    },
+    {
+      "t": "29.5",
+      "type": "dialogue",
+      "text": "[原声] Hello, Sir Humphrey.",
+      "end": "30.5"
+    },
+    {
+      "t": "30.5",
+      "type": "dialogue",
+      "text": "[原声] Hello, and welcome.",
+      "end": "31.5"
+    },
+    {
+      "t": "32.0",
+      "type": "dialogue",
+      "text": "[原声] Thank you.",
+      "end": "32.5"
+    },
+    {
+      "t": "32.5",
+      "type": "dialogue",
+      "text": "[原声] I believe you know each other.",
+      "end": "34.0"
+    },
+    {
+      "t": "34.5",
+      "type": "dialogue",
+      "text": "[原声] Yes, we did cross swords in the Public Accounts Committee.",
+      "end": "38.5"
+    },
+    {
+      "t": "39.0",
+      "type": "dialogue",
+      "text": "[原声] I wouldn't say that.",
+      "end": "40.0"
+    },
+    {
+      "t": "40.5",
+      "type": "dialogue",
+      "text": "[原声] You came up with all the questions I hope nobody would ask.",
+      "end": "42.5"
+    },
+    {
+      "t": "43.0",
+      "type": "dialogue",
+      "text": "[原声] Opposition's about asking questions.",
+      "end": "45.0"
+    },
+    {
+      "t": "45.0",
+      "type": "dialogue",
+      "text": "[原声] And Government's about not answering them.",
+      "end": "47.0"
+    },
+    {
+      "t": "47.5",
+      "type": "dialogue",
+      "text": "[原声] You answered all mine, anyway.",
+      "end": "49.0"
+    },
+    {
+      "t": "49.5",
+      "type": "dialogue",
+      "text": "[原声] I'm glad you thought so, Minister.",
+      "end": "51.5"
+    },
+    {
+      "t": "53.0",
+      "type": "dialogue",
+      "text": "[原声] Good luck.",
+      "end": "54.0"
+    },
+    {
+      "t": "55.0",
+      "type": "dialogue",
+      "text": "[原声] Who else is in this Department?",
+      "end": "56.5"
+    },
+    {
+      "t": "56.5",
+      "type": "dialogue",
+      "text": "[原声] Well briefly, sir, I am the Permanent Undersecretary of State known as the Permanent Secretary.",
+      "end": "61.5"
+    },
+    {
+      "t": "61.5",
+      "type": "dialogue",
+      "text": "[原声] Wolley is your Principal Private Secretary.",
+      "end": "64.0"
+    },
+    {
+      "t": "64.0",
+      "type": "dialogue",
+      "text": "[原声] And I too have a Principal Private Secretary.",
+      "end": "65.5"
+    },
+    {
+      "t": "65.5",
+      "type": "dialogue",
+      "text": "[原声] And he is the Principal Private Secretary to the Permanent Secretary.",
+      "end": "68.5"
+    },
+    {
+      "t": "69.0",
+      "type": "dialogue",
+      "text": "[原声] Directly responsible to me are 10 Deputy Secretaries, 87 Undersecretaries, and 219 Assistant Secretaries.",
+      "end": "75.5"
+    },
+    {
+      "t": "76.0",
+      "type": "dialogue",
+      "text": "[原声] Directly responsible to the PPS are Parliamentary Private Secretaries.",
+      "end": "79.5"
+    },
+    {
+      "t": "80.0",
+      "type": "dialogue",
+      "text": "[原声] The PM will be appointing two Parliamentary Undersecretaries, and you will appoint your own Parliamentary Private Secretary.",
+      "end": "86.0"
+    },
+    {
+      "t": "87.5",
+      "type": "dialogue",
+      "text": "[原声] Can they all type?",
+      "end": "88.5"
+    },
+    {
+      "t": "90.5",
+      "type": "dialogue",
+      "text": "[原声] None of us can type, Minister.",
+      "end": "92.0"
+    },
+    {
+      "t": "92.0",
+      "type": "dialogue",
+      "text": "[原声] Mrs. McKay types.",
+      "end": "93.5"
+    },
+    {
+      "t": "94.0",
+      "type": "dialogue",
+      "text": "[原声] She is the Secretary.",
+      "end": "95.5"
+    },
+    {
+      "t": "96.5",
+      "type": "dialogue",
+      "text": "[原声] Pity we could have opened an agency.",
+      "end": "98.5"
+    },
+    {
+      "t": "98.5",
+      "type": "dialogue",
+      "text": "[原声] Very droll, sir.",
+      "end": "99.5"
+    },
+    {
+      "t": "99.5",
+      "type": "dialogue",
+      "text": "[原声] Yes, very, very amusing.",
+      "end": "101.0"
+    },
+    {
+      "t": "101.0",
+      "type": "dialogue",
+      "text": "[原声] I suppose they all say that.",
+      "end": "102.5"
+    },
+    {
+      "t": "102.5",
+      "type": "dialogue",
+      "text": "[原声] Certainly not, Minister.",
+      "end": "104.0"
+    },
+    {
+      "t": "104.5",
+      "type": "dialogue",
+      "text": "[原声] Not quite all.",
+      "end": "105.5"
+    },
+    {
+      "t": "106.5",
+      "type": "dialogue",
+      "text": "[原声] Right, now then, to business.",
+      "end": "108.5"
+    },
+    {
+      "t": "109.5",
+      "type": "dialogue",
+      "text": "[原声] You have to forgive me if I'm a bit blunt, but that's the sort of chap I am...",
+      "end": "114.0"
+    },
+    {
+      "t": "114.5",
+      "type": "dialogue",
+      "text": "[原声] Frankly, this depar...",
+      "end": "116.0"
+    },
+    {
+      "t": "116.0",
+      "type": "dialogue",
+      "text": "[原声] This chair's a bit...",
+      "end": "118.0"
+    },
+    {
+      "t": "118.0",
+      "type": "dialogue",
+      "text": "[原声] We can change it, Minister.",
+      "end": "120.0"
+    }
+  ],
+  "roster": [
+    {
+      "label": "P2",
+      "look": "中年男性，深色头发，身穿深色西装，系领带。"
+    },
+    {
+      "label": "P3",
+      "look": "男性，深色短发，穿棕色大衣，内穿西装。"
+    },
+    {
+      "label": "P4",
+      "look": "中年男性，深色头发，身穿浅色大衣，系围巾。"
+    }
+  ]
+}

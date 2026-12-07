@@ -1,0 +1,371 @@
+{
+  "entries": [
+    {
+      "t": "0.3",
+      "type": "dialogue",
+      "text": "[原声] P1: Once a week.",
+      "end": "2.8",
+      "who": "P1"
+    },
+    {
+      "t": "2.8",
+      "type": "dialogue",
+      "text": "[原声] P2: Sandra, don't be dishonest.",
+      "end": "4.2",
+      "who": "P2"
+    },
+    {
+      "t": "4.6",
+      "type": "dialogue",
+      "text": "[原声] P1: You are very detailed. I gave too much away.",
+      "end": "7.1",
+      "who": "P1"
+    },
+    {
+      "t": "7.1",
+      "type": "dialogue",
+      "text": "[原声] P1: Too much time, too many concessions.",
+      "end": "9.7",
+      "who": "P1"
+    },
+    {
+      "t": "9.7",
+      "type": "dialogue",
+      "text": "[原声] P1: I want that time back.",
+      "end": "11.4",
+      "who": "P1"
+    },
+    {
+      "t": "11.4",
+      "type": "dialogue",
+      "text": "[原声] P1: And you owe me.",
+      "end": "12.4",
+      "who": "P1"
+    },
+    {
+      "t": "12.4",
+      "type": "dialogue",
+      "text": "[原声] P2: Be fair!",
+      "end": "13.4",
+      "who": "P2"
+    },
+    {
+      "t": "13.4",
+      "type": "dialogue",
+      "text": "[原声] P1: Sorry but no. You are crazy?",
+      "end": "15.8",
+      "who": "P1"
+    },
+    {
+      "t": "15.8",
+      "type": "dialogue",
+      "text": "[原声] P1: I don't owe you anything.",
+      "end": "17.6",
+      "who": "P1"
+    },
+    {
+      "t": "17.6",
+      "type": "dialogue",
+      "text": "[原声] P1: Serious.",
+      "end": "18.9",
+      "who": "P1"
+    },
+    {
+      "t": "18.9",
+      "type": "dialogue",
+      "text": "[原声] P1: The question is your relationship with your child.",
+      "end": "21.1",
+      "who": "P1"
+    },
+    {
+      "t": "21.1",
+      "type": "dialogue",
+      "text": "[原声] P1: And self-protection and comfort,",
+      "end": "22.4",
+      "who": "P1"
+    },
+    {
+      "t": "22.4",
+      "type": "dialogue",
+      "text": "[原声] P1: because you fear put yourself in that position.",
+      "end": "24.8",
+      "who": "P1"
+    },
+    {
+      "t": "25.5",
+      "type": "dialogue",
+      "text": "[原声] P1: It was your choice to come here and initiate this reform.",
+      "end": "28.8",
+      "who": "P1"
+    },
+    {
+      "t": "29.2",
+      "type": "dialogue",
+      "text": "[原声] P1: It's your own trap!",
+      "end": "31.3",
+      "who": "P1"
+    },
+    {
+      "t": "31.3",
+      "type": "dialogue",
+      "text": "[原声] P2: Okay, so...",
+      "end": "32.0",
+      "who": "P2"
+    },
+    {
+      "t": "32.0",
+      "type": "dialogue",
+      "text": "[原声] P1: It's your own trap. No.",
+      "end": "33.7",
+      "who": "P1"
+    },
+    {
+      "t": "33.7",
+      "type": "dialogue",
+      "text": "[原声] P1: I don't steal your time, you who waste yours!",
+      "end": "36.1",
+      "who": "P1"
+    },
+    {
+      "t": "36.1",
+      "type": "dialogue",
+      "text": "[原声] P2: I want things to change now. I want time to write again.",
+      "end": "40.4",
+      "who": "P2"
+    },
+    {
+      "t": "40.4",
+      "type": "dialogue",
+      "text": "[原声] P1: Excellent. Go ahead.",
+      "end": "42.0",
+      "who": "P1"
+    },
+    {
+      "t": "42.5",
+      "type": "dialogue",
+      "text": "[原声] P1: If you want my advice, take back the one you threw away.",
+      "end": "45.2",
+      "who": "P1"
+    },
+    {
+      "t": "46.1",
+      "type": "dialogue",
+      "text": "[原声] P2: Is that your advice?",
+      "end": "47.4",
+      "who": "P2"
+    },
+    {
+      "t": "48.1",
+      "type": "dialogue",
+      "text": "[原声] P2: Resume the book that you stole?",
+      "end": "49.6",
+      "who": "P2"
+    },
+    {
+      "t": "50.2",
+      "type": "dialogue",
+      "text": "[原声] P1: Now it's been stolen.",
+      "end": "52.1",
+      "who": "P1"
+    },
+    {
+      "t": "52.1",
+      "type": "dialogue",
+      "text": "[原声] P1: We talked. Did you give up.",
+      "end": "53.9",
+      "who": "P1"
+    },
+    {
+      "t": "55.1",
+      "type": "dialogue",
+      "text": "[原声] P2: You caught the best idea in the book.",
+      "end": "57.5",
+      "who": "P2"
+    },
+    {
+      "t": "57.5",
+      "type": "dialogue",
+      "text": "[原声] P2: As I simply resume?",
+      "end": "59.7",
+      "who": "P2"
+    },
+    {
+      "t": "60.1",
+      "type": "dialogue",
+      "text": "[原声] P2: You realize How are you being cynical?",
+      "end": "62.3",
+      "who": "P2"
+    },
+    {
+      "t": "62.3",
+      "type": "dialogue",
+      "text": "[原声] P1: Post your own version. Tell me you inspired me.",
+      "end": "64.9",
+      "who": "P1"
+    },
+    {
+      "t": "64.9",
+      "type": "dialogue",
+      "text": "[原声] P1: I admit.",
+      "end": "66.2",
+      "who": "P1"
+    },
+    {
+      "t": "66.6",
+      "type": "dialogue",
+      "text": "[原声] P1: If something must be written, Someone has to write.",
+      "end": "69.2",
+      "who": "P1"
+    },
+    {
+      "t": "70.2",
+      "type": "dialogue",
+      "text": "[原声] P2: You have animal vision. Pretends to be pleased, but...",
+      "end": "73.5",
+      "who": "P2"
+    },
+    {
+      "t": "73.5",
+      "type": "dialogue",
+      "text": "[原声] P1: Look at you. Even your false moralism...",
+      "end": "75.8",
+      "who": "P1"
+    },
+    {
+      "t": "75.8",
+      "type": "dialogue",
+      "text": "[原声] P1: What it does is false moralism.",
+      "end": "77.4",
+      "who": "P1"
+    },
+    {
+      "t": "77.4",
+      "type": "dialogue",
+      "text": "[原声] P1: Yes. It's another way of you wasting more time.",
+      "end": "80.8",
+      "who": "P1"
+    },
+    {
+      "t": "81.3",
+      "type": "dialogue",
+      "text": "[原声] P1: You should feel flattered for inspiring me.",
+      "end": "83.8",
+      "who": "P1"
+    },
+    {
+      "t": "83.8",
+      "type": "dialogue",
+      "text": "[原声] P1: This is life, things move around, you know?",
+      "end": "85.7",
+      "who": "P1"
+    },
+    {
+      "t": "85.7",
+      "type": "dialogue",
+      "text": "[原声] P2: AND.",
+      "end": "86.5",
+      "who": "P2"
+    },
+    {
+      "t": "86.5",
+      "type": "dialogue",
+      "text": "[原声] P1: AND?",
+      "end": "87.3",
+      "who": "P1"
+    },
+    {
+      "t": "87.9",
+      "type": "dialogue",
+      "text": "[原声] P2: And frankly, I wanted that he would be inspired by stealing from me.",
+      "end": "91.1",
+      "who": "P2"
+    },
+    {
+      "t": "91.1",
+      "type": "dialogue",
+      "text": "[原声] P2: You are not alone in your jungle.",
+      "end": "92.5",
+      "who": "P2"
+    },
+    {
+      "t": "92.5",
+      "type": "dialogue",
+      "text": "[原声] P1: I live in it, but you impose everything.",
+      "end": "94.2",
+      "who": "P1"
+    },
+    {
+      "t": "94.2",
+      "type": "dialogue",
+      "text": "[原声] P1: You impose your rhythm, your use of time, even your language.",
+      "end": "98.6",
+      "who": "P1"
+    },
+    {
+      "t": "98.6",
+      "type": "dialogue",
+      "text": "[原声] P1: Even when it comes to language, I graze on your lawn.",
+      "end": "101.5",
+      "who": "P1"
+    },
+    {
+      "t": "101.5",
+      "type": "dialogue",
+      "text": "[原声] P2: We speak English at home.",
+      "end": "103.7",
+      "who": "P2"
+    },
+    {
+      "t": "103.7",
+      "type": "dialogue",
+      "text": "[原声] P1: It's not my lawn. I don't speak my native language.",
+      "end": "106.1",
+      "who": "P1"
+    },
+    {
+      "t": "106.1",
+      "type": "dialogue",
+      "text": "[原声] P2: Neither mine, even though I live here.",
+      "end": "108.5",
+      "who": "P2"
+    },
+    {
+      "t": "108.5",
+      "type": "dialogue",
+      "text": "[原声] P1: It's neutral territory, in truth.",
+      "end": "110.8",
+      "who": "P1"
+    },
+    {
+      "t": "111.2",
+      "type": "dialogue",
+      "text": "[原声] P1: Because I'm not French and you are not German.",
+      "end": "114.2",
+      "who": "P1"
+    },
+    {
+      "t": "114.2",
+      "type": "dialogue",
+      "text": "[原声] P1: So we created neutral territory to not go on someone else's lawn.",
+      "end": "117.8",
+      "who": "P1"
+    },
+    {
+      "t": "117.8",
+      "type": "dialogue",
+      "text": "[原声] P1: English is a meeting point. Don't blame me for this.",
+      "end": "121.6",
+      "who": "P1"
+    }
+  ],
+  "roster": [
+    {
+      "label": "P1",
+      "look": "female, short hair, glasses, light-colored shirt"
+    },
+    {
+      "label": "P2",
+      "look": "male, dark sweater, gray hair"
+    }
+  ]
+}

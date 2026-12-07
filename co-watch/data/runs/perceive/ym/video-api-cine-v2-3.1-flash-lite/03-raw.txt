@@ -1,0 +1,252 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "[画面] 中景，P2与P3面对面，P2双手搭在P3双肩上，两人面带微笑。",
+      "end": "1.5"
+    },
+    {
+      "t": "1.5",
+      "type": "action",
+      "text": "[画面] P2将P3拥入怀中，P3双手环抱P2腰部，两人身体紧贴。",
+      "end": "2.0"
+    },
+    {
+      "t": "2.0",
+      "type": "shot",
+      "text": "[画面] 远景，火车站站台，P2与P4并排走在人群中，P2身穿浅色大衣，P4身穿深色大衣，两人均手提公文包。",
+      "end": "4.0"
+    },
+    {
+      "t": "4.0",
+      "type": "dialogue",
+      "text": "[原声] P5（画外音）：Top tip for The Department of Administrative Affairs is Jim Hacker.",
+      "end": "8.0"
+    },
+    {
+      "t": "8.0",
+      "type": "dialogue",
+      "text": "[原声] P5（画外音）：Kenneth, isn't he on the young side for a Cabinet post?",
+      "end": "12.5"
+    },
+    {
+      "t": "12.5",
+      "type": "dialogue",
+      "text": "[原声] P5（画外音）：Yes, well, he's in his late forties.",
+      "end": "16.0"
+    },
+    {
+      "t": "16.0",
+      "type": "dialogue",
+      "text": "[原声] P5（画外音）：But it's certainly a jump up for him.",
+      "end": "18.5"
+    },
+    {
+      "t": "18.5",
+      "type": "dialogue",
+      "text": "[原声] P5（画外音）：On the other hand, this department's been a bit of a political graveyard recently.",
+      "end": "23.5"
+    },
+    {
+      "t": "23.5",
+      "type": "shot",
+      "text": "[画面] 特写，唐宁街10号门牌，随后镜头下移至门前，一辆黑色轿车停下。",
+      "end": "27.5"
+    },
+    {
+      "t": "27.5",
+      "type": "dialogue",
+      "text": "[原声] P5（画外音）：A further group of Cabinet appointments has now been announced from Number Ten.",
+      "end": "32.0"
+    },
+    {
+      "t": "32.0",
+      "type": "dialogue",
+      "text": "[原声] P5（画外音）：The post of the Ministry of Administrative Affairs goes to Jim Hacker, the former Shadow Minister for Agriculture.",
+      "end": "38.5"
+    },
+    {
+      "t": "38.5",
+      "type": "shot",
+      "text": "[画面] 远景，黑色轿车行驶在街道上，随后停在路边。",
+      "end": "44.5"
+    },
+    {
+      "t": "44.5",
+      "type": "action",
+      "text": "[画面] 一名身穿深色西装的男子打开车门，P2与P4从车内走出。",
+      "end": "47.0"
+    },
+    {
+      "t": "47.0",
+      "type": "dialogue",
+      "text": "[原声] P2：Good afternoon, Minister.",
+      "end": "48.0"
+    },
+    {
+      "t": "48.0",
+      "type": "dialogue",
+      "text": "[原声] P4：Good afternoon.",
+      "end": "49.0"
+    },
+    {
+      "t": "49.0",
+      "type": "dialogue",
+      "text": "[原声] P2：Bernard Wooley, Principal Private Secretary.",
+      "end": "51.5"
+    },
+    {
+      "t": "51.5",
+      "type": "dialogue",
+      "text": "[原声] P2：Mr. Lloyd Pritchard, Assistant Private Secretary.",
+      "end": "54.5"
+    },
+    {
+      "t": "54.5",
+      "type": "dialogue",
+      "text": "[原声] P4：This is my political adviser...",
+      "end": "57.0"
+    },
+    {
+      "t": "57.0",
+      "type": "dialogue",
+      "text": "[原声] P2：Oh yes, of course, Mr. Weasel.",
+      "end": "59.0"
+    },
+    {
+      "t": "59.0",
+      "type": "dialogue",
+      "text": "[原声] P3：Wiesel.",
+      "end": "60.5"
+    },
+    {
+      "t": "60.5",
+      "type": "shot",
+      "text": "[画面] 远景，P2、P4、P3一行人走向一栋建筑的入口。",
+      "end": "70.0"
+    },
+    {
+      "t": "70.0",
+      "type": "shot",
+      "text": "[画面] 中景，P2与P4在走廊行走，P2正在说话。",
+      "end": "75.0"
+    },
+    {
+      "t": "75.0",
+      "type": "dialogue",
+      "text": "[原声] P2：I was the Minister's Principal Private Secretary in the last government.",
+      "end": "76.5"
+    },
+    {
+      "t": "76.5",
+      "type": "dialogue",
+      "text": "[原声] P2：However if you...",
+      "end": "78.0"
+    },
+    {
+      "t": "78.0",
+      "type": "dialogue",
+      "text": "[原声] P4：I'm sure you'll be just the thing.",
+      "end": "80.5"
+    },
+    {
+      "t": "80.5",
+      "type": "dialogue",
+      "text": "[原声] P2：Thank you, Minister, how kind.",
+      "end": "82.5"
+    },
+    {
+      "t": "85.0",
+      "type": "dialogue",
+      "text": "[原声] P4：Where are we all going to?",
+      "end": "86.0"
+    },
+    {
+      "t": "86.0",
+      "type": "dialogue",
+      "text": "[原声] P2：You are going to your office.",
+      "end": "88.0"
+    },
+    {
+      "t": "90.5",
+      "type": "dialogue",
+      "text": "[原声] P4：What about Frank?",
+      "end": "92.0"
+    },
+    {
+      "t": "93.0",
+      "type": "dialogue",
+      "text": "[原声] P2：He's being taken care of.",
+      "end": "95.0"
+    },
+    {
+      "t": "96.0",
+      "type": "dialogue",
+      "text": "[原声] P2：Would you wait here? This is the Waiting Room.",
+      "end": "98.5"
+    },
+    {
+      "t": "98.5",
+      "type": "dialogue",
+      "text": "[原声] P3：I'm Jim Hacker's adviser.",
+      "end": "101.5"
+    },
+    {
+      "t": "101.5",
+      "type": "dialogue",
+      "text": "[原声] P2：He has a whole department to advise him.",
+      "end": "103.5"
+    },
+    {
+      "t": "104.0",
+      "type": "dialogue",
+      "text": "[原声] P3：He needs me.",
+      "end": "105.5"
+    },
+    {
+      "t": "105.5",
+      "type": "dialogue",
+      "text": "[原声] P2：Of course. But until he sends for you, please, wait.",
+      "end": "108.5"
+    },
+    {
+      "t": "112.0",
+      "type": "dialogue",
+      "text": "[原声] P2：A sherry, Minister?",
+      "end": "114.0"
+    },
+    {
+      "t": "114.0",
+      "type": "dialogue",
+      "text": "[原声] P4：Jim.",
+      "end": "115.0"
+    },
+    {
+      "t": "115.5",
+      "type": "dialogue",
+      "text": "[原声] P4：Oh Gin.",
+      "end": "117.0"
+    },
+    {
+      "t": "117.0",
+      "type": "dialogue",
+      "text": "[原声] P2：No, no, Jim, Jim. Call me Jim.",
+      "end": "119.5"
+    }
+  ],
+  "roster": [
+    {
+      "label": "P2",
+      "look": "中年男性，深色头发，身穿深色西装，系领带。"
+    },
+    {
+      "label": "P3",
+      "look": "男性，深色短发，穿棕色大衣，内穿西装。"
+    },
+    {
+      "label": "P4",
+      "look": "中年男性，深色头发，身穿浅色大衣，系围巾。"
+    }
+  ]
+}

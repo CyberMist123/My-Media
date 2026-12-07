@@ -1,0 +1,71 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "[画面] 中景，P2坐在室内桌前讲话"
+    },
+    {
+      "t": "0.0",
+      "type": "dialogue",
+      "text": "[原声] English is a meeting point. Don't blame me for this.",
+      "who": "P2"
+    },
+    {
+      "t": "1.6",
+      "type": "dialogue",
+      "text": "[原声] But we live in France.",
+      "who": "P2"
+    },
+    {
+      "t": "3.2",
+      "type": "dialogue",
+      "text": "[原声] This is our reality.",
+      "who": "P2"
+    },
+    {
+      "t": "4.9",
+      "type": "shot",
+      "text": "[画面] 切到P1，身穿红棕色毛衣站在室内窗前"
+    },
+    {
+      "t": "4.9",
+      "type": "dialogue",
+      "text": "[原声] Daniel hears a language that has nothing to do with his life...",
+      "who": "P1"
+    },
+    {
+      "t": "13.2",
+      "type": "shot",
+      "text": "[画面] 切回P2，坐在桌旁向左侧挥手"
+    },
+    {
+      "t": "13.4",
+      "type": "dialogue",
+      "text": "[原声] In your country!",
+      "who": "P2"
+    },
+    {
+      "t": "33.9",
+      "type": "action",
+      "text": "[画面] P2起身离开座位",
+      "who": "P2"
+    },
+    {
+      "t": "56.3",
+      "type": "dialogue",
+      "text": "[原声] You impose your way to live, speak...",
+      "who": "P1"
+    }
+  ],
+  "roster": [
+    {
+      "label": "P1",
+      "look": "中长发男性，身穿红棕色毛衣"
+    },
+    {
+      "label": "P2",
+      "look": "短金发女性，戴眼镜，身穿粉色衬衫内搭白色T恤"
+    }
+  ]
+}

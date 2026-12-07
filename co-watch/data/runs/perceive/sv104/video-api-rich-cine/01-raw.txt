@@ -1,0 +1,453 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "近景过肩镜头。前景右侧是理查德的肩背，焦点在后景的罗恩·拉弗兰梅。罗恩靠坐在黑色皮椅上，怀抱一把带签名的吉他，神色轻松。"
+    },
+    {
+      "t": "0.0",
+      "type": "dialogue",
+      "text": "Those guys are so fucked.（那些家伙真没用。）",
+      "who": "罗恩·拉弗兰梅"
+    },
+    {
+      "t": "2.1",
+      "type": "shot",
+      "text": "反打镜头，理查德正面中景。他坐在桌前正翻看整理厚厚的一叠文件，低着头。"
+    },
+    {
+      "t": "2.2",
+      "type": "dialogue",
+      "text": "It's like you need both halves of the brain, right?（就好比大脑的左右半球，缺一不可，对吧？）",
+      "who": "理查德"
+    },
+    {
+      "t": "3.8",
+      "type": "shot",
+      "text": "切回罗恩·拉弗兰梅的近景。他一只手在吉他琴体上比划，另一只手伸向前方掌心向上打着手势。"
+    },
+    {
+      "t": "4.2",
+      "type": "dialogue",
+      "text": "The Jobs and the Wozniak. The Ying and the Yang.（比如乔布斯和沃兹尼亚克，硬和阳。）",
+      "who": "罗恩·拉弗兰梅"
+    },
+    {
+      "t": "7.9",
+      "type": "shot",
+      "text": "切回理查德。他把几页纸合上，稍微抬眼看向对面的罗恩。"
+    },
+    {
+      "t": "8.8",
+      "type": "dialogue",
+      "text": "Oh, I think it's \"Yin\".（应该是读作\"阴\"。）",
+      "who": "理查德"
+    },
+    {
+      "t": "10.8",
+      "type": "shot",
+      "text": "切到罗恩·拉弗兰梅。他微微歪头，眼睛微眯，带着疑问表情看着理查德。"
+    },
+    {
+      "t": "11.5",
+      "type": "dialogue",
+      "text": "\"Yin\"?（\"阴\"？）",
+      "who": "罗恩·拉弗兰梅"
+    },
+    {
+      "t": "12.8",
+      "type": "dialogue",
+      "text": "Like \"Yin and Yan\"?（像\"阴\"和\"烟\"？）",
+      "who": "罗恩·拉弗兰梅"
+    },
+    {
+      "t": "14.8",
+      "type": "shot",
+      "text": "切回理查德。理查德双手交叠在桌前，微笑着摇头。"
+    },
+    {
+      "t": "15.2",
+      "type": "dialogue",
+      "text": "No. Like Yin and Yang.（不，是阴和阳。）",
+      "who": "理查德"
+    },
+    {
+      "t": "17.0",
+      "type": "shot",
+      "text": "切到罗恩·拉弗兰梅。他仰头笑了一下，露出整齐的牙齿，摇着头坚持自己的说法。"
+    },
+    {
+      "t": "17.9",
+      "type": "dialogue",
+      "text": "No. It's Ying and Yang, they're opposites.（不，就是\"硬和阳\"，是反义词。）",
+      "who": "罗恩·拉弗兰梅"
+    },
+    {
+      "t": "20.5",
+      "type": "shot",
+      "text": "切到理查德。他眨了眨眼，嘴唇微抿，没有继续争辩。"
+    },
+    {
+      "t": "21.1",
+      "type": "shot",
+      "text": "切回罗恩·拉弗兰梅。罗恩身体前倾靠在桌沿边，直视理查德，表情转为好奇。"
+    },
+    {
+      "t": "21.3",
+      "type": "dialogue",
+      "text": "So, Pied Piper, drop it on me. What is it?（来说说看，'魔笛手'到底是什么？）",
+      "who": "罗恩·拉弗兰梅"
+    },
+    {
+      "t": "23.8",
+      "type": "shot",
+      "text": "切回理查德。他低下头避开对视，手里捏着签字笔，神态略显紧张。"
+    },
+    {
+      "t": "24.5",
+      "type": "dialogue",
+      "text": "Um, well, we started off as a music app.（一开始是个音乐应用。）",
+      "who": "理查德"
+    },
+    {
+      "t": "27.0",
+      "type": "shot",
+      "text": "切到罗恩·拉弗兰梅。罗恩咧嘴笑了笑，摇了摇头。"
+    },
+    {
+      "t": "27.3",
+      "type": "dialogue",
+      "text": "Yuck.（真土。）",
+      "who": "罗恩·拉弗兰梅"
+    },
+    {
+      "t": "28.0",
+      "type": "shot",
+      "text": "切回理查德。理查德点头承认，随手拿笔在纸上画了一下。"
+    },
+    {
+      "t": "28.4",
+      "type": "dialogue",
+      "text": "Yeah, gross, yeah.（是挺糟糕。）",
+      "who": "理查德"
+    },
+    {
+      "t": "31.2",
+      "type": "dialogue",
+      "text": "But, uh, we've, uh, we've pivoted since then.（但我们之后就做了调整。）",
+      "who": "理查德"
+    },
+    {
+      "t": "33.7",
+      "type": "shot",
+      "text": "切到罗恩·拉弗兰梅。罗恩挑眉注视对方。"
+    },
+    {
+      "t": "34.3",
+      "type": "dialogue",
+      "text": "Uh-oh. To what?（调整成什么？）",
+      "who": "罗恩·拉弗兰梅"
+    },
+    {
+      "t": "36.0",
+      "type": "shot",
+      "text": "切回理查德。理查德语速变快，神色投入，目光在桌上和罗恩之间游移。"
+    },
+    {
+      "t": "36.2",
+      "type": "dialogue",
+      "text": "Well, our Weissman scores are consistently high across all media, audio, video, meta-data.（所有的媒体，音频，视频和元数据，我们的压缩评分都很高。）",
+      "who": "理查德"
+    },
+    {
+      "t": "41.1",
+      "type": "dialogue",
+      "text": "Actually, that's not true. We've had some trouble encoding 3D video.（其实也不是，3D视频编码方面还需要改进。）",
+      "who": "理查德"
+    },
+    {
+      "t": "44.6",
+      "type": "dialogue",
+      "text": "I think it's because the pixels change value differently than conventional...（我认为应该是像素值变化与传统模式不同……）",
+      "who": "理查德"
+    },
+    {
+      "t": "48.2",
+      "type": "shot",
+      "text": "全景镜头。明亮宽敞的顶层转角办公室，几面落地大窗透进阳光，周围摆放着多把电吉他和现代艺术雕塑。理查德坐在办公桌外侧，罗恩从皮椅上站起身走向身后。"
+    },
+    {
+      "t": "48.5",
+      "type": "music",
+      "text": "一段轻快滑稽的电子拨弦伴奏音乐响起。"
+    },
+    {
+      "t": "50.8",
+      "type": "shot",
+      "text": "切到理查德中景。理查德手里捏着笔，目光困惑地随着罗恩的动作向右移动。"
+    },
+    {
+      "t": "51.8",
+      "type": "shot",
+      "text": "切到罗恩·拉弗兰梅。他低头摆弄着怀里的吉他，背景里理查德坐在办公桌对面虚焦处看着他。"
+    },
+    {
+      "t": "55.8",
+      "type": "scene",
+      "text": "转入片头 3D 动画，展现硅谷高科技园区全景沙盘，各大科技公司建筑与标志不断涌现升级。"
+    },
+    {
+      "t": "56.0",
+      "type": "music",
+      "text": "主题片头曲电子摇滚音乐高潮骤起。"
+    },
+    {
+      "t": "61.5",
+      "type": "text",
+      "text": "画面中央立起红色的巨大三维立体文字：SILICON VALLEY。"
+    },
+    {
+      "t": "65.5",
+      "type": "scene",
+      "text": "切入室内。Hooli 大楼内部的开放式研发大厅，日光灯通明，白板上密密麻麻写着算法和流程图。"
+    },
+    {
+      "t": "65.8",
+      "type": "shot",
+      "text": "中景。两名穿着运动休闲服的工程师站在写满公式的白板前激烈争论。左侧穿深红T恤的工程师指着白板，右侧穿蓝灰拼接短袖运动服的工程师手拿白板笔。"
+    },
+    {
+      "t": "66.5",
+      "type": "dialogue",
+      "text": "Just look at the flow diagram, dude.（好好看看这个流程图，哥们。）",
+      "who": "蓝灰运动短袖工程师"
+    },
+    {
+      "t": "68.2",
+      "type": "dialogue",
+      "text": "No, the filter bank is part of the prediction loop.（不，滤波器组是预测环的一部分。）",
+      "who": "深红T恤工程师"
+    },
+    {
+      "t": "70.5",
+      "type": "dialogue",
+      "text": "What are you talking about, this is lossless compression.（你在说什么，这可是无损压缩。）",
+      "who": "蓝灰运动短袖工程师"
+    },
+    {
+      "t": "72.4",
+      "type": "shot",
+      "text": "大全景。整个两层挑高的办公大厅映入眼帘，墙上挂着巨大的 'n nucleus' 蓝色标志。多名工程师坐在各自工位前。大头坐在前景通道中央的转椅上，手里捧着一大杯饮料在吸。"
+    },
+    {
+      "t": "74.8",
+      "type": "dialogue",
+      "text": "Oh, hey, Big Head, you were there.（大头，那时候你也在场。）",
+      "who": "深红T恤工程师"
+    },
+    {
+      "t": "76.4",
+      "type": "shot",
+      "text": "切到大头的中景。他双脚伸直坐在转椅上，手里端着插着吸管的大纸杯，顺着声音转头看去。"
+    },
+    {
+      "t": "76.8",
+      "type": "dialogue",
+      "text": "Why did Richard use a DCT filter bank?（理查德为什么用离散式弦转换滤波器？）",
+      "who": "深红T恤工程师"
+    },
+    {
+      "t": "77.0",
+      "type": "shot",
+      "text": "切到白板前的两名工程师。深红T恤工程师双手叉腰，转头面向大头提问。"
+    },
+    {
+      "t": "79.0",
+      "type": "shot",
+      "text": "切回大头。大头双脚微蹬地面，坐在带轮滑椅上慢慢向后滑动，嘴巴凑在吸管边吸着饮料。"
+    },
+    {
+      "t": "80.5",
+      "type": "dialogue",
+      "text": "Oh, um...（哦，嗯……）",
+      "who": "大头"
+    },
+    {
+      "t": "83.6",
+      "type": "shot",
+      "text": "切到白板前。两名工程师紧盯着大头，前景有一名红胡子戴眼镜员工侧头倾听。"
+    },
+    {
+      "t": "84.0",
+      "type": "dialogue",
+      "text": "Not really sure. Richard tried to explain some of this stuff（我也不大确定，理查德解释过……）",
+      "who": "大头"
+    },
+    {
+      "t": "86.5",
+      "type": "shot",
+      "text": "切到大头特写。他靠在转椅上，端着杯子，眨了眨眼睛，神情茫然又老实。"
+    },
+    {
+      "t": "86.7",
+      "type": "dialogue",
+      "text": "but a lot of it I didn't really understand, so I'd kinda just nod and smile, you know?（但大部分我都没听明白，所以只能点头微笑，你懂的？）",
+      "who": "大头"
+    },
+    {
+      "t": "89.8",
+      "type": "shot",
+      "text": "切到蓝灰短袖工程师中景。他指着身旁另一块画满复杂网状矩阵图的移动白板。"
+    },
+    {
+      "t": "90.2",
+      "type": "dialogue",
+      "text": "Can you at least help us figure out this insane DFT spider web he's using?（那你至少帮我们想想，这奇葩的离散傅立叶转换蜘蛛网是什么意思？）",
+      "who": "蓝灰运动短袖工程师"
+    },
+    {
+      "t": "92.8",
+      "type": "shot",
+      "text": "切回大头。大头坐在椅子上，嘴里咬着吸管吸了一口，眼神平静迟钝地看着对方。"
+    },
+    {
+      "t": "94.2",
+      "type": "sound",
+      "text": "吸管见底吸出空洞的呼哧声。"
+    },
+    {
+      "t": "97.5",
+      "type": "shot",
+      "text": "切回白板前的两名工程师。深红T恤工程师摊开双手，神情充满不可置信。"
+    },
+    {
+      "t": "98.5",
+      "type": "dialogue",
+      "text": "Dude, do you understand any of this?（哥们，这些东西你懂哪个？）",
+      "who": "深红T恤工程师"
+    },
+    {
+      "t": "100.8",
+      "type": "shot",
+      "text": "切回大头。大头深吸了一口吸管，低头看着饮料杯，摇了摇头。"
+    },
+    {
+      "t": "104.5",
+      "type": "scene",
+      "text": "切到室外日景。艾利希的孵化器平房外景，屋前草坪略显杂乱，路边停着两辆箱型车，右下角立着两个一黑一蓝的分类垃圾桶。"
+    },
+    {
+      "t": "106.2",
+      "type": "shot",
+      "text": "切到室内厨房。杨建的特写镜头。他戴黑框眼镜，穿灰绿条纹连帽衫，正面看着前方神情认真呆滞。"
+    },
+    {
+      "t": "106.8",
+      "type": "dialogue",
+      "text": "I eat the fish.（我吃了鱼。）",
+      "who": "杨建"
+    },
+    {
+      "t": "107.8",
+      "type": "shot",
+      "text": "全景过廊镜头。客厅中景里，迪尼希和吉尔弗伊尔正坐在矮桌旁玩双陆棋，加文·贝森的助手拿着咖啡穿过走廊。厨房窗口里可以看到站立的艾利希与对面的杨建。"
+    },
+    {
+      "t": "108.5",
+      "type": "dialogue",
+      "text": "I understand you eat the fish.（我知道你吃了鱼。）",
+      "who": "艾利希"
+    },
+    {
+      "t": "110.0",
+      "type": "shot",
+      "text": "切入厨房双人中景偏侧。艾利希一头卷发满脸胡茬，穿厚棕色开襟毛衣，一只手摸着胡子对杨建讲话。"
+    },
+    {
+      "t": "110.4",
+      "type": "dialogue",
+      "text": "But when you clean the fish,（但你清理完鱼之后，）",
+      "who": "艾利希"
+    },
+    {
+      "t": "111.8",
+      "type": "shot",
+      "text": "厨房内全景。艾利希边说边指着身旁水槽边的砧板和残渣，情绪开始激动。杨建手里拿着一片薄饼或零食听着。"
+    },
+    {
+      "t": "112.2",
+      "type": "dialogue",
+      "text": "you can't leave the fish head and guts and shit in the sink.（不能把鱼头、内脏什么的留在水槽里。）",
+      "who": "艾利希"
+    },
+    {
+      "t": "114.0",
+      "type": "shot",
+      "text": "俯拍水槽特写镜头。白色塑料砧板上沾满血迹与黏稠肉泥内脏，水槽旁放着一个盛着被剥开血肉的鱼骨残骸的大白盘子，旁边还有洗洁精瓶子和脏抹布。"
+    },
+    {
+      "t": "115.5",
+      "type": "shot",
+      "text": "切回厨房近景。艾利希面向左侧的杨建，皱眉挥手训诫。"
+    },
+    {
+      "t": "115.6",
+      "type": "dialogue",
+      "text": "Because the whole house smells like a bait station.（会让整间房子闻起来像毒饵站。）",
+      "who": "艾利希"
+    },
+    {
+      "t": "117.0",
+      "type": "shot",
+      "text": "切到杨建特写。杨建眼睛微张，面无表情地注视艾利希，没有应答。"
+    },
+    {
+      "t": "117.2",
+      "type": "dialogue",
+      "text": "So you gotta put it in the trash,（你得把这些丢进垃圾桶，）",
+      "who": "艾利希"
+    },
+    {
+      "t": "118.8",
+      "type": "shot",
+      "text": "切回艾利希近景。他指着窗外大声强调动作要领。"
+    },
+    {
+      "t": "119.0",
+      "type": "dialogue",
+      "text": "and then take the trash out.（然后把垃圾拿到屋外去。）",
+      "who": "艾利希"
+    }
+  ],
+  "roster": [
+    {
+      "label": "罗恩·拉弗兰梅",
+      "look": "年轻律师，留深褐色微卷短发，穿蓝色长袖套头衫配卡其色短裤，戴手表和项链，神情闲适自信"
+    },
+    {
+      "label": "理查德",
+      "look": "程序员，卷发，身材瘦削，穿深色格子衬衫外套草绿色连帽开衫拉链卫衣，神态拘谨紧张"
+    },
+    {
+      "label": "大头",
+      "look": "理查德好友，留棕色微卷及颈短发，穿红底几何图案T恤外搭蓝灰条纹拉链卫衣连帽衫，神情木讷迟缓"
+    },
+    {
+      "label": "杨建",
+      "look": "华人程序员，留整齐黑短发，戴黑框眼镜，穿灰绿条纹连帽卫衣，表情呆滞木讷"
+    },
+    {
+      "label": "艾利希",
+      "look": "孵化器房东，留中长鬈发与浓密络腮胡，身材微胖，穿深棕色厚针织粗毛线开衫，神情夸张自信"
+    },
+    {
+      "label": "深红T恤工程师",
+      "look": "Hooli 逆向工程团队工程师，留深色短发与络腮胡须，穿深酒红色短袖T恤、牛仔裤配工卡"
+    },
+    {
+      "label": "蓝灰运动短袖工程师",
+      "look": "Hooli 逆向工程团队工程师，留利落短发，身形健壮，穿蓝灰拼色紧身运动短袖与深蓝运动长裤"
+    }
+  ]
+}

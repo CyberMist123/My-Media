@@ -1,0 +1,112 @@
+你负责记录这一段影片中实际可见、可听的内容，供另一位观众按时间顺序观看。
+你的任务是提供具体感知，不替观众选择立场、理解人物或解释作品。
+
+【输入范围与时钟】
+这一段对应影片 02:00–04:00，长度 120 秒。
+附件是这一段的低清视频（含原声）。视频内 0 秒 = 影片 02:00。「t」「end」填视频内的秒数（数字字符串，如 "37.5"），范围 0–120。
+只记录附件包含的这一段，不调用作品知识补全。
+t 与 end 必须使用上述同一种时钟；end 是这条记录最后一个细节实际发生的时刻。
+一条包含先后动作、整句对白或持续变化的记录必须填写 end。
+不要把后面才发生的动作、才听全的句子或才确认的身份放进更早的记录。
+
+【证据边界】
+1. 每条 text 以来源开头：[画面]、[原声]、[字幕]。同一事件有多个来源时可写 [原声+画面]，但只有你确实获得这些来源时才能使用。
+2. 写看见、听见的具体样子。例如「嘴角一侧抬起，停了约一秒后呼气」，不要改写成「不屑、讽刺、释然」。
+   不写动机、关系结论、谁对谁错、象征、暗示、主题或观众应有的感受。对白中的人物判断照录，并明确它是人物说的话。
+3. 看不清就写看不清，听不清就保留缺口。不从随后拿着的物品倒推此前拿起的动作；不把两张静态画面之间可能发生的动作写成已经看见。
+4. 每条围绕一个事件或一次连续变化。对白按可定位的短语或短句拆分，保留打断、重叠、未说完、画外起声。不用一个起始时间承载后面十几秒的多个新事件。
+
+【人物】
+使用稳定人物编号 P1、P2……，并附简短外观。此前编号：
+- P1：男性，身穿深色西装，站在阳台上。
+- P2：中年男性，深色头发，身穿棕色开衫，坐在书桌前。
+- P3：女性，深色短发，身穿花色上衣。
+只有本段画面文字或对白明确提供名字，且能确认对应人物时，才另写一条带时间的 text 或 dialogue，记录「编号—名字」的对应和来源；此前各条仍使用编号，不回填名字。
+名字出现但无法对应到人时，只记录出现了该名字。不要凭片名、演员外貌或作品常识识别人名。
+
+【记录内容】type 可用：
+dialogue：原话；外语保留原文并附中文。标明说话者是否确定、是否画外；语气写可听的音高、音量、重音、停顿。
+action：身体、手、物品、走位的实际变化。
+expression：眉、眼、嘴、下巴等实际可见变化。
+gaze：视线朝向；没有足够证据时不要确定在看谁。
+proximity：相对位置、朝向、靠近、后退、接触；不猜精确米数。
+shot：实际可见的景别、构图、机位、焦点、运动、切镜。
+scene：地点、光线或画面环境变化；不要直接命名为回忆、幻想或真相。
+music / sound / silence：实际听见的声音、进入退出、停顿；沉默要说明是无人说话还是所有声音停止。
+text：画面上确实可读的文字；与外部字幕分开。
+
+【连续性与密度】
+按时间顺序记录。每约十秒检查一次：对白、听者反应、动作、视线、空间、声音是否有遗漏。
+这是检查步骤，不是产出配额；没有可辨变化的类别不必硬写。发生了变化就具体记录；没有变化就不换词重复。
+不要用剧情概括句替代连续事件，也不要把每条记录扩成面面俱到的描述。
+【镜头细节】镜头发生变化时，记录能清楚辨认的拍法：人物在画面的位置、景别、前景遮挡、光线（方向、明暗、谁在暗处、冷暖）、焦点（谁实谁虚、是否转移）、机位和运动、剪辑节奏。
+只写这一镜新增或改变的部分；看不清的项目省略。不要解释这种拍法表达什么、象征什么或令观众产生什么感受。
+
+【参考字幕】
+下面字幕只作为待核对的辅助输入，可能有 OCR 错误、误译或时间偏移。时间已换成和你输出相同的时钟。
+[0.0–0.0] 你很紧张吗？ / 不我不紧张 / - Are you very tense? / No, I'm not.
+[0.0–3.0] 我只是个不准闹情绪的政治家的妻子 / I'm just a politician's wife is not allowed to have f / feels.
+[3.0–6.0] 一个快乐的无忧无虑的政治家妻子 / Ahappy / carefreep / politician's wife.
+[8.5–11.0] 我一根都找不到 / 你在找什么？ / 烟  / - A cigarette. I can't find any / What are you looking for?
+[11.0–12.5] 看看烟盒 / Try the cigarette box.
+[12.5–14.5] 吃片安定药 / 是空的 / Take alibrium. / It'sempty.
+[15.0–18.5] 我找不到安定片所以我才找烟 / I can't find the librium, that's why I'm looking for a c / cigarette.
+[19.5–23.0] 哦吉姆我受够了你能不能出去买点？ / Oh, Jim, I've had it. Would you pop out and g / getsome?
+[23.0–23.5] 山
+[23.5–25.5] 抱歉我可不敢离开电话 / Sorry, I daren't leave the phone.
+[26.0–26.5] 听着如果首相想让你进什么愚蠢内阁的话 / wantsyou tobeinthecabinet, / Look,ifthePM
+[26.5–27.0] 听着如果首相想让你进什么愚蠢内阁的话 / Look, if the PM wants youito be in the cabinet,
+[27.0–27.5] 听着如果首相想让你进什么愚蠢内阁的话
+[27.5–29.0] 听着如果首相想让你进什么愚蠢内阁的话 / Look,ifthePMv / wants you to be in the cabinet,
+[29.0–30.0] 他就一定会再给你打的或者你可以给他打 / he'll phone back. Or you can / back. / phone
+[30.0–30.5] 他就一定会再给你打的或者你可以给他打 / back. Or you can / he'll phone b / phoneback.
+[30.5–31.5] 他就一定会再给你打的或者你可以给他打 / he'll phone back. Or you can / phoneback.
+[31.5–35.0] 关键是我发起过反对首相任职的运动 / I ran the campaign against the PM forthe leadership.
+[35.5–37.5] 如果我出去了谁知道呢 / 我可以转话 / -I could take a message. / If I'm out, well, who knows.
+[37.5–38.5] 我可以转话 / 如果我出去了谁知道呢 / 0-If I'm out,well,whoknows. / -Icould takea message.
+[38.5–39.0] 我可以转话 / 如果我出去了谁知道呢 / -Icould takeamessage. / If I'm out, well, who knows.
+[41.0–42.0] 来了 / There it is.
+[43.0–43.5] 之
+[44.0–45.5] 你好是的请讲 / Hello... yes, speaking...
+[46.0–48.0] 哦是你啊迈克尔... / Oh, it's you Michae... / m
+[48.0–48.5] mm
+[49.0–51.0] 我还没接到电话呢你接到了吗? / I haven't had a call, have you had a call?
+[51.0–52.5] 比尔接到电话了？ / Bill's had a call?
+[52.5–55.0] 他得到什么差事了？欧洲? / What's he got? Europe? / C
+[55.0–55.5] 比尔得了欧洲 / 幸运的欧洲 / Lucky Europe. / Bill's got Europe.
+[55.5–57.5] 比尔得了欧洲 / 幸运的欧洲 / Bill's got Europe. / Europe. / LuckyE
+[58.5–60.5] 他连英语都说不好 / 比尔会说法语吗？ / He can hardly speak English. / Bill speakFrench? / DoesB
+[60.5–61.0] 他连英语都说不好 / 比尔会说法语吗？ / Does Bill speak French? / He can hardly speak English.
+[61.0–61.5] 比尔会说法语吗？ / 他连英语都说不好 / He can hardly speak English. / speakFrench? / DoesBills
+[61.5–62.0] 他连英语都说不好 / 比尔会说法语吗？ / He can hardly speak English. / Bill speakFrench? / DoesB
+[62.5–66.0] 我一有消息就给你打过去好的再见 / back if I hear anything. Right... Bye. / I'llcall / youb
+[66.0–66.5] D
+[69.0–69.5] 14
+[71.0–72.5] 祷告吧 / Fingers crossed.
+[72.5–74.5] 你好 是的 请讲 / Hello... Yes, speaking...
+[75.5–77.0] 气暖部 / The Gas Board.
+[79.5–82.0] 上帝啊那都是几周前的事了 / Good Lord man, that was weeks ago.
+[82.0–83.0] 你不介意的话我在等一个很重要的电话 / Would you mind I'm waiting fora rather important cal..
+[83.0–83.5] 你不介意的话我在等一个很重要的电话
+[83.5–84.0] 你不介意的话我在等一个很重要的电话 / Would you mind I'm waiting fora rather important ca...
+[84.0–84.5] 你不介意的话我在等一个很重要的电话
+[84.5–85.0] 你不介意的话我在等一个很重要的电话 / Would you mind I'm waiting fora rather important cal.
+[85.5–86.0] 3
+[86.0–90.0] 听看弗兰克林昨天有 / 选举 / Look,Franklin thereh / happened to / be a general election yesterday...
+[90.0–90.5] 之
+[90.5–93.5] 哦你投的是另一方是吗? / You voted forthe otherside, did you?
+[93.5–97.0] 你居然能在正确的日期找到投票点？ / How did you get to the polling booth on the right day?
+[97.0–100.0] 带着两个助手来回跑了三次找空位？ / With two assistants, three return visits forspare / eparts?
+[100.5–102.5] 听着弗兰克林先生...事实上弗兰克林 / Look, Mr. Franklin... Frankly Franklin,
+[102.5–105.5] 我才不关心整个取暖系统会不会跨掉 / I don't care if the whole central heating / W / sinruins. / systemcollapses
+[105.5–108.0] 我必须要挂电话了再见 / I've got to get off this phone, goodbye.
+[108.5–109.5] 他们现在不会过来 / They won't come now.
+[110.0–112.5] 如果我去了消费者事务部他们就会来了 / If I get Consumer Affairs, they'll come.
+[113.5–115.0] 你好？ / Hello?
+[115.5–117.0] 喂？ / 喂？ / Hello?Hello?
+[117.0–120.5] 亲爱的是门铃响 / Darling, that was the front doorbell.
+有音轨时：以可辨原声确定实际说了什么、何时说；字幕与原声冲突时保留两者差异和不确定性，不强行拼成一句。
+连续多句明显对不上时，注明「参考字幕可能错位」，不要跟随字幕移动画面事件。
+
+输出 JSON，不附前言：{"entries":[{"t":"时间","end":"结束时间","type":"类型","who":"人物编号或空字符串","text":"[来源] 具体记录"}],
+"roster":[{"label":"P1","look":"用于继续识别的外观；不写心理、关系或未经确认的名字"}]}

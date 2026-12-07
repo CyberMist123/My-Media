@@ -1,0 +1,167 @@
+[
+ {
+  "why": "out of chunk",
+  "e": {
+   "t": "120.9",
+   "type": "shot",
+   "text": "[画面] 场景切换至法庭旁听席中景，年轻眼镜女孩端坐看着法庭正前方，周围坐满听众。"
+  }
+ },
+ {
+  "why": "out of chunk",
+  "e": {
+   "t": "125.8",
+   "type": "shot",
+   "text": "[画面] 切至旁听席另一排，一位围围巾的男子神色严肃地正视前方。"
+  }
+ },
+ {
+  "why": "out of chunk",
+  "e": {
+   "t": "128.5",
+   "type": "dialogue",
+   "text": "[原声] 音响播放录音，P2的声音传出：“You're a monster.”",
+   "end": "130.6",
+   "who": "P2"
+  }
+ },
+ {
+  "why": "out of chunk",
+  "e": {
+   "t": "129.5",
+   "type": "shot",
+   "text": "[画面] 切至旁听席中央一中年女性近景，面容严肃沉静。"
+  }
+ },
+ {
+  "why": "out of chunk",
+  "e": {
+   "t": "131.5",
+   "type": "dialogue",
+   "text": "[原声] 录音中P2继续说：“Even Daniel says it. In his words.”",
+   "end": "134.2",
+   "who": "P2"
+  }
+ },
+ {
+  "why": "out of chunk",
+  "e": {
+   "t": "132.8",
+   "type": "shot",
+   "text": "[画面] 切至低头垂目坐着的盲人小男孩（侧脸）特写。"
+  }
+ },
+ {
+  "why": "out of chunk",
+  "e": {
+   "t": "134.3",
+   "type": "dialogue",
+   "text": "[原声] 录音中P1怒斥：“You take that back, you piece of shit! You take that back!”",
+   "end": "136.9",
+   "who": "P1"
+  }
+ },
+ {
+  "why": "out of chunk",
+  "e": {
+   "t": "137.0",
+   "type": "dialogue",
+   "text": "[原声] 录音中P2说：“He's told me countless times how hard you are, do you know that?”",
+   "end": "140.2",
+   "who": "P2"
+  }
+ },
+ {
+  "why": "out of chunk",
+  "e": {
+   "t": "140.3",
+   "type": "dialogue",
+   "text": "[原声] 录音中P1喊道：“He's telling you what you want to hear! He can feel your guilt and he's trying to reassure you!”",
+   "end": "144.5",
+   "who": "P1"
+  }
+ },
+ {
+  "why": "out of chunk",
+  "e": {
+   "t": "144.6",
+   "type": "shot",
+   "text": "[画面] 切至法庭内显示器特写，屏幕上正实时显示录音转录法文文本，显示姓名“SANDRA: ... SAMUEL: ...”。"
+  }
+ },
+ {
+  "why": "out of chunk",
+  "e": {
+   "t": "144.7",
+   "type": "text",
+   "text": "[画面] 确认编号对应姓名：P1为SANDRA，P2为SAMUEL。"
+  }
+ },
+ {
+  "why": "out of chunk",
+  "e": {
+   "t": "145.0",
+   "type": "dialogue",
+   "text": "[原声] 录音中P1：“Don't you see that?! You've never stopped feeling guilty about him!”",
+   "end": "148.4",
+   "who": "P1"
+  }
+ },
+ {
+  "why": "out of chunk",
+  "e": {
+   "t": "148.6",
+   "type": "shot",
+   "text": "[画面] 切至法庭全景远景，中间站立着法官及辩护席，旁听席坐满人，全场静止聆听录音。"
+  }
+ },
+ {
+  "why": "out of chunk",
+  "e": {
+   "t": "149.0",
+   "type": "dialogue",
+   "text": "[原声] 录音中P2：“You're cold-hearted. You have no pity.”",
+   "end": "152.0",
+   "who": "P2"
+  }
+ },
+ {
+  "why": "out of chunk",
+  "e": {
+   "t": "152.1",
+   "type": "dialogue",
+   "text": "[原声] 录音中P1：“Yes, and you have way too much for yourself!”",
+   "end": "153.8",
+   "who": "P1"
+  }
+ },
+ {
+  "why": "out of chunk",
+  "e": {
+   "t": "153.9",
+   "type": "dialogue",
+   "text": "[原声] 录音中P2突然极其剧烈地咆哮：“I can't stand anymore of your fucking ice!”",
+   "end": "156.4",
+   "who": "P2"
+  }
+ },
+ {
+  "why": "out of chunk",
+  "e": {
+   "t": "156.5",
+   "type": "sound",
+   "text": "[原声] 录音中传来极为剧烈的器物砸碎与重击声响、混乱碰撞杂音。",
+   "end": "158.8"
+  }
+ },
+ {
+  "why": "out of chunk",
+  "e": {
+   "t": "158.9",
+   "type": "dialogue",
+   "text": "[原声] 录音中P1愤怒尖叫：“You're violent!”",
+   "end": "160.0",
+   "who": "P1"
+  }
+ }
+]

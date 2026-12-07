@@ -1,0 +1,4809 @@
+{
+ "version": 1,
+ "clip": "ym",
+ "title": "是，大臣 S01E01《公开政府》",
+ "mode": "video",
+ "backend": "agy",
+ "model": "gemini-4-neon-low",
+ "rich": true,
+ "cine": true,
+ "start": 0,
+ "end": 600,
+ "entries": [
+  {
+   "t": 0.0,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "夜晚户外，一座石质建筑的二楼阳台。画面从黑屏渐亮，阳台栏杆上挂着彩旗，上方有三个拱形亮灯窗户，约十人并排站在阳台上。光线较暗，主要靠建筑外灯与室内透出的灯光照亮人物正面。"
+  },
+  {
+   "t": 0.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "远景仰拍，固定机位，略微缓慢推进。石质拱门与阳台居中，栏杆上的一排人处于画面中上部，下方拱门阴影占据下半画面。"
+  },
+  {
+   "t": 1.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "户外嘈杂的人群声与扩音器传出的回声。"
+  },
+  {
+   "t": 1.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "选举主任",
+   "text": "扩音器里选举主任高声念出候选人名字「David Lloyd Evans...」（大卫·劳埃德·埃文斯……），声音洪亮带回声。"
+  },
+  {
+   "t": 2.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "画外音播音员",
+   "text": "画外音男播音员平稳、清晰地播报：「And here at Birmingham East, the Returning Officer is just declaring the result.」（这里是东伯明翰，选举主任正在宣布投票结果。）（注：中文字幕译作「在西伯明翰」，与原声 Birmingham East 不符。）"
+  },
+  {
+   "t": 6.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "选举主任",
+   "text": "选举主任对着麦克风高声宣布：「James George Hacker: 21,793.」（詹姆斯·乔治·哈克：21,793票。）声音通过扩音器传出，略带停顿。"
+  },
+  {
+   "t": 7.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "镜头持续缓慢推近至阳台人物的群像中景，画面中左方的吉姆·哈克（灰格纹大衣、戴白色大胸花）与身旁的人清晰可见。"
+  },
+  {
+   "t": 8.0,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "哈克站在阳台中央偏左，双手垂在身前，身体略微晃动，头微微偏向右侧听选举主任念票。"
+  },
+  {
+   "t": 9.0,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "哈克嘴角略微紧绷，眼睛看向斜前方，随后在念完自己票数后微微点头。"
+  },
+  {
+   "t": 9.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "人群爆发出一阵欢呼声和掌声。"
+  },
+  {
+   "t": 11.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "选举主任",
+   "text": "选举主任继续高声宣布：「Arthur William Gaunt: 19,321.」（亚瑟·威廉·冈特：19,321票。）"
+  },
+  {
+   "t": 13.0,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "选举主任念完后，人群欢呼声明显增大。哈克立即转头看向左侧的短发浅色外套女人。"
+  },
+  {
+   "t": 14.0,
+   "end": null,
+   "type": "proximity",
+   "who": "吉姆·哈克、短发浅色外套女人、棕色外套黑发男人",
+   "text": "哈克与身旁的短发浅色外套女人靠近，两人俯身贴面亲吻了一下脸颊，随即哈克伸手与左侧的棕色外套黑发男人握手。"
+  },
+  {
+   "t": 14.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "画外音播音员",
+   "text": "画外音播音员继续播报：「So Jim Hacker's back with an increased majority, and after many years as a Shadow Minister seems almost certain to get a post in the new Government.」（所以吉姆·哈克以扩大的多数票重返议会，在当了这么多年影子大臣后，看来几乎肯定能在新政府中获得一席之地。）（注：字幕省略了「with an increased majority」。）"
+  },
+  {
+   "t": 16.0,
+   "end": null,
+   "type": "expression",
+   "who": "短发浅色外套女人、吉姆·哈克",
+   "text": "短发浅色外套女人张嘴大笑，双手在胸前拍手，视线看向哈克；哈克咧嘴笑，松开握手后转身朝向麦克风。"
+  },
+  {
+   "t": 18.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至吉姆·哈克的特写，机位略低，背景一片漆黑，前景下方有两支麦克风，强光正面打在哈克脸上。"
+  },
+  {
+   "t": 19.0,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "哈克俯身凑近麦克风，抬头看向镜头斜上方（台下人群方向）。"
+  },
+  {
+   "t": 20.0,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "哈克咧开嘴大笑，露出上下排牙齿，举起右手向台下挥手致意，张嘴似乎在说话，声音被欢呼声盖过。"
+  },
+  {
+   "t": 21.0,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "哈克右手高举过肩，五指张开面向前方。"
+  },
+  {
+   "t": 22.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "画面定格在哈克挥手张嘴的瞬间，迅速褪色并转化为白底黑线的手绘漫画风格。"
+  },
+  {
+   "t": 22.5,
+   "end": null,
+   "type": "music",
+   "who": "",
+   "text": "轻快、节奏鲜明的铜管乐片头曲响起（以小号、长号为主的进行曲风格）。"
+  },
+  {
+   "t": 25.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "片头动画右上角依次浮现黑色英文标题与编剧字幕：「YES MINISTER」「Written by ANTONY JAY and JONATHAN LYNN」。下方出现白色中文字幕「是大臣 第1季第1集」。"
+  },
+  {
+   "t": 28.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "片头动画切换为一名穿深色西装、提公文包的男子从大本钟与议会大厦建筑群前大步走过，画面左上方出现字幕：「STARRING PAUL EDDINGTON」。"
+  },
+  {
+   "t": 31.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "片头动画切换为办公桌旁站着两位西装男子（一人穿条纹西装背手站立，一人在后方看手表），右上方出现字幕：「WITH NIGEL HAWTHORNE / JOHN NETTLETON」。"
+  },
+  {
+   "t": 35.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "片头动画切换为办公桌右侧站着两位男子（一名年轻黑发男子低头翻看文件，一名白发男子背手站在其后），左上方出现字幕：「DEREK FOWLDS / EDWARD JEWESBURY」。"
+  },
+  {
+   "t": 39.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "片头动画切换为左侧坐着一名在打电话的条纹西装卷发男子，右侧一名短发女子端着茶壶小跑经过，上方出现字幕：「AND DIANA HODDINOTT / NEIL FITZWILIAM」。"
+  },
+  {
+   "t": 43.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "片头动画切换为四名男子的头像围拢着一份印有英国国徽的文件，镜头推近文件封面，上面写着：「OPEN GOVERNMENT」（中文字幕：「“透明政府”」）。"
+  },
+  {
+   "t": 46.5,
+   "end": null,
+   "type": "music",
+   "who": "",
+   "text": "铜管乐片头曲以一个利落的强音收尾，音乐停止。"
+  },
+  {
+   "t": 47.0,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "日间室内客厅/书房。浅色墙面、带花纹窗帘的窗户透入自然日光，室内光线柔和偏暖。前景是一张堆着文件和笔记本的木书桌，桌上放着一台黑色老式拨盘电话。"
+  },
+  {
+   "t": 47.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中近景，固定机位起步，前景为黑色电话机的特写（清晰），背景虚化处可见一只男人的手搭在桌沿；随后镜头缓慢向后拉远，焦点逐渐覆盖到桌后的吉姆·哈克，直至拉成客厅全景。"
+  },
+  {
+   "t": 47.5,
+   "end": null,
+   "type": "silence",
+   "who": "",
+   "text": "室内很安静，只有轻微的翻动与环境底噪，持续约 8 秒无人说话。"
+  },
+  {
+   "t": 48.5,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "哈克坐在书桌后，穿橄榄绿针织开衫和浅色衬衫，右手手指在桌面边缘微微动着，低头盯着面前的黑色电话机。"
+  },
+  {
+   "t": 51.0,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "镜头继续拉远，哈克抬起右手放到嘴边，手指抵着下唇，眉头微皱，眼睛仍死死盯着电话机。背景中一名穿棕白几何印花上衣、白色高领打底、深色长裤的短发女人端着托盘从房间后方走过。"
+  },
+  {
+   "t": 53.0,
+   "end": null,
+   "type": "action",
+   "who": "短发印花上衣女人",
+   "text": "短发印花上衣女人端着托盘走到窗边又折返，穿过客厅走向右侧的矮茶几，把托盘放下，开始摆弄茶杯。"
+  },
+  {
+   "t": 55.0,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "哈克转头向右后方看向正在摆茶杯的短发印花上衣女人，右手仍停在嘴唇旁。"
+  },
+  {
+   "t": 55.5,
+   "end": null,
+   "type": "proximity",
+   "who": "吉姆·哈克、短发印花上衣女人",
+   "text": "两人一前一后处于同一画面：哈克坐在左前景书桌后，短发印花上衣女人弯腰站在右后景茶几旁，相隔约三米，各自朝向不同。"
+  },
+  {
+   "t": 56.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "哈克语气平淡略带焦急地说：「I haven't had a call yet.」（我到现在都没接到个电话。）"
+  },
+  {
+   "t": 57.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "短发印花上衣女人",
+   "text": "短发印花上衣女人弯着腰继续倒茶/整理茶杯，没有抬头，随口接话：「Who from?」（谁的电话？）"
+  },
+  {
+   "t": 58.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "哈克立刻回头看她，语速加快、略带不耐烦：「Our new Prime Minister, of course, who do you think?」（当然是我们的新首相，你以为是谁？）"
+  },
+  {
+   "t": 59.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "短发印花上衣女人",
+   "text": "短发印花上衣女人直起身稍微偏头看他，又低头继续弄茶具，语气平静：「Well, what do you expect? The car's only just got back from the Palace, I saw it on the news.」（你指望什么呢？车队刚从王宫回来，我在新闻上看到的。）"
+  },
+  {
+   "t": 63.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "瓷器杯碟碰撞的清脆声响。"
+  },
+  {
+   "t": 64.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "哈克转回正面，右手托住右侧脸颊，视线重新落回桌上的黑色电话，低声嘀咕：「Hmm. Any moment now, then.」（嗯，那随时都会打来了。）"
+  },
+  {
+   "t": 66.0,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "哈克用手撑着下巴和右颊，嘴唇紧闭，眼神低垂盯着电话机一动不动。"
+  },
+  {
+   "t": 67.0,
+   "end": null,
+   "type": "proximity",
+   "who": "短发印花上衣女人、吉姆·哈克",
+   "text": "短发印花上衣女人端着一杯茶和碟子从右后方走近书桌旁，停在哈克左后侧。"
+  },
+  {
+   "t": 68.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "短发印花上衣女人",
+   "text": "短发印花上衣女人走到桌旁，弯腰把茶杯放到哈克手边，边放边问：「So who was on the phone?」（刚才是谁打过来？）"
+  },
+  {
+   "t": 69.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "哈克没有抬头看她，仍撑着脸盯着桌面，闷声回答：「Frank Wiesel. He's coming right over.」（弗兰克·威塞尔/埃瑟尔，他马上就过来。）"
+  },
+  {
+   "t": 71.0,
+   "end": null,
+   "type": "action",
+   "who": "短发印花上衣女人",
+   "text": "短发印花上衣女人直起身退半步，双臂交叉抱在胸前，站在哈克右侧低头看着他。"
+  },
+  {
+   "t": 71.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "短发印花上衣女人",
+   "text": "她皱起眉头，嘴角向下撇，语气带着明显的嘲讽问：「Why doesn't he just move in?」（他干吗不直接搬过来住？）"
+  },
+  {
+   "t": 73.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至吉姆·哈克的单人中近景，机位略偏左，背景是书架和黄色台灯，光线明亮均匀。"
+  },
+  {
+   "t": 74.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "哈克放下撑脸的手，抬头向右上方看向她，眉头微扬，语气严肃地辩解：「Annie, sometimes I don't understand you. He's my political adviser. I depend on him more than anyone.」（安妮，有时候我真不理解你。他是我的政治顾问，我比任何人都依赖他。）（注：此处对白叫出女人名字「安妮」；字幕省略了前半句和「more than anyone」。）"
+  },
+  {
+   "t": 77.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回双人中景，哈克坐在左前景书桌后，安妮双臂抱胸站在右后方。"
+  },
+  {
+   "t": 78.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "安妮面无表情地盯着哈克，嘴唇微抿，干脆地顶了一句：「Why don't you marry him?」（你干吗不和他结婚？）"
+  },
+  {
+   "t": 79.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "画外响起一阵观众笑声。"
+  },
+  {
+   "t": 80.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "哈克转头看着安妮，先是叹了口气，身子往椅背一靠，语气无奈带点轻笑：「Oh, darling... you do over-react to everything, so.」（哦，亲爱的……你对什么事都反应过度。）"
+  },
+  {
+   "t": 81.5,
+   "end": null,
+   "type": "expression",
+   "who": "安妮",
+   "text": "安妮保持抱臂姿势站着不动，眼睛看着哈克，脸上没有任何笑意。"
+  },
+  {
+   "t": 82.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "桌上的黑色电话突然急促响起铃声。"
+  },
+  {
+   "t": 82.7,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "哈克瞬间弹起身子，双手猛地扑向电话机，大喊一声：「Here we are!」（来了！）同时画外响起一阵笑声。"
+  },
+  {
+   "t": 84.0,
+   "end": null,
+   "type": "proximity",
+   "who": "吉姆·哈克、安妮",
+   "text": "哈克站起来抓起听筒贴在右耳上，安妮放下抱着的胳膊，身体微微前倾，眼睛紧盯着哈克，神情紧张。"
+  },
+  {
+   "t": 84.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "哈克挺直身板，声音洪亮而正式地接电话：「Jim Hacker... yes.」（吉姆·哈克……是的。）话音一落，听见对方声音后他肩膀立刻垮下来，声调明显低落：「Oh, it's you.」（哦，是你啊。）"
+  },
+  {
+   "t": 86.5,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克、安妮",
+   "text": "哈克原本扬起的眉毛垂了下来，嘴角抿成一条线，眼神向下飘移；身后的安妮看到他的反应，微微松了口气，视线从他身上移开。"
+  },
+  {
+   "t": 87.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "哈克勉强挤出礼貌的语气，对着听筒说：「Yes, it was a good party, wasn't it?」（是的，派对很棒，不是吗？）"
+  },
+  {
+   "t": 89.5,
+   "end": null,
+   "type": "action",
+   "who": "安妮",
+   "text": "安妮转身走向房间后方的餐具柜/木柜，不再看哈克，留下哈克独自在前景讲电话。"
+  },
+  {
+   "t": 90.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "哈克微微点头，敷衍地应和：「Yes, I've got a bit of a headache, too...」（是的，我也觉得有点头疼……）"
+  },
+  {
+   "t": 91.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "哈克语速加快，脸上挤出假笑，试图结束通话：「Look, do you mind if I ring you back? I'm waiting for a rather important call. Yes. Bye-bye.」（听着，你介意我等一下再打给你吗？我在等一个相当重要的电话。是的。再见。）"
+  },
+  {
+   "t": 96.0,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "哈克低头用力把听筒扣回电话机座上，发出「啪」的挂断声。"
+  },
+  {
+   "t": 97.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至中景，机位转至书桌右侧，镜头跟随哈克从书桌旁走向客厅中央的扶手椅，安妮在背景左侧的木柜前整理东西。"
+  },
+  {
+   "t": 98.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "哈克一边端起桌上的茶杯和碟子，一边转头朝安妮的方向低声报出名字：「Alderman Spottiswood.」（斯伯特斯伍德参议员。）"
+  },
+  {
+   "t": 99.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "画外响起一阵笑声。"
+  },
+  {
+   "t": 100.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "哈克端着茶杯走到客厅中央的灰褐色扶手椅前坐下，语气烦躁地抱怨：「I wish people wouldn't keep ringing me up to congratulate me. Don't they realise I'm waiting for the call?」（我真希望人们别老打电话来祝贺我。他们不知道我在等那个电话吗？）"
+  },
+  {
+   "t": 103.5,
+   "end": null,
+   "type": "gaze",
+   "who": "安妮",
+   "text": "安妮从后方木柜转过身，一边走向前景右侧，一边看着哈克。"
+  },
+  {
+   "t": 105.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "安妮边走边说，语气平直带点调侃：「You sound as if you're about to enter the Ministry.」（听上去就像是你要当牧师/进内阁一样。）（注：英语 Ministry 双关「政府部门/内阁」与「圣职/牧师」，字幕译作「感觉就像是你要作大臣一样」。）"
+  },
+  {
+   "t": 107.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "哈克抬头看向走过的安妮，一脸认真地接话：「Yes, but which Ministry, that's the whole point.」（是的，但问题是哪个部，这才关键。）"
+  },
+  {
+   "t": 109.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至安妮的中景，她走到沙发旁，手里抓起一个深色抱枕，背景是木质楼梯扶手。"
+  },
+  {
+   "t": 110.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "安妮转头瞪着哈克，用力拍打/整理手里的抱枕，提高了音量：「It was a joke!」（这是个玩笑！）"
+  },
+  {
+   "t": 111.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至吉姆·哈克坐在扶手椅上的单人中近景，他端着茶杯停在胸前，背景是带花盆的圆桌和透光的白窗帘。"
+  },
+  {
+   "t": 112.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "哈克愣了一下，眼神看着安妮的方向，嘴巴微张，慢半拍地轻声说：「Oh, I see.」（哦，这样啊。）说完低下头喝了一口茶。"
+  },
+  {
+   "t": 113.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "画外响起笑声。"
+  },
+  {
+   "t": 114.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至双人侧面中景：哈克坐在左侧扶手椅上喝茶，安妮在右侧弯下腰，整个人几乎俯身钻到茶几下方捡/整理东西。"
+  },
+  {
+   "t": 115.5,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "哈克放下茶杯，视线落在前方弯腰忙碌的安妮身上。"
+  },
+  {
+   "t": 117.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "切回哈克的单人中近景，他端着茶杯和碟子，看着画外右侧的安妮，眉头微皱，语气平淡地陈述：「You're very tense.」（你很紧张。）（注：字幕译作问句「你很紧张吗？ / Are you very tense?」，原声为陈述句。）"
+  },
+  {
+   "t": 118.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至安妮的特写，她正从茶几下方猛地抬起头，眼睛瞪大看向画外左侧的哈克，嘴唇急促张开。"
+  },
+  {
+   "t": 119.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "安妮提高音调急忙反驳：「Oh, no, I'm not...」（哦，不，我不紧张……）（注：视频在 02:00 处结束，后半句未及说完。）"
+  },
+  {
+   "t": 120.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中近景，平视固定机位，室内平光偏暖。安妮位于画面中央偏左，身体略朝画面左侧，背后是米黄色墙面和门框一角，画面清晰聚焦在安妮身上。"
+  },
+  {
+   "t": 120.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "...tense? I'm just a politician's wife, I'm not allowed to have feelings. A happy, carefree politician's wife.（……紧张？我只是个政治家的妻子，不准有情绪。一个快乐、无忧无虑的政治家妻子。）语速偏快，音调略高，说到\"happy, carefree\"时声音扬起并拖长。"
+  },
+  {
+   "t": 120.5,
+   "end": null,
+   "type": "expression",
+   "who": "安妮",
+   "text": "嘴唇紧抿又迅速张开说话，说\"happy, carefree\"时嘴角向上扯出幅度较大的笑，随即迅速收平。"
+  },
+  {
+   "t": 121.0,
+   "end": null,
+   "type": "gaze",
+   "who": "安妮",
+   "text": "视线先朝画面左上方看去，随后在说\"happy, carefree\"时略微转动目光扫向左侧，04.5秒时视线低垂看向地面。"
+  },
+  {
+   "t": 124.8,
+   "end": null,
+   "type": "action",
+   "who": "安妮",
+   "text": "说完最后一句后立刻弯腰俯身向下。"
+  },
+  {
+   "t": 125.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到全景，固定机位，平视略俯。室内客厅，暖色自然光从右侧百叶窗纱帘透入。吉姆·哈克坐在画面左侧扶手椅上，前方是放满报纸和茶具的矮木茶几；安妮跪趴在茶几右侧的地板上；后景是餐桌、椅子、书架和房门。焦点覆盖全室。"
+  },
+  {
+   "t": 125.5,
+   "end": null,
+   "type": "proximity",
+   "who": "",
+   "text": "吉姆·哈克坐在扶手椅上不动，安妮在他右前方约一米半处，背对着他跪趴在地毯上，把头探进茶几下方。"
+  },
+  {
+   "t": 126.0,
+   "end": null,
+   "type": "action",
+   "who": "安妮",
+   "text": "双膝跪地，上半身低伏，右手伸到茶几下层翻找杂志和报纸。"
+  },
+  {
+   "t": 126.0,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "双手端着带托盘的茶杯，把杯沿送到嘴边喝了一口，没有起身。"
+  },
+  {
+   "t": 127.0,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "低头越过茶杯边缘看着跪在地上的安妮，持续约2秒。"
+  },
+  {
+   "t": 127.5,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "眉头微皱，嘴唇贴着杯沿，脸上没有笑容。"
+  },
+  {
+   "t": 128.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到中景，机位略向左侧移动并向右摇。吉姆·哈克在画面左侧扶手椅上，侧面朝右；安妮从画面右侧茶几旁撑地起身半跪。光线均匀，室内偏暖。"
+  },
+  {
+   "t": 128.6,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "What are you looking for?（你在找什么？）语气平缓。"
+  },
+  {
+   "t": 129.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "A cigarette, I can't find any.（烟，我一根都找不到。）语速较快，声音略显急促。"
+  },
+  {
+   "t": 130.0,
+   "end": null,
+   "type": "action",
+   "who": "安妮",
+   "text": "从地毯上撑起上半身，双膝仍跪着，双手在茶几面上扫视。"
+  },
+  {
+   "t": 130.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回正面全景，固定机位。吉姆·哈克在画面左后方扶手椅上，安妮在画面中央茶几旁跪立，转身伸手去拿茶几上的深色烟盒。"
+  },
+  {
+   "t": 131.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Try the cigarette box.（看看烟盒。）语气平淡。"
+  },
+  {
+   "t": 131.5,
+   "end": null,
+   "type": "action",
+   "who": "安妮",
+   "text": "左手拿起茶几上的深色长方形烟盒，右手掀开盒盖。"
+  },
+  {
+   "t": 132.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到双人中景，平视固定机位。吉姆·哈克坐在画面左侧扶手椅上，侧面朝右；安妮跪立在画面右侧，面向吉姆·哈克，双手捧着打开的烟盒递向他前方。后景是窗帘、餐桌和房门。"
+  },
+  {
+   "t": 132.4,
+   "end": null,
+   "type": "proximity",
+   "who": "",
+   "text": "安妮向吉姆·哈克方向倾身，两人相距约一米，面对面；安妮把打开的烟盒举在两人之间，吉姆·哈克靠在椅背上未动。"
+  },
+  {
+   "t": 132.6,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "It's empty.（是空的。）声音干脆、略带重音。"
+  },
+  {
+   "t": 133.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Take a librium.（吃片安定药。）语调平稳。"
+  },
+  {
+   "t": 134.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "I can't find the librium, that's why I'm looking for a cigarette!（我找不到安定片，所以我才找烟！）音量提高，语速加快，句尾音调上扬。"
+  },
+  {
+   "t": 134.5,
+   "end": null,
+   "type": "expression",
+   "who": "安妮",
+   "text": "眉毛挑起，眼睛睁大，嘴唇张合幅度大，下巴微抬。"
+  },
+  {
+   "t": 134.5,
+   "end": null,
+   "type": "gaze",
+   "who": "安妮",
+   "text": "直视吉姆·哈克的眼睛，未移开。"
+  },
+  {
+   "t": 135.5,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "嘴角下撇，眼神微敛，随后低下头把茶杯举到嘴边喝茶。"
+  },
+  {
+   "t": 136.0,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "从安妮脸上移开视线，低头看自己的茶杯。"
+  },
+  {
+   "t": 137.0,
+   "end": 139.5,
+   "type": "sound",
+   "who": "",
+   "text": "画外响起一阵明显的现场观众笑声。"
+  },
+  {
+   "t": 137.5,
+   "end": null,
+   "type": "action",
+   "who": "安妮",
+   "text": "合上烟盒盖，随手放回茶几上，长叹一口气，撑着膝盖站起身，转身向画面右侧的沙发走去。镜头随之向右轻微摇移。"
+  },
+  {
+   "t": 139.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "Oh, Jim, I've had it. Would you pop out and get some?（哦，吉姆，我受够了。你能不能出去买点？）开头带一声长叹，语气疲惫，后半句语调略软。"
+  },
+  {
+   "t": 140.5,
+   "end": null,
+   "type": "action",
+   "who": "安妮",
+   "text": "走到沙发旁，一边说话一边坐到沙发上，身体略向前倾。"
+  },
+  {
+   "t": 142.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到吉姆·哈克单人中近景，正面平视固定机位。他坐在扶手椅中央，双手端着茶杯和杯碟停在胸前，背后是扶手椅高靠背和木柜一角，室内平光。"
+  },
+  {
+   "t": 142.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Sorry, love. Daren't leave the phone.（抱歉，亲爱的。我可不敢离开电话。原声含love，字幕略去。）声音温和，语速不快。"
+  },
+  {
+   "t": 143.0,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "眉毛略微向上挑起，嘴角微抿，说完后眼睛略微向下眨动。"
+  },
+  {
+   "t": 143.2,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "朝画面右侧（安妮所在方向）看去，说完后视线略向下方偏转。"
+  },
+  {
+   "t": 145.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到安妮单人中近景，正面略偏左固定机位。安妮坐在沙发上，身体略向右斜，左手搭在膝上，背后是条纹墙面和一盏带灯罩的台灯。"
+  },
+  {
+   "t": 145.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "Look, if the PM wants you to be in the stupid cabinet, the PM will phone back if you're out. Or you can phone back.（听着，如果首相想让你进什么愚蠢内阁的话，你不在的话首相会再打来的。或者你可以给他打回去。）语气急促，重读\"stupid cabinet\"。"
+  },
+  {
+   "t": 146.5,
+   "end": null,
+   "type": "expression",
+   "who": "安妮",
+   "text": "双眉紧蹙，说\"stupid\"时嘴巴张大、脸部肌肉收紧，随后嘴角向下。"
+  },
+  {
+   "t": 147.0,
+   "end": null,
+   "type": "gaze",
+   "who": "安妮",
+   "text": "一直盯着画面左侧（吉姆·哈克方向），中间短暂停顿眨眼。"
+  },
+  {
+   "t": 151.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回吉姆·哈克单人中近景，与22.5秒机位构图一致。他仍坐在扶手椅上，手端茶杯。"
+  },
+  {
+   "t": 151.6,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Darling, the whole point is that I ran the campaign against the PM for the leadership. If I'm out, well... who knows.（亲爱的，关键是我发起过反对首相竞选党魁的运动。如果我出去了，嗯……谁知道呢。）前半句语速较快、加重语气；说到\"well... who knows\"时语速放慢，声音略低。"
+  },
+  {
+   "t": 153.0,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "眉头抬高，眼睛睁大，嘴角微撇；说到\"who knows\"时双肩微耸，眼神下垂。"
+  },
+  {
+   "t": 154.0,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "先直视画面右侧的安妮，说到\"well... who knows\"时视线向下移开，落到茶杯附近。"
+  },
+  {
+   "t": 157.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回安妮单人中近景，机位构图与25.5秒一致。"
+  },
+  {
+   "t": 157.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "I could take a message.（我可以转话。）语速平稳，尾音略微上扬。"
+  },
+  {
+   "t": 157.5,
+   "end": null,
+   "type": "expression",
+   "who": "安妮",
+   "text": "眉毛上扬，眼睛睁大，头微微向一侧偏。"
+  },
+  {
+   "t": 157.5,
+   "end": null,
+   "type": "gaze",
+   "who": "安妮",
+   "text": "直视画面左侧的吉姆·哈克。"
+  },
+  {
+   "t": 158.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回吉姆·哈克单人中近景。他正举起茶杯准备喝茶。"
+  },
+  {
+   "t": 159.0,
+   "end": 163.5,
+   "type": "sound",
+   "who": "",
+   "text": "客厅里突然响起清脆急促的老式电话铃声，连续响了两声多。"
+  },
+  {
+   "t": 159.2,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "原本平静的脸瞬间僵住，眼睛睁大，嘴唇微张，茶杯停在嘴边。"
+  },
+  {
+   "t": 159.3,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "迅速猛地转头看向画面左侧（电话所在方向）。"
+  },
+  {
+   "t": 160.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到客厅大全景，机位位于画面左下角书桌后方，前景左侧是黑色老式座机电话和笔记本。中景吉姆·哈克从扶手椅上弹起，后景右侧安妮坐在沙发上。光线明亮均匀。"
+  },
+  {
+   "t": 160.6,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "There it is.（来了。）声音急促、音量不大。"
+  },
+  {
+   "t": 160.8,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "手忙脚乱把茶杯和杯碟往茶几上一放（发出瓷器碰撞声），立刻起身大步跨向画面左下角的书桌。"
+  },
+  {
+   "t": 161.5,
+   "end": null,
+   "type": "action",
+   "who": "安妮",
+   "text": "坐在后景沙发上没有起身，身体坐直，双手交叠放在腿上，头转向画面左侧看着吉姆·哈克跑向电话。"
+  },
+  {
+   "t": 163.0,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "走到书桌前，右手一把抓起黑色听筒举到右耳边，电话铃声戛然而止。"
+  },
+  {
+   "t": 163.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Hello... yes, speaking...（你好……是的，请讲……）声音立刻变得洪亮、正式、带点急切。"
+  },
+  {
+   "t": 165.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到吉姆·哈克单人中近景，平视固定机位。他站在书架前，右手握着黑色听筒贴在右耳，背后是装满精装书的木质书架和门框。"
+  },
+  {
+   "t": 166.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Oh, it's you, Michael...（哦，是你啊，迈克尔……）音调明显降下来，语速变慢。"
+  },
+  {
+   "t": 166.2,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "原本上扬的眉毛一下子垮下来，嘴角下拉，神情松懈，头微低。"
+  },
+  {
+   "t": 166.5,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "视线垂向桌面，随后侧转看向书架方向。"
+  },
+  {
+   "t": 167.0,
+   "end": 168.8,
+   "type": "sound",
+   "who": "",
+   "text": "画外响起现场观众笑声。"
+  },
+  {
+   "t": 169.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "No, I haven't had a call, have you had a call?（不，我还没接到电话呢，你接到了吗？）语气平缓，略带询问。"
+  },
+  {
+   "t": 171.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Bill's had a call?（比尔接到电话了？）音调骤然拔高，身体向前倾。"
+  },
+  {
+   "t": 171.2,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "眼睛睁大，眉头紧锁，嘴微张。"
+  },
+  {
+   "t": 172.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "What's he got? Europe?（他得到什么差事了？欧洲？）语速紧促，\"Europe?\"音调上扬。"
+  },
+  {
+   "t": 174.5,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "把听筒从耳边移开一点，转头朝画面右侧（安妮方向）喊话。"
+  },
+  {
+   "t": 174.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Bill's got Europe.（比尔得了欧洲。）声音清晰，面向安妮。"
+  },
+  {
+   "t": 175.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到安妮单人中近景，固定机位。她坐在沙发上，双手捧着茶杯和杯碟放在胸前。"
+  },
+  {
+   "t": 175.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "Lucky Europe.（幸运的欧洲。）语气平淡，尾音略微拉长。"
+  },
+  {
+   "t": 176.0,
+   "end": null,
+   "type": "expression",
+   "who": "安妮",
+   "text": "眉毛微挑，嘴角没有笑意，说完后眼珠略微向旁边一转。"
+  },
+  {
+   "t": 176.2,
+   "end": null,
+   "type": "gaze",
+   "who": "安妮",
+   "text": "先看向画面左侧的吉姆·哈克，随后视线短暂移向右侧，再转回左侧。"
+  },
+  {
+   "t": 177.0,
+   "end": 178.5,
+   "type": "sound",
+   "who": "",
+   "text": "画外响起现场观众笑声。"
+  },
+  {
+   "t": 178.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "I didn't know Bill could speak French.（我不知道比尔会说法语。注：字幕译作「比尔会说法语吗？/ Does Bill speak French?」，与原声略有出入。）语调上扬。"
+  },
+  {
+   "t": 179.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回吉姆·哈克单人中近景，机位构图与45.5秒一致。他拿着听筒面向右侧。"
+  },
+  {
+   "t": 180.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "He can hardly speak English.（他连英语都说不好。）语气平直干脆，说完立刻把听筒放回耳边。"
+  },
+  {
+   "t": 180.2,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "面无表情，嘴唇微抿，随即转头低眼。"
+  },
+  {
+   "t": 181.0,
+   "end": 182.8,
+   "type": "sound",
+   "who": "",
+   "text": "画外响起一阵较大的现场观众笑声。"
+  },
+  {
+   "t": 182.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Yeah, I'll call you back if I hear anything. Right... Bye.（好，我一有消息就给你打过去。好的……再见。）语速平稳，声音略低。"
+  },
+  {
+   "t": 185.5,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "低头把黑色听筒放回电话机座上，发出“咔嗒”一声。"
+  },
+  {
+   "t": 186.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回客厅大全景，机位与40.5秒一致。吉姆·哈克站在前景书桌旁，随后转身往回走；安妮坐在后景右侧沙发上喝茶。"
+  },
+  {
+   "t": 187.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "吉姆·哈克长长地呼出一口气（叹气声）。"
+  },
+  {
+   "t": 187.2,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "双手垂在身侧，慢步走回扶手椅旁，准备坐下。"
+  },
+  {
+   "t": 187.5,
+   "end": null,
+   "type": "action",
+   "who": "安妮",
+   "text": "坐在沙发上端起茶杯喝了一口，视线跟着吉姆·哈克移动。"
+  },
+  {
+   "t": 189.8,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "刚弯腰把臀部沾到扶手椅垫上。"
+  },
+  {
+   "t": 190.0,
+   "end": 192.0,
+   "type": "sound",
+   "who": "",
+   "text": "电话铃声再次急促响起。"
+  },
+  {
+   "t": 190.2,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "像装了弹簧一样立刻从椅子上弹起，左手举起向上挥了一下（手指交叉的手势），大步冲回书桌前抓起听筒。"
+  },
+  {
+   "t": 191.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Fingers crossed.（祷告吧。）声音洪亮，边跑边说。"
+  },
+  {
+   "t": 192.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到吉姆·哈克单人中近景，机位构图与45.5秒一致，书架在背景。"
+  },
+  {
+   "t": 192.6,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Hello? Yes, speaking...（你好？是的，请讲……）声音饱满、急切，带着明显的期待感。"
+  },
+  {
+   "t": 193.0,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "脸上堆起笑容，眉毛上扬，眼睛发亮。"
+  },
+  {
+   "t": 194.5,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "笑容瞬间消失，嘴角拉直，眉头皱起，眼神定住。"
+  },
+  {
+   "t": 195.5,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "把听筒从耳边挪开，转头朝画面右侧（安妮方向）说话。"
+  },
+  {
+   "t": 195.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "It's the Gas Board.（是气暖部。）声音低沉、干瘪。"
+  },
+  {
+   "t": 196.5,
+   "end": 199.0,
+   "type": "sound",
+   "who": "",
+   "text": "画外响起一阵热烈的现场观众笑声。"
+  },
+  {
+   "t": 197.0,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "从右侧收回视线，低头看着电话线，又把听筒贴回耳边。"
+  },
+  {
+   "t": 199.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Good Lord, man, that was weeks ago.（上帝啊，老兄，那都是几周前的事了。）音量提高，语速变快，左手叉腰。"
+  },
+  {
+   "t": 200.5,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "眉头紧锁，嘴角向下，脑袋随着说话轻轻晃动。"
+  },
+  {
+   "t": 201.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Yeah, well, would you mind, I'm waiting for a rather important call...（行了，你不介意的话，我在等一个很重要的电话……）语速急促，声音略显不耐。"
+  },
+  {
+   "t": 204.5,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "听对方说话时视线飘向左侧，眉头越皱越紧。"
+  },
+  {
+   "t": 206.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Look, Mr. Franklin, there happened to be a general election yesterday...（听着，弗兰克林先生，昨天正好有一场大选……）声音略微放缓，带点咬字强调。"
+  },
+  {
+   "t": 209.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Oh, you voted for the other side, did you?（哦，你投的是另一方，是吗？）音调突然扬起，眼睛睁大。"
+  },
+  {
+   "t": 210.5,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "眉毛高高挑起，嘴角微撇，头略微后仰。"
+  },
+  {
+   "t": 212.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "画外响起现场观众的轻笑声。"
+  },
+  {
+   "t": 213.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "How on earth did you manage to get to the polling booth on the right day?（你究竟怎么才能在正确的日期找到投票点的？）语速平稳，重读\"right day\"。"
+  },
+  {
+   "t": 216.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "画外响起现场观众笑声。"
+  },
+  {
+   "t": 216.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Two assistants, three returns for spare parts?（带着两个助手，来回跑了三次拿备用零件？注：字幕中文误译为「找空位」，原声为spare parts。）语调带讽刺起伏，说完嘴角抿起。"
+  },
+  {
+   "t": 219.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "画外响起现场观众笑声。"
+  },
+  {
+   "t": 219.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Look, Mr. Franklin... No, frankly Franklin, I don't care if the whole central heating system collapses in ruins. I have got to get off this phone, goodbye!（听着，弗兰克林先生……不，说实话弗兰克林，我才不关心整个中央取暖系统会不会垮成废墟。我必须要挂电话了，再见！）音量明显拔高，语速极快，身体前倾，左手在身前摆动，最后一句几乎是喊出来的。"
+  },
+  {
+   "t": 222.0,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "脸部涨红紧绷，眉头拧成一团，嘴唇张合幅度大，眼神直盯下方。"
+  },
+  {
+   "t": 227.0,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "用力把黑色听筒重重扣回电话机座上，发出响亮的“砰”的一声。"
+  },
+  {
+   "t": 227.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到安妮单人中近景，固定机位。她靠在沙发背上，左手托着左脸颊，面朝画面左侧。"
+  },
+  {
+   "t": 228.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "They won't come now.（他们现在不会过来了。）语调平淡，尾音略微上扬。"
+  },
+  {
+   "t": 228.2,
+   "end": null,
+   "type": "expression",
+   "who": "安妮",
+   "text": "眉毛微挑，嘴唇轻启，神情平静。"
+  },
+  {
+   "t": 228.2,
+   "end": null,
+   "type": "gaze",
+   "who": "安妮",
+   "text": "直视画面左侧（吉姆·哈克方向）。"
+  },
+  {
+   "t": 229.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回吉姆·哈克单人中近景。他站在书桌前，正在整理情绪。"
+  },
+  {
+   "t": 229.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "If the PM gives me Consumer Affairs, they'll come.（如果首相把消费者事务部给我，他们就会来了。注：字幕简译为「如果我去了消费者事务部他们就会来了」。）语气坚定，一边说一边抬起右手向后捋了捋头发。"
+  },
+  {
+   "t": 231.0,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "右手理完头发刚放下。"
+  },
+  {
+   "t": 232.0,
+   "end": 234.5,
+   "type": "sound",
+   "who": "",
+   "text": "室内突然响起一阵急促的门铃声（与电话铃音色不同，更像持续的电铃蜂鸣声），同时画外响起现场观众笑声。"
+  },
+  {
+   "t": 232.5,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "猛地俯身去抓书桌上的电话听筒。"
+  },
+  {
+   "t": 233.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回客厅大全景，机位与40.5秒一致。前景左侧吉姆·哈克趴在书桌前拿着听筒，左手不停按压电话机座上的挂机键；后景右侧安妮正从沙发上起身。"
+  },
+  {
+   "t": 233.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Hello? Hello? Hello!（你好？喂？喂！）声音越来越大，语气焦急。"
+  },
+  {
+   "t": 234.5,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "左手反复拍打按压电话机上的压簧，试图接通。"
+  },
+  {
+   "t": 235.5,
+   "end": null,
+   "type": "action",
+   "who": "安妮",
+   "text": "从沙发上站起身，向前走了两步，停在茶几旁面向吉姆·哈克。"
+  },
+  {
+   "t": 236.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "Darling, that was the front door.（亲爱的，那是前门门铃。注：字幕作「亲爱的是门铃响 / Darling, that was the front doorbell.」。）声音清晰，语调平稳。"
+  },
+  {
+   "t": 237.0,
+   "end": 239.5,
+   "type": "sound",
+   "who": "",
+   "text": "画外响起一阵大笑声。"
+  },
+  {
+   "t": 237.5,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "手里仍举着电话听筒，猛地转头向后看向安妮，动作定格。"
+  },
+  {
+   "t": 238.0,
+   "end": null,
+   "type": "action",
+   "who": "安妮",
+   "text": "站在画面右后方，右手抬起指了指前门方向。"
+  },
+  {
+   "t": 238.5,
+   "end": null,
+   "type": "proximity",
+   "who": "",
+   "text": "吉姆·哈克在前景书桌旁半蹲扭头，安妮站在后景茶几旁，两人相距约三米，隔着茶几和扶手椅对望。"
+  },
+  {
+   "t": 240.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "固定中全景，平视机位。室内客厅兼书房，暖黄室内光与左后方大窗透进的偏冷自然光混合。前景左侧书桌旁坐着吉姆·哈克（正面略偏右），前景桌面摆着黑色座机电话、笔记本和烟灰缸；后景右侧门前站着背对镜头的安妮。全画面景深较大，前后景均清晰。"
+  },
+  {
+   "t": 240.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "罐头观众笑声响起并持续约2秒。"
+  },
+  {
+   "t": 240.0,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "坐在书桌前，右手拿着黑色电话听筒举在耳边，左手抬起去碰左手腕上的手表或袖口，随后把听筒从耳边移开。"
+  },
+  {
+   "t": 240.0,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "低头看着桌上的电话机或手里的听筒。"
+  },
+  {
+   "t": 240.5,
+   "end": null,
+   "type": "action",
+   "who": "安妮",
+   "text": "在后景右侧面向房门站着，右手拧开门把手把门向内拉出一条缝。"
+  },
+  {
+   "t": 241.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "\"It'll be Frank.\"（应该是弗兰克。）音量中等，边开门边回头说，语调平淡。"
+  },
+  {
+   "t": 241.2,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "把电话听筒放回桌上的黑色座机，发出清脆的挂机咔哒声。"
+  },
+  {
+   "t": 241.5,
+   "end": null,
+   "type": "action",
+   "who": "安妮",
+   "text": "把门完全拉开，侧身走出门外，背影消失在门框右侧。"
+  },
+  {
+   "t": 242.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到吉姆·哈克的中近景，正面略偏左，固定机位。背景是木质书架和文件夹，光线柔和均匀，焦点实落在吉姆脸上。"
+  },
+  {
+   "t": 242.6,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "眉头紧锁，眼神向下凝视，嘴唇紧闭，下巴微收，身体前倾。"
+  },
+  {
+   "t": 242.6,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "视线直盯着左下方桌面方向，持续约1秒。"
+  },
+  {
+   "t": 243.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "画外传来两声沉闷的关门声。"
+  },
+  {
+   "t": 243.8,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "听到声音后向后靠回椅背，转头看向画面右侧门口方向，同时抬起左手指向左侧挥了一下又放下，接着左手扶住左侧额角和太阳穴，胳膊肘似撑在椅背或扶手上。"
+  },
+  {
+   "t": 244.5,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "嘴微张，眉眼微垂，单手撑着头，神情看上去有些疲惫或发愁。"
+  },
+  {
+   "t": 244.5,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "视线转向画面左上方，略微向上斜视。"
+  },
+  {
+   "t": 245.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到门口中景，镜头随进门的人向左摇移跟拍。右侧浅色房门被推开，弗兰克走进来，镜头先单拍弗兰克，随他向前走，门后的安妮也进入画面。光线偏暖，焦点跟在弗兰克脸上。"
+  },
+  {
+   "t": 246.0,
+   "end": null,
+   "type": "action",
+   "who": "弗兰克",
+   "text": "右手推开门，大步走进房间，穿着棕色长风衣、戴着黑手套，手里拎着公文包（或深色袋子），进门后顺手开始摘手套。"
+  },
+  {
+   "t": 246.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "弗兰克",
+   "text": "\"Did you know Martin's got the Foreign Office?\"（你知道马丁得了外交部吗？）语速较快，声音洪亮，带着急切感。"
+  },
+  {
+   "t": 247.0,
+   "end": null,
+   "type": "gaze",
+   "who": "弗兰克",
+   "text": "进门后径直看向画面左侧的吉姆·哈克方向。"
+  },
+  {
+   "t": 247.5,
+   "end": null,
+   "type": "action",
+   "who": "安妮",
+   "text": "跟在弗兰克身后走进房间，随手关门，停在后景中间偏右位置。"
+  },
+  {
+   "t": 248.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"Has he?\"（真的吗？）画外音，语调上扬，简短。"
+  },
+  {
+   "t": 249.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "弗兰克",
+   "text": "\"Jack's got Health and Fred's got Energy.\"（杰克得了卫生部，弗雷德得了资源部。）语速依然较快，边说边动作。"
+  },
+  {
+   "t": 249.5,
+   "end": null,
+   "type": "action",
+   "who": "弗兰克",
+   "text": "迅速脱下棕色长风衣，双手把风衣从肩上褪下，露出里面的灰色西装。"
+  },
+  {
+   "t": 250.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "镜头略微拉远/摇定为三人中全景：吉姆·哈克站在画面最左侧（侧面朝右），安妮站在中后景正中（正面偏左），弗兰克站在画面右侧（侧面朝左）。左后方窗户透进白光，室内光线均匀。"
+  },
+  {
+   "t": 250.5,
+   "end": null,
+   "type": "proximity",
+   "who": "",
+   "text": "三人呈三角站位，吉姆与弗兰克面对面相距约两米，安妮站在两人中间略靠后的位置。"
+  },
+  {
+   "t": 251.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "\"Has anyone got Brains?\"（有人得了大脑吗？）语速平稳，声音清晰，末尾略带上扬的发问腔。"
+  },
+  {
+   "t": 251.2,
+   "end": null,
+   "type": "expression",
+   "who": "安妮",
+   "text": "下巴微抬，嘴角平直没有笑意，眼神冷静。"
+  },
+  {
+   "t": 251.2,
+   "end": null,
+   "type": "gaze",
+   "who": "安妮",
+   "text": "先看向右侧的弗兰克，说完后视线略转向左侧的吉姆。"
+  },
+  {
+   "t": 252.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到吉姆·哈克的单人近景，侧面偏右（四分之三侧脸），背景为浅色房门和墙壁。"
+  },
+  {
+   "t": 252.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"What, you mean Education?\"（你是说教育部吗？）（注：字幕作 Do you mean Education?，原声开头带一个轻声 What）语速快，带点脱口而出的反问语气。"
+  },
+  {
+   "t": 252.3,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "眉头微皱，眼神认真地看向右侧，嘴唇快速翕动。"
+  },
+  {
+   "t": 252.3,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "直视画面右侧的安妮。"
+  },
+  {
+   "t": 253.2,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "罐头观众笑声响起，持续约1.5秒。"
+  },
+  {
+   "t": 253.3,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回三人中全景，站位不变。"
+  },
+  {
+   "t": 254.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "\"No, I know what I mean.\"（不是，我知道我什么意思。）语调平静笃定，字正腔圆。"
+  },
+  {
+   "t": 254.2,
+   "end": null,
+   "type": "action",
+   "who": "弗兰克",
+   "text": "右手把脱下来的棕色风衣递给中间的安妮；安妮伸手接过风衣抱在怀里。"
+  },
+  {
+   "t": 255.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"Well, what's left? I mean, what have I got?\"（还剩下什么了？我是说，我还有什么？）声音提高，语速加快，带着焦躁的追问语气。"
+  },
+  {
+   "t": 255.8,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "紧盯着右侧的弗兰克。"
+  },
+  {
+   "t": 257.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "\"Rhythm?\"（韵律？）轻声吐出一个词，语调微扬，说完立刻转身。"
+  },
+  {
+   "t": 257.5,
+   "end": null,
+   "type": "expression",
+   "who": "安妮",
+   "text": "嘴角几乎不动，面无表情地看了一眼吉姆。"
+  },
+  {
+   "t": 258.0,
+   "end": null,
+   "type": "action",
+   "who": "安妮",
+   "text": "抱着弗兰克的风衣转身向后景右侧的房门走去，开门走出房间。"
+  },
+  {
+   "t": 258.2,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "罐头观众大笑，持续约3秒。"
+  },
+  {
+   "t": 259.0,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "先低头看了一眼安妮离开的方向，身体微微前倾，双臂垂在身侧又抬起，随后转向弗兰克。"
+  },
+  {
+   "t": 259.5,
+   "end": null,
+   "type": "proximity",
+   "who": "",
+   "text": "安妮离开后，镜头内只剩吉姆（左）和弗兰克（右）面对面站着，距离约一米半，弗兰克双手自然下垂或微扶衣襟。"
+  },
+  {
+   "t": 260.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"Frank, I have heard absolutely nothing,\"（弗兰克，我一点消息都没有，）声音低沉，重音落在 \"absolutely nothing\" 上。"
+  },
+  {
+   "t": 261.0,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "说话时抬起双手在胸前比划了一下，随后放下，转身准备往扶手椅方向走。"
+  },
+  {
+   "t": 261.0,
+   "end": null,
+   "type": "expression",
+   "who": "弗兰克",
+   "text": "站姿笔直，嘴唇微抿，眼神专注地看着吉姆，显得安静而拘谨。"
+  },
+  {
+   "t": 261.0,
+   "end": null,
+   "type": "gaze",
+   "who": "弗兰克",
+   "text": "视线一直跟着吉姆的动作移动。"
+  },
+  {
+   "t": 263.0,
+   "end": null,
+   "type": "action",
+   "who": "弗兰克",
+   "text": "低头看向右侧茶几/沙发方向，弯腰准备坐下。"
+  },
+  {
+   "t": 263.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"not that it's surprising.\"（一点也不奇怪。）边弯腰坐进扶手椅边说，语调向下沉。"
+  },
+  {
+   "t": 264.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到吉姆·哈克的中近景，正面略偏左，固定机位。他坐在浅褐色布艺扶手椅里，右后方是圆餐桌和一盆粉色盆栽，背景窗户透进明亮的漫射光。"
+  },
+  {
+   "t": 265.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"My whole career is going down the drain and up the spout because the Prime Minister of England is totally unable to reach me on the electric telephone.\"（我的整个职业生涯都在走下坡路、彻底完蛋，因为英格兰首相完全打不通我的电动电话。）（注：字幕省略了 \"and up the spout\" 和 \"of England\"、\"electric\"）语速逐渐加快，音量加大，带着夸张的抱怨语气。"
+  },
+  {
+   "t": 266.0,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "在椅子里调整坐姿，左手往背后摸了摸垫子或衣角，随后向右后方转头看了一眼，说到最后时右手抬起向右侧挥了挥，双手搭在扶手上。"
+  },
+  {
+   "t": 266.5,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "眉头皱起，嘴角向下撇，说话时咬字用力，眼球左右转动。"
+  },
+  {
+   "t": 267.5,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "视线先偏向左下方，接着快速瞟向右侧，再转回正前方偏右（弗兰克方向）。"
+  },
+  {
+   "t": 271.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回客厅中全景，固定机位。吉姆坐在左侧扶手椅里，弗兰克坐在右侧沙发上，中间是摆着茶具和报纸的矮茶几；后景右侧房门打开，安妮正走进来。"
+  },
+  {
+   "t": 271.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "尖锐急促的旧式座机电话铃声突然响起，持续响铃。"
+  },
+  {
+   "t": 271.8,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "听到铃声瞬间眼睛睁大，嘴巴微张，头猛地转向左侧电话方向，随后又向后靠进椅背，闭眼或仰头叹气状。"
+  },
+  {
+   "t": 271.8,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "先急促看向左侧电话，随即转头看向后景门口的安妮。"
+  },
+  {
+   "t": 272.0,
+   "end": null,
+   "type": "gaze",
+   "who": "弗兰克",
+   "text": "身体微前倾，双手放在膝盖上，视线从吉姆转向左侧电话方向，神情紧绷。"
+  },
+  {
+   "t": 272.5,
+   "end": null,
+   "type": "action",
+   "who": "安妮",
+   "text": "关上门，听到铃声后停顿了一下，随即向画面左侧电话桌方向走去。"
+  },
+  {
+   "t": 273.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"You get it, would you, darling?\"（你接吧，好吗，亲爱的？）音量较大，语调拉长，透着不耐烦或无力感。"
+  },
+  {
+   "t": 274.0,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "左手抬起朝电话方向挥了挥，随后用左手扶住额头，整个人瘫靠在扶手椅里。"
+  },
+  {
+   "t": 275.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "镜头向左摇移跟拍安妮，景别收紧为中近景。安妮从吉姆椅子后方绕过，走到左侧书桌前。电话铃声一直在响。"
+  },
+  {
+   "t": 276.5,
+   "end": null,
+   "type": "expression",
+   "who": "安妮",
+   "text": "面色平静，嘴唇紧闭，眉头微蹙，眼神直视前方的电话。"
+  },
+  {
+   "t": 276.5,
+   "end": null,
+   "type": "gaze",
+   "who": "安妮",
+   "text": "低头看着书桌上的黑色座机，伸手去拿听筒。"
+  },
+  {
+   "t": 278.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "电话铃声在听筒被拿起后戛然而止。"
+  },
+  {
+   "t": 278.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到另一处室内办公室的中近景，正面略偏左，固定机位。穿深色西装的BBC工作人员坐在办公桌前，左手拿着黑色听筒贴在耳边，桌上放着电话机；背景是钉满白色纸张和便签的灰色布告板，右侧有带旋钮的广播/通讯设备。光线偏亮、偏冷白。"
+  },
+  {
+   "t": 278.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "\"Hello?\"（你好？）画外电话音，语调平淡微扬。"
+  },
+  {
+   "t": 279.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "BBC工作人员",
+   "text": "\"Hello, this is the BBC. We were wondering if Mr. Hacker would like to be interviewed on the PM program this afternoon?\"（你好，这里是BBC。我们想问一下哈克先生今天下午是否愿意接受我们《PM》节目的采访？）语速流畅标准，礼貌专业，声音清晰。"
+  },
+  {
+   "t": 280.0,
+   "end": null,
+   "type": "expression",
+   "who": "BBC工作人员",
+   "text": "神情自然，说话时眉毛微动，嘴角略带职业性的平和笑意。"
+  },
+  {
+   "t": 280.0,
+   "end": null,
+   "type": "gaze",
+   "who": "BBC工作人员",
+   "text": "视线平视前方略偏右，没有直视镜头。"
+  },
+  {
+   "t": 284.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回安妮的近景，正面略偏左，背景是深色木书架。她右手拿着电话听筒贴在右耳边。"
+  },
+  {
+   "t": 285.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "\"PM?\"（PM？）声音轻，尾音上扬，带着确认和疑惑的语气。"
+  },
+  {
+   "t": 285.0,
+   "end": null,
+   "type": "expression",
+   "who": "安妮",
+   "text": "眼睛微睁，眉头轻皱，表情略显迟疑。"
+  },
+  {
+   "t": 285.0,
+   "end": null,
+   "type": "gaze",
+   "who": "安妮",
+   "text": "视线略微偏向画面右下方（吉姆的方向）。"
+  },
+  {
+   "t": 285.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到客厅中全景，固定机位。安妮站在前景左侧拿着听筒，吉姆坐在中景扶手椅里，弗兰克坐在后景右侧沙发上。"
+  },
+  {
+   "t": 286.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"PM?!\"（首相？！）突然大声喊出，语调极高，充满惊诧和急切。"
+  },
+  {
+   "t": 286.2,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "整个人像弹簧一样从扶手椅里弹起来，快步冲到安妮面前，右手一把从安妮手里夺过电话听筒，顺势站到前景左侧；后景的弗兰克也同时从沙发上站起身。"
+  },
+  {
+   "t": 287.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "罐头观众笑声响起，持续约2秒。"
+  },
+  {
+   "t": 287.5,
+   "end": null,
+   "type": "proximity",
+   "who": "",
+   "text": "吉姆抢过电话后直接挤到前景，与安妮紧挨着站在一起，安妮被挤退半步站在他右后方，弗兰克站在更远处的后景右侧，三人呈纵深排列。"
+  },
+  {
+   "t": 288.0,
+   "end": null,
+   "type": "action",
+   "who": "安妮",
+   "text": "听筒被抢走后，右手仍停在耳边一瞬，随后放下手，微微侧身凑近吉姆，张嘴似乎想提醒什么。"
+  },
+  {
+   "t": 288.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"Hello! Yes, Jim Hacker here...\"（你好！是的，我是吉姆·哈克……）声音洪亮热情，语速急促，带着谄媚/兴奋的腔调。"
+  },
+  {
+   "t": 288.5,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "满脸堆笑，嘴角大大咧开，眉眼舒展，身体微微前倾。"
+  },
+  {
+   "t": 289.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回BBC工作人员的中近景，固定机位。"
+  },
+  {
+   "t": 290.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "BBC工作人员",
+   "text": "\"Are you available this afternoon?\"（你今天下午有空吗？）先轻笑一声，语气轻松礼貌。"
+  },
+  {
+   "t": 290.2,
+   "end": null,
+   "type": "expression",
+   "who": "BBC工作人员",
+   "text": "先咧嘴笑了一下，随后收起笑容认真询问，眉毛微扬。"
+  },
+  {
+   "t": 290.2,
+   "end": null,
+   "type": "gaze",
+   "who": "BBC工作人员",
+   "text": "视线看着前方桌面或虚空处，右手放在桌上。"
+  },
+  {
+   "t": 292.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回客厅三人中全景：吉姆在前景左侧（侧面朝右），安妮在中间（正面偏左），弗兰克在后景右侧（正面）。"
+  },
+  {
+   "t": 292.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"Yes, any time you like! Any time...\"（是的，什么时间都可以！任何时间……）语速很快，语气极其爽快热情。"
+  },
+  {
+   "t": 293.0,
+   "end": null,
+   "type": "action",
+   "who": "安妮",
+   "text": "凑近吉姆身旁，双手在胸前小幅比划，嘴唇动了动，试图插话提醒吉姆，但吉姆转过头没理会她。"
+  },
+  {
+   "t": 293.5,
+   "end": null,
+   "type": "expression",
+   "who": "安妮",
+   "text": "眉头紧皱，嘴唇微张，神情看上去有些着急和无奈。"
+  },
+  {
+   "t": 293.5,
+   "end": null,
+   "type": "gaze",
+   "who": "安妮",
+   "text": "紧盯着吉姆的侧脸。"
+  },
+  {
+   "t": 294.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "罐头观众笑声响起，持续约1秒。"
+  },
+  {
+   "t": 294.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回BBC工作人员的中近景。"
+  },
+  {
+   "t": 295.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "BBC工作人员",
+   "text": "\"We were wondering if perhaps we could interview you?\"（我们想问问也许能否采访你？）语调平稳客气，略微低头。"
+  },
+  {
+   "t": 295.5,
+   "end": null,
+   "type": "expression",
+   "who": "BBC工作人员",
+   "text": "眼神微微下垂，随后抬眼，表情专注。"
+  },
+  {
+   "t": 296.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回客厅三人中全景。"
+  },
+  {
+   "t": 297.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"Oh yes, I'd been hoping you'd call.\"（哦是的，我一直在等您的电话。）语气谦逊而充满期待，声音略放柔。"
+  },
+  {
+   "t": 297.5,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "微微点头，嘴角带着含蓄的笑意，眼睛转向右侧瞟了一眼安妮和弗兰克。"
+  },
+  {
+   "t": 298.0,
+   "end": null,
+   "type": "expression",
+   "who": "安妮",
+   "text": "停止了插话的动作，嘴唇抿紧，眼神直视吉姆，面露困惑与无语之色。"
+  },
+  {
+   "t": 298.0,
+   "end": null,
+   "type": "gaze",
+   "who": "弗兰克",
+   "text": "在后景笔直站着，双手贴在身体两侧，目不转睛地盯着前景的吉姆。"
+  },
+  {
+   "t": 298.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回BBC工作人员的中近景。"
+  },
+  {
+   "t": 299.0,
+   "end": null,
+   "type": "expression",
+   "who": "BBC工作人员",
+   "text": "先咧嘴一笑，显得很满意，随后收起笑容发问。"
+  },
+  {
+   "t": 299.2,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "罐头观众笑声响起，持续约1秒。"
+  },
+  {
+   "t": 300.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "BBC工作人员",
+   "text": "\"Tell me, what job do you think you're likely to get?\"（告诉我，你认为你可能会得到什么职位？）语速中等，带点记者式的好奇与试探。"
+  },
+  {
+   "t": 300.5,
+   "end": null,
+   "type": "gaze",
+   "who": "BBC工作人员",
+   "text": "头部微偏，视线平视前方。"
+  },
+  {
+   "t": 302.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到吉姆·哈克的单人近景，正面略偏左，背景是木书架和相框，固定机位。剪辑节奏加快，转为两人电话正反打单人近景。"
+  },
+  {
+   "t": 303.0,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "笑容瞬间僵住，眉头微蹙，眼神向左下方一滞，嘴微张。"
+  },
+  {
+   "t": 303.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"I beg your pardon?\"（请您再说一遍？）语调轻而错愕，尾音上扬。"
+  },
+  {
+   "t": 304.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回BBC工作人员的中近景。"
+  },
+  {
+   "t": 304.2,
+   "end": null,
+   "type": "expression",
+   "who": "BBC工作人员",
+   "text": "愣了一下，嘴唇微张，眼神略显疑惑，停顿了约2秒。"
+  },
+  {
+   "t": 304.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "罐头观众大笑，持续约2.5秒。"
+  },
+  {
+   "t": 306.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "BBC工作人员",
+   "text": "\"Tell me, what job do you think you're likely to get?\"（告诉我，你觉得你可能会得到哪个职位？）放慢了语速，把 \"job\" 字加重重复了一遍。"
+  },
+  {
+   "t": 307.0,
+   "end": null,
+   "type": "gaze",
+   "who": "BBC工作人员",
+   "text": "微微低头又抬眼看向前方，眉头微皱。"
+  },
+  {
+   "t": 308.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回吉姆·哈克的单人近景。"
+  },
+  {
+   "t": 309.0,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "眼神左右游移，似乎在快速思索，随后挤出一点干笑。"
+  },
+  {
+   "t": 309.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"Hardly for me to say, is it? That's for you to tell me.\"（这不太该由我来说，不是吗？应该是你告诉我。）（注：字幕作 It's hard for me to say, isn't it?，原声为 Hardly for me to say, is it?）语调带着试探和轻微的尴尬笑意。"
+  },
+  {
+   "t": 311.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回BBC工作人员的中近景。"
+  },
+  {
+   "t": 312.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "BBC工作人员",
+   "text": "\"What?\"（什么？）声音短促，充满不解。"
+  },
+  {
+   "t": 312.0,
+   "end": null,
+   "type": "expression",
+   "who": "BBC工作人员",
+   "text": "眉头紧锁成川字，眼睛眯起，嘴微张，明显听糊涂了。"
+  },
+  {
+   "t": 312.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回吉姆·哈克的单人近景。"
+  },
+  {
+   "t": 312.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"What? I mean, well, it's not up to me to say, I mean, that's for the PM to say. I mean, you're the PM's office...\"（什么？我是说，这不是我决定的事啊，我是说，应该是PM决定的。我是说，你是PM办公室的……）语速变快，略显慌乱结巴，说到最后一句时声音放缓。"
+  },
+  {
+   "t": 315.0,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "先是勉强陪笑，说到 \"you're the PM's office\" 时抬眼望向上方，随即整张脸的笑容突然凝固。"
+  },
+  {
+   "t": 318.5,
+   "end": null,
+   "type": "silence",
+   "who": "",
+   "text": "吉姆停止说话，听着电话那头的回应，持续约1.5秒的沉默。"
+  },
+  {
+   "t": 318.8,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "眼睛瞪大，嘴巴微张，眉毛向上挑起，整个人僵在原地，随即眼神黯淡下来。"
+  },
+  {
+   "t": 318.8,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "视线先直视右上方，随即慌乱地向左侧书架方向移开。"
+  },
+  {
+   "t": 320.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"Oh, I see. The, uh... the BBC PM office!\"（哦，我知道了。是那个……BBC的《PM》节目办公室！）声音发干，硬挤出恍然大悟的笑声。"
+  },
+  {
+   "t": 322.5,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "尴尬地大笑起来，身体大幅度前倾低头，头几乎快埋到胸前，不断晃动。"
+  },
+  {
+   "t": 323.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "罐头观众笑声响起，与吉姆的干笑交织，持续约5秒。"
+  },
+  {
+   "t": 323.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"How silly, what a silly mistake. Yes... yes... Goodbye.\"（多傻，多傻的误会啊。是的……是的……再见。）边干笑边说，语速急促，急着结束通话。"
+  },
+  {
+   "t": 324.0,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "脸颊肌肉紧绷，强颜欢笑，眼睛一直低垂着不敢平视，挂电话前嘴角瞬间垮了下来。"
+  },
+  {
+   "t": 328.0,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "弯腰用力把黑色听筒扣回座机上，发出响亮的咔哒声。"
+  },
+  {
+   "t": 328.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到安妮和弗兰克的双人中景，正面平视，固定机位。安妮在左侧，手里端着一个装有茶杯和茶壶的浅绿色托盘；弗兰克在右侧笔直站着。背景是浅色墙面和挂画。"
+  },
+  {
+   "t": 329.0,
+   "end": null,
+   "type": "proximity",
+   "who": "",
+   "text": "安妮与弗兰克并排站在客厅中间，相距约一臂，两人均面朝画面前方偏左（吉姆的方向）。"
+  },
+  {
+   "t": 329.5,
+   "end": null,
+   "type": "expression",
+   "who": "安妮",
+   "text": "嘴角上扬露出克制的微笑，眼神平静地看着吉姆。"
+  },
+  {
+   "t": 329.5,
+   "end": null,
+   "type": "expression",
+   "who": "弗兰克",
+   "text": "嘴微张，眼神略显茫然和尴尬，一动不动地看着吉姆。"
+  },
+  {
+   "t": 330.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "\"Well, I did try and tell you.\"（好吧，我试着告诉过你了。）语调轻快平和，带一点揶揄。"
+  },
+  {
+   "t": 330.5,
+   "end": null,
+   "type": "gaze",
+   "who": "安妮",
+   "text": "直视着吉姆，嘴角始终挂着笑。"
+  },
+  {
+   "t": 331.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回吉姆·哈克的单人近景。"
+  },
+  {
+   "t": 331.8,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "低着头，眼睑下垂，嘴唇紧抿，脸色沉郁。"
+  },
+  {
+   "t": 332.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "旧式电话铃声再次突然响起，急促刺耳。"
+  },
+  {
+   "t": 332.5,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "听到铃声猛地转头瞥了一眼电话，随即厌烦地转过身向右侧走去。镜头随之向右摇移跟拍。"
+  },
+  {
+   "t": 334.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"You answer the bloody thing!\"（你去接这该死的东西！）声音粗重恼火，边走边冲安妮喊。"
+  },
+  {
+   "t": 334.5,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "走到安妮面前，一把接过安妮手里的茶具托盘，转身端着托盘朝后景右侧的房门大步走去；安妮顺手把托盘交给他，转身走向左侧电话桌。"
+  },
+  {
+   "t": 335.0,
+   "end": null,
+   "type": "proximity",
+   "who": "",
+   "text": "两人在画面中擦身而过，交接托盘时距离极近，随即各自背道而驰。"
+  },
+  {
+   "t": 335.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "罐头观众笑声响起，伴随持续的电话铃声。"
+  },
+  {
+   "t": 336.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "镜头向左摇回书桌前，停在安妮的中近景（前景左侧），后景右侧可见吉姆端着托盘推门走出去。"
+  },
+  {
+   "t": 337.0,
+   "end": null,
+   "type": "expression",
+   "who": "安妮",
+   "text": "嘴角带着轻松的微笑，神色从容。"
+  },
+  {
+   "t": 337.5,
+   "end": null,
+   "type": "action",
+   "who": "安妮",
+   "text": "走到书桌前，右手拿起黑色电话听筒贴在右耳边，电话铃声停止。"
+  },
+  {
+   "t": 338.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "\"Hello?\"（你好？）语调礼貌轻柔。"
+  },
+  {
+   "t": 338.5,
+   "end": null,
+   "type": "gaze",
+   "who": "安妮",
+   "text": "视线平视前方，略微偏右，听着电话那头的声音。"
+  },
+  {
+   "t": 340.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "\"Uh, Mrs. Hacker speaking.\"（呃，我是哈克夫人。）语气礼貌正式。"
+  },
+  {
+   "t": 341.8,
+   "end": null,
+   "type": "expression",
+   "who": "安妮",
+   "text": "听到对方说话后，眼睛瞬间亮起，嘴角大大咧开露出灿烂的笑容，头微微向右偏。"
+  },
+  {
+   "t": 342.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "安妮",
+   "text": "\"Oh, congratulations, Prime Minister! It's Annie here.\"（哦，恭喜您，首相！我是安妮。）音量提高，声音清脆喜悦，特意把 \"Prime Minister\" 念得清晰响亮。"
+  },
+  {
+   "t": 345.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "门外突然传来一声巨大的瓷器/托盘摔碎的哐当巨响，紧接着罐头观众爆发出大笑。"
+  },
+  {
+   "t": 345.5,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "在后景右侧猛地推开房门冲回屋里，脚步仓促，伸长左臂直奔安妮手里的电话。"
+  },
+  {
+   "t": 346.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"Give me that phone!\"（给我电话！）声音急促压低又带着命令口吻。"
+  },
+  {
+   "t": 347.0,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "冲到安妮右侧，左手一把接过（几乎是抢过）安妮递过来的听筒，右手顺势扶了一下安妮的手臂。"
+  },
+  {
+   "t": 347.5,
+   "end": null,
+   "type": "proximity",
+   "who": "",
+   "text": "吉姆站在画面右侧，安妮站在画面左侧，两人肩并肩紧挨在一起，安妮侧身仰头看着吉姆。"
+  },
+  {
+   "t": 348.0,
+   "end": null,
+   "type": "expression",
+   "who": "安妮",
+   "text": "满脸灿烂的笑容，嘴角高高扬起，眼神带着笑意和促狭。"
+  },
+  {
+   "t": 348.0,
+   "end": null,
+   "type": "gaze",
+   "who": "安妮",
+   "text": "一直仰着头目不转睛地盯着吉姆的脸，持续到本段结束。"
+  },
+  {
+   "t": 349.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"Hello... Yes... Prime Minister.\"（你好……是的……首相。）声音发颤，带着明显的喘息声，语调恭敬而激动。"
+  },
+  {
+   "t": 350.0,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "微微张嘴喘气，眼睛睁大，眉头先紧后松，嘴角忍不住向上扬起露出欣喜的笑容，不住地点头。"
+  },
+  {
+   "t": 350.0,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "视线先看向左上方，随后低头看了看身旁的安妮，眼神发亮。"
+  },
+  {
+   "t": 352.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"Yes, of course... Yes, I...\"（是的，当然了……是的，我……）声音比刚才更稳，但仍带着急切和兴奋，频频点头。"
+  },
+  {
+   "t": 355.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"Righto.\"（好的。）简短爽快，嘴角含笑。"
+  },
+  {
+   "t": 356.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"I'll be on the next train.\"（我会坐下一班火车的。）语气坚定而郑重，说完略微停顿。"
+  },
+  {
+   "t": 358.0,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "将听筒从耳边拿开，右手伸向左前方把听筒放回座机，随后整个人转向左侧的安妮。"
+  },
+  {
+   "t": 359.0,
+   "end": null,
+   "type": "proximity",
+   "who": "",
+   "text": "吉姆挂完电话立刻面向安妮，两人近距离四目相对，安妮仍仰头微笑看着他，画面在两人对视中结束。"
+  },
+  {
+   "t": 360.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "室内双人中近景，固定机位平拍；安妮在画面左侧、吉姆·哈克在右侧，背景左侧是木质书架，右侧是拉着半透白纱帘的窗户；自然窗光从右后方照入，安妮面部受光较均匀，吉姆·哈克右侧脸和肩膀逆光偏暗；两人面部均在焦内。"
+  },
+  {
+   "t": 360.0,
+   "end": null,
+   "type": "proximity",
+   "who": "吉姆·哈克、安妮",
+   "text": "两人面对面贴近站着，几乎零距离，安妮左手搭在吉姆·哈克右臂上。"
+  },
+  {
+   "t": 360.0,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克、安妮",
+   "text": "安妮仰头直视吉姆·哈克的眼睛，吉姆·哈克低头看着安妮。"
+  },
+  {
+   "t": 360.0,
+   "end": null,
+   "type": "expression",
+   "who": "安妮",
+   "text": "安妮咧嘴大笑，露出上排牙齿，眼角挤出笑纹。"
+  },
+  {
+   "t": 360.5,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克、安妮",
+   "text": "吉姆·哈克张开双臂把安妮紧紧搂进怀里，安妮顺势靠向他的胸口。"
+  },
+  {
+   "t": 361.0,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "吉姆·哈克把脸转向镜头方向，张大嘴大笑，眼睛眯成缝，眉头挤在一起。"
+  },
+  {
+   "t": 361.0,
+   "end": null,
+   "type": "expression",
+   "who": "安妮",
+   "text": "安妮脸颊贴在吉姆·哈克胸前，面向镜头继续大笑，眼睛睁亮。"
+  },
+  {
+   "t": 361.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "吉姆·哈克发出一声短促的喘息/笑声，夹杂衣物摩擦声。"
+  },
+  {
+   "t": 362.0,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "切到室外/半室内的火车站站台，阴天冷色调自然光与顶部日光灯管混合照明，地面微湿。"
+  },
+  {
+   "t": 362.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "全景跟拍，机位在站台前方平拍后退；绿色火车车厢停在画面右后方，站台上方挂着数字牌，吉姆·哈克和弗兰克并肩从后景向镜头走来，周围有多名穿深色大衣、提公文包的通勤乘客；光线整体灰冷平淡，景深较大。"
+  },
+  {
+   "t": 362.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "站台上方悬挂的白色指示牌上写着黑色数字「6」。"
+  },
+  {
+   "t": 362.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "火车站台嘈杂的环境声：金属摩擦、人群脚步声与远处广播/列车声混在一起。"
+  },
+  {
+   "t": 363.0,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克、弗兰克",
+   "text": "吉姆·哈克换穿灰黑格纹长呢大衣、深色围巾、戴黑手套，右手拿着折叠的白色报纸，左手提棕色公文包快步向前走；弗兰克穿棕色长风衣、戴黑手套，双手提着一个较大的棕色旅行袋紧跟在他右后方。"
+  },
+  {
+   "t": 363.5,
+   "end": null,
+   "type": "proximity",
+   "who": "吉姆·哈克、弗兰克",
+   "text": "两人保持约半步到一步的距离同向快步前行，弗兰克略微落后于吉姆·哈克半个身位。"
+  },
+  {
+   "t": 364.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "画外男声（记者/评论员）",
+   "text": "\"Top tip for The Department of Administrative Affairs is Jim Hacker.\"（行政部的一把手热门人选是吉姆·哈克。）语速平稳，带苏格兰口音，像广播或电视新闻连线的解说音质。"
+  },
+  {
+   "t": 364.5,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克、弗兰克",
+   "text": "吉姆·哈克目视前方，嘴微张；弗兰克边走边转头看向右侧和前方，视线四处扫动。"
+  },
+  {
+   "t": 365.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "机位随两人穿过检票口栏杆继续后退，景别从全景逐渐推进至中景；吉姆·哈克穿过闸机走到画面前景中央，弗兰克紧随其后。"
+  },
+  {
+   "t": 366.5,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "吉姆·哈克眉头微皱，嘴唇微张，神情专注地快步往前走。"
+  },
+  {
+   "t": 368.0,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "切到室内地下/半地下出租车落客区，两侧站满排队候车的人群，顶部有白炽灯/日光灯照明。"
+  },
+  {
+   "t": 368.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "高机位俯拍全景，固定机位略微摇镜；一辆黑色伦敦出租车从画面右下方驶离，后方车道上还有两辆黑色出租车跟进，右侧人行道上密密麻麻排着长队，背景中央有金属楼梯通往上方。"
+  },
+  {
+   "t": 368.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "画外男声（主持人）",
+   "text": "\"Kenneth, isn't he on the young side for a Cabinet post?\"（肯尼思，他对于内阁职位来说难道不是很年轻吗？）语气发问，声线与前一位不同，像演播室主持人。"
+  },
+  {
+   "t": 370.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回中近景双人跟拍，机位在吉姆·哈克和弗兰克正前方平拍；吉姆·哈克在画面左中，弗兰克在右后方，背景是排队的乘客和顶部的绿色发光指示牌，焦点在两人脸上，背景略虚。"
+  },
+  {
+   "t": 371.0,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克、弗兰克",
+   "text": "吉姆·哈克先平视前方，随后低头看向自己的左手腕；弗兰克也跟着低头看向吉姆·哈克的手腕。"
+  },
+  {
+   "t": 371.5,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "吉姆·哈克抬起左手臂，拨开大衣袖口看手表。"
+  },
+  {
+   "t": 372.0,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "吉姆·哈克眼皮下垂，嘴角抿直，看表时面无表情。"
+  },
+  {
+   "t": 372.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "画外男声（肯尼思）",
+   "text": "\"Yes, well, he is in his late forties.\"（是啊，不过他已经快五十岁了。）语气略带思索，开头的 \"Yes, well\" 稍有停顿。"
+  },
+  {
+   "t": 374.0,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "切到伦敦唐宁街10号门外街道，阴天室外自然光，灰暗冷调。"
+  },
+  {
+   "t": 374.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "室外全景，机位在街道对侧平拍；黑色砖墙建筑和白色数字「10」的黑色大门在画面中后景，门前站着一名戴高顶警帽的英国警察和十几名拿着相机、麦克风的记者及围观者；一辆黑色伦敦出租车从画面右侧驶入并停在门前。"
+  },
+  {
+   "t": 374.5,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "大门上标有白色数字「10」；驶入的黑色出租车前车牌写着「KHM 642T」。"
+  },
+  {
+   "t": 376.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "画外男声（肯尼思）",
+   "text": "\"But it's certainly a jump up for him.\"（不过这对于他来说绝对是一个飞跃。）说完发出一声轻笑。"
+  },
+  {
+   "t": 378.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至中近景，机位在出租车旁平拍；吉姆·哈克弯腰钻出后座车门，前景右侧有一名背对镜头的记者举着本子和笔，弗兰克在吉姆·哈克身后探头。"
+  },
+  {
+   "t": 378.5,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "吉姆·哈克手里拿着报纸下车，直起身子，随手把车门甩上。"
+  },
+  {
+   "t": 378.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "画外男声（肯尼思）",
+   "text": "\"On the other hand, this department's been a bit of a political graveyard recently.\"（话又说回来，这个部门最近已经快成为政治坟墓了。）语调平稳，说到 \"political graveyard\" 时略加重音。"
+  },
+  {
+   "t": 380.0,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "吉姆·哈克转向记者方向，嘴角上扬露出微笑。"
+  },
+  {
+   "t": 380.0,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克、弗兰克",
+   "text": "吉姆·哈克看向右侧的记者；弗兰克站在车门边，眼睛盯着吉姆·哈克和记者。"
+  },
+  {
+   "t": 381.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "出租车车门「砰」地关上的声音。"
+  },
+  {
+   "t": 382.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至仰拍近景，对准唐宁街10号黑色大门及上方白色半圆形扇窗；大门正缓缓向内关上。"
+  },
+  {
+   "t": 383.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "大门缓缓合拢并「咔嗒」锁上的声音，伴随室外隐约的人群嘈杂声。"
+  },
+  {
+   "t": 384.5,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "黑色大门正中露出清晰的白色数字「10」。"
+  },
+  {
+   "t": 385.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至特写，从一辆黑色大型豪华轿车的镀铬散热格栅和车牌起幅，镜头随之缓慢向左上摇升并拉远，露出后方唐宁街10号门前的记者群；阴天自然光，车身反光清晰。"
+  },
+  {
+   "t": 386.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "黑色豪华轿车前车牌写着「NMK 420L」。"
+  },
+  {
+   "t": 387.5,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克、弗兰克",
+   "text": "唐宁街10号大门打开，吉姆·哈克提着棕色公文包、拿着白纸走出来，弗兰克先快步走向轿车拉车门；一名记者凑到吉姆·哈克面前交谈，门边警察和围观记者在旁看着，闪光灯偶尔亮起。"
+  },
+  {
+   "t": 388.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "画外男声（新闻播音员）",
+   "text": "\"A further group of Cabinet appointments has now been announced from Number Ten.\"（唐宁街10号现已宣布了新一组内阁任命。）播音腔，吐字清晰平稳。"
+  },
+  {
+   "t": 391.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "镜头继续跟着黑色轿车车身微摇，前景是轿车深色车顶和车窗玻璃，隔着车窗框拍到吉姆·哈克弯腰钻进后座，弗兰克随后也绕到另一侧或跟进上车，车外一名戴眼镜男子挥手。"
+  },
+  {
+   "t": 392.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "画外男声（新闻播音员）",
+   "text": "\"The post of Minister of Administrative Affairs goes to Jim Hacker, the former Shadow Minister for Agriculture.\"（行政部大臣的职位授予吉姆·哈克，原影子内阁农业大臣。注：画面英文字幕误拼为 \"Agricultura\"，原声为标准 \"Agriculture\"。）"
+  },
+  {
+   "t": 395.5,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "切至黑色豪华轿车后座车厢内，车窗外是灰白阴天街景，车内光线偏柔和暗淡。"
+  },
+  {
+   "t": 395.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "车内双人中近景，固定机位从前排向后平拍；弗兰克在画面左侧、吉姆·哈克在右侧，透过后车窗可见窗外模糊的行人；两人面部在焦内，窗外虚化。"
+  },
+  {
+   "t": 395.5,
+   "end": null,
+   "type": "proximity",
+   "who": "弗兰克、吉姆·哈克",
+   "text": "两人并排坐在宽敞的后排座椅上，中间留有一小段空隙，身体均略微朝向彼此。"
+  },
+  {
+   "t": 396.0,
+   "end": null,
+   "type": "expression",
+   "who": "弗兰克、吉姆·哈克",
+   "text": "弗兰克咧嘴大笑，露出牙齿，眼睛弯起；吉姆·哈克也面带宽大的笑容，先看向车窗外，随后转向弗兰克。"
+  },
+  {
+   "t": 396.5,
+   "end": null,
+   "type": "gaze",
+   "who": "弗兰克、吉姆·哈克",
+   "text": "弗兰克侧头看着吉姆·哈克笑，接着转向左侧车窗外；吉姆·哈克先看右前方，再转头看弗兰克，然后看向左前方。"
+  },
+  {
+   "t": 397.5,
+   "end": null,
+   "type": "action",
+   "who": "弗兰克",
+   "text": "弗兰克抬起戴着黑手套的右手，朝左前方车窗外挥了挥手。"
+  },
+  {
+   "t": 399.0,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "切至伦敦白厅（Whitehall）宽阔街道，阴天雾蒙蒙的冷灰自然光，街心有一座骑马铜像，红色双层巴士经过。"
+  },
+  {
+   "t": 399.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "室外全景，固定机位平拍；背景是骑马铜像和古典石质建筑，红色双层巴士在后方驶过；黑色轿车（NMK 420L）从画面右下方驶入，向右前方滑行并停在路边，景别随车身驶近变成中景。"
+  },
+  {
+   "t": 400.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "街头汽车引擎声、轮胎摩擦声与刹车声。"
+  },
+  {
+   "t": 404.5,
+   "end": null,
+   "type": "action",
+   "who": "伯纳德·伍列",
+   "text": "一名穿深蓝细条纹三件套西装、白衬衫、深色斜纹领带的年轻至中年男性（伯纳德·伍列）从画面右侧快步跑过来，弯腰拉开车后门。"
+  },
+  {
+   "t": 406.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳德·伍列",
+   "text": "\"Good afternoon, Minister.\"（下午好，大臣。）语气恭敬清晰，声音响亮。"
+  },
+  {
+   "t": 407.0,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克、伯纳德·伍列、劳埃德·普雷查德",
+   "text": "伯纳德·伍列手扶车门退后半步，另一名穿灰色细条纹三件套西装、棕色卷发年轻男性（劳埃德·普雷查德）站在他右侧；吉姆·哈克弯腰从车内钻出。"
+  },
+  {
+   "t": 407.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"Good afternoon.\"（下午好。）声音略低，边下车边回应。"
+  },
+  {
+   "t": 408.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至伯纳德·伍列的单人特写，平拍，背景是灰白色石墙和黑色铁栅栏，背景虚化，面部受阴天散射光均匀照亮。"
+  },
+  {
+   "t": 409.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳德·伍列",
+   "text": "\"Bernard Wooley, Principal Private Secretary.\"（伯纳德·伍列，首席私人秘书。）语速规整，咬字清楚。"
+  },
+  {
+   "t": 409.0,
+   "end": null,
+   "type": "expression",
+   "who": "伯纳德·伍列",
+   "text": "伯纳德·伍列微微低头后抬眼，嘴角抿出克制的浅笑，眉宇平和。"
+  },
+  {
+   "t": 410.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "反打切至吉姆·哈克与弗兰克的双人中近景；吉姆·哈克在右、弗兰克在左，背后是黑色轿车和远处的古典石建筑。"
+  },
+  {
+   "t": 410.5,
+   "end": null,
+   "type": "proximity",
+   "who": "吉姆·哈克、弗兰克",
+   "text": "吉姆·哈克站在车门前，弗兰克紧贴着站在他右侧稍后位置。"
+  },
+  {
+   "t": 410.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"How do you do?\"（你好。）语气温和。"
+  },
+  {
+   "t": 411.0,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克、弗兰克",
+   "text": "吉姆·哈克微笑着点头；弗兰克抿着嘴，面无表情地看着前方。"
+  },
+  {
+   "t": 411.0,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克、弗兰克",
+   "text": "吉姆·哈克看着镜头左前方的伯纳德·伍列；弗兰克眼神直直盯着同一方向。"
+  },
+  {
+   "t": 411.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "反打切至伯纳德·伍列与劳埃德·普雷查德的双人中近景；伯纳德在左、劳埃德在右，背景是石墙和铁栅栏。"
+  },
+  {
+   "t": 412.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳德·伍列",
+   "text": "\"This is Mr. Lloyd Pritchard, Assistant Private Secretary.\"（这位是劳埃德·普雷查德先生，副私人秘书。）边说边侧头示意身旁的劳埃德。"
+  },
+  {
+   "t": 412.5,
+   "end": null,
+   "type": "expression",
+   "who": "劳埃德·普雷查德",
+   "text": "劳埃德·普雷查德嘴角上扬，微微扬起下巴，露出微笑并轻点了一下头。"
+  },
+  {
+   "t": 413.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "劳埃德·普雷查德",
+   "text": "\"Minister.\"（大臣。）声音简短礼貌，同时微微颔首。"
+  },
+  {
+   "t": 414.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "反打切回吉姆·哈克与弗兰克双人中近景。"
+  },
+  {
+   "t": 414.5,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "吉姆·哈克先点头回应，随即右手向左侧的弗兰克比划了一下，并转头看弗兰克。"
+  },
+  {
+   "t": 415.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"Er, this is my political adviser...\"（呃，这是我的政治顾问……）话说到一半略停顿。"
+  },
+  {
+   "t": 416.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至伯纳德·伍列的单人特写，平拍。"
+  },
+  {
+   "t": 416.5,
+   "end": null,
+   "type": "expression",
+   "who": "伯纳德·伍列",
+   "text": "伯纳德·伍列微微前倾身体，嘴角挂着礼貌的笑，眼睛睁大看着对方。"
+  },
+  {
+   "t": 417.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳德·伍列",
+   "text": "\"Oh yes, of course, Mr. Weasel.\"（哦，是的，当然了，威瑟尔先生。注：伯纳德把姓氏读成了 Weasel，意为黄鼠狼。）语气自然热络。"
+  },
+  {
+   "t": 418.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至弗兰克的单人近景，右侧边缘露出吉姆·哈克的肩膀。"
+  },
+  {
+   "t": 418.5,
+   "end": null,
+   "type": "expression",
+   "who": "弗兰克",
+   "text": "弗兰克脸色绷紧，下巴微抬，嘴唇张开干脆地吐出纠正的词。"
+  },
+  {
+   "t": 418.5,
+   "end": null,
+   "type": "gaze",
+   "who": "弗兰克",
+   "text": "弗兰克眼睛直视镜头前方的伯纳德·伍列，没有笑容。"
+  },
+  {
+   "t": 419.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "弗兰克",
+   "text": "\"Wiesel.\"（怀瑟尔/埃瑟尔，原声读作 /ˈwaɪzəl/。）语气短促生硬。"
+  },
+  {
+   "t": 420.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回伯纳德·伍列与劳埃德·普雷查德双人中近景。"
+  },
+  {
+   "t": 420.0,
+   "end": null,
+   "type": "expression",
+   "who": "伯纳德·伍列、劳埃德·普雷查德",
+   "text": "伯纳德·伍列微微弯腰握手（手在画面下方），嘴角咧得更大，眼睛笑眯眯地看着前方；右侧的劳埃德·普雷查德抿着嘴笑，眼神也看向弗兰克方向。"
+  },
+  {
+   "t": 420.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "画外响起现场观众的笑声，持续约2秒。"
+  },
+  {
+   "t": 422.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至高机位俯拍全景，固定机位；黑色轿车停在人行道边，排气管冒出白烟；四人朝画面下方（大楼入口方向）走来。"
+  },
+  {
+   "t": 423.0,
+   "end": null,
+   "type": "action",
+   "who": "伯纳德·伍列、吉姆·哈克、劳埃德·普雷查德、弗兰克",
+   "text": "伯纳德·伍列走在最前面领路，吉姆·哈克紧随其后，劳埃德·普雷查德和弗兰克在稍后方跟着，四人穿过人行道走向镜头。"
+  },
+  {
+   "t": 425.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至侧面跟拍中近景，手持微晃，紧贴吉姆·哈克右侧脸部移动，背景是雾蒙蒙的街道和骑马铜像，随后镜头摇向大楼白色石柱和厚重的木门。"
+  },
+  {
+   "t": 426.0,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "吉姆·哈克边走边抬头看向前方大门，随后微低头迈步进门。"
+  },
+  {
+   "t": 427.5,
+   "end": null,
+   "type": "action",
+   "who": "伯纳德·伍列、吉姆·哈克、弗兰克、劳埃德·普雷查德",
+   "text": "伯纳德·伍列拉开木门让吉姆·哈克先进，自己随后进去，接着弗兰克和劳埃德·普雷查德依次鱼贯而入。"
+  },
+  {
+   "t": 430.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "镜头停留在半开的木门上，缓缓定格在门板贴着的米白色铭牌特写上。"
+  },
+  {
+   "t": 431.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "木门上的米白色牌子印着黑色大写英文：「DEPARTMENT OF ADMINISTRATIVE AFFAIRS」。"
+  },
+  {
+   "t": 432.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳德·伍列",
+   "text": "\"I was the Minister's Principal Private Secretary, of course that was in the last government.\"（我是上届大臣的首席私人秘书，当然那是在上届政府时期。）声音先在画外响起，带有长走廊的轻微回声。"
+  },
+  {
+   "t": 432.5,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "切至政府大楼内部长走廊，地面铺着带黑白回纹边饰的浅灰绿地毯，两侧是深棕色木护墙板与白色墙壁，顶部吊灯照明，光线均匀偏冷。"
+  },
+  {
+   "t": 432.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "高机位略俯拍全景，镜头沿走廊中轴线匀速后退跟拍；吉姆·哈克与伯纳德·伍列并肩走在最前，弗兰克与劳埃德·普雷查德紧跟在后方，走廊右侧有一名穿西装的男子迎面走过。"
+  },
+  {
+   "t": 433.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "多人皮鞋踩在走廊地面上的急促脚步声，伴随轻微回声。"
+  },
+  {
+   "t": 436.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳德·伍列",
+   "text": "\"However if you...\"（不过如果你想……）语气试探，话没说完。"
+  },
+  {
+   "t": 437.0,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "吉姆·哈克抬起左手轻轻拍了一下伯纳德·伍列的右臂，随后把手放下。"
+  },
+  {
+   "t": 437.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"Oh no, no, no. I'm sure you'll be just the thing.\"（哦，不不不。我相信你会非常胜任的。）语速较快，直接接话打断，语气爽快。"
+  },
+  {
+   "t": 439.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳德·伍列",
+   "text": "\"Thank you, Minister, how kind.\"（非常感谢，大臣，您真是仁慈。）语气恭敬平稳，边走边侧头看吉姆·哈克。"
+  },
+  {
+   "t": 440.0,
+   "end": null,
+   "type": "proximity",
+   "who": "吉姆·哈克、伯纳德·伍列",
+   "text": "两人并肩齐步向前走，间距约一臂，随着镜头后退逐渐进入中景。"
+  },
+  {
+   "t": 441.0,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克、伯纳德·伍列",
+   "text": "吉姆·哈克嘴唇微抿，左右打量走廊两侧；伯纳德·伍列面色平淡，目视前方。"
+  },
+  {
+   "t": 442.0,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克、弗兰克",
+   "text": "吉姆·哈克先看向走廊左侧，再看向前方；后方的弗兰克微低头紧跟着，视线落在前两人背影上。"
+  },
+  {
+   "t": 444.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"Where are we all going to?\"（我们大家这是要去哪？）边走边转头问伯纳德·伍列，语气好奇。"
+  },
+  {
+   "t": 446.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳德·伍列",
+   "text": "\"Well, you are going to your office, Minister.\"（嗯，您现在是去您的办公室，大臣。）语气加重了 \"you\" 字。"
+  },
+  {
+   "t": 447.5,
+   "end": null,
+   "type": "action",
+   "who": "劳埃德·普雷查德、弗兰克",
+   "text": "画面左后方，劳埃德·普雷查德伸手轻轻拦住弗兰克，示意他往走廊左侧的门拐进去，弗兰克停步被带离主队。"
+  },
+  {
+   "t": 449.5,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "吉姆·哈克边走边转头向自己右后方瞥了一眼，随即看向伯纳德·伍列。"
+  },
+  {
+   "t": 450.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"What about Frank?\"（弗兰克呢？）语气带疑惑。"
+  },
+  {
+   "t": 451.5,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克、伯纳德·伍列",
+   "text": "吉姆·哈克突然停下脚步，转身朝走廊后方张望；伯纳德·伍列也停住，站在他右侧。"
+  },
+  {
+   "t": 452.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"Where's Frank?\"（弗兰克呢？）声音略提高，带着催问。"
+  },
+  {
+   "t": 453.0,
+   "end": null,
+   "type": "proximity",
+   "who": "吉姆·哈克、伯纳德·伍列",
+   "text": "两人面对面停在走廊中央，伯纳德·伍列伸出右手轻轻搭在吉姆·哈克的左肩/大衣臂上，带他继续往前转。"
+  },
+  {
+   "t": 453.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳德·伍列",
+   "text": "\"Oh, he's being taken care of, Minister.\"（哦，他会被安排好的，大臣。）语气温和从容。"
+  },
+  {
+   "t": 453.5,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克、伯纳德·伍列",
+   "text": "吉姆·哈克眉头微皱，嘴微张，转回头看着伯纳德·伍列；伯纳德·伍列表情平静，微微点头。"
+  },
+  {
+   "t": 455.0,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "切至一间小型室内等候室，灰白墙壁挂着两幅装框画，左侧靠墙是一张深棕色旧皮沙发，前景是一张放着两本杂志的黑色矮茶几，右侧是通往走廊的木门；室内光线偏平淡偏灰。"
+  },
+  {
+   "t": 455.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "室内中全景，固定机位平拍；右侧木门被推开，形成门框构图，劳埃德·普雷查德侧身开门，弗兰克紧跟着走入房间。"
+  },
+  {
+   "t": 455.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "画外响起现场观众笑声，持续约2秒。"
+  },
+  {
+   "t": 456.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "劳埃德·普雷查德",
+   "text": "\"Would you wait here, sir?\"（您可以在这里等着吗，先生？）语气礼貌客气。"
+  },
+  {
+   "t": 457.0,
+   "end": null,
+   "type": "action",
+   "who": "弗兰克、劳埃德·普雷查德",
+   "text": "弗兰克走进房间两步，环视四周后突然转身面对劳埃德·普雷查德；劳埃德·普雷查德站在门边，左手扶着门把手。"
+  },
+  {
+   "t": 457.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "弗兰克",
+   "text": "\"But this is the Waiting Room.\"（但这儿是等待室。）语气诧异带不满。"
+  },
+  {
+   "t": 458.0,
+   "end": null,
+   "type": "proximity",
+   "who": "弗兰克、劳埃德·普雷查德",
+   "text": "两人面对面站着，相距约一米，弗兰克在左、劳埃德·普雷查德在右守着门口。"
+  },
+  {
+   "t": 458.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "劳埃德·普雷查德",
+   "text": "\"Precisely, sir.\"（非常正确，先生。）语气轻快干脆，带着微笑。"
+  },
+  {
+   "t": 459.5,
+   "end": null,
+   "type": "action",
+   "who": "弗兰克",
+   "text": "弗兰克把左手提着的棕色公文包抱到胸前，身体微向前倾。"
+  },
+  {
+   "t": 460.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "弗兰克",
+   "text": "\"But I'm Jim Hacker's special adviser.\"（但我是吉姆·哈克的特别顾问。）语速加快，声调提高。"
+  },
+  {
+   "t": 460.5,
+   "end": null,
+   "type": "expression",
+   "who": "劳埃德·普雷查德",
+   "text": "劳埃德·普雷查德扬起下巴，面带礼貌的微笑，身体微微后仰。"
+  },
+  {
+   "t": 461.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "劳埃德·普雷查德",
+   "text": "\"The Minister now has a whole department to advise him, sir.\"（大臣现在有整个部门来做他的顾问了，先生。）语气平稳圆滑。"
+  },
+  {
+   "t": 463.5,
+   "end": null,
+   "type": "action",
+   "who": "弗兰克",
+   "text": "弗兰克向前跨出半步，逼近劳埃德·普雷查德。"
+  },
+  {
+   "t": 463.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "弗兰克",
+   "text": "\"Look, he needs me.\"（听着，他需要我。）语气急切强硬。"
+  },
+  {
+   "t": 464.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "劳埃德·普雷查德",
+   "text": "\"Of course he does, sir. But until the Minister sends for you, would you be so good as to wait?\"（当然了，先生。不过在大臣叫您之前，烦请您在这里等着好吗？）语速流利，笑意不减，边说边向后退到门外。"
+  },
+  {
+   "t": 467.0,
+   "end": null,
+   "type": "gaze",
+   "who": "弗兰克、劳埃德·普雷查德",
+   "text": "弗兰克瞪着劳埃德·普雷查德；劳埃德·普雷查德说完转身离开，视线移向走廊。"
+  },
+  {
+   "t": 467.5,
+   "end": null,
+   "type": "action",
+   "who": "劳埃德·普雷查德、弗兰克",
+   "text": "劳埃德·普雷查德退出门外顺手带上门；弗兰克立刻快步冲向木门，但门已经「砰」地关上，他停在门前背对镜头。"
+  },
+  {
+   "t": 469.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "木门关上的声音，紧接着画外响起现场观众的笑声。"
+  },
+  {
+   "t": 470.5,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "切至宽敞典雅的大臣办公室：高挑的拱形/方格大窗透出窗外古典建筑，室内有深木色护墙板、雕花壁炉、书架、两张棕色真皮切斯特菲尔德扶手椅、茶几和宽大办公桌，顶部挂黄铜吊灯；暖色室内光与冷色窗光混合。"
+  },
+  {
+   "t": 470.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "室内全景，固定机位平拍；吉姆·哈克已脱掉格纹大衣和围巾，身穿深色西装、白衬衫、深色领带，提着棕色公文包从后方木门走入画面中景，伯纳德·伍列跟在后方门边站定。"
+  },
+  {
+   "t": 471.5,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "吉姆·哈克边走边抬头环顾办公室的吊灯、窗户和家具。"
+  },
+  {
+   "t": 472.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳德·伍列",
+   "text": "\"Er, sherry, Minister?\"（呃，来杯雪利酒吗，大臣？）声音从后方传来，语气恭敬。"
+  },
+  {
+   "t": 473.5,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "吉姆·哈克走到前景棕色皮椅旁，弯腰把棕色公文包放在放着报纸的矮茶几上。"
+  },
+  {
+   "t": 474.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"Jim.\"（吉姆。）声音清晰干脆。"
+  },
+  {
+   "t": 475.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳德·伍列",
+   "text": "\"Oh, gin.\"（哦，金酒/杜松子酒。注：画面中文字幕误译为「峨鸡尾酒」，原声为 \"Oh, gin.\"，把 Jim 听成了 Gin。）语气恍然，略带迟疑。"
+  },
+  {
+   "t": 475.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至中景，机位在办公桌后方斜拍吉姆·哈克；前景是办公桌上的黑色旧式电话和文件盒，背景是壁炉、壁炉上的时钟、挂画和玻璃书柜；吉姆·哈克站在画面左中，面部受暖光照明。"
+  },
+  {
+   "t": 475.5,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "吉姆·哈克先是微微一愣，嘴角扬起笑着摆手，表情轻松。"
+  },
+  {
+   "t": 476.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "画外响起现场观众的大笑声，持续约2.5秒。"
+  },
+  {
+   "t": 477.0,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "吉姆·哈克抬起双手在胸前指了指自己，又轻轻挥手。"
+  },
+  {
+   "t": 477.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "\"No, no, Jim, Jim. Call me Jim.\"（不，不，吉姆，吉姆。叫我吉姆好了。）笑着连声解释，语速轻快。"
+  },
+  {
+   "t": 479.0,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "吉姆·哈克面向画面右侧的伯纳德·伍列方向，眼神带着笑意看着他。"
+  },
+  {
+   "t": 479.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳德·伍列",
+   "text": "\"Oh...\"（哦……）画外传来伯纳德·伍列一声拉长的回应，紧接着观众再次发出笑声，画面结束。"
+  },
+  {
+   "t": 480.0,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "办公室室内，暖黄室内灯光，深色木门与花纹壁纸，右侧有深色木质办公桌和靠背椅，背景靠墙小柜上摆着台灯和酒杯、酒瓶。"
+  },
+  {
+   "t": 480.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中全景，固定机位平视。伯纳德·伍列站在画面中左的深色木门前，前景右侧有一把木椅靠背和办公桌一角，光线柔和均匀，焦点实焦在伯纳德身上。"
+  },
+  {
+   "t": 480.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "背景响起约1.5秒的现场观众笑声。"
+  },
+  {
+   "t": 480.0,
+   "end": null,
+   "type": "expression",
+   "who": "伯纳德·伍列",
+   "text": "嘴角上扬露出微笑，双手在身前交握。"
+  },
+  {
+   "t": 480.0,
+   "end": null,
+   "type": "gaze",
+   "who": "伯纳德·伍列",
+   "text": "朝画面左下方（吉姆·哈克方向）看去。"
+  },
+  {
+   "t": 481.0,
+   "end": null,
+   "type": "action",
+   "who": "伯纳德·伍列",
+   "text": "转身向右后方的酒柜走去，背对镜头拿起酒瓶准备倒酒。"
+  },
+  {
+   "t": 481.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳德·伍列",
+   "text": "Well, I think if it's all the same to you, I would prefer to call you Minister, Minister.（嗯，我想如果对于您来说都是一样的话，我还是更愿意叫你大臣，大臣。）语气平稳恭敬，语速适中。"
+  },
+  {
+   "t": 483.5,
+   "end": null,
+   "type": "action",
+   "who": "伯纳德·伍列",
+   "text": "一手拿着酒瓶，一手端着小酒杯，转身朝画面左侧走来。"
+  },
+  {
+   "t": 484.0,
+   "end": null,
+   "type": "gaze",
+   "who": "伯纳德·伍列",
+   "text": "转过头看向画面左侧。"
+  },
+  {
+   "t": 484.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至吉姆·哈克的中近景，固定机位略仰拍平视。吉姆站在画面中央偏左，背后左侧是带金框的画，右侧是深色木质书柜，光线从左上方打来，面部受光均匀。"
+  },
+  {
+   "t": 484.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Minister, Minister?（大臣，大臣？）语调上扬，略带停顿。"
+  },
+  {
+   "t": 485.0,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "微张嘴，眉头轻挑，嘴角略微僵住。"
+  },
+  {
+   "t": 485.0,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "视线看向画面右侧（伯纳德方向）。"
+  },
+  {
+   "t": 486.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "背景响起约1.5秒的观众笑声。"
+  },
+  {
+   "t": 486.5,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "嘴角上扬笑起来，眼睛微微眯起，头向右侧偏了一下。"
+  },
+  {
+   "t": 486.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Oh, quite, quite. I see what you mean.（哦，是的，是的。我明白你的意思了。）边笑边说，语气轻快。"
+  },
+  {
+   "t": 488.0,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "微微低头，又抬起头。"
+  },
+  {
+   "t": 488.5,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "视线先向下看了一眼，随后抬眼看向画面右侧。"
+  },
+  {
+   "t": 488.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Does that mean I have to call you Private Secretary, Private Secretary?（那是不是意味着我需要叫你私人助理，私人助理？原声比字幕多出Does that mean）语气平静，尾音略微上扬。"
+  },
+  {
+   "t": 491.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至全景，固定机位平视。吉姆·哈克站在画面左侧皮沙发旁，侧身朝右；伯纳德·伍列从画面右后方端着两杯酒走上前。背景是大窗户、吊灯和深色木门，室内整体偏暖暗。"
+  },
+  {
+   "t": 491.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "背景响起约1.5秒的观众笑声。"
+  },
+  {
+   "t": 491.8,
+   "end": null,
+   "type": "proximity",
+   "who": "",
+   "text": "吉姆·哈克站在左侧沙发旁不动，伯纳德·伍列从右侧较远处一步步走向吉姆，两人距离由数米缩短至一臂左右。"
+  },
+  {
+   "t": 492.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳德·伍列",
+   "text": "No, do call me Bernard.（不，请叫我伯纳德。）边走边说，语气自然。"
+  },
+  {
+   "t": 493.8,
+   "end": null,
+   "type": "action",
+   "who": "伯纳德·伍列",
+   "text": "走到吉姆面前，伸出右手将一杯酒递给吉姆。"
+  },
+  {
+   "t": 494.0,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "伸出右手接过酒杯。"
+  },
+  {
+   "t": 494.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Thank you, Bernard.（谢谢，伯纳德。）声音略轻。"
+  },
+  {
+   "t": 495.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳德·伍列",
+   "text": "You're most welcome, Minister.（请不要客气，大臣。）"
+  },
+  {
+   "t": 496.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Cheers, Bernard.（干杯，伯纳德。字幕未译出此句）举起酒杯向伯纳德示意。"
+  },
+  {
+   "t": 496.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳德·伍列",
+   "text": "Your health, Minister.（为你的健康，大臣。）举起右手酒杯与吉姆隔空致意。"
+  },
+  {
+   "t": 497.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "两人同时将酒杯送到嘴边喝了一口，吉姆·哈克仰头喝下，伯纳德·伍列小口啜饮。"
+  },
+  {
+   "t": 498.0,
+   "end": null,
+   "type": "gaze",
+   "who": "",
+   "text": "两人举杯时互相看了一眼，喝酒时视线各自略微移开。"
+  },
+  {
+   "t": 499.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至吉姆·哈克的特写，固定机位平视。吉姆在画面中央，背后是暗色调书柜，面部从左侧受光。"
+  },
+  {
+   "t": 499.8,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "抿着嘴回味了一下，嘴角微动，轻叹一声“Ah”。"
+  },
+  {
+   "t": 500.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Well, what now?（那，接下来是什么？）语调平缓，略带询问。"
+  },
+  {
+   "t": 500.5,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "先低头看了一下，说话时抬眼看向画面右侧。"
+  },
+  {
+   "t": 501.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回全景，固定机位。吉姆·哈克站在左侧，伯纳德·伍列站在画面中央偏右。后景右侧的深色木门被推开。"
+  },
+  {
+   "t": 502.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "响起开门声与脚步声。"
+  },
+  {
+   "t": 502.2,
+   "end": null,
+   "type": "action",
+   "who": "汉弗莱·阿博柏",
+   "text": "推开后景的木门走进办公室，左手夹着一叠厚厚的浅色文件夹，顺手关上门。"
+  },
+  {
+   "t": 502.5,
+   "end": null,
+   "type": "gaze",
+   "who": "",
+   "text": "伯纳德·伍列和吉姆·哈克同时转头看向后景进门的汉弗莱·阿博柏。"
+  },
+  {
+   "t": 503.5,
+   "end": null,
+   "type": "action",
+   "who": "伯纳德·伍列",
+   "text": "朝门的方向迎了两步，随后退到两人中间偏后位置。"
+  },
+  {
+   "t": 503.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳德·伍列",
+   "text": "Ah, Minister, allow me to present Sir Humphrey Appleby, Permanent Under-Secretary of State and Head of the D.A.A.（啊，大臣，请允许我介绍汉弗莱·阿博柏爵士，常务次长以及行政事务部的负责人。字幕译为“先生”，原声为Sir）语气正式响亮。"
+  },
+  {
+   "t": 506.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "关门声响起。"
+  },
+  {
+   "t": 507.5,
+   "end": null,
+   "type": "action",
+   "who": "汉弗莱·阿博柏",
+   "text": "大步向前走，高高举起右手伸向吉姆·哈克。"
+  },
+  {
+   "t": 508.5,
+   "end": null,
+   "type": "proximity",
+   "who": "",
+   "text": "汉弗莱·阿博柏走到吉姆·哈克面前约一臂距离，伯纳德·伍列退站在两人后方中间位置，形成三人三角站位。"
+  },
+  {
+   "t": 509.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Hello, Sir Humphrey.（你好，汉弗莱爵士。）边说边伸出右手。"
+  },
+  {
+   "t": 509.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱·阿博柏",
+   "text": "Hello, and welcome.（你好，欢迎。）声音洪亮热情，与吉姆·哈克握手。"
+  },
+  {
+   "t": 510.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "吉姆·哈克与汉弗莱·阿博柏握手，两人身体都略微前倾。"
+  },
+  {
+   "t": 510.5,
+   "end": null,
+   "type": "expression",
+   "who": "",
+   "text": "吉姆·哈克与汉弗莱·阿博柏脸上均露出大大的笑容。"
+  },
+  {
+   "t": 511.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Thank you, Sir Humphrey.（谢谢，汉弗莱爵士。）"
+  },
+  {
+   "t": 512.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳德·伍列",
+   "text": "I believe you know each other.（我相信你们认识对方。）在两人后方插话，语气轻缓。"
+  },
+  {
+   "t": 512.5,
+   "end": null,
+   "type": "action",
+   "who": "伯纳德·伍列",
+   "text": "在后方微微探身，随后退后半步。"
+  },
+  {
+   "t": 513.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "镜头略微向前推进至双人中景，吉姆·哈克在左，汉弗莱·阿博柏在右，面对面站立，伯纳德·伍列退出画面。背景是大窗户与窗帘，光线从后方窗户透入，两人侧脸受室内光照明。"
+  },
+  {
+   "t": 514.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱·阿博柏",
+   "text": "Yes, we did cross swords when the Minister gave me a grilling over the estimates in the Public Accounts Committee last year.（是的，我们的确交锋过，去年大臣在公共账目委员会上就预算问题对我严加盘问。字幕省略了中间部分）语速较快，语气轻快。"
+  },
+  {
+   "t": 514.5,
+   "end": null,
+   "type": "gaze",
+   "who": "",
+   "text": "吉姆·哈克与汉弗莱·阿博柏保持对视，吉姆中途低头看了一眼手里的酒杯。"
+  },
+  {
+   "t": 515.0,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "听汉弗莱说话时嘴角上扬，露出微笑，微微点头。"
+  },
+  {
+   "t": 518.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "I wouldn't say that.（我可不会这么说。）语气带笑。"
+  },
+  {
+   "t": 519.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱·阿博柏",
+   "text": "You came up with all the questions I hoped nobody would ask.（你问了所有我不希望任何人问的问题。）语气带着赞许的腔调。"
+  },
+  {
+   "t": 520.0,
+   "end": null,
+   "type": "expression",
+   "who": "汉弗莱·阿博柏",
+   "text": "眉梢微扬，嘴角挂着笑意，说话时头部轻微晃动。"
+  },
+  {
+   "t": 522.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至吉姆·哈克的特写，固定机位略微侧拍，吉姆面朝右侧，背景虚化为书柜。"
+  },
+  {
+   "t": 522.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Well, Opposition's about asking awkward questions.（嗯，反对党就是要提棘手的问题。字幕译为“对手就是要提问的”，漏了awkward）语气平稳，略显认真。"
+  },
+  {
+   "t": 523.0,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "笑容收敛，嘴唇微抿，神情趋于平淡。"
+  },
+  {
+   "t": 523.0,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "直视画面右侧的汉弗莱。"
+  },
+  {
+   "t": 524.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至汉弗莱·阿博柏的特写，固定机位略微侧拍，汉弗莱面朝左侧，背景虚化。"
+  },
+  {
+   "t": 525.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱·阿博柏",
+   "text": "And Government's about not answering them.（而政府就是不回答这些问题。）语速不紧不慢，声音平稳。"
+  },
+  {
+   "t": 525.2,
+   "end": null,
+   "type": "expression",
+   "who": "汉弗莱·阿博柏",
+   "text": "嘴角微抿，眼皮微微低垂，随后睁开眼睛看向左侧。"
+  },
+  {
+   "t": 526.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "背景响起约1.5秒的观众笑声。"
+  },
+  {
+   "t": 526.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回吉姆·哈克的特写，机位同前。"
+  },
+  {
+   "t": 527.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Well, you answered all mine, anyway.（嗯，不管怎样，你回答了我所有的问题。）边笑边说。"
+  },
+  {
+   "t": 527.5,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "嘴角向两侧拉开，露出笑意，下巴微抬。"
+  },
+  {
+   "t": 528.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回汉弗莱·阿博柏的特写，机位同前。"
+  },
+  {
+   "t": 529.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱·阿博柏",
+   "text": "I'm glad you thought so, Minister.（我很高兴你这样想，大臣。）声音温和，尾音微微上扬。"
+  },
+  {
+   "t": 529.2,
+   "end": null,
+   "type": "expression",
+   "who": "汉弗莱·阿博柏",
+   "text": "嘴角大幅上扬，露出明显的微笑，头向右转去。"
+  },
+  {
+   "t": 529.5,
+   "end": null,
+   "type": "gaze",
+   "who": "汉弗莱·阿博柏",
+   "text": "先看着吉姆，说完话立刻将视线转向画面右侧（伯纳德方向）。"
+  },
+  {
+   "t": 530.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至全景，固定机位。吉姆·哈克在左，汉弗莱·阿博柏在中间，伯纳德·伍列站在右侧办公桌旁。"
+  },
+  {
+   "t": 530.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "背景响起约2.5秒的热烈观众笑声。"
+  },
+  {
+   "t": 531.0,
+   "end": null,
+   "type": "action",
+   "who": "汉弗莱·阿博柏",
+   "text": "转身走向右侧的伯纳德·伍列，伸手从伯纳德手中接过一杯酒，随后转身回到吉姆·哈克面前。"
+  },
+  {
+   "t": 532.5,
+   "end": null,
+   "type": "proximity",
+   "who": "",
+   "text": "汉弗莱·阿博柏走回吉姆·哈克身旁，伯纳德·伍列也跟着向前走了两步，三人再次聚拢。"
+  },
+  {
+   "t": 533.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱·阿博柏",
+   "text": "Good luck.（祝你好运。）举起酒杯向吉姆·哈克示意。"
+  },
+  {
+   "t": 533.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "吉姆·哈克与汉弗莱·阿博柏碰杯，随后各自喝了一口。伯纳德·伍列站在右侧端着酒杯看着他们。"
+  },
+  {
+   "t": 534.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至吉姆·哈克的特写，机位平视，吉姆手里举着小酒杯在嘴边。"
+  },
+  {
+   "t": 535.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Now, who else is in this Department?（那么，还有谁在这个部门？）语气轻松随意。"
+  },
+  {
+   "t": 535.0,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "嘴角带笑，眉宇舒展。"
+  },
+  {
+   "t": 535.0,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "看着画面右侧的汉弗莱。"
+  },
+  {
+   "t": 536.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至三人中景，固定机位。吉姆·哈克在左，侧身向右；汉弗莱·阿博柏在中间，正面微侧向左；伯纳德·伍列在右，正面站立。光线柔和均匀。"
+  },
+  {
+   "t": 536.8,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "仰头将杯中酒喝下，随后放下酒杯拿着。"
+  },
+  {
+   "t": 537.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱·阿博柏",
+   "text": "Well briefly, sir, I am the Permanent Under-Secretary of State, known as the Permanent Secretary.（简而言之，先生，我是常务次长，也就是常任秘书。）语速平稳清晰，像在背诵。"
+  },
+  {
+   "t": 538.0,
+   "end": null,
+   "type": "expression",
+   "who": "伯纳德·伍列",
+   "text": "站在右侧微微低头看着地面，面无表情。"
+  },
+  {
+   "t": 541.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱·阿博柏",
+   "text": "Woolley here is your Principal Private Secretary.（这里的伍列是你的首席私人秘书。）说话时头向右侧的伯纳德微微偏了一下。"
+  },
+  {
+   "t": 542.0,
+   "end": null,
+   "type": "expression",
+   "who": "伯纳德·伍列",
+   "text": "听到自己名字时抬起头，嘴角上扬露出礼貌的微笑，微微颔首。"
+  },
+  {
+   "t": 542.0,
+   "end": null,
+   "type": "gaze",
+   "who": "伯纳德·伍列",
+   "text": "视线转向左侧的吉姆·哈克。"
+  },
+  {
+   "t": 543.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱·阿博柏",
+   "text": "I too have a Principal Private Secretary, and he is the Principal Private Secretary to the Permanent Secretary.（我也有一个首席私人秘书，而他是常任秘书的首席私人秘书。）语速逐渐加快，吐字清晰流畅。"
+  },
+  {
+   "t": 546.0,
+   "end": null,
+   "type": "expression",
+   "who": "伯纳德·伍列",
+   "text": "嘴角仍保持微弱笑意，头略微偏向一侧听着。"
+  },
+  {
+   "t": 547.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至吉姆·哈克的特写，固定机位平视。"
+  },
+  {
+   "t": 547.8,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "原本嘴角带着一丝笑意，随后笑容迅速消失，嘴唇紧闭，眉头微微收紧，眼神发直。"
+  },
+  {
+   "t": 548.0,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "目不转睛地盯着画面右侧的汉弗莱。"
+  },
+  {
+   "t": 548.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱·阿博柏",
+   "text": "Directly responsible to me are ten Deputy Secretaries,（画外音：直接受我管辖的有十个常务副秘书长，）语速很快，一气呵成。"
+  },
+  {
+   "t": 549.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "背景响起约2秒的观众笑声。"
+  },
+  {
+   "t": 551.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至汉弗莱·阿博柏的特写，固定机位平视，汉弗莱在画面中央，左手仍夹着文件夹的一角露在右下角。"
+  },
+  {
+   "t": 551.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱·阿博柏",
+   "text": "eighty-seven Under-Secretaries, and two hundred and nineteen Assistant Secretaries. Directly responsible to the Principal Private Secretaries are plain Private Secretaries, and the Prime Minister will be appointing two Parliamentary Under-Secretaries, and you will be appointing your own Parliamentary Private Secretary.（87个副秘书长和219个秘书助理。直接受首席私人秘书管辖的是普通私人秘书，首相会给你指定两个国会副次长，然后你会指定你自己的国会私人秘书。注：原声为plain Private Secretaries，字幕误作Parliamentary Private Secretaries）语速极快、连贯不断，中途几乎没有停顿。"
+  },
+  {
+   "t": 554.0,
+   "end": null,
+   "type": "expression",
+   "who": "汉弗莱·阿博柏",
+   "text": "额头抬起出现抬头纹，眉毛随语调上下起伏，神情一本正经。"
+  },
+  {
+   "t": 558.0,
+   "end": null,
+   "type": "gaze",
+   "who": "汉弗莱·阿博柏",
+   "text": "视线主要看向画面左侧的吉姆，偶尔向下瞥一眼或略微转动眼珠。"
+  },
+  {
+   "t": 565.5,
+   "end": null,
+   "type": "expression",
+   "who": "汉弗莱·阿博柏",
+   "text": "说完最后一句后闭上嘴，嘴角向一侧轻轻一撇，露出一个轻微的微笑。"
+  },
+  {
+   "t": 565.8,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "背景响起约1.5秒的观众笑声。"
+  },
+  {
+   "t": 566.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回三人中景，固定机位，站位同前。"
+  },
+  {
+   "t": 567.0,
+   "end": null,
+   "type": "proximity",
+   "who": "",
+   "text": "三人依然保持原距离站立，吉姆在左、汉弗莱在中、伯纳德在右，手里都拿着小酒杯。"
+  },
+  {
+   "t": 567.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Can they all type?（他们都会打字吗？）语速平缓，声音清晰。"
+  },
+  {
+   "t": 568.0,
+   "end": null,
+   "type": "expression",
+   "who": "",
+   "text": "吉姆·哈克说完后咧嘴大笑；汉弗莱·阿博柏和伯纳德·伍列听到后也都张嘴笑起来，伯纳德笑得头略微后仰。"
+  },
+  {
+   "t": 568.2,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "背景响起约2秒的观众笑声。"
+  },
+  {
+   "t": 569.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至汉弗莱·阿博柏的特写，机位平视。"
+  },
+  {
+   "t": 570.0,
+   "end": null,
+   "type": "expression",
+   "who": "汉弗莱·阿博柏",
+   "text": "低头浅笑了一下，随后抬起头收敛笑容。"
+  },
+  {
+   "t": 570.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱·阿博柏",
+   "text": "None of us can type, Minister. Mrs. McKay types.（我们没一个会打字，大臣。麦肯夫人打字。）语气一本正经，略带停顿。"
+  },
+  {
+   "t": 572.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "背景响起约1秒的观众笑声。"
+  },
+  {
+   "t": 573.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱·阿博柏",
+   "text": "She is the Secretary.（她是秘书。）语气加重在“the Secretary”上。"
+  },
+  {
+   "t": 574.0,
+   "end": null,
+   "type": "expression",
+   "who": "汉弗莱·阿博柏",
+   "text": "说完微微歪头，嘴角抿起，眉毛上挑。"
+  },
+  {
+   "t": 574.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "背景响起约1.5秒的观众笑声。"
+  },
+  {
+   "t": 575.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至吉姆·哈克的特写，机位平视，右侧边缘可见汉弗莱举起的酒杯一角。"
+  },
+  {
+   "t": 576.0,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "嘴角挂着笑，眼神亮着看向右侧。"
+  },
+  {
+   "t": 576.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Pity, we could have opened an agency.（真可惜，我们都能开个代理处了。）语气轻松调侃。"
+  },
+  {
+   "t": 577.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回三人中景，固定机位。"
+  },
+  {
+   "t": 578.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱·阿博柏",
+   "text": "Very droll, sir.（非常幽默，先生。）举起酒杯向吉姆示意，脸上带着笑。"
+  },
+  {
+   "t": 578.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳德·伍列",
+   "text": "Yes, very, very amusing, sir.（是的，非常非常有趣，先生。）几乎同时附和，边说边笑，身体微微前倾。"
+  },
+  {
+   "t": 580.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至吉姆·哈克的特写，机位平视。"
+  },
+  {
+   "t": 580.8,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "先是笑着轻哼了一声，随后笑容淡去，神情变得平淡。"
+  },
+  {
+   "t": 581.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Yeah, I suppose they all say that, do they?（是啊，我想他们都这么说，对吧？）语气略微低沉下来。"
+  },
+  {
+   "t": 582.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至汉弗莱·阿博柏的特写，机位平视。"
+  },
+  {
+   "t": 582.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱·阿博柏",
+   "text": "Certainly not, Minister.（当然不是，大臣。）立刻回答，语调上扬拉长。"
+  },
+  {
+   "t": 583.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "背景响起短暂的观众笑声。"
+  },
+  {
+   "t": 584.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "汉弗莱·阿博柏",
+   "text": "Not quite all.（并不是全部。）声音放轻，略作停顿后补了一句。"
+  },
+  {
+   "t": 585.0,
+   "end": null,
+   "type": "expression",
+   "who": "汉弗莱·阿博柏",
+   "text": "嘴角向上勾起，露出一个意味深长的微笑，眼神直视左侧。"
+  },
+  {
+   "t": 585.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "背景响起约1.5秒的观众笑声。"
+  },
+  {
+   "t": 586.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至全景，固定机位随后向右摇镜跟拍。吉姆·哈克在左，汉弗莱·阿博柏在中，伯纳德·伍列在右。"
+  },
+  {
+   "t": 586.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Right, now then, to business.（好，那么现在，该谈正事了。）语气变得干脆利落，音量提高。"
+  },
+  {
+   "t": 587.0,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "低头弯腰从茶几旁拎起棕色公文包，右手仍端着酒杯，大步朝画面右侧的办公桌走去。"
+  },
+  {
+   "t": 588.5,
+   "end": null,
+   "type": "proximity",
+   "who": "",
+   "text": "吉姆·哈克率先走到右侧办公桌后，汉弗莱·阿博柏和伯纳德·伍列跟在后面走到办公桌前方站定，桌子将吉姆与另外两人隔开。"
+  },
+  {
+   "t": 589.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Now, you'll have to forgive me if I'm a bit blunt, but that's the sort of chap I am.（现在，如果我说话有点直，请你们原谅，不过我就是这种人。注：字幕将blunt误译为“迟钝”）边走边说，语气坦率响亮。"
+  },
+  {
+   "t": 590.5,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "绕到办公桌后，把酒杯放在桌上，将公文包重重放在桌面上。"
+  },
+  {
+   "t": 592.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "公文包落在木桌上的闷响。"
+  },
+  {
+   "t": 593.5,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "双手扶着办公椅扶手准备坐下，汉弗莱·阿博柏和伯纳德·伍列站在桌前看着他。"
+  },
+  {
+   "t": 594.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Frankly, this depart...（坦白说，这个部……）话说到一半停住。"
+  },
+  {
+   "t": 594.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至吉姆·哈克的中景，固定机位正面平视。吉姆坐在办公桌后的高背皮椅上，桌上摆着台灯、电话、公文包和酒杯，背后是花纹壁纸和挂画。"
+  },
+  {
+   "t": 595.0,
+   "end": null,
+   "type": "action",
+   "who": "吉姆·哈克",
+   "text": "坐下后身体左右扭动了一下，低头看了看椅子两侧的扶手和坐垫。"
+  },
+  {
+   "t": 595.5,
+   "end": null,
+   "type": "expression",
+   "who": "吉姆·哈克",
+   "text": "眉头微皱，嘴唇微撇。"
+  },
+  {
+   "t": 596.0,
+   "end": null,
+   "type": "gaze",
+   "who": "吉姆·哈克",
+   "text": "视线先看向右侧椅背，又低头看向椅子下方。"
+  },
+  {
+   "t": 596.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉姆·哈克",
+   "text": "Don't care for this chair very much.（我不太喜欢这把椅子。注：原声为Don't care for this chair very much，字幕作This chair's a bit...）语气含糊嘟囔，声音变低。"
+  },
+  {
+   "t": 597.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至过肩中全景，机位在吉姆·哈克右后方，吉姆的背影和侧脸在画面右侧前景，汉弗莱·阿博柏（左）和伯纳德·伍列（中）站在办公桌另一侧面对吉姆。"
+  },
+  {
+   "t": 598.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "伯纳德·伍列",
+   "text": "We can change it, Minister.（我们可以换一个，大臣。）语气恭敬平稳。"
+  },
+  {
+   "t": 598.5,
+   "end": null,
+   "type": "expression",
+   "who": "",
+   "text": "伯纳德·伍列神情平静微倾身；汉弗莱·阿博柏嘴角紧闭，面无表情地站着。"
+  },
+  {
+   "t": 598.5,
+   "end": null,
+   "type": "gaze",
+   "who": "",
+   "text": "伯纳德·伍列与汉弗莱·阿博柏均注视着坐在办公桌后的吉姆·哈克。"
+  }
+ ],
+ "chunks": [
+  {
+   "chunk": 0,
+   "t0": 0,
+   "dur": 120,
+   "files": [
+    "v_0.mp4"
+   ],
+   "in": 48571,
+   "out": 7910,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 82,
+   "secs": 109.3
+  },
+  {
+   "chunk": 1,
+   "t0": 120,
+   "dur": 120,
+   "files": [
+    "v_120.mp4"
+   ],
+   "in": 31049,
+   "out": 9210,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 129,
+   "secs": 98.3
+  },
+  {
+   "chunk": 2,
+   "t0": 240,
+   "dur": 120,
+   "files": [
+    "v_240.mp4"
+   ],
+   "in": 48583,
+   "out": 10758,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 170,
+   "secs": 147.4
+  },
+  {
+   "chunk": 3,
+   "t0": 360,
+   "dur": 120,
+   "files": [
+    "v_360.mp4"
+   ],
+   "in": 17093,
+   "out": 10500,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 143,
+   "secs": 134.0
+  },
+  {
+   "chunk": 4,
+   "t0": 480,
+   "dur": 120,
+   "files": [
+    "v_480.mp4"
+   ],
+   "in": 36076,
+   "out": 8952,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 148,
+   "secs": 109.9
+  }
+ ],
+ "roster": [
+  {
+   "label": "吉姆·哈克",
+   "look": "中年白人男性，短棕发微秃，穿深色三件套西装、白衬衫与深色领带。"
+  },
+  {
+   "label": "伯纳德·伍列",
+   "look": "年轻至中年白人男性，棕色短发偏分，穿深蓝色细条纹三件套西装、白衬衫、深色斜纹领带。"
+  },
+  {
+   "label": "汉弗莱·阿博柏",
+   "look": "中年白人男性，棕色微卷短发、发际线较高，穿深色细条纹三件套西装、浅蓝色衬衫、深色领带，左手常夹着一叠浅色文件夹。"
+  }
+ ]
+}

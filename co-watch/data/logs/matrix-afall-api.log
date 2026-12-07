@@ -1,0 +1,13 @@
+subs pack 211
+{"chunk": 0, "t0": 5220, "dur": 120, "files": ["v_5220.mp4"], "in": 12882, "out": 1161, "usd": 0.01402, "backend": "vertex-ai", "ok": true, "n": 23, "secs": 17.5}
+{"chunk": 1, "t0": 5340, "dur": 120, "files": ["v_5340.mp4"], "in": 13093, "out": 3146, "usd": 0.02162, "backend": "vertex-ai", "ok": true, "n": 57, "secs": 42.0}
+{"chunk": 2, "t0": 5460, "dur": 120, "files": ["v_5460.mp4"], "in": 13457, "out": 3207, "usd": 0.02212, "backend": "vertex-ai", "ok": true, "n": 43, "secs": 39.5}
+{"chunk": 3, "t0": 5580, "dur": 120, "files": ["v_5580.mp4"], "in": 13004, "out": 4210, "usd": 0.02554, "backend": "ai-studio", "ok": true, "n": 68, "secs": 65.7}
+{"chunk": 4, "t0": 5700, "dur": 120, "files": ["v_5700.mp4"], "in": 13233, "out": 3994, "usd": 0.0249, "backend": "vertex-ai", "ok": true, "n": 49, "secs": 28.9}
+{"chunk": 5, "t0": 5820, "dur": 30, "files": ["v_5820.mp4"], "in": 4107, "out": 1099, "usd": 0.0072, "backend": "vertex-ai", "ok": true, "n": 18, "secs": 16.6}
+{"chunk": 0, "t0": 5220, "dur": 120, "files": ["f_5220_01.jpg", "f_5220_02.jpg", "f_5220_03.jpg", "f_5220_04.jpg", "f_5220_05.jpg", "f_5220_06.jpg", "f_5220_07.jpg"], "in": 9679, "out": 1530, "usd": 0.013, "backend": "vertex-ai", "ok": true, "n": 24, "secs": 14.1}
+{"chunk": 1, "t0": 5340, "dur": 120, "files": ["f_5340_01.jpg", "f_5340_02.jpg", "f_5340_03.jpg", "f_5340_04.jpg", "f_5340_05.jpg", "f_5340_06.jpg", "f_5340_07.jpg"], "in": 9911, "out": 2435, "usd": 0.01656, "backend": "vertex-ai", "ok": true, "n": 35, "secs": 16.6}
+{"chunk": 2, "t0": 5460, "dur": 120, "files": ["f_5460_01.jpg", "f_5460_02.jpg", "f_5460_03.jpg", "f_5460_04.jpg", "f_5460_05.jpg", "f_5460_06.jpg", "f_5460_07.jpg"], "in": 10240, "out": 3156, "usd": 0.01952, "backend": "vertex-ai", "ok": true, "n": 38, "secs": 23.0}
+{"chunk": 3, "t0": 5580, "dur": 120, "files": ["f_5580_01.jpg", "f_5580_02.jpg", "f_5580_03.jpg", "f_5580_04.jpg", "f_5580_05.jpg", "f_5580_06.jpg", "f_5580_07.jpg"], "in": 10090, "out": 5050, "usd": 0.02651, "backend": "vertex-ai", "ok": true, "n": 74, "secs": 33.5}
+{"chunk": 4, "t0": 5700, "dur": 120, "files": ["f_5700_01.jpg", "f_5700_02.jpg", "f_5700_03.jpg", "f_5700_04.jpg", "f_5700_05.jpg", "f_5700_06.jpg", "f_5700_07.jpg"], "in": 10016, "out": 4179, "usd": 0.02318, "backend": "vertex-ai", "ok": true, "n": 61, "secs": 31.6}
+{"chunk": 5, "t0": 5820, "dur": 30, "files": ["f_5820_01.jpg", "f_5820_02.jpg"], "in": 3576, "out": 1487, "usd": 0.00826, "backend": "vertex-ai", "ok": true, "n": 21, "secs": 15.4}

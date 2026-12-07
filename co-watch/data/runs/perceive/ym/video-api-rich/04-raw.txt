@@ -1,0 +1,515 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "全景，伯纳德站在门前，双手交叠在身前，哈克在画外"
+    },
+    {
+      "t": "1.0",
+      "type": "action",
+      "text": "伯纳德转身走向右侧边柜，拿起酒瓶和玻璃杯倒酒",
+      "who": "伯纳德"
+    },
+    {
+      "t": "1.5",
+      "type": "dialogue",
+      "text": "Well, I think if it means all the same to you, I would prefer to call you Minister, Minister.（我想如果对于您来说都是一样的话，我还是更愿意叫你大臣，大臣。）",
+      "who": "伯纳德"
+    },
+    {
+      "t": "4.8",
+      "type": "shot",
+      "text": "切至哈克的中近景，他身穿黑色三件套西装，神情有些困惑"
+    },
+    {
+      "t": "5.3",
+      "type": "dialogue",
+      "text": "Minister, Minister?（大臣，大臣？）",
+      "who": "哈克"
+    },
+    {
+      "t": "6.8",
+      "type": "expression",
+      "text": "哈克眉毛一扬，嘴角带笑，仰头笑了一声",
+      "who": "哈克"
+    },
+    {
+      "t": "7.2",
+      "type": "dialogue",
+      "text": "Oh, quite, quite. I see what you mean.（哦，是的，是的，我明白你的意思了。）",
+      "who": "哈克"
+    },
+    {
+      "t": "9.2",
+      "type": "dialogue",
+      "text": "Does that mean I have to call you Private Secretary, Private Secretary?（这意味着我需要叫你私人秘书，私人秘书？）",
+      "who": "哈克"
+    },
+    {
+      "t": "11.8",
+      "type": "shot",
+      "text": "切回全景，哈克站在左侧沙发旁，伯纳德端着两杯酒走过来"
+    },
+    {
+      "t": "12.5",
+      "type": "dialogue",
+      "text": "No. Do call me Bernard.（不，请叫我伯纳德。）",
+      "who": "伯纳德"
+    },
+    {
+      "t": "13.6",
+      "type": "dialogue",
+      "text": "Thank you, Bernard.（谢谢，伯纳德。）",
+      "who": "哈克"
+    },
+    {
+      "t": "14.5",
+      "type": "proximity",
+      "text": "伯纳德走到哈克面前递上一杯酒，两人面对面站立，相距约一步",
+      "who": "伯纳德"
+    },
+    {
+      "t": "15.3",
+      "type": "dialogue",
+      "text": "You're most welcome. Your health, Minister.（不客气。祝您健康，大臣。）",
+      "who": "伯纳德"
+    },
+    {
+      "t": "16.8",
+      "type": "dialogue",
+      "text": "Cheers, Bernard.（干杯，伯纳德。）",
+      "who": "哈克"
+    },
+    {
+      "t": "17.8",
+      "type": "action",
+      "text": "两人同时举杯抿了一口酒",
+      "who": "哈克"
+    },
+    {
+      "t": "20.1",
+      "type": "shot",
+      "text": "切至哈克近景，哈克咽下酒，目光向左下方思索"
+    },
+    {
+      "t": "20.8",
+      "type": "dialogue",
+      "text": "Well, what now?（那接下来呢？）",
+      "who": "哈克"
+    },
+    {
+      "t": "22.0",
+      "type": "shot",
+      "text": "切回全景，伯纳德转头看向门口，门被推开，汉弗莱手拿文件夹走进来"
+    },
+    {
+      "t": "23.8",
+      "type": "dialogue",
+      "text": "Ah, Minister, allow me to present Sir Humphrey Appleby,（啊，大臣，请允许我介绍汉弗莱·阿博柏爵士，）",
+      "who": "伯纳德"
+    },
+    {
+      "t": "26.3",
+      "type": "dialogue",
+      "text": "Permanent Under-Secretary of State and Head of the D.A.A.（常务次官兼行政事务部主管。）",
+      "who": "伯纳德"
+    },
+    {
+      "t": "28.5",
+      "type": "action",
+      "text": "汉弗莱快步走上前，伸出右手与哈克握手",
+      "who": "汉弗莱"
+    },
+    {
+      "t": "29.2",
+      "type": "dialogue",
+      "text": "Hello, Sir Humphrey.（你好，汉弗莱爵士。）",
+      "who": "哈克"
+    },
+    {
+      "t": "29.8",
+      "type": "dialogue",
+      "text": "Hello, and welcome.（你好，欢迎。）",
+      "who": "汉弗莱"
+    },
+    {
+      "t": "31.2",
+      "type": "shot",
+      "text": "切至三人中景，哈克与汉弗莱对视握手，伯纳德站在两人中间偏后"
+    },
+    {
+      "t": "32.0",
+      "type": "dialogue",
+      "text": "Thank you.（谢谢。）",
+      "who": "哈克"
+    },
+    {
+      "t": "32.8",
+      "type": "dialogue",
+      "text": "I believe you know each other.（我相信你们彼此认识。）",
+      "who": "伯纳德"
+    },
+    {
+      "t": "34.5",
+      "type": "dialogue",
+      "text": "Yes, we did cross swords in the Public Accounts Committee, when the Minister gave me a grilling over the estimates in the Public Accounts Committee last year.（是的，我们确实在公共账目委员会上交锋过，去年大臣在账目委员会就预算对我进行过一番盘问。）",
+      "who": "汉弗莱"
+    },
+    {
+      "t": "38.8",
+      "type": "dialogue",
+      "text": "I wouldn't say that.（我倒不会这么说。）",
+      "who": "哈克"
+    },
+    {
+      "t": "40.0",
+      "type": "dialogue",
+      "text": "You came up with all the questions I hope nobody would ask.（你问了所有我不希望任何人问的问题。）",
+      "who": "汉弗莱"
+    },
+    {
+      "t": "42.8",
+      "type": "shot",
+      "text": "切至哈克近景，他带着从容的微笑"
+    },
+    {
+      "t": "43.2",
+      "type": "dialogue",
+      "text": "Well, opposition's about asking awkward questions.（反对党就是要提让人尴尬的问题嘛。）",
+      "who": "哈克"
+    },
+    {
+      "t": "45.0",
+      "type": "shot",
+      "text": "切至汉弗莱近景，他微笑着注视哈克"
+    },
+    {
+      "t": "45.2",
+      "type": "dialogue",
+      "text": "And Government is about not answering them.（而政府就是负责不回答它们。）",
+      "who": "汉弗莱"
+    },
+    {
+      "t": "47.0",
+      "type": "shot",
+      "text": "切回哈克近景，哈克哈哈轻笑"
+    },
+    {
+      "t": "47.5",
+      "type": "dialogue",
+      "text": "Well, you answered all mine, anyway.（不管怎样，你回答了我所有的问题。）",
+      "who": "哈克"
+    },
+    {
+      "t": "48.8",
+      "type": "shot",
+      "text": "切回汉弗莱近景，汉弗莱微笑着点头，神色略带深意"
+    },
+    {
+      "t": "49.1",
+      "type": "dialogue",
+      "text": "I'm glad you thought so, Minister.（我很高兴你这么认为，大臣。）",
+      "who": "汉弗莱"
+    },
+    {
+      "t": "51.0",
+      "type": "shot",
+      "text": "切回全景，汉弗莱转身走到伯纳德身边，伯纳德向他举杯敬酒"
+    },
+    {
+      "t": "52.0",
+      "type": "action",
+      "text": "汉弗莱与伯纳德轻轻握手",
+      "who": "汉弗莱"
+    },
+    {
+      "t": "53.2",
+      "type": "dialogue",
+      "text": "Good luck.（祝你好运。）",
+      "who": "汉弗莱"
+    },
+    {
+      "t": "54.0",
+      "type": "action",
+      "text": "哈克也向汉弗莱举了举杯",
+      "who": "哈克"
+    },
+    {
+      "t": "54.8",
+      "type": "shot",
+      "text": "切至哈克近景，他端着酒杯询问"
+    },
+    {
+      "t": "55.2",
+      "type": "dialogue",
+      "text": "And who else is in this department?（这个部门里还有谁？）",
+      "who": "哈克"
+    },
+    {
+      "t": "56.8",
+      "type": "shot",
+      "text": "切至三人中景，哈克在左侧侧身喝一口酒，汉弗莱站在中间拿文件夹，伯纳德在右侧"
+    },
+    {
+      "t": "57.3",
+      "type": "dialogue",
+      "text": "Well, briefly, sir, I am the Permanent Under-Secretary of State, known as the Permanent Secretary.（简单来说，先生，我是常务次官，即常任秘书。）",
+      "who": "汉弗莱"
+    },
+    {
+      "t": "1:01.8",
+      "type": "dialogue",
+      "text": "Woolley here is your Principal Private Secretary.（这里的伍利是您的首席私人秘书。）",
+      "who": "汉弗莱"
+    },
+    {
+      "t": "1:03.5",
+      "type": "dialogue",
+      "text": "I too have a Principal Private Secretary,（我也有一个首席私人秘书，）",
+      "who": "汉弗莱"
+    },
+    {
+      "t": "1:05.5",
+      "type": "dialogue",
+      "text": "and he is the Principal Private Secretary to the Permanent Secretary.（他是常任秘书的首席私人秘书。）",
+      "who": "汉弗莱"
+    },
+    {
+      "t": "1:08.2",
+      "type": "shot",
+      "text": "切至哈克近景，哈克嘴角泛起一丝微笑倾听"
+    },
+    {
+      "t": "1:09.1",
+      "type": "dialogue",
+      "text": "Directly responsible to me are 10 Deputy Secretaries,（直接对我负责的有10位副常任秘书，）",
+      "who": "汉弗莱"
+    },
+    {
+      "t": "1:11.2",
+      "type": "shot",
+      "text": "切至汉弗莱近景，汉弗莱语速飞快而清晰地背诵职位名单"
+    },
+    {
+      "t": "1:11.8",
+      "type": "dialogue",
+      "text": "87 Under-Secretaries, and 219 Assistant Secretaries.（87位助理次官，以及219位助理秘书。）",
+      "who": "汉弗莱"
+    },
+    {
+      "t": "1:16.2",
+      "type": "dialogue",
+      "text": "Directly responsible to the PPS are Parliamentary Private Secretaries.（直接向首席私人秘书负责的是议会私人秘书。）",
+      "who": "汉弗莱"
+    },
+    {
+      "t": "1:20.1",
+      "type": "dialogue",
+      "text": "The Prime Minister will be appointing two Parliamentary Under-Secretaries,（首相将任命两位政务次官，）",
+      "who": "汉弗莱"
+    },
+    {
+      "t": "1:23.0",
+      "type": "dialogue",
+      "text": "and you will be appointing your own Parliamentary Private Secretary.（而您将任命您自己的议会私人秘书。）",
+      "who": "汉弗莱"
+    },
+    {
+      "t": "1:26.5",
+      "type": "shot",
+      "text": "切回三人中景，汉弗莱讲完看向哈克"
+    },
+    {
+      "t": "1:27.2",
+      "type": "dialogue",
+      "text": "Can they all type?（他们都会打字吗？）",
+      "who": "哈克"
+    },
+    {
+      "t": "1:28.5",
+      "type": "sound",
+      "text": "画外传来现场观众的爆笑声"
+    },
+    {
+      "t": "1:28.8",
+      "type": "expression",
+      "text": "伯纳德忍不住把头扭向一旁憋笑，哈克也笑着咧嘴",
+      "who": "伯纳德"
+    },
+    {
+      "t": "1:29.8",
+      "type": "shot",
+      "text": "切至汉弗莱近景，汉弗莱神情庄重而一本正经"
+    },
+    {
+      "t": "1:30.3",
+      "type": "dialogue",
+      "text": "None of us can type, Minister.（我们没有一个人会打字，大臣。）",
+      "who": "汉弗莱"
+    },
+    {
+      "t": "1:32.0",
+      "type": "dialogue",
+      "text": "Mrs. McKay types.（麦凯太太会打字。）",
+      "who": "汉弗莱"
+    },
+    {
+      "t": "1:34.0",
+      "type": "dialogue",
+      "text": "She is the secretary.（她是打字秘书。）",
+      "who": "汉弗莱"
+    },
+    {
+      "t": "1:35.5",
+      "type": "shot",
+      "text": "切至哈克近景，哈克微笑着举起酒杯"
+    },
+    {
+      "t": "1:36.5",
+      "type": "dialogue",
+      "text": "Pity, we could have opened an agency.（真可惜，我们本来可以开一家秘书中介公司的。）",
+      "who": "哈克"
+    },
+    {
+      "t": "1:38.0",
+      "type": "shot",
+      "text": "切回三人中景"
+    },
+    {
+      "t": "1:38.8",
+      "type": "dialogue",
+      "text": "Very droll, sir.（非常幽默，先生。）",
+      "who": "汉弗莱"
+    },
+    {
+      "t": "1:39.8",
+      "type": "dialogue",
+      "text": "Yes, very, very amusing, sir.（是的，非常非常有趣，先生。）",
+      "who": "伯纳德"
+    },
+    {
+      "t": "1:41.2",
+      "type": "shot",
+      "text": "切至哈克近景，哈克嘴角上扬自得地笑了笑"
+    },
+    {
+      "t": "1:41.8",
+      "type": "dialogue",
+      "text": "I suppose they all say that, do they?（我想他们都这么说过，是吧？）",
+      "who": "哈克"
+    },
+    {
+      "t": "1:43.0",
+      "type": "shot",
+      "text": "切至汉弗莱近景，汉弗莱一本正经地回答"
+    },
+    {
+      "t": "1:43.2",
+      "type": "dialogue",
+      "text": "Certainly not, Minister.（当然没有，大臣。）",
+      "who": "汉弗莱"
+    },
+    {
+      "t": "1:44.8",
+      "type": "dialogue",
+      "text": "Not quite all.（并非全部。）",
+      "who": "汉弗莱"
+    },
+    {
+      "t": "1:45.5",
+      "type": "expression",
+      "text": "汉弗莱嘴角微微勾起露出假意奉承的微笑",
+      "who": "汉弗莱"
+    },
+    {
+      "t": "1:46.8",
+      "type": "shot",
+      "text": "切回全景，哈克将手中的酒杯放到茶几上，拿起公文包"
+    },
+    {
+      "t": "1:47.0",
+      "type": "dialogue",
+      "text": "Right, now then, to business.（好了，现在言归正传，谈正事。）",
+      "who": "哈克"
+    },
+    {
+      "t": "1:49.0",
+      "type": "action",
+      "text": "哈克提着公文包大步走向办公桌，汉弗莱与伯纳德跟在后面",
+      "who": "哈克"
+    },
+    {
+      "t": "1:49.5",
+      "type": "dialogue",
+      "text": "Now, you'll have to forgive me if I'm a bit blunt,（如果我有些直言不讳，你们可得多多包涵，）",
+      "who": "哈克"
+    },
+    {
+      "t": "1:52.0",
+      "type": "dialogue",
+      "text": "but that's the sort of chap I am.（但我就是这样的人。）",
+      "who": "哈克"
+    },
+    {
+      "t": "1:53.2",
+      "type": "action",
+      "text": "哈克把公文包放在大办公桌上，拉开皮转椅准备坐下",
+      "who": "哈克"
+    },
+    {
+      "t": "1:54.2",
+      "type": "dialogue",
+      "text": "Frankly, this depart...（坦白讲，这个部……）",
+      "who": "哈克"
+    },
+    {
+      "t": "1:55.2",
+      "type": "shot",
+      "text": "切至哈克坐进办公椅的中景，他刚坐下去，整个人往下一陷"
+    },
+    {
+      "t": "1:56.0",
+      "type": "expression",
+      "text": "哈克有些别扭地转了转身子，低头摸了摸椅面",
+      "who": "哈克"
+    },
+    {
+      "t": "1:56.5",
+      "type": "dialogue",
+      "text": "This chair's a bit...（这椅子有点……）",
+      "who": "哈克"
+    },
+    {
+      "t": "1:58.0",
+      "type": "shot",
+      "text": "切至桌对面视角，汉弗莱和伯纳德站在桌前，哈克坐在右下角"
+    },
+    {
+      "t": "1:58.5",
+      "type": "dialogue",
+      "text": "We can change it, Minister.（我们可以换掉它，大臣。）",
+      "who": "伯纳德"
+    },
+    {
+      "t": "1:59.8",
+      "type": "dialogue",
+      "text": "Can you?（可以吗？）",
+      "who": "哈克"
+    }
+  ],
+  "roster": [
+    {
+      "label": "哈克",
+      "look": "中年白人男性，深棕色略显稀疏的头发，身穿深色三件套西装、白色衬衫及深色斜纹领带。"
+    },
+    {
+      "label": "伯纳德",
+      "look": "年轻白人男性，短发整齐，身材清瘦，穿深色细条纹三件套西装、白衬衫及斜纹领带。"
+    },
+    {
+      "label": "汉弗莱",
+      "look": "中老年白人男性，发际线较高、头发灰白微卷，穿深色条纹三件套西装、浅蓝衬衫及领带，手中常拿着公文夹。"
+    }
+  ]
+}

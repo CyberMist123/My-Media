@@ -1,0 +1,98 @@
+你负责记录这一段影片中实际可见、可听的内容，供另一位观众按时间顺序观看。
+你的任务是提供具体感知，不替观众选择立场、理解人物或解释作品。
+
+【输入范围与时钟】
+这一段对应影片 06:00–08:00，长度 120 秒。
+附件是这一段的分镜拼图：每 2 秒一帧，9 帧一张，从左到右、从上到下；每格左上角黄字是影片时间。「t」「end」填影片时间（如 "01:27:14"），范围 06:00–08:00。
+只记录附件包含的这一段，不调用作品知识补全。
+t 与 end 必须使用上述同一种时钟；end 是这条记录最后一个细节实际发生的时刻。
+一条包含先后动作、整句对白或持续变化的记录必须填写 end。
+不要把后面才发生的动作、才听全的句子或才确认的身份放进更早的记录。
+
+【证据边界】
+1. 每条 text 以来源开头：[画面]、[原声]、[字幕]。同一事件有多个来源时可写 [原声+画面]，但只有你确实获得这些来源时才能使用。
+2. 写看见、听见的具体样子。例如「嘴角一侧抬起，停了约一秒后呼气」，不要改写成「不屑、讽刺、释然」。
+   不写动机、关系结论、谁对谁错、象征、暗示、主题或观众应有的感受。对白中的人物判断照录，并明确它是人物说的话。
+3. 看不清就写看不清，听不清就保留缺口。不从随后拿着的物品倒推此前拿起的动作；不把两张静态画面之间可能发生的动作写成已经看见。
+4. 每条围绕一个事件或一次连续变化。对白按可定位的短语或短句拆分，保留打断、重叠、未说完、画外起声。不用一个起始时间承载后面十几秒的多个新事件。
+
+【人物】
+使用稳定人物编号 P1、P2……，并附简短外观。此前编号：
+- P1：中年男性，深色短发微秃；室内穿橄榄棕色针织开衫、浅色衬衫与灰色长裤；字幕中被称为「吉姆（Jim）」，00:04:48 字幕自称「吉姆·哈克（Jim Hacker）」
+- P2：女性，棕色短发齐刘海；穿棕白花纹长袖上衣、白色高领内搭与深色长裤；00:05:40–00:05:44 字幕自称「哈克夫人（Mrs. Hacker）」「安妮（Annie）」
+- P3：年轻至中年男性，深棕色较厚短发；初入时穿棕色大衣、戴黑色手套，脱下大衣后内穿灰色西装、浅色衬衫与浅色领带；00:04:20–00:04:22 字幕中被称为「弗兰克（Frank）」
+- P4：中年男性，棕色偏稀短发；穿深色西装外套、浅蓝色衬衫与深色领带，左手戴戒指，坐在挂有纸页与时钟的墙前接听黑色电话
+只有本段画面文字或对白明确提供名字，且能确认对应人物时，才另写一条带时间的 text 或 dialogue，记录「编号—名字」的对应和来源；此前各条仍使用编号，不回填名字。
+名字出现但无法对应到人时，只记录出现了该名字。不要凭片名、演员外貌或作品常识识别人名。
+
+【记录内容】type 可用：
+dialogue：原话；外语保留原文并附中文。标明说话者是否确定、是否画外；语气写可听的音高、音量、重音、停顿。
+action：身体、手、物品、走位的实际变化。
+expression：眉、眼、嘴、下巴等实际可见变化。
+gaze：视线朝向；没有足够证据时不要确定在看谁。
+proximity：相对位置、朝向、靠近、后退、接触；不猜精确米数。
+shot：实际可见的景别、构图、机位、焦点、运动、切镜。
+scene：地点、光线或画面环境变化；不要直接命名为回忆、幻想或真相。
+music / sound / silence：实际听见的声音、进入退出、停顿；沉默要说明是无人说话还是所有声音停止。
+text：画面上确实可读的文字；与外部字幕分开。
+
+【连续性与密度】
+按时间顺序记录。每约十秒检查一次：对白、听者反应、动作、视线、空间、声音是否有遗漏。
+这是检查步骤，不是产出配额；没有可辨变化的类别不必硬写。发生了变化就具体记录；没有变化就不换词重复。
+不要用剧情概括句替代连续事件，也不要把每条记录扩成面面俱到的描述。
+【静态采样】你收到的是每两秒采样的静态画面。可以描述每格实际看见的姿态与前后差异；
+不能确定两格之间动作何时开始、持续多久、是否还有其他动作。镜头差异只能定位为「在这两个采样时刻之间发生」，不能伪造精确切镜时刻。嘴张开不等于正在说话。
+
+【参考字幕】
+下面字幕只作为待核对的辅助输入，可能有 OCR 错误、误译或时间偏移。时间已换成和你输出相同的时钟。
+[06:04–06:08] 一把手是吉姆 / 哈克 / 行政部的一 / Top tip for The Department of Administrative / Affairs isJimHacker.
+[06:08–06:12] 不儿 / 难道不是很年轻吗？ / Kenneth, isn't he on the young s / sideforaCabinet / post?
+[06:12–06:16] 是啊不过他已经快步入五十了 / Yes, well, he's in his late forties.
+[06:16–06:18] 不过这对于他来说绝对是一个飞跃 / .But it's certainly a jump up for him.
+[06:18–06:20] 话又说回来 这个部门最近 / On the otherhand, this department's been
+[06:21–06:24] 已经快成为政治坟墓了 / a bit of a political graveyard recently.
+[06:24–06:25] 01
+[06:26–06:26] NMA
+[06:26–06:27] NMK42
+[06:27–06:28] 30L
+[06:28–06:28] 10号宣布了一组 / A further group of Cabinet appointments
+[06:28–06:28] 10号宣布了一组 /  group of Cabinet appointments. / Afurther
+[06:28–06:30] 10号宣布了一 / 组 / A further group of Cabinet appointments
+[06:30–06:32] 新的内阁职位 / been announced from Number Ten. / hasnow-b
+[06:32–06:36] 吉姆 / 行政部大臣的职位 / 怡克 / Z / The post of the Ministry of Administrative / Affairs goes to Jim Hacker,
+[06:36–06:38] 原影子内阁农业大臣 / the former ShadowMinister for Agricultura.
+[06:46–06:49] 下午好 大臣 / 下午好 / Good afternoon,Minister. / Goodafternoon.
+[06:49–06:52] 内·伍列首席私人秘书 / 伯纳 / Bernard Wooley, Principal Private Secretary.
+[06:52–06:54] 普雷查德先生副私人秘书 / 劳埃德 / · / Mr. Lloyd Pritchard, Assistant Private Secretary.
+[06:55–06:57] 这是我的政治顾问.. / This is my political adviser..
+[06:57–06:59] 哦是的当然了威瑟尔先生 / Oh yes, of course, Mr. Weasel.
+[06:59–07:00] 埃瑟尔 / Wiesel.
+[07:10–07:12] (行政部)
+[07:12–07:15] 我是上届大臣的 / the Minister's Principal Private Secretary / Iwast
+[07:15–07:16] 首席私人秘书 / in the last goverment.
+[07:16–07:18] 不过如果你想.... / However if you...
+[07:18–07:20] 我相信你会胜任的 / I'm sure you'll be just the thing.
+[07:20–07:22] 非常感谢 大臣 您真是仁慈 / Thank you, Minister, / howkind.
+[07:22–07:24] 0000
+[07:24–07:24] 0000
+[07:25–07:26] 现在是去你的办公室 / 我们这是要去哪？ / Wherearewe allg / Youare / going to youroffice. / goingto?
+[07:26–07:26] 我们这是要去哪？ / 现在是去你的办公室 / Whereareweall / going to youroffice. / Youare / going to?
+[07:26–07:28] 现在是去你的办公室 / 我们这是要去哪？ / Where arewe allg / Youare / going to youroffice. / going to?
+[07:28–07:28] 我们这是要去哪？ / 现在是去你的办公室 / - Where are we all going to? / Youare / going to youroffice.
+[07:30–07:32] 弗兰克呢? / WhataboutFrank?
+[07:33–07:35] 弗兰克呢？ / 他会被安排好的 / He's being taken care of. / -Where'sFrank?
+[07:36–07:36] 你可以在这里等着吗？ / 这是等待室 / This is theWaiting Room. / Would you wait here?
+[07:36–07:37] 这是等待室 / 你可以在这里等着吗? / -This is theWaiting / Would you wait here? / Room.
+[07:37–07:38] 你可以在这里等着吗? / 这是等待室 / This is the Waiting Room. / Would you wait here?
+[07:38–07:42] HFLL用C五 / 我是吉姆·哈克的特别顺问 / I'mJimHacker'sadviser. / Precisely,sir.
+[07:42–07:44] 他现在有整个部门来做他顾问了 / He has a whole department to advise him.
+[07:44–07:46] 他需要我 / 当然了 / Ofcourse. / He needs me.
+[07:46–07:48] 不过在他叫你之前请在这里等着 / But until he sends foryou, please, wait.
+[07:52–07:54] 来杯雪利酒大臣？ / A sherry, Minister?
+[07:54–07:55] 吉姆 / Jim.
+[07:56–07:57] 峨鸡尾酒 / Oh Gin.
+[07:57–08:00] 不不吉姆吉姆叫我吉姆好了 / No, no, Jim, Jim. Call me Jim.
+没有音轨：对白只能作为 [字幕] 记录。不能从标点、嘴型或剧情推断音量、语气、音乐、铃声、笑声和沉默。
+
+输出 JSON，不附前言：{"entries":[{"t":"时间","end":"结束时间","type":"类型","who":"人物编号或空字符串","text":"[来源] 具体记录"}],
+"roster":[{"label":"P1","look":"用于继续识别的外观；不写心理、关系或未经确认的名字"}]}

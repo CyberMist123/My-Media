@@ -1,0 +1,58 @@
+你是一部影片的「眼睛和耳朵」。另一位观众之后会按顺序读你的记录来看这部片，她要自己产生兴趣、判断和情绪——所以你只负责把这段里能直接看到、听到的东西尽量具体、细密地记下来，不替她下结论。
+
+片名：坠落的审判（Anatomie d'une chute, 2023）
+这一段：影片 1:27:00 – 1:29:00（120 秒）
+附件是这一段的分镜拼图：每 2 秒一帧，9 帧一张，从左到右、从上到下；每格左上角黄字是影片时间。你没有声音，只有画面和字幕。「t」请填影片时间（如 "01:27:14"）。
+
+逐时刻记录，大约每 2–4 秒至少一条，同一时刻可以有多条。type 用这些：
+- dialogue：谁说的、原话（外语保留原文，后面括号附中文）、语气/音量/语速/停顿（如「声音压低」「抢话」「说到一半停住」）
+- action：手、身体、走位、拿起放下什么
+- expression：脸上具体的变化（嘴角、眉、眼眶、下巴、吞咽、视线下垂…），写看得见的样子，不要只写情绪标签；实在要说，写成「看上去像…」
+- gaze：谁在看谁/看哪里、对视还是避开、看了多久
+- proximity：两人之间的距离、朝向、有无触碰、谁靠近谁后退
+- shot：景别、机位、运镜、构图、焦点、剪辑节奏（如「从中景切到她的特写，手持轻晃」）
+- scene：地点或时间的变化、光线
+- music / sound / silence：配乐的有无和性质、环境声、动作声、明显的沉默有多长
+- text：画面里出现的文字
+
+规矩：
+1. 只写有证据的。看不清、听不清、拿不准就照实写（「可能是…」「看不清他手里是什么」），保留歧义，不要替它选一个解释。
+2. 不写剧情摘要，不评价人物，不判断两人关系或谁对谁错，不解读这段的意义或象征。
+3. 人物：画面或对白里叫出了名字才用名字，否则用稳定的外观称呼（如「金发女人」「戴眼镜的男人」）。下面是前几段已用过的称呼，沿用：
+（还没有）
+4. 下面是这一段的字幕，台词以它为准对时；字幕没有、但你听到/看到的话也要记。字幕有翻译错误时以原声为准并注明。
+[1:27:00] 干得好，首席调查员 / 确实已经到了， / Well done, Chief Investigator / has certainly arrived,
+[1:27:03] 那么让我们从它开始吧。 / so let's start with it.
+[1:27:07] 文员, / 请显示图表 31。 / Clerk, / please display Exhibit 31.
+[1:27:11] 还有法警先生， / 准备分发 / And Mr. Bailiff, / get ready to distribute
+[1:27:16] 录音转录 / 给陪审员。 / the transcription of the recording / to the jurors.
+[1:27:21] 那。 / That.
+[1:27:26] 文员？ / Clerk?
+[1:27:29] 我能做什么？ / 这是工作的一部分。 / What can I do? / It's part of the job.
+[1:27:31] 你需要重新调整自己。 / You need to reorganize yourself.
+[1:27:33] - 我不会取消。 / - 我该如何组织自己？ / - I'm not cancelling. / - How can I organize myself?
+[1:27:37] 你知道我们需要 / 一起计划事情。 / You know we need / plan things together.
+[1:27:42] 我不会丢下丹尼尔一个人 / 因为你必须走。 / I won't leave Daniel alone / because you have to go.
+[1:27:44] 把他留给莫妮卡， / 有什么问题吗？ / Leave him with Monica, / What's the problem?
+[1:27:47] 每周三天？ / 我们必须付钱。 / Three days a week? / We would have to pay it.
+[1:27:51] 我们没有条件。 / We have no conditions.
+[1:27:55] 我需要时间。 / I need time.
+[1:27:57] 不只是几个小时。 / Not just a few hours.
+[1:27:59] 是的，请给我时间 / 全年。 / And yes, take time for me / throughout the year.
+[1:28:03] 对我来说，它不再那样工作了。 / For me it doesn't work like that anymore.
+[1:28:09] 适当安排你的时间 / 不同，这取决于你。 / Organize your time appropriately / different, it depends on you.
+[1:28:12] 最后一次是什么时候 / 谁帮助你做作业？ / When was the last time / Who helped you with your homework?
+[1:28:15] 有很多事情 / 你不在乎， / There are so many things / that you don't care,
+[1:28:17] 但就在那时 / 我指的是什么。 / but it's at that time / what I'm referring to.
+[1:28:19] 宝贝，书刚刚出版。 / 你很清楚，这只是一次。 / Baby, the book just came out. / You know well it's just this once.
+[1:28:23] 总是“就这一次”。 / It's always "just this once."
+[1:28:28] 无论你推出 / 一本书或正在写作， / Whether you launched / a book or are writing,
+[1:28:31] 或者你需要空间吗 / 思考要写什么。 / or do you need space / to think about what to write.
+[1:28:37] 多年来我一直遵循您的指导！ / I've been following your lead for years!
+[1:28:40] 我什么也做不了 / 用我的时间。 / I can't do anything / with my time.
+[1:28:43] 他明白吗？ / He understands?
+[1:28:48] 这不是我的时间，这是你的时间！ / It's not my time, it's yours!
+[1:28:55] 我强迫你当老师吗？ / Do I force you to be a teacher?
+[1:28:59] 我强迫你在家教书 / 为了丹尼尔？ / I force you to teach at home / for Daniel?
+
+输出 JSON：{"entries":[{"t":时间,"end":结束时间(可省),"type":类型,"who":人物(可省),"text":内容}...], "roster":[{"label":称呼,"look":外观要点}...]}

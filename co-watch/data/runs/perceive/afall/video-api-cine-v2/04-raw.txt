@@ -1,0 +1,277 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "[画面] 室内中景，P2背对镜头站在向阳窗前，右上方侧光，背景为过曝明亮窗景。"
+    },
+    {
+      "t": "0.0",
+      "type": "dialogue",
+      "text": "[原声] P1在画外说：“without sex, but not forever.”",
+      "end": "2.3",
+      "who": "P1"
+    },
+    {
+      "t": "2.8",
+      "type": "dialogue",
+      "text": "[原声] P2在窗前微转头说：“So what, you're blaming me? I'm the one frustrating you?”",
+      "end": "5.6",
+      "who": "P2"
+    },
+    {
+      "t": "5.6",
+      "type": "shot",
+      "text": "[画面] 切至中景，P1站在木楼梯前，双手摊开比划，手夹香烟。"
+    },
+    {
+      "t": "5.7",
+      "type": "dialogue",
+      "text": "[原声] P1快速且连续地说：“It's not about who's who's who's who's who's blaming who or who's frustrating who. The frustration is there and we're both dealing with it, you see.”",
+      "end": "14.2",
+      "who": "P1"
+    },
+    {
+      "t": "14.2",
+      "type": "shot",
+      "text": "[画面] 切回中景，P2侧身靠在窗边与墙边照片旁，注视着窗外。"
+    },
+    {
+      "t": "14.3",
+      "type": "dialogue",
+      "text": "[原声] P1在画外提高声音说：“Me personally, I refuse to rot inside! So I find solutions...”",
+      "end": "17.8",
+      "who": "P1"
+    },
+    {
+      "t": "17.9",
+      "type": "shot",
+      "text": "[画面] 切至P1近景，神情激动，嘴唇开合快速说话并露出笑意与嘲弄表情。"
+    },
+    {
+      "t": "18.0",
+      "type": "dialogue",
+      "text": "[原声] P1继续说：“and at this point sex was just a question of personal hygiene!”",
+      "end": "22.2",
+      "who": "P1"
+    },
+    {
+      "t": "22.3",
+      "type": "shot",
+      "text": "[画面] 切至过肩低角度近景，P2伏在木桌/吧台前，抬头直视P1方向，双手在身前比划。"
+    },
+    {
+      "t": "22.3",
+      "type": "dialogue",
+      "text": "[原声] P2声音沉重急促地说：“Yes, but you impose your solutions. Which are solutions for you only. You don't give a shit if it hurts me and Daniel.”",
+      "end": "28.8",
+      "who": "P2"
+    },
+    {
+      "t": "28.9",
+      "type": "shot",
+      "text": "[画面] 切至P1中近景，左手掐烟指点前方，神态紧绷严厉。"
+    },
+    {
+      "t": "29.0",
+      "type": "dialogue",
+      "text": "[原声] P1大声说：“You leave Daniel out of the game here. This is not about Daniel. I do not impose anything on Daniel!”",
+      "end": "33.8",
+      "who": "P1"
+    },
+    {
+      "t": "34.0",
+      "type": "dialogue",
+      "text": "[原声] P1向前指点着喊道：“You made us live here, among the goats! You complain about a life that you chose! You are not a victim! Not at all!”",
+      "end": "42.0",
+      "who": "P1"
+    },
+    {
+      "t": "42.2",
+      "type": "dialogue",
+      "text": "[原声] P1咬字停顿加重说：“Your generosity conceals something dirtier and meaner!”",
+      "end": "46.8",
+      "who": "P1"
+    },
+    {
+      "t": "47.0",
+      "type": "shot",
+      "text": "[画面] 镜头稍微向前推并调整角度，特写P1面部。"
+    },
+    {
+      "t": "47.1",
+      "type": "dialogue",
+      "text": "[原声] P1继续大声指责：“You're incapable of facing your ambitions and you resent me for it, but I'm not the one who put you where you are! I have nothing to do with it!”",
+      "end": "54.6",
+      "who": "P1"
+    },
+    {
+      "t": "54.8",
+      "type": "dialogue",
+      "text": "[原声] P1神色愤怒激昂：“You're not sacrificing yourself as you say! You choose to sit on the sidelines because you're afraid!”",
+      "end": "60.4",
+      "who": "P1"
+    },
+    {
+      "t": "60.6",
+      "type": "dialogue",
+      "text": "[原声] P1双手抱头又挥开：“Because your pride makes your head explode before you can even come up with the little germ of an idea!”",
+      "end": "66.0",
+      "who": "P1"
+    },
+    {
+      "t": "66.2",
+      "type": "dialogue",
+      "text": "[原声] P1咬牙切齿：“And now you wake up and you're 40 and you need someone to blame. And you're the one to blame!”",
+      "end": "71.0",
+      "who": "P1"
+    },
+    {
+      "t": "71.1",
+      "type": "shot",
+      "text": "[画面] 切至P2近景，双手按着吧台，低头听着，随后眼球转动望向前方。"
+    },
+    {
+      "t": "72.8",
+      "type": "dialogue",
+      "text": "[原声] P1画外喘息并说：“You're petrified by your own fucking standards and your fear of failure! This is the truth. You're smart. I know you know I'm right.”",
+      "end": "80.2",
+      "who": "P1"
+    },
+    {
+      "t": "80.4",
+      "type": "dialogue",
+      "text": "[原声] P1继续在画外喊：“And Daniel has nothing to do with it!”",
+      "end": "83.1",
+      "who": "P1"
+    },
+    {
+      "t": "83.3",
+      "type": "dialogue",
+      "text": "[原声] P1高声尖叫：“Stop it!”",
+      "end": "84.8",
+      "who": "P1"
+    },
+    {
+      "t": "120.9",
+      "type": "shot",
+      "text": "[画面] 场景切换至法庭旁听席中景，年轻眼镜女孩端坐看着法庭正前方，周围坐满听众。"
+    },
+    {
+      "t": "125.8",
+      "type": "shot",
+      "text": "[画面] 切至旁听席另一排，一位围围巾的男子神色严肃地正视前方。"
+    },
+    {
+      "t": "128.5",
+      "type": "dialogue",
+      "text": "[原声] 音响播放录音，P2的声音传出：“You're a monster.”",
+      "end": "130.6",
+      "who": "P2"
+    },
+    {
+      "t": "129.5",
+      "type": "shot",
+      "text": "[画面] 切至旁听席中央一中年女性近景，面容严肃沉静。"
+    },
+    {
+      "t": "131.5",
+      "type": "dialogue",
+      "text": "[原声] 录音中P2继续说：“Even Daniel says it. In his words.”",
+      "end": "134.2",
+      "who": "P2"
+    },
+    {
+      "t": "132.8",
+      "type": "shot",
+      "text": "[画面] 切至低头垂目坐着的盲人小男孩（侧脸）特写。"
+    },
+    {
+      "t": "134.3",
+      "type": "dialogue",
+      "text": "[原声] 录音中P1怒斥：“You take that back, you piece of shit! You take that back!”",
+      "end": "136.9",
+      "who": "P1"
+    },
+    {
+      "t": "137.0",
+      "type": "dialogue",
+      "text": "[原声] 录音中P2说：“He's told me countless times how hard you are, do you know that?”",
+      "end": "140.2",
+      "who": "P2"
+    },
+    {
+      "t": "140.3",
+      "type": "dialogue",
+      "text": "[原声] 录音中P1喊道：“He's telling you what you want to hear! He can feel your guilt and he's trying to reassure you!”",
+      "end": "144.5",
+      "who": "P1"
+    },
+    {
+      "t": "144.6",
+      "type": "shot",
+      "text": "[画面] 切至法庭内显示器特写，屏幕上正实时显示录音转录法文文本，显示姓名“SANDRA: ... SAMUEL: ...”。"
+    },
+    {
+      "t": "144.7",
+      "type": "text",
+      "text": "[画面] 确认编号对应姓名：P1为SANDRA，P2为SAMUEL。"
+    },
+    {
+      "t": "145.0",
+      "type": "dialogue",
+      "text": "[原声] 录音中P1：“Don't you see that?! You've never stopped feeling guilty about him!”",
+      "end": "148.4",
+      "who": "P1"
+    },
+    {
+      "t": "148.6",
+      "type": "shot",
+      "text": "[画面] 切至法庭全景远景，中间站立着法官及辩护席，旁听席坐满人，全场静止聆听录音。"
+    },
+    {
+      "t": "149.0",
+      "type": "dialogue",
+      "text": "[原声] 录音中P2：“You're cold-hearted. You have no pity.”",
+      "end": "152.0",
+      "who": "P2"
+    },
+    {
+      "t": "152.1",
+      "type": "dialogue",
+      "text": "[原声] 录音中P1：“Yes, and you have way too much for yourself!”",
+      "end": "153.8",
+      "who": "P1"
+    },
+    {
+      "t": "153.9",
+      "type": "dialogue",
+      "text": "[原声] 录音中P2突然极其剧烈地咆哮：“I can't stand anymore of your fucking ice!”",
+      "end": "156.4",
+      "who": "P2"
+    },
+    {
+      "t": "156.5",
+      "type": "sound",
+      "text": "[原声] 录音中传来极为剧烈的器物砸碎与重击声响、混乱碰撞杂音。",
+      "end": "158.8"
+    },
+    {
+      "t": "158.9",
+      "type": "dialogue",
+      "text": "[原声] 录音中P1愤怒尖叫：“You're violent!”",
+      "end": "160.0",
+      "who": "P1"
+    }
+  ],
+  "roster": [
+    {
+      "label": "P1",
+      "look": "浅金色短发女性，穿淡紫粉色衬衫内搭白T恤，左手夹香烟，法庭文本显示名为SANDRA"
+    },
+    {
+      "label": "P2",
+      "look": "灰褐色微卷短发中年男性，穿深红/酒红色针织毛衣，法庭文本显示名为SAMUEL"
+    }
+  ]
+}

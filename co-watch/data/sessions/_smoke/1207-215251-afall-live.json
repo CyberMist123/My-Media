@@ -1,0 +1,49 @@
+{
+ "id": "1207-215251-afall-live",
+ "clip": "afall",
+ "kind": "live",
+ "model": "claude-haiku-5-5",
+ "variant": "video-api",
+ "started": "2026-12-07 21:52:51",
+ "ended": "2026-12-07 21:53:36",
+ "messages": [
+  {
+   "n": 0,
+   "sender": "her",
+   "kind": "chat",
+   "t": 5301.83,
+   "text": "她吃面的样子好冷静",
+   "at": "21:52:56"
+  },
+  {
+   "n": 1,
+   "sender": "fable",
+   "kind": "chat",
+   "t": 5323.22,
+   "text": "她这个冷静我看着有点发毛。吃得很稳，像桌上只有面和她自己，旁边的人是空气。\n我猜这种冷不是没感觉，是她得先把自己撑住，才能接下面的事。你觉得是哪一种？",
+   "at": "21:53:19",
+   "said_at": 5323.22356
+  },
+  {
+   "n": 2,
+   "sender": "fable",
+   "kind": "danmaku",
+   "t": 5302.0,
+   "text": "手背擦嘴那下，比哭还像在说话",
+   "at": "21:53:19",
+   "said_at": 5323.22356
+  }
+ ],
+ "usage": [
+  {
+   "secs": 7.8,
+   "in": 2,
+   "cache_read": 0,
+   "cache_write": 7871,
+   "out": 531,
+   "cost_usd_equiv": 0.0018399
+  }
+ ],
+ "claude_session_id": "db692578-c171-49d1-95ed-1858504da77d",
+ "opened": true
+}

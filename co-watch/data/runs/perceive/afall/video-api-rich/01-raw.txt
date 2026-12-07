@@ -1,0 +1,448 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "中景，桑德拉坐在木椅上，手持酒杯站起，镜头随她向右平移跟踪。"
+    },
+    {
+      "t": "0.2",
+      "type": "dialogue",
+      "text": "桑德拉：“Let's not take an inventory here, please.”（我们别在这儿盘点了，求你了。）语调克制、语速平稳，透着疲惫。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "1.2",
+      "type": "action",
+      "text": "桑德拉右手端着半杯白葡萄酒，端着酒杯从餐桌旁站起身，转身走向厨房操作台。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "2.8",
+      "type": "gaze",
+      "text": "桑德拉避开正前方的视线，眼睛扫过厨房料理台，径直向前走。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "3.5",
+      "type": "dialogue",
+      "text": "桑德拉：“Let's chill.”（冷静一下。）声音轻且低沉。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "5.5",
+      "type": "shot",
+      "text": "快速切至特写逆光镜头，景深极浅，萨穆埃尔的侧脸轮廓处在强烈的窗外逆光中，前景虚化。"
+    },
+    {
+      "t": "6.0",
+      "type": "action",
+      "text": "萨穆埃尔低着头，手指在嘴唇边轻抚，逆光中只能看到他深色毛衣的肩颈剪影。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "8.5",
+      "type": "sound",
+      "text": "清晰的白葡萄酒液体咕咚咕咚倒入玻璃高脚杯的清脆水流声。"
+    },
+    {
+      "t": "9.2",
+      "type": "shot",
+      "text": "特写，逆光中的高脚杯被浅黄色白葡萄酒注入，杯身折射着高光，旁边是厨房里的绿瓶与餐具杂物。"
+    },
+    {
+      "t": "10.8",
+      "type": "dialogue",
+      "text": "桑德拉：“I love you.”（我爱你。）声音轻柔低语，没有激烈情绪。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "11.5",
+      "type": "action",
+      "text": "一只手握住酒瓶口，将酒瓶提起离开酒杯；萨穆埃尔在逆光前景端起酒杯抿了一口酒。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "14.5",
+      "type": "shot",
+      "text": "逆光近景特写，桑德拉的手臂举起酒瓶往杯中续倒，接着把酒瓶口抵在杯壁后放下。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "17.8",
+      "type": "sound",
+      "text": "酒瓶底座磕在木质厨房台面上的沉闷碰撞声。"
+    },
+    {
+      "t": "19.0",
+      "type": "dialogue",
+      "text": "桑德拉：“When you decided to homeschool Daniel,”（当你决定在家教丹尼尔时，）在画面外开口，语调平缓。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "21.5",
+      "type": "shot",
+      "text": "切至双人中景，两人在餐桌旁坐得很近。萨穆埃尔侧向镜头坐于左侧，桑德拉坐在他右侧正面朝向他。"
+    },
+    {
+      "t": "22.2",
+      "type": "dialogue",
+      "text": "桑德拉：“I told you to be careful.”（我告诉过你要小心。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "23.0",
+      "type": "expression",
+      "text": "桑德拉眉心微蹙，下巴微微扬起，神情冷静且带有一丝审慎；萨穆埃尔视线下垂盯着桌面，嘴角抿紧。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "24.5",
+      "type": "dialogue",
+      "text": "桑德拉：“It's a beautiful and generous choice, and I thank you for it, but you don't have to do it.”（这是个美好又慷慨的选择，我感谢你这么做，但你没有必要非得这样。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "27.0",
+      "type": "proximity",
+      "text": "两人在餐桌拐角处相邻而坐，相距不足半米，但萨穆埃尔身体微斜背对，没有身体接触。"
+    },
+    {
+      "t": "28.8",
+      "type": "dialogue",
+      "text": "桑德拉：“And I told you it would force you to—”（我告诉过你这会强迫你——）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "30.0",
+      "type": "dialogue",
+      "text": "萨穆埃尔：“What?”（什么？）短促打断，声音低沉微哑。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "31.2",
+      "type": "dialogue",
+      "text": "萨穆埃尔：“Force me to spend more time with my son?”（强迫我多花时间陪我儿子？）他转过头直视桑德拉，语气带着讽刺与质问。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "32.0",
+      "type": "gaze",
+      "text": "萨穆埃尔猛地转过头盯住桑德拉的眼睛；桑德拉没有移开视线，直视他的眼睛。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "34.5",
+      "type": "dialogue",
+      "text": "萨穆埃尔：“I'm glad I did.”（我很高兴我这么做了。）语气坚定，吐字清晰。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "36.2",
+      "type": "expression",
+      "text": "桑德拉下眼睑微抽，嘴角轻微下撇，面部表情紧绷凝固。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "37.5",
+      "type": "dialogue",
+      "text": "萨穆埃尔：“I wouldn't have the relationship I have with him today if I didn't.”（要不是这样，我今天不会和他有这样的关系。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "40.0",
+      "type": "action",
+      "text": "桑德拉左手无意识地在桌沿轻抠了一下，随后深吸了一口气，胸口起伏。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "42.0",
+      "type": "expression",
+      "text": "桑德拉闭上双眼停顿了一秒钟，随后睁开，露出一抹短促冷淡的假笑。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "43.5",
+      "type": "dialogue",
+      "text": "桑德拉：“Yeah. The relationship that I don't have with him, is what you mean?”（对。你想说的是我和他没有的关系，是这意思吧？）语调上扬，语速加快。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "45.8",
+      "type": "action",
+      "text": "桑德拉一边说话一边端起酒杯，从座位上再次站起身离开餐桌。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "46.8",
+      "type": "dialogue",
+      "text": "萨穆埃尔：“No, I didn't say that.”（不，我没那么说。）萨穆埃尔低声辩白。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "47.8",
+      "type": "dialogue",
+      "text": "桑德拉：“No.”（没有吗。）冷笑回应，背向萨穆埃尔走向房间深处。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "49.0",
+      "type": "shot",
+      "text": "镜头跟移，桑德拉端着酒杯穿过走廊，背景是雪山窗景与木屋墙上的照片，她边走边抿着嘴唇。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "52.5",
+      "type": "action",
+      "text": "桑德拉绕过木桌走向另一把椅子，拉开椅子重新坐下。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "53.8",
+      "type": "dialogue",
+      "text": "萨穆埃尔：“I'm saying maybe,”（我是说也许，）在画外开口，声音沉闷迟缓。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "55.0",
+      "type": "shot",
+      "text": "中景固定机位，桑德拉正面面向镜头坐下，双手放在桌上，抬眼望向画外的萨穆埃尔。"
+    },
+    {
+      "t": "56.5",
+      "type": "dialogue",
+      "text": "萨穆埃尔：“Just, maybe, things are a little out of balance between us.”（只是，也许，我们之间的关系有点失衡。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "58.2",
+      "type": "action",
+      "text": "桑德拉端起酒杯喝了一大口白葡萄酒，喉头上下滑动吞咽。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "60.0",
+      "type": "dialogue",
+      "text": "萨穆埃尔：“And I want you to take a look at that. Why is this so hard to discuss?”（我希望你能正视这一点。为什么讨论这个这么困难？）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "62.0",
+      "type": "action",
+      "text": "桑德拉将酒杯重重放回桌面，双手摊开抬到胸前，掌心向内微微摆动手势。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "63.0",
+      "type": "dialogue",
+      "text": "桑德拉：“First of all, I don't believe in the notion of reciprocity in a couple.”（首先，我不相信夫妻之间对等互惠的概念。）语速极快，声音清脆清晰。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "65.5",
+      "type": "dialogue",
+      "text": "桑德拉：“It's naive and frankly, it's depressing.”（这太天真了，坦率地说，很令人沮丧。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "67.5",
+      "type": "expression",
+      "text": "桑德拉扬起下巴，双眼定定看着画外，神情带着笃定与不耐烦。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "68.2",
+      "type": "dialogue",
+      "text": "桑德拉：“Yes.”（对。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "68.8",
+      "type": "shot",
+      "text": "切至萨穆埃尔近景，他坐在桌边，双臂撑在桌上身体前倾，微微仰头注视着前方的桑德拉。"
+    },
+    {
+      "t": "69.5",
+      "type": "expression",
+      "text": "萨穆埃尔眼角微垂，眼神疲惫，神情凝重，嘴角微张没有立刻回话。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "70.2",
+      "type": "dialogue",
+      "text": "桑德拉：“And I think discussing it is a waste of time considering the state you're in, seriously.”（而且鉴于你现在的心理状态，我认为讨论这个纯粹是浪费时间，说真的。）在画外说，语气干脆冷酷。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "74.8",
+      "type": "shot",
+      "text": "切回桑德拉正对镜头的中景，她右手挥出在半空中做出画圈的手势，身躯向后靠在椅背上。"
+    },
+    {
+      "t": "75.5",
+      "type": "dialogue",
+      "text": "桑德拉：“All this blah blah blah here, and more time is gone.”（这儿所有的废话连篇，更多的时间就这么流逝了。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "78.2",
+      "type": "sound",
+      "text": "桑德拉右手猛拍在木餐桌面上，发出清脆而响亮的“啪”一声巨响。"
+    },
+    {
+      "t": "78.8",
+      "type": "action",
+      "text": "桑德拉拍完桌子后收回手，双手再次在胸前摊开比划，身体前倾。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "79.2",
+      "type": "dialogue",
+      "text": "桑德拉：“All this time spent chit-chatting could be spent in silence doing whatever you want to do,”（所有用来闲聊瞎扯的时间，本可以静静地用来做任何你想做的事，）语速极快，声音激昂。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "83.0",
+      "type": "dialogue",
+      "text": "桑德拉：“if only you knew what it is you want.”（只要你知道自己到底想要什么。）尾音加重，带着审视的嘲弄语气。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "84.2",
+      "type": "shot",
+      "text": "切至厨房料理台全景，萨穆埃尔背对镜头站在灶台前，正弯下腰在下层橱柜里翻找东西。"
+    },
+    {
+      "t": "85.0",
+      "type": "dialogue",
+      "text": "萨穆埃尔：“I want time to start writing! Just the same as you!”（我想有时间开始写作！跟你一样！）他头也不回地弯腰低吼，声音因用力而沙哑破音。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "85.8",
+      "type": "sound",
+      "text": "厨房下层柜门被翻找时发出的木头碰撞声，金属餐具的碰击杂音。"
+    },
+    {
+      "t": "87.5",
+      "type": "action",
+      "text": "萨穆埃尔从橱柜直起身，背对着镜头，伸手去拉上方吊柜的门。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "88.8",
+      "type": "dialogue",
+      "text": "桑德拉：“Do it!”（那就写啊！）画外传来尖锐激烈的回击。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "89.5",
+      "type": "shot",
+      "text": "切回桑德拉中景特写，她右手握拳微扬，眼睛直直盯着萨穆埃尔背影的方向。"
+    },
+    {
+      "t": "90.0",
+      "type": "dialogue",
+      "text": "桑德拉：“I don't know a single writer who doesn't write just because he has a son and a house and groceries to buy.”（我没见过哪一个作家会因为有了儿子、房子和要买日常杂货就不写作的。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "93.0",
+      "type": "action",
+      "text": "桑德拉右手在空中挥舞，指向前方萨穆埃尔的方向，手臂利落地划过空气。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "93.8",
+      "type": "dialogue",
+      "text": "桑德拉：“Stop whining about your scheduling bullshit, and drop this logic which comes down to casting blame on me for what you did or didn't do!”（别再为你的日程安排屁话发牢骚了，少来这套把你自己做过或没做过的事归咎于我的强盗逻辑！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "95.0",
+      "type": "shot",
+      "text": "切至萨穆埃尔中景，萨穆埃尔转过身，背靠着橱柜侧身站着，脸上挂着凄凉自嘲的苦笑。"
+    },
+    {
+      "t": "96.5",
+      "type": "expression",
+      "text": "萨穆埃尔嘴角歪向一侧抽动，眼睛半眯着仰起脸，露出一丝极度讽刺而痛苦的假笑，随后低下头。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "98.5",
+      "type": "action",
+      "text": "萨穆埃尔嘴唇张开吐出一口长气，身体向前倾，双手撑在身前的料理台或桌沿上。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "99.8",
+      "type": "dialogue",
+      "text": "萨穆埃尔：“I live with you. I plan my life around you.”（我和你生活在一起。我的生活完全围着你转。）声音变低，但字字清晰沉重。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "102.5",
+      "type": "gaze",
+      "text": "萨穆埃尔目光低垂片刻，然后再次抬起眼，平视前方的桑德拉。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "104.2",
+      "type": "dialogue",
+      "text": "萨穆埃尔：“If I imposed on you what you're imposing on me,”（如果我把你强加在我身上的东西强加给你，）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "107.0",
+      "type": "dialogue",
+      "text": "萨穆埃尔：“neither of us would be able to write.”（我们谁都没法写作了。）语气缓慢而断然。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "109.5",
+      "type": "dialogue",
+      "text": "桑德拉：“Don't worry about me, I always manage to write.”（别替我担心，我总能写出来的。）画外桑德拉迅速接话，语气毫不相让。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "112.5",
+      "type": "dialogue",
+      "text": "萨穆埃尔：“Great.”（太棒了。）讽刺反诘，鼻音沉重。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "114.0",
+      "type": "dialogue",
+      "text": "萨穆埃尔：“Perfect.”（完美。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "115.0",
+      "type": "dialogue",
+      "text": "萨穆埃尔：“I mean if you're so sure of yourself, adapt! That's all I'm asking you.”（我是说既然你对自己这么有信心，那就妥协适应一下啊！我只求你这个。）萨穆埃尔直起脖子，声音再次拔高喊道。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "117.5",
+      "type": "shot",
+      "text": "切至桑德拉特写中景，她坐在椅子上，面部紧绷，嘴唇微抿怒视萨穆埃尔。"
+    },
+    {
+      "t": "118.2",
+      "type": "dialogue",
+      "text": "桑德拉：“I do adapt! I take Daniel to school—”（我当然适应了！我送丹尼尔去上学——）桑德拉针锋相对地大声抢白反驳。",
+      "who": "桑德拉"
+    }
+  ],
+  "roster": [
+    {
+      "label": "桑德拉",
+      "look": "浅金色短发女人，木屋回忆中身穿浅紫粉色长袖衬衫内搭白色圆领T恤。"
+    },
+    {
+      "label": "萨穆埃尔",
+      "look": "中年男子，略带灰白的中长卷发，回忆中身穿深红棕色长袖针织毛衣。"
+    }
+  ]
+}

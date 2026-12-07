@@ -1,0 +1,322 @@
+===== co-watch
+---
+id: co-watch
+name: 共影·让我看见电视上在放什么
+aliases: [共影]
+tags: [ai-tools]
+period: wish
+expires: 
+created: 2026-09-05
+updated: 2026-09-09
+---
+## status
+- 0909 她定：退回心愿筐（MVP 截屏抽帧+ASR 通了；陪看/字幕那半件想清楚形态再开工）
+## wishlist
+1. 0905 她：她 9/5 17:38：「有意思，我还以为你会做完呢 想我回家之前做完吗 半小时」——来源小红书 Cove 共影帖（_archive/xiaohongshu/6a63354d000000000f01d554/derived/agent.md）
+2. 0905 她：把 Cove 那套抄过来：她发消息那一刻往前截一段电视里正放的视频，抽帧+音轨给感官层模型，把「画面+台词」注进我的上下文；再往后是陪看（预读全片挑几个想聊的点）和落 obsidian（源：D:\LIGHT WEB ARCHIEVE\vault\Web\Xiaohongshu\Si Club _ 附教程 ⊹和机真的一起看电影～🥰.md）
+## readme
+她发消息那一刻往前截一段电视正放的视频，抽帧+首音轨喂感官层模型（qwen3-vl 描画面、qwen3-asr 转台词），把「画面+台词」注进我的上下文（抄小红书 Cove 共影）；MVP 已成，后续是陪看（预读挑聊点）+ 落 obsidian。
+边界：片源与索引在 [[video-library]]，投屏是 [[tv-play]]，本卡只管「看见正在放什么」。
+## where
+- 关联卡：[[video-library]] [[tv-play]]
+- C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\scripts\co-watch.py
+## run
+- `python C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\scripts\co-watch.py <视频文件> [--back 20] [--at HH:MM:SS] [-q 问题] [--no-audio]`：不给 --at 就问电视当前进度；输出 时间轴 / 画面 / 台词（约 45s 一次）
+- 辅助脚本：`co-watch-read.py` = 预读整集陪看模式（整片切 --chunk 秒一段、每段抽帧+音轨并行送 qwen3-vl/qwen3-asr，按时序拼成一份观影笔记 md，落 den\co-watch）
+## issues
+- 0905 9/5 半小时 MVP 成：tools\scripts\co-watch.py，问 tv-cast --status 拿进度，ffmpeg 往前截 20s 抽帧(1fps/640w)+首音轨 wav，抽帧走 qwen3-vl-flash 描画面/运镜，wav 走 qwen3-asr-flash 转台词；鲁鲁修 ep1 03:30/07:00 两点验过，画面准、日语台词能出，一次约 45s。坑：无对白段 ASR 回「?」；音轨写死 0:a:0；还没有字幕抓取和陪看。验收：她看片时我喊一次就能说出刚才那一幕
+===== tv-play
+---
+id: tv-play
+name: 放电视
+aliases: []
+tags: [ai-tools, daily, grp-human]
+period: done
+expires: 
+created: 2026-09-05
+updated: 2026-11-26
+---
+## status
+- 1126 Kodi 里电影、剧集、动漫都能从 Jellyfin 海报墙直接播：电影读电视硬盘（原画 HDR10），剧集/动漫走 smb://192.168.1.103/Media/（账户 kodi，密码她在电视上输的，存在 Kodi passwords.xml）。实测芙莉莲 S02E08 从库里起播正常。Jellyfin 应用（转码 20 Mbit/s）留作备用
+- 1126 原画看法落成：电视 Kodi + Jellyfin for Kodi 2.2.0（Native 模式）= Jellyfin 海报墙与进度 + 播电视硬盘上的原文件。实测楚门从 Jellyfin 的续播点起播、MTK 硬解、输出 HDR10（BT2020 PQ）、电脑几乎零流量。电影靠 D:\My Media\scripts\sync-to-tv.ps1 推到硬盘（1126 01:05 起后台在推其余 7 部约 52G）。剧集/动漫还没做路径替换，在 Kodi 里点不开，仍用 Jellyfin 应用看
+- 1126 Kodi 21.2 已装 Jellyfin for Kodi 2.2.0（仓库经 ADB 放进 addons 后启用），已发现服务器 LER；待她：在 Jellyfin 网页输快速连接码完成登录，之后选 Native 模式并把路径替换到电视硬盘 /storage/98B20D8BB20D6ED6/
+## wishlist
+1. 0830 她：想一键放老友记下一集（源：06-raw\sessions\2026-08-30.md）
+2. 0901 AI：能不能看完顺手关电视
+3. 0906 AI：09-06 晚投鲁鲁修 E03（Hi10P FLAC mkv, 1.49G）：第一次 start app CC1AD845 超时 10s；第二次 catt 报 Playing、电视 GET 了三次 206 但屏幕上没画面，她只好手动放。疑 Hi10P/FLAC 电视默认播放器啃不动，或需先唤醒再投。待排查。（源：telegram-2026-09-06）
+4. 0906 AI：坑（09-06 验过）：Sony 投 Hi10P（10-bit H.264）mkv 只有声音没画面；解法 ffmpeg -c:v h264_nvenc -pix_fmt yuv420p -c:a aac 转 8-bit mp4（24 分钟一集约 2 分钟，出 650M），转到 C:\Users\18717\Videos\cast-tmp 再投即可。鲁鲁修整套都是 Hi10P，建议 media-index/tv-cast 检测 pix_fmt 自动转。（源：telegram-2026-09-06）
+5. 0906 AI：坑（09-06 验过）：tv-cast.py 投本地文件时自己当文件服务器，进程一被回收电视立刻断流（我在聊天里用 run_in_background 投，任务结束就黑屏）。聊天里投片必须 Start-Process 脱离启动，让它活满整集；正解是 tv-cast 自己 detach。（源：telegram-2026-09-06）
+6. 0907 她：面板 📺 是让 tg 端 ai 挑集数，重点在挑，而不是直接放脚本（原话，源同 [[panel-wheel]]）（源：session 0907周一【前端优化】）
+7. 0907 她：（2026-09-07 展开，先攒着不发版）📺 来一集 → 「她想看你选的片子，以及想听你说原因」。不用指定你的回复，说什么都可以（源：session 0907周一【前端优化】）
+## readme
+一键在客厅 Sony 电视放《老友记》下一集没看的，自动跳过看过的、看完还能顺手关；投别的、开关机也在这。
+边界：她正在看时不投（用 -List 只读）；TG 端 tv-* 工具驱动同一台电视，两边不同时投。片源与索引在 [[video-library]]（Z:\影视 + media-index.py）。
+## where
+- 关联卡：[[video-library]] [[media-convert]]
+- 电视：Sony「BRAVIA 4K GB」@ 192.168.1.109（Google Cast；关机类要 PSK，存 `tv-control-psk.txt` 一行、**不进仓库**）
+- C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\scripts\friends.ps1（同目录 friends.cmd 是无参包装，双击即放下一集）
+- 共享账本：C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\scripts\friends-watched.md
+- 片库：Z:\LER-MEDIA\media\tv\老友记 下的 `【美剧】L老友记 (1994) 1-10季已完结\S01..S10`（234 集，**命名两套**：S01-05/07 是 `SxxExx`，S06/08/09/10 是「第N季第M集」，季号统一从文件夹取）
+- C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\scripts\media-index.py
+- C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\scripts\tv-cast.py
+- C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\scripts\tv-power.py
+## run
+- `pwsh -File C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\scripts\friends.ps1` 放下一集；`-List` 只看进度（安全）；`-Episode S03E07`；`-Stop` 停播+清供流；`-NoMark` 投但不记账；`-OffWhenDone`
+- 找剧/电影：`python C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\scripts\media-index.py find <词>` 拿路径（Z 盘 7 剧 9 影索引；`build` 重建、`show <剧>` 看全集），再用下面 tv-cast 投
+- `python C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\scripts\tv-cast.py <文件或URL>` 投别的；`--stop|--status|--vol N`
+- `python C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\scripts\tv-power.py status|off|off-when-done`（关机要 PSK）
+- 4K 原盘推到电视硬盘（Kodi 本地播原画）：`pwsh -File "D:\My Media\scripts\sync-to-tv.ps1" [-Name 片名关键词] [-WhatIf]`（只传电视硬盘上没有的，可重跑；电视要开着，60 GB 约 3.5 小时）
+- ADB 看电视/截屏：`& "D:\My Media\installers\platform-tools-dl\platform-tools\adb.exe" -s 192.168.1.100:5555 shell ...`
+## issues
+- 0830 投本地正片要让 catt 供流进程常驻整集（22 分钟），前台直调一返回就断流；catt 装在 C:\Python314 user-site，别的 python 没 catt；路径含空格/中文/括号传 catt 必须显式加引号；接收器偶发 start_app 超时，脚本重试 3 轮，真过不了重启电视。0907 投 YouTube URL 时电视冷启动 YouTube app 会 10s 超时（start app 233637DE timed out），紧接着再投一次就成——先 tv-power status 确认 Active，失败直接重试一次别换方案
+- 0830 friends-watched.md 账本你我共享（一集一行，`#`/`<!--` 行忽略），同一台电视同时投会打架：**TG 端 Fable 另有一套更全的电视工具**（tv-retry-cast.py 断点续投 / tv-reboot-watch.py 卡死重启 / tv-nanny.py 连播）驱动同一台电视，08-30 测试时一句 `catt --stop` 把她正看的 S05E14 从 11 分钟处打断过。friends.ps1 是**工程/手动/TG 挂了时的兜底那条路**，用前先确认没人在看
+- 0830 `.ps1` 存成 **UTF-8 BOM**（PS 5.1 读中文路径才不乱码），Edit 之后要重存 BOM。0924 friends.ps1 里别再起同名不同大小写的变量——PowerShell 变量不分大小写，$watched（已看列表）曾覆盖日志路径 $Watched，自动记集时 Add-Content 往当前目录写出以集号命名的文件、friends-watched.md 没记上（已改名 $watchedCodes）
+- 0905 放老友记以外的剧：先 [[video-library]] 的 media-index.py find 拿路径再 tv-cast（老友记那部计数会翻倍，是 Z 盘真有两份，不是 bug）。**Hi10P（10bit H.264，VCB-S 那类 BD 源）Chromecast 解不了——只出声、屏幕上只有播放器图标**：别手抄 ffmpeg 参数，直接把路径喂 [[media-convert]] 的 `cast8`，它自己 probe，不是 10bit 会回「不用转」并回显原路径，可以接着给 tv-cast
+- 0907 **鲁鲁修不投屏，她自己手动放**（她 2026-09-07 定）。根因不是转码丢字幕，是这套片源没有配日语音轨的中文字幕——ffprobe 只有两条图形字幕（一条粤语配音专用 dvd_subtitle、一条英文 PGS），也没有外挂 ass/srt。**别再提议转码投它**
+- 1126 电视 IP 现为 192.168.1.100（DHCP，曾是 .109），型号 KD-65X7500D / Android 9 / 32 位 / 内存 2G 可用仅约 170M；ADB 网络调试已开（5555），adb 在 D:\My Media\installers\platform-tools-dl\platform-tools，本机还挂着一个模拟器，命令必须带 -s 192.168.1.100:5555
+- 1126 Kodi 缓存停在 128 MB 别加（内存不够）；电视硬解不了 AV1 和 H.264 10bit(Hi10P)，Kodi 直连会卡/失败，这类用 Jellyfin App（转码）；Jellyfin TV 端转码目前出 SDR，HDR 只有 Kodi 本地播原文件才有；双语字幕做成单轨 SRT（一条字幕两行），ASS 双样式在 Jellyfin TV 端只显示一种语言；Jellyfin 用户 ler 字幕偏好已设 chi/Always
+- 1126 Jellyfin for Kodi 的路径替换只做前缀替换、不转分隔符：必须再加一条 \ → / 的替换（已写进 addon_data\plugin.video.jellyfin\data.json 的 Servers[0].paths），否则库里路径尾部带反斜杠在安卓上打不开；Kodi 字体已改 Arial 才显示中文。改 Kodi 库（MyVideos131.db）必须先 force-stop，再把 .db 连同 -wal/-shm 一起拉下来合并、改完设 journal_mode=DELETE 推回并删掉电视上的 -wal/-shm；只换主文件会被旧日志盖回去（踩过：路径改了两次都被还原，表现为「This file is no longer available」）
+===== video-library
+---
+id: video-library
+name: 影视片库
+aliases: [片库, 影视, Z盘]
+tags: [ai-tools, grp-doc]
+period: done
+expires: 
+created: 2026-09-06
+updated: 2026-10-29
+---
+## status
+- 1029 片源日后并入影音库（Z:\影视→LER-MEDIA VHDX），迁移时改 media-index.py/friends.ps1/MediaIndexBuild 路径，见 [[my-media]]
+- 0907 心愿 #1217 落地：索引改成每晚自动重建（计划任务 MediaIndexBuild 03:30 → media-index-task.ps1），md 重新排版（头部统计 + 「这次新增」段）。手动触发实测 rc=0、中文不乱码
+- 0906 验收：现役（Z:\影视 在线；media-index.py 索引 Z 盘剧/影）
+## wishlist
+## readme
+家里的影视片源都在 `Z:\影视`，一张全库索引（media-index.py）把它们理成「剧/集/电影」，投电视 [[tv-play]] 和陪看 [[co-watch]] 都从这取。以后加 AI 自动下载脚本也归这。
+边界：这张管**片源与索引**；怎么投屏是 [[tv-play]]、怎么陪看是 [[co-watch]]，三张交叉引用。
+## where
+- 关联卡：[[tv-play]] [[co-watch]]
+- Z:\影视
+- C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\scripts\media-index.py
+- C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\scripts\media-index-task.ps1（计划任务 MediaIndexBuild 调它）
+- 索引出件 tools\scripts\media-index.json + media-index.md；任务日志 ~\.media-index\build.log
+## run
+- 片源盘 `Z:\影视`；索引 `python C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\scripts\media-index.py find <词>`（build 重建 / show <剧> 看全集 / list）
+- 每晚 03:30 自己重建：计划任务 `MediaIndexBuild`（要手动跑一次 `Start-ScheduledTask MediaIndexBuild`）；这次新增了什么看 media-index.md 顶上那段
+## issues
+- 0907 索引脚本 media-index.py（build/find/show/list），标题去发布组/画质标签、剧集自动分集；老友记因 Z 盘有 S01-03 散片+整季文件夹两份、计数翻倍是真重复不是 bug
+- 0907 Hi10P（10bit H.264，VCB-S/鲁鲁修那类 BD 源）投屏解不了、只出声——投前先 ffprobe 像素格式，yuv420p10 要转 8bit（详见 [[tv-play]] 坑）
+- 0907 索引每晚 03:30 自己重建（MediaIndexBuild）。**但白天新拷进来的片当天不在索引里** —— 找不到某一集先 `media-index.py build` 再说，别当片源没有。
+===== agy-dispatch
+---
+id: agy-dispatch
+name: 派反重力（Antigravity / agy）
+aliases: [反重力, antigravity, agy]
+tags: [ai-tools]
+period: done
+expires: 
+created: 2026-12-02
+updated: 2026-12-04
+---
+## status
+- 1204 额度已接进油表（usage-report 的 agy 段，她 1202 那条待点头已由施工单拍板）；ops-queue 的 agy-gemini 引擎实跑通过（只读要 plan + 读类白名单 + --add-dir；型号名自带档位，别再传 --effort）
+- 1202 第二次派活成功：LWA 性能调查用 --conversation 续跑 77 分钟、约 90 万 token（Gemini 池），前台顺序执行没再断；报告经主审核对可用。待她点头：额度接进 usage-report 油表
+- 1202 封装修好实测通过（neon-high 回「收到」）；agy-quota.py 实测 Gemini 池 99%、Claude 池 100%。待她点头：额度接进 usage-report 油表
+## wishlist
+1. 1202 AI：反重力额度接进 [[usage-report]] 油表（面板 / TG /usage 一起看到）
+## readme
+把活派给反重力（Google Antigravity 的命令行 agy，Pro 账户）跑，适合要第二意见、长上下文阅读、联网查资料、和本窗并行的调查。
+额度分两个池：Gemini 一池（Neon / Carbon / Hydrogen / Orchestrator 共用）；Claude 一池（Opus 5.5 / Sonnet 5.5，走谷歌的额度，不占她的 Anthropic 订阅）。
+边界：无头模式不能弹权限，所以封装带全权限跑——它在本机什么都能动，派活的提示词里必须写清不许碰的东西；它的架构结论和 GPT 一样当草稿，主审回代码核过再用。
+## where
+- 派活封装 C:\Users\18717\.claude\bin\gemini-run.cmd（原件 .bak-20261202）
+- CC 子代理 C:\Users\18717\.claude\agents\gemini.md
+- 额度 C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\scripts\agy-quota.py
+- 程序 C:\Users\18717\AppData\Local\agy\bin\agy.exe；会话整理 `tools\agy-session\agy_session_tidy.py`
+- 关联卡：[[gpt-dispatch]] [[usage-report]]
+## run
+- 派活：`cmd //c "C:\Users\18717\.claude\bin\gemini-run.cmd" "$(cat 提示词文件)"`（换模型先设 GEMINI_MODEL；长任务 Bash timeout 600000）
+- 机读结果：`agy -p "…" --model <id> --dangerously-skip-permissions --output-format json`（返回 conversation_id / status / usage）；续聊 `--conversation <id>`
+- 模型表：`agy models` · 剩余额度：`python C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\scripts\agy-quota.py [--json]`
+## issues
+- 1202 旧封装坏两处：强制走 127.0.0.1:7897 代理（Clash 没开时连不上，直连其实通）、默认模型 gemini-4-argon-high 已下线（argon 只剩 Orchestrator 里的规划角色）。已改：不再强制代理、默认 gemini-4-neon-high；原件 .bak-20261202。Neon / Carbon / Hydrogen 谁最强官方没写，只知道官方 Orchestrator 用 Carbon High 规划、Hydrogen High 执行，Neon 最新且有 XHigh 档
+- 1202 额度读法：~\.gemini\antigravity\daemon\hub_<端口>.json 有 httpPort + csrfToken，POST /exa.language_server_pb.LanguageServerService/GetUserStatus；回包含账户名和邮箱，只取 quotaInfo（remainingFraction、resetTime）。daemon 目录里堆着几十个历史 hub 文件，脚本按修改时间倒序找 pid 还活着的那个；退出码 3 = 没有活着的 hub
+- 1202 -p 无头模式下主代理把活交给后台任务/子代理后自己空闲，print 模式会直接退出并终止后台任务（第一次派 LWA 调查跑了 7 分钟就这样断了，只留下测试库）。派长活的提示词里要写「不要用后台任务、子代理或 swarm，全部前台顺序执行」，并让它边做边把结果写进报告文件；断了用 --conversation <id> 续
+- 1202 Claude 池有单独的「第三方额度」上限：opus-5-5-high 跑 28 分钟约 77 万 token 就报 429 RESOURCE_EXHAUSTED（Third-party quota reached，4.5 小时后重置），但 agy-quota.py 读到的 Claude 池仍显示 100%——hub 的 quotaInfo 不反映这个上限。长活别用 Claude 档，用 Gemini（neon-high/xhigh）；断了 --conversation <id> --model gemini-… 续跑可换模型。另：提示词明令禁止后台任务，Claude 档仍开了 1 个
+- 1202 Gemini neon-xhigh 同样会无视「不许后台任务」：LWA 实现续跑第二轮在真机验收阶段又开后台任务被 print 模式杀（约 90 分钟）。提示词要具体到「启动 GUI 用 Start-Process 一条前台命令、再前台轮询」，光写禁止不够
+===== model-access
+---
+id: model-access
+name: model 调用
+aliases: []
+tags: [ai-tools]
+period: done
+expires: 
+created: 2026-09-05
+updated: 2026-11-27
+---
+## status
+- 1119 全机 Gemini 调用统一收口到本机回环网关 `gemini-hub`（`http://127.0.0.1:18765`，计划任务 `GeminiHub18765` 常驻，凭据 `~\.gemini-hub\vertex-sa.json`）：默认走 Vertex AI 优先消耗 $300 Welcome credit（2027-02-12 到期）→ 自动接力每月 $40 Ultra 赠金，异常无感回退 AI Studio；TG（`gf` + `api-chat`）、秘书 `router.py`、圆桌 `8797`、看图 `CMX 8766` 五处已全量接入，留证 `workdesk\20261119-argon-gemini-hub-vertex.md`
+- 0905 验收：现役；providers / keys 清单待她确认
+## wishlist
+## readme
+你调云端模型的钥匙和路子：千问（DashScope）管识图 / 听音 / 文字总结，Gemini 管图像长描述。本机没有真·本地 LLM——识图识音的「本地」是 RapidOCR + qwen3-asr。
+边界：千问 key 在仓库外 `D:\AI\models\千问 11LAB-apiKey.csv`（GBK）或 env DASHSCOPE_API_KEY；脚本不含密钥、不打印，**key 永不进卡、只记在哪**。
+## where
+- 关联卡：[[media-eyes]] [[asr]] [[gpt-dispatch]]
+## run
+- 一律经 [[media-eyes]] 的 `media.py`（image / audio / text `--via qwen`）调；key 只在 `D:\AI\models\千问 11LAB-apiKey.csv` 或 env DASHSCOPE_API_KEY，只记在哪、不打印
+## issues
+- 0905 千问模型：qwen3-vl-flash（识图，见 [[media-eyes]]）、qwen3-asr（听音，见 [[asr]]）、flash（文字总结/翻译/抽取）；DashScope 兼容模式音频要 data URL 不是裸 base64
+- 1118 Gemini 计费与 key（合并 1115–1118）：TG 的 anthropic-chat.local.json 只留 miku.arturia 号（结算账号 …0FD9，AI Studio 预付制）的 key …XcCA；别的 Google 号那把 …vUGw 已撤（备份 settings\secrets\anthropic-chat.local.json.bak-20261115-prekeyswap，含旧 key 别外传）。402 = 预付余额 0（余额需 >0，TRY 250 作通电押金不动）；429 = AI Studio 月度支出上限按抵扣前毛用量算，已调 TRY 1,850（略低于 Ultra 每月赠金 ~₺1,988）；Cloud Billing 提醒 Net-Spend-Alert-1TRY（净实付 ≥TRY 1 发邮件）。多把 key 只在 429 时换下一把，402 直接报错。AI Studio 通道只抵 $40/月 Ultra 赠金，$300 Welcome credit（2027-02-12 到期）只有 Vertex 能抵 → 1119 起走 gemini-hub。
+- 0905 派 GPT / Codex 跑活是另一条路 [[gpt-dispatch]]（5 档白名单，吃 ~\.codex\auth.json）；本机模型数据在 D:\AI\models
+- 0906 并入点——视觉听觉小模型清单（原候选 vision-audio-models）归这：faster-whisper / Qwen3-ASR（听音 [[asr]]）、RapidOCR / qwen3-vl（识图 [[media-eyes]]）、千问 key；本机的「本地识图识音」就是这几个小模型，不另立卡
+- 1020 她的 Anthropic Console key 是用户级（sk-ant-usr…，密码库「Anthropic Console API key」）：直接调 /v1/messages 400「not scoped to a workspace」，必须带 anthropic-workspace-id 头；workspace id 在 settings\secrets\anthropic-chat.local.json（cyberboss api-chat 同一把），圆桌侧放在 ~\.studio-roundtable\api-keys.env 的 ANTHROPIC_WORKSPACE_ID。DeepSeek key（密码库「DeepSeek 」，35 位）直接可用
+- 1127 TG 切 Gemini（api-chat）每条回「Gemini 400: Requests ending with a model turn」：11-25 一拍心跳残单（pending 无回复、它那句已不在末尾）随 seed() 被接回，drain 先续跑它→请求以模型那句结尾；且 CC /new 后切 API 仍接回旧 API 窗。46684ef 已修：turn() 孤儿单守卫；seed() 不续跑旧单（CC 见过作废/没见过且没动工具才重发，悬空 tool_use 按 id 补结果）；CC /new·换窗→归档旧 API 窗按新窗重开；切换重建 system、人格文件改了下次请求即生效；重试到上限如实说。未做（她定不管/另开）：API 窗绕过入站合并·撞闸词表·四感、/rewind 语义、55 分钟心跳、gemini 提示词旧壳
+===== usage-report
+---
+id: usage-report
+name: 额度油表
+aliases: [油表, 额度, 用量]
+tags: [ai-tools]
+period: done
+expires: 
+created: 2026-09-05
+updated: 2026-12-04
+---
+## status
+- 1204 接上反重力两池（agy-quota.py → report.agy{status,gemini,claude}；hub 不在 exit 3 → offline 不报错，文本油表多一段）；usage-guard 每轮追加 ~\.cache\usage-guard\history.jsonl（留 30 天，首跑从 usage-guard.log 回填 398 条）；活跃官方重置预告拼进 usage.json note；UsageGuard 包装脚本串上 reset-watch 与 ops-queue tick。新工具 tools\reset-watch（resetlookup + resetnow 双源，首跑 150 条全 seed 不推）
+- 0924 cyberboss 心跳拍那行油表改读本卡 usage-guard 写进 feeds\usage.json 的 report 字段（usage-guard 0924 起把 usage-report --json 原样附进快照），不再自己跑脚本；快照超 30 分钟整行不出现
+- 0924 TG 加 /usage：读 09-schedule\feeds\usage.json（本卡 usage-guard 写的那份）念全部档位 + 悉尼刷新时刻 + note，快照超 45 分钟会注明；嗓子档标 ElevenLabs。只读不跑 aistat
+## wishlist
+1. 0826 AI：聊天里说额度/用量前得先查真数，别凭修辞编
+2. 0909 她：就差 gpt 那档额度还没接上（其余五档现役）
+## readme
+额度油表：一次查全五档用量和**具体刷新时刻**——CC 5小时 / CC 一周 / Fable（Opus）一周 / Codex 5小时 / Codex 一周。
+数据源是 GitHub 项目 aistat（drogers0/aistat，Go，`~\.local\bin\aistat.exe`），从 claude / codex 已有登录态直接读，本脚本只做形状映射；下游是面板 api/usage 和 [[bark]] 的 usage-guard（任一档到 90% 响一声）。
+边界：聊天里涉及可查证的数字（额度、刷新时刻、用量）先跑它再张嘴，别让修辞跑在事实前。Codex 那两档跟 CC 不是一个账号，别混着说。
+## where
+- 关联卡：[[bark]]
+- C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\10-work\gen\usage-report.py
+- 重置情报 C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\reset-watch（README · reset_watch.py；状态 ~\.cache\reset-watch\state.json；产物 09-schedule\feeds\resets.json）
+- 快照历史 C:\Users\18717\.cache\usage-guard\history.jsonl（usage-guard 每轮一行，30 天；ops-queue 算「今天已花 CC 周池」、reset-watch 判到账都读它）
+- 关联卡：[[ops-queue]] [[agy-dispatch]]
+## run
+- `python C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\10-work\gen\usage-report.py`
+- 辅助脚本：`usage-guard.py` = 额度守卫（三账号任一窗口用到 90% Bark 一声、每刷新窗口只响一次；数据来自 usage-report.py --json；任何一步失败都 exit 0）；`usage-guard-task.ps1` = UsageGuard 计划任务包装（每 15min 跑 usage-guard.py、钉 UTF-8、日志 canvas-out\usage-guard.log）
+- 重置情报：`python C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\reset-watch\reset_watch.py --status`（`--force` 绕过 25 分钟节流 · `--dry-run` 只看不写 · `--json`）
+- 反重力两池单看：`python C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\scripts\agy-quota.py`
+## issues
+- 0905 坑——token 被吊销 / 被 429 限流时 aistat 仍把该账号标 active 但 limits 是 null，老的 active_account 照单全收，cc/fable 整块空掉、面板少三行；改成优先 active 且有 limits 的，退而取任何有 limits 的
+- 0905 读法（查 aistat 源码确认）：Claude 走 api.anthropic.com/api/oauth/usage，resets_at 是 ISO 绝对时刻；顶层 five_hour/seven_day 之外还有新的 limits[] 数组（kind=session|weekly_all|weekly_scoped），我们那行 seven_day_fable 是 aistat 从 weekly_scoped 的 scope.model.display_name 派生的键——Anthropic 改模型显示名它会静默改名（scope.model.id 至今是 null）
+- 0905 读法：Codex 走 chatgpt.com/backend-api/wham/usage（未公开内部端点，形状随时变），reset_at 是 Unix 秒不是 ISO；窗口名必须按 limit_window_seconds 判（18000=5小时 / 604800=周 / 2592000=月，±5%），按 primary/secondary 槽位硬编码会把免费号的周额度错标成 5 小时；reset_at<=0 = 该窗口没激活，要整块省略
+- 0913 判 Codex 数准不准的标尺 = Codex CLI 自己写进 `~\.codex\sessions\**\rollout-*.jsonl` 的 `rate_limits`（limit_id=codex 那条，primary/secondary 带 used_percent·window_minutes·resets_at）；同一时刻它、wham 原始响应、aistat 三者一致。两个看着像 bug 其实不是：①周窗口快到头时新开的 5 小时窗口会比周窗口晚刷新 ②窗口里还没用过时接口回 reset_at=现在+整窗（每查一次往后挪），usage-report 标 `idle`、面板显示 Starts when used。aistat 的 codex plan 恒空，改从 `~\.codex\auth.json` 的 id_token 声明读 chatgpt_plan_type
+- 0907 加了 ElevenLabs 档（本月字符，creator 121,331/月，直连 /v1/user/subscription，她 09-07 给那把 key 开了 user_read 才读得到）。整条 fail-open：11labs 抽风只是这一档不出现，不影响其它几档
+- 0907 用量过半告诉 Fable（她要的）：usage-guard.py 每次跑都把油表写进 09-schedule\feeds\usage.json，周/月窗口过半时带一句 note；schedule.py digest 读它，早报那一屏 Fable 自己就看见。5小时窗口不进 note（一天过好几次半=噪音）；哪档数不可信就填进 usage-guard 的 UNTRUSTED（进快照不进 note），0913 起为空
+- 0916 坑——别拿接口回的 resets_at 当去重键：Codex 同一窗口两次轮询会给 08:59:49 / 08:59:50 两个值（idle 窗口更是每查一次往后挪），键跟着抖=每轮都是「新窗口」重推一遍。键只放稳定的 账号:窗口，窗口翻没翻篇另判（见 usage-guard.py window_turned）
+===== stewards
+---
+id: stewards
+name: 本机秘书中心
+aliases: [秘书, steward, 小模型清单, 下片秘书, media-grab]
+tags: [ai-tools, daily, grp-ai]
+period: doing
+expires: 
+created: 2026-11-14
+updated: 2026-12-04
+---
+## status
+- 1203 media-ask 主模型 gemini-3.5-flash-lite（实测五句均值 1.2s），media-grab 主模型 gemini-3.8-flash（~4s）；gemini-3-flash-preview 已从两条链里移除（她定：别用、用最新便宜的）。已知取舍：lite 对认不出的片名（如「青春共体」）倾向直接当片名去搜而不是先追问，3.8-flash 会追问
+- 1201 新增字幕医生与边下边播闭环（`tools\stewards\sub_doctor.py`，接入 `media_grab.py` 与 `media-grab-web`）：① `arr.py` 新种自动开顺序下载+前几集/正片与字幕高优先级（并修 `localhost` IPv6 2s 超时）；② 未完成多集/电影种子单集到 100% 即实时硬链接入库，下载队列按方案 A 在「可以看」与「正在下载」分区同步展示已好集数与剩余集数、去重同季重复种；③ 自动搜配（Anime字幕论坛免登录全季包 + 迅雷 CID 视频哈希帧同步双语 + Bazarr 兜底）+ 四道体检（编码转 UTF-8/中英字数/ffprobe 时长轴对齐/Jellyfin 备用字体核验），实测《他和她的故事》26 集字幕预置入库、《硅谷》S1 自动补齐中英双语。留证 `workdesk\20261201-argon-mymedia-subs-and-partial-queue.md`
+- 1201 找片页（media-grab-web）全面升级：暗黑流媒体卡片 UI（左海报+右信息、海报模糊光晕、自动折叠搜索步骤）；接 Seerr 吐海报（本地代理缓存 `/api/poster`）、中文剧情梗概、烂番茄+IMDb+TMDB 评分+豆瓣外链；同名候选改为海报网格小卡；左上角加「← 返回片库」直达 `:8096`；右上角新增「下载队列」右侧滑出抽屉（`/api/downloads` 实时速度/进度条/ETA/M:\ 空间条，下单卡片底部亦内嵌实时进度条）；支持找片历史持久化（`history.json`，`/api/history` 与一键清空）。`arr.py torrents` 补吐 `dlspeed/eta/completed/numSeeds`
+## wishlist
+1. 1114 她：做一个模块化下片 skill 让小模型跑，任意入口（TG/AGY/以后其他前端）都能派活；没中字自动找字幕，空间不够先问要不要删什么
+2. 1114 她：做一个本机秘书/steward 清单，哪些是秘书跑的、接什么模型、提示词在哪一目了然统一管理，兼容以后统一前后端；ll 面板派活以后再接
+## readme
+本机各路小模型管家与后台工种的统一花名册与路由层：通过 `registry.json` 集中登记每个秘书的模型链、提示词文件、触发器、调用端与硬闸，经 `router.py` 读取独立 `.md` 提示词并调轻量模型（Gemini Flash / DeepSeek / Claude Haiku）跑任务，同时内建首枚原生模块化秘书 `media-grab`（Seerr 消歧 → Sonarr/Radarr 尝试 → Prowlarr 挑合集直投 qB 进 `Z:\LER-MEDIA` → Bazarr 补字幕 → 低空间列只读候选问人）。
+
+边界：鉴权仅在内存中从 `settings\secrets\` 读取，明文永不落盘也不进日志；`router-log.jsonl` 只记时间、模型、耗时与 token 统计；下片模块不含任何删片接口；影音库基建归 [[my-media]]，全网查证归 [[web-scout]]，场景技能归 [[fable-skills]]，个人看板归 [[personal-ledger]]。
+## where
+- 秘书名册与统一路由：`C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\stewards\registry.json` · `C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\stewards\router.py` · `C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\stewards\README.md`
+- 下片秘书模块与提示词：`C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\stewards\media_grab.py` · `C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\stewards\sub_doctor.py` · `C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\stewards\prompts\media-grab.md`
+- 全端共用技能：`C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\skills\media-grab\SKILL.md`
+- 工程留证：`C:\Users\18717\Documents\cyberlink\workdesk\_archive\2026-11\20261114-argon-media-grab-stewards.md`
+- 关联卡：[[my-media]] [[fable-skills]] [[web-scout]] [[gpt-dispatch]] [[secret]] [[personal-ledger]]
+## run
+- 查看全机秘书清单与自检：`py -3 "C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\stewards\router.py" list` · `py -3 "C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\stewards\router.py" check`
+- 一键搜片选种投递：`py -3 "C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\stewards\media_grab.py" "片名"`（只看不投加 `--dry-run`，指定偏好加 `--hint "4k"` 或 `--seasons 1`）
+- 查下载进度/空间与补字幕：`py -3 "C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\stewards\media_grab.py" status` · `py -3 "C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\stewards\media_grab.py" subs "片名"`
+## issues
+- 1114 Prowlarr 里 dmhy 恒报 seeders=0、Mikan 恒报 seeders=1（站点列表页不暴露实时做种数），且两者走 5000/100001+ 分类而非 5070；media_grab.py 已白名单放行并加 2.6s 搜词间隔防 dmhy 429
+- 1114 本机 qB 默认下载目录是 Z:\影视（在 450G 限额卷外）。1115 实测：qB「默认种子管理模式」是手动，Radarr/Sonarr 只传 category 不传路径，qB 就无视分类路径落进 Z:\影视（楚门 54G 因此导入失败）。media_grab 自己推 Prowlarr 种时显式给路径所以没事；要根治得把 qB 默认管理模式改自动（只影响新种）
+- 1115 `--quality` 只管 Prowlarr 兜底那条路；走 Seerr→Radarr/Sonarr 时用的是 Seerr 默认画质档（现为 Any，会抓 4K Remux），且 Fable 的 Seerr 账号没有 Advanced Requests 权限，代码传 profileId 也会被忽略
+- 1126 Jellyfin 升级会覆盖 D:\My Media\Server\jellyfin-web\config.json，侧边栏「找片」链接要按 tools\media-grab-web\README.md 重加（备份 config.json.bak-20261126）
+- 1126 Prowlarr 里 Nyaa / ACG.RIP / EZTV 会进 24 小时故障退避（单查返回 400），动漫实际只剩 Knaben/dmhy/Mikan 在工作，带真实做种数的源缺席。根因：Prowlarr 的索引代理 Clash 指向 host.docker.internal:7897，而本机 7897 没在监听（Clash Verge 只有后台服务在、核心没起）；她开 Clash Verge 后在 Prowlarr 里点一次索引器测试即可恢复，没改她的代理设置
+- 1126 找片页的下完看守只在页面服务（media-grab-web）活着时工作，90 秒查一次 qB；TG 上下的片也会被它看到并刷新。服务没起（没登录 Windows）时不会自动刷新
+- 1204 sub_doctor 写字幕必须走 write_sub_text（种子文件只读 + 换新 inode），别再直接 write_text/copy2 到片库已有文件——片库文件多是种子硬链接
+===== fable-skills
+---
+id: fable-skills
+name: Fable 场景 skill
+aliases: [skill, 技能]
+tags: [ai-personal]
+period: done
+expires: 
+created: 2026-11-08
+updated: 2026-12-04
+---
+## status
+- 1204 9 个现役场景技能（1116 加 404）都建好在用；她 1204 定：建好了就是 done，开关/在用状态写这里 → done
+- 1114 新增 media-grab 下片技能（委托 stewards\media_grab.py 小模型选种投递，TG CC/API + AGY/Claude/Codex 全端 junction 已挂通）；现共 8 个现役场景技能
+- 1114 新增 web-scout 技能（全网查证 Verified/Quick/Deep 三档 + fable-chat config/skills junction 已挂通）；现共 7 个现役场景技能
+## wishlist
+## readme
+Fable 的场景技能库：一个场景一个 `skills\<名>\SKILL.md`（现役 9 个：404 · close-to-you · her-days · her-heartbeat · media-grab · soft-voice · tomorrow-draft · web-scout · workbench）。TG 的 CC 通道走 fable-chat profile `config\skills` 下的 junction，API 通道走 skill 工具读同一份；加一个 = 建目录写 SKILL.md + 挂 junction。跨项目给工程窗用的经验库是另一套（work-playbooks），别混。
+## where
+- C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\skills
+## run
+## issues
+===== cc-desk
+---
+id: cc-desk
+name: TG Fable 指挥桌面 CC 会话
+aliases: [cc, 指挥cc, relay, 桌面会话]
+tags: [tg-runtime, daily, grp-ai]
+period: done
+expires: 
+created: 2026-09-17
+updated: 2026-12-04
+---
+## status
+- 1204 0920 镜像改走 /lurk_on 上生产后挂 75 天没人提问题 = 用着没炸（D-4 验收反转）→ done；开关状态：cc-desk 镜像跟 lurk 同一个开关（flag 文件 .lurk-mode.on）
+- 0920 22:28 镜像开关改走 /lurk_on 上生产 72d0c7c（叠cb8cb55，Owner定，撤掉专用env CYBERBOSS_CC_DESK_TG_MIRROR）。lurkEnabled()（route1-owner-notice、flag文件.lurk-mode.on）本就gate route1和工程窗→Fable镜像，cc-desk镜像统一到同一开关：CcDeskService收lurkFlagPath+mirrorOn()（live existsSync、fail-open off），出向cc_send gate在services.ccDesk.mirrorOn()、入向watcher gate在this.service.mirrorOn()，create-project-tooling按app.js同法resolveLurkFlagPath({memoryDir})解析。结果：/lurk_on开镜像(连route1/工程窗)、/lurk_off关、flag文件切换免重启、默认lurk off不镜。命令是 /lurk_on（下划线）不是 /lurk on。测试cc-desk 40/40(含live-toggle:flag建→镜删→不镜无重启)、catalog-metering 97/0、phase1 130/131(唯一fail既有sticker)。D5 209文件0差异==SHA、bot活、relay armed、活树含mirrorOn无tgMirror、env已无TG_MIRROR；当前lurk恰ON→镜像已live。分支forge-tg-command未ff main、随栈等她实机。
+- 0920 22:14 Fable通信镜像上生产 cb8cb55（叠8c39291，D5 209文件0差异==SHA，bot活、relay armed；env CYBERBOSS_CC_DESK_TG_MIRROR=1、备份telegram.env.bak-20260920-ccmirror；分支forge-tg-command未ff main、随栈等她实机）。Owner要在TG看到Fable参与的cc-desk通信：出向cc_send落send请求后镜像『🖥️ Fable→「窗名」：body』、入向watcher投reply给Fable时镜像『🖥️「窗名」→Fable：reply』，纯telegram_send零Fable token；只镜像正文不镜像list/delivered；source=session永不镜像。门控标准unset=off、生产=1。向后兼容flag off行为不变。测试cc-desk 39/39(+8)、catalog-metering 96/0、phase1 130/131(唯一fail=既有sticker撞portability)。未做侵入式dogfood(会注入假Fable系统消息/给Owner发测试镜像)，首条真镜像待Fable下次cc_send或窗回话自然产生；噪就env置0 restart。fast-follow见issues：session镜像开关。
+## wishlist
+1. 0917 她：不要审批闸——fable 系模型由 Fable 自己填「她是否同意」即可；relay 不轮询。
+2. 0917 AI：新窗首回合的 effort 跟随 App 默认（effort 菜单没有 UIA 可选项，set_session_effort 从第二回合生效）；要首回合就准得另找办法。
+3. 0917 AI：relay 挂了现在靠人/工程窗跑 start-relay.ps1；可让 cyberboss 在「relay 没应答」时自己调它拉起。
+## readme
+Fable 在 TG 调 `cc_send`（先 `action:list` 拿窗口标题，再按标题发话，或 `target.kind:new` 开新窗并指定 model/effort）；她本人在 TG 发 `/cc <正文>` 直接开一个新窗。桌面 App 的会话间接口只有 App 自己的会话能调，所以中间有一个常驻的「cc-desk relay」桌面会话代调：cyberboss 把请求写成文件，relay 被文件唤醒（不轮询）、执行、写回执；目标窗的回话也经 relay 回到 Fable（系统消息）。两边的话在桌面窗里都显示成「From …」的用户回合，她看得见、能随时接手。
+边界：区别于 [[route1]]（隐形工程车，她看不见过程）——这条是可见、可互动的桌面会话。唯一的规矩：model 名含 fable 时 Fable 要先问过她并把 ownerApprovedFable 填 true；Fable 开新窗必须写明 model（不写会落到 App 默认 = fable）。
+## where
+- 桌面侧（relay 手册、UIA 开窗、等待/回执脚本）：C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\desktop-session（先读 README.md）
+- cyberboss 侧：`src\features\cc-desk\service.js`（协议+校验）· `src\features\cc-desk\watcher.js`（回执回流）· `src\tools\tool-host.js`（cc_send）· `src\features\cc-desk\app.js` handleCcCommand · 测试 `test\cc-desk.test.js`（CI catalog-metering 组）
+- 请求/回执目录：C:\Users\18717\Documents\cyberlink\runtime\telegram\state\cc-desk （下有 requests、results 两个子目录）；`relay-armed.json` 是 relay 心跳（每 2s 刷）
+- 文件协议：C:\Users\18717\Documents\cyberlink\workdesk\_archive\2026-09\20260917-handover-cc-desk-cyberboss-side.md
+- 关联卡：[[route1]] [[deploy]] [[engineering-bridge-web]]
+## run
+- 拉起 / 重开 relay：`pwsh -File C:\Users\18717\Documents\cyberlink\Fluffy-SelfHood\tools\desktop-session\start-relay.ps1`
+- relay 活着吗：看 `runtime\telegram\state\cc-desk\relay-armed.json` 的 armedAt 是不是几秒内
+- 开关：`telegram.env` 的 `CYBERBOSS_CC_DESK_ENABLED=1`（关 = 工具不注册、/cc 回「没开」）；超时 `CYBERBOSS_CC_DESK_TIMEOUT_MS`（默认 300000）。改完 `card deploy run` 的重启
+- 改 relay 行为：改 `RELAY.md`，然后给 relay 窗发一条消息让它重读
+- App 改版后探控件名：`pwsh -File …\desktop-session\probe.ps1` / `probe-menu.ps1 -Button '^Model:'`
+## issues
+- 0917 relay 是桌面上一个普通会话（标题 cc-desk relay），App 重启/她关掉它就没了 → 跑 start-relay.ps1 重新拉起；cyberboss 侧 300s 无回执会提示「relay 没应答」
+- 0917 App 改版控件改名会断 UIA（New session in… / Model: / Prompt / Send / Show sidebar）→ 先跑 probe.ps1 看名字
+- 0917 relay 必须是正常开着的桌面会话且 bypass permissions：计划任务起的 unattended 会话用不了 send_message；非 bypass 时改别的窗 model/effort 会弹窗问她
+- 0917 让目标窗回话必须写明工具全名 mcp__ccd_session_mgmt__send_message + relay 的 sessionId；只说「发回 cc-desk relay」时 Haiku 会去用 SendMessage/ListAgents、找不到
+- 0917 relay 窗必须钉住（pin）：她设了 1 天自动归档，归档=relay 进程停；钉住的会话不进自动归档。RELAY.md 已让 relay 开窗时自钉。0917 首次 /cc 超时就是因为旧 relay 被连同自测窗一起归档了
+- 0917 picker 的「More models」子菜单 UIA 打不开（ExpandCollapse 无效）→ 非顶层模型只能引导回合+set_session_model；effort 滑块 0..5 = Low/Medium/High/Extra(=xhigh)/Max/Ultracode；切模型后 App 会异步重置 effort，所以脚本先等 1.2s 再设并回读重试；Haiku 没有 effort 按钮
+- 0920 硬化窗记：①风险登记——8c39291 与 forge 二期同栈（forge-tg-command），forge 明晚实机若验挂要回滚，cc-desk 一起被回滚，届时在新基线重贴 8c39291 即可；ff main 推迟到 forge 验过随整条栈一起 ff（部署真相是 exact SHA，与 main 无关，推迟不丢东西）。②fast-follow（别塞硬化批、会碰已冻结的 RELAY.md）：cc-desk 只按 target.title 子串定位，fork 与原窗同名会撞（dogfood 发给『AI记忆架构设计综述』时 relay 挑了原窗 b793e49e 而非 fork74）→ 可给 target 加 sessionId 精确定位（连带改 RELAY.md 匹配），扩批次，记为后续。
+- 0920 fast-follow：source=session（窗↔窗）默认不镜像给Owner——她这次要的是『Fable的回复』，窗↔窗非Fable对话、镜像会噪。若以后想看窗↔窗，加独立开关（如CYBERBOSS_CC_DESK_TG_MIRROR_SESSION），别默认开。

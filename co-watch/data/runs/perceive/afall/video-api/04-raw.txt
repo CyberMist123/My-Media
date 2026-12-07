@@ -1,0 +1,297 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "萨穆埃尔的背影中近景，他背对镜头，面朝一扇明亮的木框窗户，窗外是雪山强光。"
+    },
+    {
+      "t": "0.8",
+      "type": "dialogue",
+      "text": "桑德拉画外音：\"...without sex, but not forever.\"（没有性我也能活，但不能永远这样。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "2.8",
+      "type": "dialogue",
+      "text": "萨穆埃尔低声短促地发问：\"So what, you're blaming me? I'm the one frustrating you?\"（所以呢，你在怪我？是我让你沮丧？）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "3.5",
+      "type": "action",
+      "text": "萨穆埃尔抬起右手挠了挠后颈和脸颊，身体微侧，视线望向窗外斜下方。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "5.5",
+      "type": "shot",
+      "text": "切至桑德拉的中景，她右手夹着点燃的香烟，背景是木质楼梯。"
+    },
+    {
+      "t": "5.9",
+      "type": "dialogue",
+      "text": "桑德拉语速极快，略有结巴：\"It's not about who's who's who's... who's blaming who, or who's frustrating who!\"（问题不是谁在怪谁，或者谁让谁沮丧！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "7.5",
+      "type": "action",
+      "text": "桑德拉双手在空中夸张地张开、抓挠晃动，夹着烟的右手不断划动。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "11.2",
+      "type": "dialogue",
+      "text": "桑德拉语气坚硬：\"The frustration is there and we're both dealing with it, you see.\"（挫败感摆在那里，我们都在承受，明白吗。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "13.8",
+      "type": "shot",
+      "text": "切回萨穆埃尔中远景，他靠在落地窗门边，侧身背光，双手插在裤袋里看着窗外。"
+    },
+    {
+      "t": "14.5",
+      "type": "dialogue",
+      "text": "桑德拉画外音深吸一口气：\"Me personally, I refuse to rot inside!\"（我个人而言，我拒绝在体内烂掉！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "17.6",
+      "type": "shot",
+      "text": "切至桑德拉特写镜头，微仰角，轻微手持晃动。"
+    },
+    {
+      "t": "18.2",
+      "type": "dialogue",
+      "text": "桑德拉嘴角略微浮起一丝讥讽的笑容：\"So I find solutions. And at this point, sex was just a question of personal hygiene!\"（所以我找解决办法。到了这一步，性爱不过是个人的卫生问题！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "22.3",
+      "type": "shot",
+      "text": "切至萨穆埃尔的中近景，他趴在木桌或料理台上，身体前倾，面向画左的桑德拉。"
+    },
+    {
+      "t": "22.8",
+      "type": "dialogue",
+      "text": "萨穆埃尔压着嗓子，语气充满压抑的怒火：\"Yes, but you impose your solutions... which are solutions for you only.\"（对，但你强加你的解决办法……那些只对你有利的解决办法。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "26.5",
+      "type": "dialogue",
+      "text": "萨穆埃尔咬牙继续道：\"You don't give a shit if it hurts me and Daniel.\"（你根本不在乎这会不会伤到我和丹尼尔。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "28.8",
+      "type": "shot",
+      "text": "切至桑德拉中景，她往前迈了一步，眼神凌厉。"
+    },
+    {
+      "t": "29.2",
+      "type": "dialogue",
+      "text": "桑德拉抬高音量，伸手指着对方：\"You leave Daniel out of the game here! This is not about Daniel. I do not impose anything on Daniel!\"（你少把丹尼尔扯进来！这跟丹尼尔无关。我没强加任何事给丹尼尔！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "33.8",
+      "type": "action",
+      "text": "桑德拉右手食指用力指向斜下方和屋外，身体随着言语剧烈顿挫晃动。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "34.3",
+      "type": "dialogue",
+      "text": "桑德拉连珠炮般斥责：\"You made us live here, among the goats! You complain about the life that you chose!\"（是你让我们住在这个山羊堆里的！你抱怨你自己选择的生活！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "38.5",
+      "type": "dialogue",
+      "text": "桑德拉双目圆睁，一字一顿大吼：\"You are not a victim. Not at all!\"（你不是受害者。根本就不是！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "42.5",
+      "type": "dialogue",
+      "text": "桑德拉继续逼近数落：\"Your generosity conceals something dirtier and meaner!\"（你的慷慨底下藏着更肮脏、更卑劣的东西！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "47.2",
+      "type": "shot",
+      "text": "镜头微微推进至桑德拉胸部以上的近景，手持轻微摇晃。"
+    },
+    {
+      "t": "47.8",
+      "type": "dialogue",
+      "text": "桑德拉神情严酷：\"You're incapable of facing your ambitions and you resent me for it!\"（你无法正视自己的野心，反而为此怨恨我！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "50.8",
+      "type": "dialogue",
+      "text": "桑德拉尖叫失控：\"But I'm not the one who put you where you are! I've nothing to do with it!\"（但我不是那个把你逼成现状的人！我跟这毫无关系！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "55.0",
+      "type": "dialogue",
+      "text": "桑德拉右手食指疯狂戳向对方：\"You're not sacrificing yourself as you say! You choose to sit on the sidelines because you're afraid!\"（你根本不像你嘴上说的在自我牺牲！你选择坐在冷板凳上是因为你害怕！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "1:00.8",
+      "type": "action",
+      "text": "桑德拉抓狂地用双手抱头，指尖抓挠着自己的头发和前额。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "1:01.2",
+      "type": "dialogue",
+      "text": "桑德拉声音尖锐发颤：\"Because your pride makes your head explode before you can even come up with the little germ of an idea!\"（因为你的自尊心在你冒出一丁点微小想法之前就能让你的脑袋炸开！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "1:06.0",
+      "type": "dialogue",
+      "text": "桑德拉咬牙切齿，面容扭曲：\"And now you wake up and you're 40, and you need someone to blame! And you're the one to blame!\"（现在你一觉醒来四十岁了，你需要找个人来怪罪！而该怪的人是你自己！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "1:10.5",
+      "type": "shot",
+      "text": "切至萨穆埃尔特写，他趴在桌上，下巴紧绷，默默盯着画左的桑德拉，眼神阴沉。"
+    },
+    {
+      "t": "1:13.2",
+      "type": "dialogue",
+      "text": "桑德拉画外音持续咆哮：\"You're petrified by your own fucking standards! And your fear of failure!\"（你被你自己那该死的标准给吓瘫了！还有你对失败的恐惧！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "1:17.5",
+      "type": "dialogue",
+      "text": "桑德拉画外音语速极快：\"This is the truth! You're smart, I know you know I'm right!\"（这是事实！你很聪明，我知道你清楚我是对的！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "1:20.5",
+      "type": "shot",
+      "text": "画面瞬间切至现实法庭听众席的近景，一位戴眼镜的年轻女性直视前方，面无表情，周围坐满旁听群众。"
+    },
+    {
+      "t": "1:21.0",
+      "type": "dialogue",
+      "text": "法庭扬声器里传出争吵录音，桑德拉尖叫：\"And Daniel has nothing to do with it! Stop it!\"（丹尼尔跟这毫无瓜葛！住口！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "1:25.5",
+      "type": "shot",
+      "text": "切至法庭后排听众席的另一组旁听人员，一名戴围巾的光头/浅肤色男子眉头深锁，双手搭在椅背上凝听。"
+    },
+    {
+      "t": "1:28.8",
+      "type": "dialogue",
+      "text": "扬声器录音中萨穆埃尔冰冷的声音：\"You're a monster.\"（你是个怪物。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "1:29.8",
+      "type": "shot",
+      "text": "切至法庭另一位神色肃穆的中年妇女特写。"
+    },
+    {
+      "t": "1:31.5",
+      "type": "dialogue",
+      "text": "录音中萨穆埃尔继续说：\"Even Daniel says it in his own words.\"（连丹尼尔都用他自己的话这么说。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "1:32.8",
+      "type": "shot",
+      "text": "切至男孩丹尼尔的侧脸近景，他低着头，视线垂在木制长椅前，神情阴郁僵硬。"
+    },
+    {
+      "t": "1:34.5",
+      "type": "dialogue",
+      "text": "录音中桑德拉怒极低吼：\"You take that back, you piece of shit! You take it back!\"（你收回去，你这个混蛋！你给我收回去！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "1:36.8",
+      "type": "dialogue",
+      "text": "录音中萨穆埃尔平静反驳：\"He's told me countless times how hard you are. Do you know that?\"（他跟我说过无数次你有多冷酷无情。你知道吗？）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "1:40.0",
+      "type": "dialogue",
+      "text": "录音中桑德拉激动辩驳：\"He's telling you what you want to hear! He can feel your guilt and he's trying to reassure you, don't you see that?!\"（他在说你想听的话！他感觉到你的内疚，他在试图安抚你，你看不出来吗？！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "1:44.8",
+      "type": "shot",
+      "text": "切至法庭上的电脑屏幕特写，屏幕上正实时滚动着法语对白录音记录文本。"
+    },
+    {
+      "t": "1:46.0",
+      "type": "dialogue",
+      "text": "录音中桑德拉吼叫：\"You've never stopped feeling guilty about him!\"（你对他从来没有停止过内疚！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "1:48.8",
+      "type": "shot",
+      "text": "切至法庭全景远景，中间站着法官与陪审团席，全场肃静，只能听到录音播放的声音。"
+    },
+    {
+      "t": "1:49.0",
+      "type": "dialogue",
+      "text": "录音中萨穆埃尔的声音：\"You're cold-hearted. You have no pity.\"（你铁石心肠。你毫无同情心。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "1:51.5",
+      "type": "dialogue",
+      "text": "录音中桑德拉嘲讽顶撞：\"Yes, and you have way too much for yourself! I can't...\"（对，而你对自己同情心泛滥！我受不了……）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "1:53.8",
+      "type": "dialogue",
+      "text": "录音中萨穆埃尔彻底失控咆哮：\"I can't stand anymore of your fucking ice!\"（我再也受不了你那该死的冷若冰霜了！）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "1:55.8",
+      "type": "sound",
+      "text": "录音中传来极为剧烈刺耳的重物击打或砸碎物品声、连续激烈的撞击声。"
+    },
+    {
+      "t": "1:58.5",
+      "type": "dialogue",
+      "text": "录音中桑德拉歇斯底里尖叫：\"You're violent!\"（你动手了/你好暴力！）",
+      "who": "桑德拉"
+    }
+  ],
+  "roster": [
+    {
+      "label": "桑德拉",
+      "look": "留齐肩金短发的中年女性，身穿粉紫色衬衫内搭白T恤。"
+    },
+    {
+      "label": "萨穆埃尔",
+      "look": "微卷灰发、下巴留胡茬的中年男性，身穿深红毛衣与牛仔裤。"
+    },
+    {
+      "label": "丹尼尔",
+      "look": "留齐耳短黑发的盲童男孩，法庭上低头坐在旁听席。"
+    }
+  ]
+}

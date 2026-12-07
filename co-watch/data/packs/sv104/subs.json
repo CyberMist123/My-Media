@@ -1,0 +1,4054 @@
+{
+ "version": 1,
+ "clip": "sv104",
+ "title": "硅谷 S01E04《诚信义务》（Fiduciary Duties）",
+ "mode": "subs",
+ "backend": "api",
+ "model": "gemini-3.8-flash",
+ "rich": false,
+ "cine": false,
+ "start": 0,
+ "end": 1710,
+ "entries": [
+  {
+   "t": 10.64,
+   "end": 11.84,
+   "type": "dialogue",
+   "who": "",
+   "text": "理奇 / Richie!"
+  },
+  {
+   "t": 13.62,
+   "end": 15.75,
+   "type": "dialogue",
+   "who": "",
+   "text": "-好准时  -您是我要找的律师吗 / - Right on time. - Hey. You're the lawyer?"
+  },
+  {
+   "t": 15.75,
+   "end": 17.87,
+   "type": "dialogue",
+   "who": "",
+   "text": "我叫罗恩·拉弗兰梅  很高兴认识你 / Ron LaFlamme. Great to meet you."
+  },
+  {
+   "t": 19.33,
+   "end": 20.93,
+   "type": "dialogue",
+   "who": "",
+   "text": "好了伙计  随便坐 / All right, homeboy. Pop a squat."
+  },
+  {
+   "t": 20.93,
+   "end": 22.48,
+   "type": "dialogue",
+   "who": "",
+   "text": "在贴着标签的地方签字吧 / Start autographing by the flags."
+  },
+  {
+   "t": 22.48,
+   "end": 24.31,
+   "type": "dialogue",
+   "who": "",
+   "text": "要签的文件可不少 / Lot of paper to get through."
+  },
+  {
+   "t": 30.18,
+   "end": 33.27,
+   "type": "dialogue",
+   "who": "",
+   "text": "你觉得怎么样 / So, what do you think?"
+  },
+  {
+   "t": 33.27,
+   "end": 34.37,
+   "type": "dialogue",
+   "who": "",
+   "text": "什么怎么样 / About?"
+  },
+  {
+   "t": 35.22,
+   "end": 37.76,
+   "type": "dialogue",
+   "who": "",
+   "text": "珍妮  她很性感  对吧 / Jeannie. She's pretty hot, right?"
+  },
+  {
+   "t": 37.76,
+   "end": 40.56,
+   "type": "dialogue",
+   "who": "",
+   "text": "是  她很漂亮 / Oh. Yeah. No, she's... she's very pretty."
+  },
+  {
+   "t": 40.56,
+   "end": 41.79,
+   "type": "dialogue",
+   "who": "",
+   "text": "当然 / Yeah, she is."
+  },
+  {
+   "t": 42.08,
+   "end": 43.49,
+   "type": "dialogue",
+   "who": "",
+   "text": "还要击拳吗  好吧 / Oh, we're doing that. OK."
+  },
+  {
+   "t": 45.71,
+   "end": 47.85,
+   "type": "dialogue",
+   "who": "",
+   "text": "彼得告诉我  你是第一次接触这些 / So yo, Peter tells me you're popping your cherry with this."
+  },
+  {
+   "t": 47.85,
+   "end": 49.25,
+   "type": "dialogue",
+   "who": "",
+   "text": "那我给你说明下 / So let me just walk you through it."
+  },
+  {
+   "t": 49.25,
+   "end": 50.91,
+   "type": "dialogue",
+   "who": "",
+   "text": "你现在签的这份文件 / That stuff you're signing gives you"
+  },
+  {
+   "t": 50.91,
+   "end": 52.42,
+   "type": "dialogue",
+   "who": "",
+   "text": "是注资兑现票据 / the convertible note for funding"
+  },
+  {
+   "t": 52.42,
+   "end": 55.03,
+   "type": "dialogue",
+   "who": "",
+   "text": "表明你和彼得·格里高利 / and establishes you and Peter Gregory"
+  },
+  {
+   "t": 55.03,
+   "end": 57.1,
+   "type": "dialogue",
+   "who": "",
+   "text": "同为'魔笛手'公司的董事会成员 / as the board members of Pied Piper,"
+  },
+  {
+   "t": 57.1,
+   "end": 59.31,
+   "type": "dialogue",
+   "who": "",
+   "text": "公司注册地为特拉华州 / incorporated in the state of Delaware."
+  },
+  {
+   "t": 59.31,
+   "end": 61.43,
+   "type": "dialogue",
+   "who": "",
+   "text": "好吧  为什么是特拉华州 / OK. Why Delaware?"
+  },
+  {
+   "t": 61.43,
+   "end": 65.38,
+   "type": "dialogue",
+   "who": "",
+   "text": "你有钱  我也有  我是律师  而你不是 / Rich, Rich. Lawyer, not lawyer."
+  },
+  {
+   "t": 65.38,
+   "end": 66.6,
+   "type": "dialogue",
+   "who": "",
+   "text": "听我的 / I got you."
+  },
+  {
+   "t": 67.32,
+   "end": 72.15,
+   "type": "dialogue",
+   "who": "",
+   "text": "彼得·格里高利可是你的铁杆粉丝 / So, Peter Gregory, big fan of you."
+  },
+  {
+   "t": 72.4,
+   "end": 73.93,
+   "type": "dialogue",
+   "who": "",
+   "text": "他邀请你参加他的古罗马长袍派对了吧 / He invited you to his toga party, right?"
+  },
+  {
+   "t": 73.93,
+   "end": 74.83,
+   "type": "dialogue",
+   "who": "",
+   "text": "这次盛况空前 / That's a big deal."
+  },
+  {
+   "t": 74.83,
+   "end": 75.9,
+   "type": "dialogue",
+   "who": "",
+   "text": "佛罗·里达[饶舌歌手]会去表演 / Flo Rida's playing."
+  },
+  {
+   "t": 75.9,
+   "end": 77.87,
+   "type": "dialogue",
+   "who": "",
+   "text": "-你喜欢佛罗·里达吗  -应该挺好玩 / - You like Flo Rida? - Should be fun."
+  },
+  {
+   "t": 77.87,
+   "end": 80.16,
+   "type": "dialogue",
+   "who": "",
+   "text": "-我去过挺多派对...  -看这把吉他 / - Yeah, I went to a lot Silicon Valley... - See this guitar?"
+  },
+  {
+   "t": 80.19,
+   "end": 82.64,
+   "type": "dialogue",
+   "who": "",
+   "text": "有谷歌创始人谢尔盖和拉里的签名 / Sergey and Larry from Google signed it."
+  },
+  {
+   "t": 83.12,
+   "end": 85.3,
+   "type": "dialogue",
+   "who": "",
+   "text": "两人都签了  在这儿 / Both of them. Right there."
+  },
+  {
+   "t": 88.35,
+   "end": 90.54,
+   "type": "dialogue",
+   "who": "",
+   "text": "'魔笛手' / So, Pied Piper."
+  },
+  {
+   "t": 91.0,
+   "end": 93.2,
+   "type": "dialogue",
+   "who": "",
+   "text": "彼得也给你们这压缩算法投资了啊 / You're one of Peter's compression plays, huh?"
+  },
+  {
+   "t": 93.2,
+   "end": 96.29,
+   "type": "dialogue",
+   "who": "",
+   "text": "\"也给\"  他投资了多少个 / Uhh, one of? How many does he have?"
+  },
+  {
+   "t": 96.29,
+   "end": 98.03,
+   "type": "dialogue",
+   "who": "",
+   "text": "也不多  六个还是八个吧 / Not too many. Like six or eight."
+  },
+  {
+   "t": 98.03,
+   "end": 100.22,
+   "type": "dialogue",
+   "who": "",
+   "text": "好吧  为什么这么多 / OK. Why are there so many?"
+  },
+  {
+   "t": 100.22,
+   "end": 102.93,
+   "type": "dialogue",
+   "who": "",
+   "text": "海龟一次要产非常多的卵 / You know how sea turtles have a shit-ton of babies"
+  },
+  {
+   "t": 102.93,
+   "end": 105.7,
+   "type": "dialogue",
+   "who": "",
+   "text": "因为绝大部分小海龟还没爬回海里就死了 / because most of them die on their way down to the water?"
+  },
+  {
+   "t": 105.83,
+   "end": 106.95,
+   "type": "dialogue",
+   "who": "",
+   "text": "彼得只是想确保 / Peter just wants to make sure"
+  },
+  {
+   "t": 106.95,
+   "end": 109.05,
+   "type": "dialogue",
+   "who": "",
+   "text": "花出去的钱能有所回报 / that his money makes it to the ocean."
+  },
+  {
+   "t": 109.25,
+   "end": 110.94,
+   "type": "dialogue",
+   "who": "",
+   "text": "你好像应对得还不错 / But it seems like you got your shit together."
+  },
+  {
+   "t": 110.94,
+   "end": 112.71,
+   "type": "dialogue",
+   "who": "",
+   "text": "很多到这来的人 / A lot of these guys come in here"
+  },
+  {
+   "t": 112.71,
+   "end": 114.66,
+   "type": "dialogue",
+   "who": "",
+   "text": "工程上非常在行 / and they can do all of the engineering stuff"
+  },
+  {
+   "t": 114.66,
+   "end": 116.74,
+   "type": "dialogue",
+   "who": "",
+   "text": "可他们一心扑在技术上 / but they get all hung up on technicalities."
+  },
+  {
+   "t": 116.74,
+   "end": 119.84,
+   "type": "dialogue",
+   "who": "",
+   "text": "连公司愿景是什么都说不清楚 / They can't just tell you what their vision for the company is."
+  },
+  {
+   "t": 119.84,
+   "end": 121.99,
+   "type": "dialogue",
+   "who": "",
+   "text": "那些家伙真没用 / Those guys are so fucked."
+  },
+  {
+   "t": 122.2,
+   "end": 124.82,
+   "type": "dialogue",
+   "who": "",
+   "text": "就好比大脑的左右半球  缺一不可 / It's like you need both halves of the brain, right?"
+  },
+  {
+   "t": 124.82,
+   "end": 128.86,
+   "type": "dialogue",
+   "who": "",
+   "text": "比如乔布斯和沃兹尼亚克  硬和阳 / The Jobs and the Wozniak. The Ying and the Yang."
+  },
+  {
+   "t": 128.94,
+   "end": 131.43,
+   "type": "dialogue",
+   "who": "",
+   "text": "应该是读作\"阴\" / Oh. I think it's \"Yin\"."
+  },
+  {
+   "t": 131.43,
+   "end": 133.41,
+   "type": "dialogue",
+   "who": "",
+   "text": "-\"阴\"  -对 / - \"Yin\"? - Yeah."
+  },
+  {
+   "t": 133.41,
+   "end": 137.58,
+   "type": "dialogue",
+   "who": "",
+   "text": "-\"阴\"和\"烟\"  -不  是阴和阳 / - Like \"Yin and Yan?\" - No. Like Yin and Yang."
+  },
+  {
+   "t": 137.59,
+   "end": 140.49,
+   "type": "dialogue",
+   "who": "",
+   "text": "不  就是\"硬和阳\"  是反义词 / No. It's Ying and Yang, they're opposites."
+  },
+  {
+   "t": 140.49,
+   "end": 143.97,
+   "type": "dialogue",
+   "who": "",
+   "text": "来说说看  '魔笛手'到底是什么 / So, Pied Piper, drop it on me. What is it?"
+  },
+  {
+   "t": 144.69,
+   "end": 146.91,
+   "type": "dialogue",
+   "who": "",
+   "text": "一开始是个音乐应用 / Well, we started off as a music app."
+  },
+  {
+   "t": 146.91,
+   "end": 150.13,
+   "type": "dialogue",
+   "who": "",
+   "text": "-真土  -是挺糟糕 / - Yuck. - Yeah. Gross. Ugh."
+  },
+  {
+   "t": 151.47,
+   "end": 154.18,
+   "type": "dialogue",
+   "who": "",
+   "text": "但我们之后就做了调整 / But we've, uh, we've pivoted since then."
+  },
+  {
+   "t": 154.18,
+   "end": 156.03,
+   "type": "dialogue",
+   "who": "",
+   "text": "调整成什么 / Uh-oh. To what?"
+  },
+  {
+   "t": 156.03,
+   "end": 159.3,
+   "type": "dialogue",
+   "who": "",
+   "text": "所有的媒体  音频  视频和元数据 / Well, our Weissman scores are consistently high across all media,"
+  },
+  {
+   "t": 159.3,
+   "end": 161.47,
+   "type": "dialogue",
+   "who": "",
+   "text": "我们的压缩评分都很高 / audio, video, meta-data."
+  },
+  {
+   "t": 161.47,
+   "end": 162.41,
+   "type": "dialogue",
+   "who": "",
+   "text": "其实也不是 / Actually, that's not true."
+  },
+  {
+   "t": 162.41,
+   "end": 164.53,
+   "type": "dialogue",
+   "who": "",
+   "text": "3D视频编码方面还需要改进 / We've had some trouble encoding 3D video."
+  },
+  {
+   "t": 164.53,
+   "end": 167.16,
+   "type": "dialogue",
+   "who": "",
+   "text": "我认为应该是像素值变化 / I think it's because the pixels change value differently"
+  },
+  {
+   "t": 167.16,
+   "end": 168.88,
+   "type": "dialogue",
+   "who": "",
+   "text": "与传统模式不同... / than conventional..."
+  },
+  {
+   "t": 183.28,
+   "end": 186.7,
+   "type": "dialogue",
+   "who": "",
+   "text": "-信托责任-"
+  },
+  {
+   "t": 183.37,
+   "end": 186.33,
+   "type": "dialogue",
+   "who": "",
+   "text": "第 / 一 / 季"
+  },
+  {
+   "t": 183.37,
+   "end": 186.33,
+   "type": "dialogue",
+   "who": "",
+   "text": "第 / 四 / 集 / 硅 / 谷"
+  },
+  {
+   "t": 186.62,
+   "end": 187.86,
+   "type": "dialogue",
+   "who": "",
+   "text": "好好看看这个流程图  哥们 / Just look at the flow diagram, dude."
+  },
+  {
+   "t": 187.86,
+   "end": 190.59,
+   "type": "dialogue",
+   "who": "",
+   "text": "不  滤波器组是预测环的一部分 / No, the filter bank is part of the prediction loop."
+  },
+  {
+   "t": 190.62,
+   "end": 193.94,
+   "type": "dialogue",
+   "who": "",
+   "text": "你在说什么  这可是无损压缩 / What are you talking about, this is lossless compression."
+  },
+  {
+   "t": 194.51,
+   "end": 196.82,
+   "type": "dialogue",
+   "who": "",
+   "text": "大头  那时候你也在场 / Oh, hey, Big Head, you were there."
+  },
+  {
+   "t": 197.03,
+   "end": 199.49,
+   "type": "dialogue",
+   "who": "",
+   "text": "理查德为什么用离散式弦转换滤波器 / Why did Richard use a DCT filter bank?"
+  },
+  {
+   "t": 203.2,
+   "end": 205.94,
+   "type": "dialogue",
+   "who": "",
+   "text": "我也不大确定  理查德解释过 / Not really sure. Richard tried to explain some of this stuff"
+  },
+  {
+   "t": 205.94,
+   "end": 207.47,
+   "type": "dialogue",
+   "who": "",
+   "text": "但大部分我都没听明白 / but a lot of it I didn't really understand,"
+  },
+  {
+   "t": 207.47,
+   "end": 209.4,
+   "type": "dialogue",
+   "who": "",
+   "text": "所以只能点头微笑 / so I'd kinda just nod and smile, you know?"
+  },
+  {
+   "t": 209.94,
+   "end": 210.67,
+   "type": "dialogue",
+   "who": "",
+   "text": "那你至少帮我们想想 / Can you at least help us"
+  },
+  {
+   "t": 210.67,
+   "end": 213.77,
+   "type": "dialogue",
+   "who": "",
+   "text": "这奇葩的离散傅立叶转换蜘蛛网是什么意思 / figure out this insane DFT spider web he's using?"
+  },
+  {
+   "t": 218.41,
+   "end": 221.47,
+   "type": "dialogue",
+   "who": "",
+   "text": "哥们  这些东西你懂哪个 / Dude, do you understand any of this?"
+  },
+  {
+   "t": 226.94,
+   "end": 228.24,
+   "type": "dialogue",
+   "who": "",
+   "text": "我吃了鱼 / I eat the fish."
+  },
+  {
+   "t": 228.24,
+   "end": 230.2,
+   "type": "dialogue",
+   "who": "",
+   "text": "我知道你吃了鱼 / I understand you eat the fish."
+  },
+  {
+   "t": 230.21,
+   "end": 232.01,
+   "type": "dialogue",
+   "who": "",
+   "text": "但你清理完鱼之后 / But when you clean the fish"
+  },
+  {
+   "t": 232.01,
+   "end": 235.1,
+   "type": "dialogue",
+   "who": "",
+   "text": "不能把鱼头  内脏什么的留在水槽里 / you can't leave the fish head and guts and shit in the sink."
+  },
+  {
+   "t": 235.11,
+   "end": 237.45,
+   "type": "dialogue",
+   "who": "",
+   "text": "会让整间房子闻起来像毒饵站 / Because the whole house smells like a bait station."
+  },
+  {
+   "t": 237.45,
+   "end": 239.07,
+   "type": "dialogue",
+   "who": "",
+   "text": "你得把这些丢进垃圾桶 / So you gotta put it in the trash"
+  },
+  {
+   "t": 239.07,
+   "end": 241.51,
+   "type": "dialogue",
+   "who": "",
+   "text": "然后把垃圾拿到屋外去 / and then take the trash out."
+  },
+  {
+   "t": 241.81,
+   "end": 243.12,
+   "type": "dialogue",
+   "who": "",
+   "text": "你明白吗 / Do you understand?"
+  },
+  {
+   "t": 243.63,
+   "end": 245.86,
+   "type": "dialogue",
+   "who": "",
+   "text": "是的  我吃了鱼 / Yes. I eat the fish."
+  },
+  {
+   "t": 245.86,
+   "end": 247.29,
+   "type": "dialogue",
+   "who": "",
+   "text": "操你妈 / Motherfuck!"
+  },
+  {
+   "t": 248.54,
+   "end": 249.98,
+   "type": "dialogue",
+   "who": "",
+   "text": "自己的公司都说不明白 / Do you know how awkward it is"
+  },
+  {
+   "t": 249.98,
+   "end": 252.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "你们知道有多丢人吗 / to not be able to describe your own company?"
+  },
+  {
+   "t": 252.0,
+   "end": 253.81,
+   "type": "dialogue",
+   "who": "",
+   "text": "比如我创建了'魔笛手'  你也知道 / Like, I built Pied Piper and you could see it"
+  },
+  {
+   "t": 253.81,
+   "end": 255.94,
+   "type": "dialogue",
+   "who": "",
+   "text": "但我没法让你明白它到底是个什么公司 / but I can't really describe to you what it is"
+  },
+  {
+   "t": 255.94,
+   "end": 257.82,
+   "type": "dialogue",
+   "who": "",
+   "text": "即使我大概知道自己在干嘛 / even though I kind of know where I'm going."
+  },
+  {
+   "t": 257.82,
+   "end": 259.89,
+   "type": "dialogue",
+   "who": "",
+   "text": "你知道我们放弃了开发自己的软件 / You do realize we quit working on our own apps"
+  },
+  {
+   "t": 259.9,
+   "end": 261.08,
+   "type": "dialogue",
+   "who": "",
+   "text": "来给你工作  对吧 / to work for you, right?"
+  },
+  {
+   "t": 261.08,
+   "end": 264.78,
+   "type": "dialogue",
+   "who": "",
+   "text": "你不该比\"大概知道\"强点吗 / Shouldn't you more than \"Kind of know where you're going?\""
+  },
+  {
+   "t": 264.78,
+   "end": 266.93,
+   "type": "dialogue",
+   "who": "",
+   "text": "首席执行官不就是干这个的吗 / Because that's basically what the CEO does."
+  },
+  {
+   "t": 266.93,
+   "end": 267.85,
+   "type": "dialogue",
+   "who": "",
+   "text": "我知道 / I do."
+  },
+  {
+   "t": 268.77,
+   "end": 269.66,
+   "type": "dialogue",
+   "who": "",
+   "text": "基本上吧 / Sort of."
+  },
+  {
+   "t": 269.66,
+   "end": 272.47,
+   "type": "dialogue",
+   "who": "",
+   "text": "这就像并不知道确切地址 / OK, it's like trying to tell someone how to get somewhere,"
+  },
+  {
+   "t": 272.47,
+   "end": 274.59,
+   "type": "dialogue",
+   "who": "",
+   "text": "却想告诉别人怎么过去 / even though you don't really know the exact address. Right?"
+  },
+  {
+   "t": 274.59,
+   "end": 275.57,
+   "type": "dialogue",
+   "who": "",
+   "text": "你该怎么做呢 / Like, how do you do that?"
+  },
+  {
+   "t": 275.57,
+   "end": 277.54,
+   "type": "dialogue",
+   "who": "",
+   "text": "你又不能直接说\"去榆树街415号\" / Because you can't just say \"Go to 415 Elm Street,\""
+  },
+  {
+   "t": 277.54,
+   "end": 279.08,
+   "type": "dialogue",
+   "who": "",
+   "text": "因为你也不知道具体地址是什么 / because you don't even know what that is. Right?"
+  },
+  {
+   "t": 279.08,
+   "end": 281.68,
+   "type": "dialogue",
+   "who": "",
+   "text": "你只能说  沿着大路一直走 / So you have to say, you know, \"Go straight down that big road"
+  },
+  {
+   "t": 281.68,
+   "end": 283.39,
+   "type": "dialogue",
+   "who": "",
+   "text": "看到一个诡异的东西就右拐 / and take a right at the weird thing.\""
+  },
+  {
+   "t": 283.39,
+   "end": 284.68,
+   "type": "dialogue",
+   "who": "",
+   "text": "但你又说不明白诡异的东西是什么 / But, you can't describe what that weird thing is"
+  },
+  {
+   "t": 284.68,
+   "end": 287.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "因为你只知道它很诡异 / because you just know it as a weird thing, you know,"
+  },
+  {
+   "t": 287.01,
+   "end": 288.44,
+   "type": "dialogue",
+   "who": "",
+   "text": "它一直存在于你的脑海中 / in your head. You always have."
+  },
+  {
+   "t": 288.44,
+   "end": 291.07,
+   "type": "dialogue",
+   "who": "",
+   "text": "你脑袋里诡异的东西不应该是动脉瘤吗 / Is that weird thing in your head an aneurysm?"
+  },
+  {
+   "t": 291.28,
+   "end": 294.04,
+   "type": "dialogue",
+   "who": "",
+   "text": "理查德  我来回顾一下 / Richard, I'm just gonna recap for a second,"
+  },
+  {
+   "t": 294.04,
+   "end": 296.59,
+   "type": "dialogue",
+   "who": "",
+   "text": "你拒绝了千万巨款 / um, you turned down ten million dollars"
+  },
+  {
+   "t": 296.59,
+   "end": 298.72,
+   "type": "dialogue",
+   "who": "",
+   "text": "转而创建一家 / to be able to develop something that you,"
+  },
+  {
+   "t": 298.72,
+   "end": 300.13,
+   "type": "dialogue",
+   "who": "",
+   "text": "你身为领导 / as the head of the company,"
+  },
+  {
+   "t": 300.13,
+   "end": 302.57,
+   "type": "dialogue",
+   "who": "",
+   "text": "都讲不明白到底是什么的公司 / can't even describe to another human being?"
+  },
+  {
+   "t": 303.31,
+   "end": 305.73,
+   "type": "dialogue",
+   "who": "",
+   "text": "我只是想激励你一下 / I say this only to motivate you."
+  },
+  {
+   "t": 306.94,
+   "end": 311.01,
+   "type": "dialogue",
+   "who": "",
+   "text": "我奉命把你 / OK, so I have been instructed to remove you"
+  },
+  {
+   "t": 311.01,
+   "end": 314.03,
+   "type": "dialogue",
+   "who": "",
+   "text": "从参与'纽核力'项目的雇员列表里删除 / from the list of employees assigned to the Nucleus project."
+  },
+  {
+   "t": 314.03,
+   "end": 318.02,
+   "type": "dialogue",
+   "who": "",
+   "text": "你不会再收到任何与'纽核力'相关的邮件 / You will no longer receive any Nucleus related communications,"
+  },
+  {
+   "t": 318.03,
+   "end": 321.62,
+   "type": "dialogue",
+   "who": "",
+   "text": "文件报告  或参加任何'纽核力'会议 / uh, file reports, or attend any Nucleus meetings."
+  },
+  {
+   "t": 322.29,
+   "end": 323.39,
+   "type": "dialogue",
+   "who": "",
+   "text": "有什么问题吗 / Any questions?"
+  },
+  {
+   "t": 324.01,
+   "end": 327.4,
+   "type": "dialogue",
+   "who": "",
+   "text": "没有  说得很清楚 / Uh, no. That's... that's pretty clear."
+  },
+  {
+   "t": 327.5,
+   "end": 328.6,
+   "type": "dialogue",
+   "who": "",
+   "text": "很好 / Great."
+  },
+  {
+   "t": 329.15,
+   "end": 331.44,
+   "type": "dialogue",
+   "who": "",
+   "text": "我会被分配到其他项目吗 / Am I being reassigned to something else?"
+  },
+  {
+   "t": 331.61,
+   "end": 335.74,
+   "type": "dialogue",
+   "who": "",
+   "text": "据我所知不会  暂时不会 / Not that I am aware of. At this time. No."
+  },
+  {
+   "t": 335.74,
+   "end": 337.14,
+   "type": "dialogue",
+   "who": "",
+   "text": "那是说我被解雇了吗 / Wait, so then am I being fired?"
+  },
+  {
+   "t": 337.14,
+   "end": 339.29,
+   "type": "dialogue",
+   "who": "",
+   "text": "我签的是三年的合同 / Because I have a three year contract"
+  },
+  {
+   "t": 339.29,
+   "end": 340.86,
+   "type": "dialogue",
+   "who": "",
+   "text": "而且我的股票期权... / and my stock options..."
+  },
+  {
+   "t": 340.86,
+   "end": 343.23,
+   "type": "dialogue",
+   "who": "",
+   "text": "没人被解雇  好吗 / Nobody is being fired. OK?"
+  },
+  {
+   "t": 343.23,
+   "end": 345.76,
+   "type": "dialogue",
+   "who": "",
+   "text": "合同就是合同 / Look, a contract is a contract."
+  },
+  {
+   "t": 345.76,
+   "end": 347.57,
+   "type": "dialogue",
+   "who": "",
+   "text": "你签了合同 / You know. You've got a contract."
+  },
+  {
+   "t": 347.57,
+   "end": 351.49,
+   "type": "dialogue",
+   "who": "",
+   "text": "我也签了合同  大家都签了合同 / And I've got a contract. We all have contracts."
+  },
+  {
+   "t": 351.49,
+   "end": 355.59,
+   "type": "dialogue",
+   "who": "",
+   "text": "在'互利'  大家都尊重合同 / And-and here at Hooli, contracts are honored."
+  },
+  {
+   "t": 355.6,
+   "end": 357.8,
+   "type": "dialogue",
+   "who": "",
+   "text": "无论是你的  我的 / Um... Yours and mine."
+  },
+  {
+   "t": 358.42,
+   "end": 361.25,
+   "type": "dialogue",
+   "who": "",
+   "text": "还是大家的合同 / Everybody's. So, um..."
+  },
+  {
+   "t": 361.39,
+   "end": 363.02,
+   "type": "dialogue",
+   "who": "",
+   "text": "我说清楚了吗 / have I made that perfectly clear?"
+  },
+  {
+   "t": 363.02,
+   "end": 364.97,
+   "type": "dialogue",
+   "who": "",
+   "text": "是的  清楚了 / Yeah, no. That's clear."
+  },
+  {
+   "t": 365.92,
+   "end": 367.74,
+   "type": "dialogue",
+   "who": "",
+   "text": "但我明天来上班的时候 / But, when I come into work tomorrow,"
+  },
+  {
+   "t": 367.75,
+   "end": 371.02,
+   "type": "dialogue",
+   "who": "",
+   "text": "应该做什么呢 / what do I... do?"
+  },
+  {
+   "t": 372.67,
+   "end": 375.92,
+   "type": "dialogue",
+   "who": "",
+   "text": "这一点暂时还不清楚 / That is unclear. At this time."
+  },
+  {
+   "t": 384.85,
+   "end": 387.44,
+   "type": "dialogue",
+   "who": "",
+   "text": "不该只穿内裤  裹着床单就来的 / Shoulda worn more than my underwear and a bed sheet."
+  },
+  {
+   "t": 387.54,
+   "end": 391.08,
+   "type": "dialogue",
+   "who": "",
+   "text": "-还穿内裤  真娘炮  -我同意 / - Underwear? Pussy. - Yeah. I'm with him."
+  },
+  {
+   "t": 391.08,
+   "end": 394.34,
+   "type": "dialogue",
+   "who": "",
+   "text": "这种派对就该让蛋蛋放风 / This is the type of evening that requires free-balling."
+  },
+  {
+   "t": 397.19,
+   "end": 399.02,
+   "type": "dialogue",
+   "who": "",
+   "text": "我也要把内裤脱掉 / I'm gonna take my underwear off too."
+  },
+  {
+   "t": 399.02,
+   "end": 401.49,
+   "type": "dialogue",
+   "who": "",
+   "text": "理查德  你来了 / Richard! Hey, you made it!"
+  },
+  {
+   "t": 402.27,
+   "end": 406.03,
+   "type": "dialogue",
+   "who": "",
+   "text": "彼得今天见了拉弗兰梅  签了文件 / So Peter met with LaFlamme today and signed the paperwork,"
+  },
+  {
+   "t": 406.03,
+   "end": 409.33,
+   "type": "dialogue",
+   "who": "",
+   "text": "也就是说'魔笛手'正式启动了 / which means Pied Piper is officially launched."
+  },
+  {
+   "t": 409.33,
+   "end": 410.81,
+   "type": "dialogue",
+   "who": "",
+   "text": "为什么你没告诉我 / Uh, why didn't you tell me about"
+  },
+  {
+   "t": 410.81,
+   "end": 412.99,
+   "type": "dialogue",
+   "who": "",
+   "text": "彼得还投资了其他压缩软件 / all the other compression plays Peter was seeding?"
+  },
+  {
+   "t": 413.0,
+   "end": 417.42,
+   "type": "dialogue",
+   "who": "",
+   "text": "什么  没有啊  因为你不用操心这些 / What? No... Because it's nothing you need to worry about."
+  },
+  {
+   "t": 417.42,
+   "end": 420.04,
+   "type": "dialogue",
+   "who": "",
+   "text": "那些公司的眼界都比不上你 / Because none of those other companies have your vision."
+  },
+  {
+   "t": 420.4,
+   "end": 422.18,
+   "type": "dialogue",
+   "who": "",
+   "text": "-眼界  -没错 / - My vision? - Exactly."
+  },
+  {
+   "t": 422.18,
+   "end": 424.29,
+   "type": "dialogue",
+   "who": "",
+   "text": "说到这个  彼得非常希望你周五 / Speaking of which, Peter really wants you to come in on Friday"
+  },
+  {
+   "t": 424.29,
+   "end": 425.94,
+   "type": "dialogue",
+   "who": "",
+   "text": "能来讨论一下发展走向 / to chat about big picture stuff."
+  },
+  {
+   "t": 425.94,
+   "end": 427.76,
+   "type": "dialogue",
+   "who": "",
+   "text": "大致陈述一下你的愿景 / You know, lay out your vision in broad strokes."
+  },
+  {
+   "t": 427.76,
+   "end": 429.82,
+   "type": "dialogue",
+   "who": "",
+   "text": "大致走向  愿景... / Broad strokes... for the vision of the..."
+  },
+  {
+   "t": 429.82,
+   "end": 433.01,
+   "type": "dialogue",
+   "who": "",
+   "text": "我们都知道'魔笛手'是一款压缩软件 / Well, uh, Pied Piper is compression and we all know that."
+  },
+  {
+   "t": 433.02,
+   "end": 434.68,
+   "type": "dialogue",
+   "who": "",
+   "text": "这点不用多说 / So we don't need to talk about that..."
+  },
+  {
+   "t": 434.69,
+   "end": 437.14,
+   "type": "dialogue",
+   "who": "",
+   "text": "但我应该多说  因为我是首席执行官 / but I could because I'm the CEO."
+  },
+  {
+   "t": 437.14,
+   "end": 438.76,
+   "type": "dialogue",
+   "who": "",
+   "text": "'魔笛手'将数据 / Pied Piper takes the data..."
+  },
+  {
+   "t": 439.41,
+   "end": 442.65,
+   "type": "dialogue",
+   "who": "",
+   "text": "缩小  变小 / and... smaller. To smaller."
+  },
+  {
+   "t": 442.65,
+   "end": 445.33,
+   "type": "dialogue",
+   "who": "",
+   "text": "当然还有其他的功能 / And, also, there's more."
+  },
+  {
+   "t": 445.61,
+   "end": 448.85,
+   "type": "dialogue",
+   "who": "",
+   "text": "它能将所有数据 / It compresses the data overall..."
+  },
+  {
+   "t": 448.85,
+   "end": 451.72,
+   "type": "dialogue",
+   "who": "",
+   "text": "抱歉失陪一下  周五见  汤姆 / Yeah, I... Excuse me. See you Friday. Hi Tom."
+  },
+  {
+   "t": 459.5,
+   "end": 461.46,
+   "type": "dialogue",
+   "who": "",
+   "text": "理查德  悠着点  伙计 / Richard, pace yourself, buddy."
+  },
+  {
+   "t": 462.01,
+   "end": 466.59,
+   "type": "dialogue",
+   "who": "",
+   "text": "我真希望现在还是罗马时代 / You know, I wish this was Roman times. You know?"
+  },
+  {
+   "t": 466.59,
+   "end": 468.13,
+   "type": "dialogue",
+   "who": "",
+   "text": "那个时候生活简单多了 / Life was simpler back then."
+  },
+  {
+   "t": 468.13,
+   "end": 470.51,
+   "type": "dialogue",
+   "who": "",
+   "text": "对你来说更简单  我就只能当奴隶了 / Simpler for you. I would have been a slave."
+  },
+  {
+   "t": 470.59,
+   "end": 472.03,
+   "type": "dialogue",
+   "who": "",
+   "text": "现在也为时不晚 / There's still time."
+  },
+  {
+   "t": 473.69,
+   "end": 476.74,
+   "type": "dialogue",
+   "who": "",
+   "text": "这身打扮不错  哪里弄的 / Cool costume. Where'd you get it?"
+  },
+  {
+   "t": 479.84,
+   "end": 481.07,
+   "type": "dialogue",
+   "who": "",
+   "text": "我床上 / Uh, my bed."
+  },
+  {
+   "t": 481.45,
+   "end": 482.65,
+   "type": "dialogue",
+   "who": "",
+   "text": "你真逗 / You're funny!"
+  },
+  {
+   "t": 484.25,
+   "end": 486.59,
+   "type": "dialogue",
+   "who": "",
+   "text": "我叫布鲁克  这是我朋友阿纳斯塔西娅 / I'm Brooke and this is my friend Anastasia."
+  },
+  {
+   "t": 488.79,
+   "end": 491.01,
+   "type": "dialogue",
+   "who": "",
+   "text": "-你好  -你们好吗 / - Hi. - What's up, guys?"
+  },
+  {
+   "t": 492.01,
+   "end": 494.61,
+   "type": "dialogue",
+   "who": "",
+   "text": "所以  你们是怎么认识彼得·格里高利的 / So-so-so, how do you know Peter Gregory?"
+  },
+  {
+   "t": 494.61,
+   "end": 495.9,
+   "type": "dialogue",
+   "who": "",
+   "text": "因为工作的关系 / Oh, through work."
+  },
+  {
+   "t": 496.81,
+   "end": 498.08,
+   "type": "dialogue",
+   "who": "",
+   "text": "我们是演员 / We're actresses."
+  },
+  {
+   "t": 498.89,
+   "end": 501.85,
+   "type": "dialogue",
+   "who": "",
+   "text": "-真酷  -哪一种演员呢 / - Cool. - Uh, what type of actressing you work?"
+  },
+  {
+   "t": 501.85,
+   "end": 503.36,
+   "type": "dialogue",
+   "who": "",
+   "text": "我们现在就在工作 / Oh, we're working right now."
+  },
+  {
+   "t": 503.36,
+   "end": 506.52,
+   "type": "dialogue",
+   "who": "",
+   "text": "我们公司为派对提供暖场演员 / Our startup sources actors to parties to liven things up"
+  },
+  {
+   "t": 506.52,
+   "end": 510.15,
+   "type": "dialogue",
+   "who": "",
+   "text": "主动跟来宾搭讪  并对他们表示好感 / and get into conversations with guests and be interested in them."
+  },
+  {
+   "t": 511.58,
+   "end": 513.63,
+   "type": "dialogue",
+   "who": "",
+   "text": "真不赖 / Oh. Neat."
+  },
+  {
+   "t": 513.63,
+   "end": 516.1,
+   "type": "dialogue",
+   "who": "",
+   "text": "那这里还有谁是被雇来的 / So, uh, who else is paid to be here?"
+  },
+  {
+   "t": 516.1,
+   "end": 519.35,
+   "type": "dialogue",
+   "who": "",
+   "text": "长相七分以上的基本都是我们的人 / Pretty much anyone that's over a seven is with us,"
+  },
+  {
+   "t": 519.35,
+   "end": 521.9,
+   "type": "dialogue",
+   "who": "",
+   "text": "三分以下的都是来宾 / and anyone that's under a three is a guest."
+  },
+  {
+   "t": 521.9,
+   "end": 524.13,
+   "type": "dialogue",
+   "who": "",
+   "text": "这工作很有意思  而且 / It's a really fun job. Plus,"
+  },
+  {
+   "t": 524.14,
+   "end": 526.7,
+   "type": "dialogue",
+   "who": "",
+   "text": "我能跟我男朋友一块儿工作 / um, I get to work with my boyfriend."
+  },
+  {
+   "t": 529.77,
+   "end": 532.4,
+   "type": "dialogue",
+   "who": "",
+   "text": "各位来宾  准备好狂欢了吗 / Yo, yo, party people, y'all ready to get crazy?"
+  },
+  {
+   "t": 532.4,
+   "end": 534.2,
+   "type": "dialogue",
+   "who": "",
+   "text": "那是佛罗·里达吗 / Is that Flo Rida?"
+  },
+  {
+   "t": 534.2,
+   "end": 535.28,
+   "type": "dialogue",
+   "who": "",
+   "text": "不清楚 / No idea."
+  },
+  {
+   "t": 535.3,
+   "end": 538.23,
+   "type": "dialogue",
+   "who": "",
+   "text": "你们准备好进入高潮了吗 / Y'all ready to take this party to a whole 'nother level?"
+  },
+  {
+   "t": 538.8,
+   "end": 541.54,
+   "type": "dialogue",
+   "who": "",
+   "text": "现在是时候跟我们的流氓头子 / It's time to meet the original OG Gangster,"
+  },
+  {
+   "t": 541.54,
+   "end": 542.97,
+   "type": "dialogue",
+   "who": "",
+   "text": "吸金大亨见面了 / cash money mobster."
+  },
+  {
+   "t": 542.97,
+   "end": 545.17,
+   "type": "dialogue",
+   "who": "",
+   "text": "热烈欢迎我的拜把子 / Y'all put your hands together for my brother!"
+  },
+  {
+   "t": 545.17,
+   "end": 547.18,
+   "type": "dialogue",
+   "who": "",
+   "text": "最屌爆  最炫酷的 / The illest, the chillest,"
+  },
+  {
+   "t": 547.18,
+   "end": 550.83,
+   "type": "dialogue",
+   "who": "",
+   "text": "彼得·格里高利大帝 / Emperor of Rome, big Pete Gregory!"
+  },
+  {
+   "t": 558.52,
+   "end": 560.6,
+   "type": "dialogue",
+   "who": "",
+   "text": "他最屌爆最炫酷吗 / He is the illest and the chillest?"
+  },
+  {
+   "t": 565.78,
+   "end": 568.21,
+   "type": "dialogue",
+   "who": "",
+   "text": "彼得·格里高利大帝 / Big Pete Gregory!"
+  },
+  {
+   "t": 575.24,
+   "end": 576.96,
+   "type": "dialogue",
+   "who": "",
+   "text": "谢谢  佛罗·里达 / Thank you, Florida."
+  },
+  {
+   "t": 577.69,
+   "end": 581.19,
+   "type": "dialogue",
+   "who": "",
+   "text": "欢迎来到彼得·格里高利基金会 / Welcome to the Peter Gregory Foundation's"
+  },
+  {
+   "t": 581.19,
+   "end": 584.01,
+   "type": "dialogue",
+   "who": "",
+   "text": "第四次年度慈善狂欢派对 / Fourth Annual Orgy of Caring."
+  },
+  {
+   "t": 584.33,
+   "end": 587.19,
+   "type": "dialogue",
+   "who": "",
+   "text": "前三次都还不错 / The first three were fine."
+  },
+  {
+   "t": 588.31,
+   "end": 591.71,
+   "type": "dialogue",
+   "who": "",
+   "text": "希望你们玩得开心 / I hope that you enjoy the party."
+  },
+  {
+   "t": 592.31,
+   "end": 596.29,
+   "type": "dialogue",
+   "who": "",
+   "text": "后面还有个吧台 / There is a second bar in back"
+  },
+  {
+   "t": 596.86,
+   "end": 599.2,
+   "type": "dialogue",
+   "who": "",
+   "text": "排队的人少点 / where the line is much shorter."
+  },
+  {
+   "t": 599.53,
+   "end": 601.48,
+   "type": "dialogue",
+   "who": "",
+   "text": "谢谢  我说完了 / Thank you. I'm finished."
+  },
+  {
+   "t": 603.09,
+   "end": 604.53,
+   "type": "dialogue",
+   "who": "",
+   "text": "结束得也太生硬了吧 / That was very abrupt."
+  },
+  {
+   "t": 604.95,
+   "end": 649.09,
+   "type": "dialogue",
+   "who": "",
+   "text": "■ / 翻译"
+  },
+  {
+   "t": 607.08,
+   "end": 656.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "m -32 0 l -32 4 l 22 4 l 22 11 l 88 11 l 88 4 l 140 4 l 143 7 l 143 11 l 144 11 l 144 7 l 140 3 l 87 3 l 87 10 l 23 10 l 23 3 l -31 3 l -31 0 m 141 3 l 144 6 l 145 5 l 142 2"
+  },
+  {
+   "t": 607.65,
+   "end": 610.65,
+   "type": "dialogue",
+   "who": "",
+   "text": "王二川"
+  },
+  {
+   "t": 607.98,
+   "end": 610.98,
+   "type": "dialogue",
+   "who": "",
+   "text": "机械章鱼X"
+  },
+  {
+   "t": 610.65,
+   "end": 612.65,
+   "type": "dialogue",
+   "who": "",
+   "text": "王二川"
+  },
+  {
+   "t": 610.98,
+   "end": 612.98,
+   "type": "dialogue",
+   "who": "",
+   "text": "机械章鱼X"
+  },
+  {
+   "t": 612.95,
+   "end": 615.02,
+   "type": "dialogue",
+   "who": "",
+   "text": "-所以这是个说唱音乐会  -没错 / - So this is a rap concert? - Yep."
+  },
+  {
+   "t": 613.39,
+   "end": 616.39,
+   "type": "dialogue",
+   "who": "",
+   "text": "吃货丁小七"
+  },
+  {
+   "t": 613.72,
+   "end": 616.72,
+   "type": "dialogue",
+   "who": "",
+   "text": "抹茶咖啡"
+  },
+  {
+   "t": 616.39,
+   "end": 618.39,
+   "type": "dialogue",
+   "who": "",
+   "text": "吃货丁小七"
+  },
+  {
+   "t": 616.72,
+   "end": 618.72,
+   "type": "dialogue",
+   "who": "",
+   "text": "抹茶咖啡"
+  },
+  {
+   "t": 619.06,
+   "end": 622.06,
+   "type": "dialogue",
+   "who": "",
+   "text": "桑极客德"
+  },
+  {
+   "t": 619.39,
+   "end": 622.39,
+   "type": "dialogue",
+   "who": "",
+   "text": "七七 王大可"
+  },
+  {
+   "t": 620.28,
+   "end": 622.1,
+   "type": "dialogue",
+   "who": "",
+   "text": "我靠  快看埃利希 / Holy shit, look at Erlich!"
+  },
+  {
+   "t": 622.06,
+   "end": 624.06,
+   "type": "dialogue",
+   "who": "",
+   "text": "桑极客德"
+  },
+  {
+   "t": 622.39,
+   "end": 624.39,
+   "type": "dialogue",
+   "who": "",
+   "text": "七七 王大可"
+  },
+  {
+   "t": 623.39,
+   "end": 625.42,
+   "type": "dialogue",
+   "who": "",
+   "text": "他特么是怎么跑上去的 / How the fuck did he get up there?"
+  },
+  {
+   "t": 625.2,
+   "end": 631.17,
+   "type": "dialogue",
+   "who": "",
+   "text": "时间轴"
+  },
+  {
+   "t": 625.77,
+   "end": 628.77,
+   "type": "dialogue",
+   "who": "",
+   "text": "安安  sOF"
+  },
+  {
+   "t": 626.1,
+   "end": 629.1,
+   "type": "dialogue",
+   "who": "",
+   "text": "aaabao"
+  },
+  {
+   "t": 627.7,
+   "end": 629.84,
+   "type": "dialogue",
+   "who": "",
+   "text": "看看人家  那才是我想要的 / Man. See, that's what I wish I had."
+  },
+  {
+   "t": 628.77,
+   "end": 630.77,
+   "type": "dialogue",
+   "who": "",
+   "text": "安安  sOF"
+  },
+  {
+   "t": 629.1,
+   "end": 631.1,
+   "type": "dialogue",
+   "who": "",
+   "text": "aaabao"
+  },
+  {
+   "t": 629.84,
+   "end": 631.58,
+   "type": "dialogue",
+   "who": "",
+   "text": "我觉得自己没 / It's like, I don't have any..."
+  },
+  {
+   "t": 631.17,
+   "end": 631.34,
+   "type": "dialogue",
+   "who": "",
+   "text": "时间轴"
+  },
+  {
+   "t": 631.34,
+   "end": 637.38,
+   "type": "dialogue",
+   "who": "",
+   "text": "校对"
+  },
+  {
+   "t": 631.65,
+   "end": 634.86,
+   "type": "dialogue",
+   "who": "",
+   "text": "-没戏  -没戏  就是这个 / - Game. - Game, yes! That's it."
+  },
+  {
+   "t": 631.97,
+   "end": 636.97,
+   "type": "dialogue",
+   "who": "",
+   "text": "面条打包子"
+  },
+  {
+   "t": 632.3,
+   "end": 637.3,
+   "type": "dialogue",
+   "who": "",
+   "text": "桑极客德"
+  },
+  {
+   "t": 634.86,
+   "end": 636.49,
+   "type": "dialogue",
+   "who": "",
+   "text": "我总觉得自己缺点什么东西 / You know, I always knew I was missing something"
+  },
+  {
+   "t": 636.49,
+   "end": 639.24,
+   "type": "dialogue",
+   "who": "",
+   "text": "后来有人告诉我有戏是什么意思 / and then someone explained to me the concept of game,"
+  },
+  {
+   "t": 637.35,
+   "end": 642.72,
+   "type": "dialogue",
+   "who": "",
+   "text": "后期"
+  },
+  {
+   "t": 637.91,
+   "end": 642.91,
+   "type": "dialogue",
+   "who": "",
+   "text": "阿小小海"
+  },
+  {
+   "t": 637.91,
+   "end": 642.91,
+   "type": "dialogue",
+   "who": "",
+   "text": "阿小小海 / 冰冰爱尖尖"
+  },
+  {
+   "t": 639.24,
+   "end": 641.51,
+   "type": "dialogue",
+   "who": "",
+   "text": "我当时就真切地意识到 / I remember very distinctly thinking,"
+  },
+  {
+   "t": 641.51,
+   "end": 644.58,
+   "type": "dialogue",
+   "who": "",
+   "text": "\"我就是没有戏\" / \"That's what I don't have. Game.\""
+  },
+  {
+   "t": 642.78,
+   "end": 648.82,
+   "type": "dialogue",
+   "who": "",
+   "text": "总监"
+  },
+  {
+   "t": 643.41,
+   "end": 648.42,
+   "type": "dialogue",
+   "who": "",
+   "text": "面条打包子"
+  },
+  {
+   "t": 647.16,
+   "end": 648.19,
+   "type": "dialogue",
+   "who": "",
+   "text": "不好意思 / Sorry."
+  },
+  {
+   "t": 650.13,
+   "end": 655.13,
+   "type": "dialogue",
+   "who": "",
+   "text": "更多双语字幕 / 敬请登陆关注 / 新浪微博@ZiMuZu / www.abcsub.com"
+  },
+  {
+   "t": 655.46,
+   "end": 657.01,
+   "type": "dialogue",
+   "who": "",
+   "text": "未知来电"
+  },
+  {
+   "t": 667.09,
+   "end": 668.84,
+   "type": "dialogue",
+   "who": "",
+   "text": "-喂  -你好吗  土豪理奇 / - Hello? - What's up, Richie Rich?"
+  },
+  {
+   "t": 668.84,
+   "end": 670.62,
+   "type": "dialogue",
+   "who": "",
+   "text": "真高兴昨晚见到你了 / Great seeing you last night, buddy."
+  },
+  {
+   "t": 670.63,
+   "end": 672.79,
+   "type": "dialogue",
+   "who": "",
+   "text": "我就是想通知你  我已经让同事 / Just wanted you to know I had my associate"
+  },
+  {
+   "t": 672.79,
+   "end": 676.47,
+   "type": "dialogue",
+   "who": "",
+   "text": "按我们说的起草好文件了 / draft up everything like we talked about and it is all good."
+  },
+  {
+   "t": 676.47,
+   "end": 677.54,
+   "type": "dialogue",
+   "who": "",
+   "text": "我刚把董事会决议发给你 / Just emailed you the board consent"
+  },
+  {
+   "t": 677.54,
+   "end": 679.25,
+   "type": "dialogue",
+   "who": "",
+   "text": "包括对新董事会成员的任命 / which appoints your new board member."
+  },
+  {
+   "t": 679.25,
+   "end": 680.79,
+   "type": "dialogue",
+   "who": "",
+   "text": "打印出来签好字 / So just print it, sign it,"
+  },
+  {
+   "t": 680.79,
+   "end": 683.9,
+   "type": "dialogue",
+   "who": "",
+   "text": "再让格里高利签字就搞掂了 / get it to Gregory to sign and it is donezo."
+  },
+  {
+   "t": 683.91,
+   "end": 686.72,
+   "type": "dialogue",
+   "who": "",
+   "text": "什么新董事会成员 / Uh, new board member, what?"
+  },
+  {
+   "t": 686.72,
+   "end": 688.46,
+   "type": "dialogue",
+   "who": "",
+   "text": "都在PDF文件里  自己看 / It's in the PDF, you'll see."
+  },
+  {
+   "t": 688.46,
+   "end": 691.4,
+   "type": "dialogue",
+   "who": "",
+   "text": "小家伙  我得挂了  给我灌肠的来了 / All right, homey, I gotta go. My enema guy is here."
+  },
+  {
+   "t": 691.4,
+   "end": 693.76,
+   "type": "dialogue",
+   "who": "",
+   "text": "加里  欢迎 / Gary! Namaste!"
+  },
+  {
+   "t": 696.68,
+   "end": 699.96,
+   "type": "dialogue",
+   "who": "",
+   "text": "魔笛手公司变更了董事会成员 / Pied Piper Incorporated amended board of directors:"
+  },
+  {
+   "t": 699.97,
+   "end": 701.76,
+   "type": "dialogue",
+   "who": "",
+   "text": "理查德·亨德里克斯  彼得·格里高利 / Richard Hendricks, Peter Gregory..."
+  },
+  {
+   "t": 701.76,
+   "end": 704.58,
+   "type": "dialogue",
+   "who": "",
+   "text": "埃利希·巴赫曼 / Erlich Bachman?"
+  },
+  {
+   "t": 705.15,
+   "end": 706.74,
+   "type": "dialogue",
+   "who": "",
+   "text": "我的天啊 / Oh, my God."
+  },
+  {
+   "t": 708.57,
+   "end": 710.67,
+   "type": "dialogue",
+   "who": "",
+   "text": "睡美人起床了吗 / Is Sleeping Beauty awake?"
+  },
+  {
+   "t": 710.67,
+   "end": 712.18,
+   "type": "dialogue",
+   "who": "",
+   "text": "看来起床了 / Yes, she is."
+  },
+  {
+   "t": 712.76,
+   "end": 716.83,
+   "type": "dialogue",
+   "who": "",
+   "text": "来  我给你弄了点吃的 / Oh, boy. Here, I brought you something for your stomach."
+  },
+  {
+   "t": 716.83,
+   "end": 720.59,
+   "type": "dialogue",
+   "who": "",
+   "text": "对了  橙汁里加了伏特加 / Be forewarned, the orange juice has vodka in it."
+  },
+  {
+   "t": 720.59,
+   "end": 722.08,
+   "type": "dialogue",
+   "who": "",
+   "text": "以毒攻毒 / Little hair of the dog."
+  },
+  {
+   "t": 723.34,
+   "end": 726.78,
+   "type": "dialogue",
+   "who": "",
+   "text": "昨晚到底发生了什么  你干了什么 / What exactly happened last night, from your side?"
+  },
+  {
+   "t": 726.78,
+   "end": 729.48,
+   "type": "dialogue",
+   "who": "",
+   "text": "是我们一起做的  理查德  最棒的是 / We happened, Richard. And the best part is,"
+  },
+  {
+   "t": 729.48,
+   "end": 731.32,
+   "type": "dialogue",
+   "who": "",
+   "text": "我们想什么时候重温都可以 / we can relive it whenever we want to."
+  },
+  {
+   "t": 734.33,
+   "end": 736.72,
+   "type": "dialogue",
+   "who": "",
+   "text": "我们就像大脑的左右半球 / We're two halves of the same brain!"
+  },
+  {
+   "t": 736.72,
+   "end": 739.47,
+   "type": "dialogue",
+   "who": "",
+   "text": "你是我的另一半 / Whoa! You complete me!"
+  },
+  {
+   "t": 739.47,
+   "end": 742.14,
+   "type": "dialogue",
+   "who": "",
+   "text": "这话你永远不许提  听懂了吗 / Don't ever say that again! Do you understand me?"
+  },
+  {
+   "t": 742.38,
+   "end": 744.2,
+   "type": "dialogue",
+   "who": "",
+   "text": "否则我打死你 / I will beat the shit out of you."
+  },
+  {
+   "t": 744.2,
+   "end": 745.43,
+   "type": "dialogue",
+   "who": "",
+   "text": "别拿那玩意拍我 / Yo, yo, get that camera out my face."
+  },
+  {
+   "t": 745.43,
+   "end": 747.83,
+   "type": "dialogue",
+   "who": "",
+   "text": "-别这样  -别拿那玩意拍我 / - Come on, Mr... OK, OK. - Get the camera out my face!"
+  },
+  {
+   "t": 747.83,
+   "end": 750.37,
+   "type": "dialogue",
+   "who": "",
+   "text": "-看这段  -我邀请这位胖... / - Look at this part. - I'm asking this fat,"
+  },
+  {
+   "t": 750.37,
+   "end": 751.77,
+   "type": "dialogue",
+   "who": "",
+   "text": "美男 / beautiful man"
+  },
+  {
+   "t": 751.83,
+   "end": 754.44,
+   "type": "dialogue",
+   "who": "",
+   "text": "由上帝和佛罗·里嘚儿 / in front of God and the Flo Rider"
+  },
+  {
+   "t": 754.44,
+   "end": 757.88,
+   "type": "dialogue",
+   "who": "",
+   "text": "还有这满身可卡因的诡异雕塑见证 / and this white, weird cocaine statue"
+  },
+  {
+   "t": 758.46,
+   "end": 762.46,
+   "type": "dialogue",
+   "who": "",
+   "text": "-我邀请你加入'魔笛手'董事会  -好 / - to be on the Pied Piper board of directors. - Yes!"
+  },
+  {
+   "t": 762.47,
+   "end": 765.11,
+   "type": "dialogue",
+   "who": "",
+   "text": "-绝对没问题  -他答应了 / - A thousand times, yes! - He's doin' it!"
+  },
+  {
+   "t": 765.94,
+   "end": 767.75,
+   "type": "dialogue",
+   "who": "",
+   "text": "-来握个手  -说定了 / - Shake on it. - It's a deal."
+  },
+  {
+   "t": 768.62,
+   "end": 771.57,
+   "type": "dialogue",
+   "who": "",
+   "text": "还有  咱以后拍'魔笛手'纪录片时 / Plus, we have this for the Pied Piper documentary"
+  },
+  {
+   "t": 771.57,
+   "end": 772.99,
+   "type": "dialogue",
+   "who": "",
+   "text": "得把这段加进去 / that we're eventually gonna make."
+  },
+  {
+   "t": 772.99,
+   "end": 775.84,
+   "type": "dialogue",
+   "who": "",
+   "text": "咱是在创造历史  合伙人 / We're making history together, partner."
+  },
+  {
+   "t": 778.76,
+   "end": 780.97,
+   "type": "dialogue",
+   "who": "",
+   "text": "你在学乔布斯的穿衣风格吗 / Are you dressed like Steve Jobs?"
+  },
+  {
+   "t": 781.62,
+   "end": 782.46,
+   "type": "dialogue",
+   "who": "",
+   "text": "有吗 / Oh, am I?"
+  },
+  {
+   "t": 782.47,
+   "end": 784.44,
+   "type": "dialogue",
+   "who": "",
+   "text": "看来我和史蒂夫 / Well, I suppose Steve and I"
+  },
+  {
+   "t": 784.44,
+   "end": 786.72,
+   "type": "dialogue",
+   "who": "",
+   "text": "审美眼光很接近啊 / always have shared a similar aesthetic."
+  },
+  {
+   "t": 805.55,
+   "end": 806.64,
+   "type": "dialogue",
+   "who": "",
+   "text": "帮个忙呗 / Little help?"
+  },
+  {
+   "t": 807.02,
+   "end": 808.59,
+   "type": "dialogue",
+   "who": "",
+   "text": "好吧 / Oh. OK."
+  },
+  {
+   "t": 827.49,
+   "end": 829.04,
+   "type": "dialogue",
+   "who": "",
+   "text": "-给你  -谢了  伙计 / - Here you go. - Thanks, man."
+  },
+  {
+   "t": 829.24,
+   "end": 832.43,
+   "type": "dialogue",
+   "who": "",
+   "text": "抱歉没扔上来  关节有炎症 / Sorry about the throw. Bursitis."
+  },
+  {
+   "t": 832.43,
+   "end": 836.68,
+   "type": "dialogue",
+   "who": "",
+   "text": "你们在这儿开会吗 / Uh, so, you guys having a meeting up here?"
+  },
+  {
+   "t": 839.29,
+   "end": 840.79,
+   "type": "dialogue",
+   "who": "",
+   "text": "不  不是 / No. Not exactly."
+  },
+  {
+   "t": 840.79,
+   "end": 844.31,
+   "type": "dialogue",
+   "who": "",
+   "text": "我们现在都没工作可做 / We're all currently... unassigned."
+  },
+  {
+   "t": 845.09,
+   "end": 846.13,
+   "type": "dialogue",
+   "who": "",
+   "text": "你呢 / How about you?"
+  },
+  {
+   "t": 846.13,
+   "end": 848.78,
+   "type": "dialogue",
+   "who": "",
+   "text": "我也是  没工作 / Yeah. Unassigned."
+  },
+  {
+   "t": 848.87,
+   "end": 849.96,
+   "type": "dialogue",
+   "who": "",
+   "text": "也没啥 / That's cool."
+  },
+  {
+   "t": 852.24,
+   "end": 853.8,
+   "type": "dialogue",
+   "who": "",
+   "text": "你怎么能让埃利希进董事会 / How could you put Erlich on the board?"
+  },
+  {
+   "t": 853.8,
+   "end": 855.12,
+   "type": "dialogue",
+   "who": "",
+   "text": "你想什么呢 / What were you thinking?"
+  },
+  {
+   "t": 855.34,
+   "end": 858.17,
+   "type": "dialogue",
+   "who": "",
+   "text": "你不能让同公司的人进董事会 / You don't put someone inside the company on the board."
+  },
+  {
+   "t": 858.17,
+   "end": 860.15,
+   "type": "dialogue",
+   "who": "",
+   "text": "这样他和彼得就能投票把你赶出去 / Then he and Peter Gregory can vote you out."
+  },
+  {
+   "t": 860.15,
+   "end": 863.72,
+   "type": "dialogue",
+   "who": "",
+   "text": "要找个你能信任的外人  比如你妈 / Yeah. You gotta find an outsider you trust. Like your Mom."
+  },
+  {
+   "t": 863.88,
+   "end": 868.08,
+   "type": "dialogue",
+   "who": "",
+   "text": "我宁可要埃利希也不要我妈  背后捅刀子的贱人 / I'd put Erlich on the board before my mom. Backstabbing bitch."
+  },
+  {
+   "t": 869.26,
+   "end": 870.8,
+   "type": "dialogue",
+   "who": "",
+   "text": "我喝多了好吗 / Guys, I was drunk, OK?"
+  },
+  {
+   "t": 870.8,
+   "end": 872.94,
+   "type": "dialogue",
+   "who": "",
+   "text": "我昨晚还和吉尔弗约尔半开玩笑地说 / You know, I half-jokingly said to Gilfoyle last night:"
+  },
+  {
+   "t": 872.94,
+   "end": 875.32,
+   "type": "dialogue",
+   "who": "",
+   "text": "\"理查德好像要给埃利希吹箫哎\" / \"It looks like Richard is going to suck Erlich's dick.\""
+  },
+  {
+   "t": 875.51,
+   "end": 877.74,
+   "type": "dialogue",
+   "who": "",
+   "text": "跟现在一比也不算什么了 / But that would be reasonable compared to this."
+  },
+  {
+   "t": 878.18,
+   "end": 880.72,
+   "type": "dialogue",
+   "who": "",
+   "text": "理查德  能说句话吗 / Richard, um, could I speak to you?"
+  },
+  {
+   "t": 881.7,
+   "end": 883.85,
+   "type": "dialogue",
+   "who": "",
+   "text": "好吧 / OK. Yeah."
+  },
+  {
+   "t": 889.44,
+   "end": 891.93,
+   "type": "dialogue",
+   "who": "",
+   "text": "他是我见过最没劲的人 / He's the least cool guy I've ever met."
+  },
+  {
+   "t": 892.21,
+   "end": 893.77,
+   "type": "dialogue",
+   "who": "",
+   "text": "我听说了昨晚的事 / I heard about what's been happening."
+  },
+  {
+   "t": 894.06,
+   "end": 897.38,
+   "type": "dialogue",
+   "who": "",
+   "text": "坦白说我有点失望 / I have to say, I'm a little disappointed."
+  },
+  {
+   "t": 897.95,
+   "end": 900.03,
+   "type": "dialogue",
+   "who": "",
+   "text": "我也不知道我当时在想什么 / Yeah, I don't... I don't know what I was thinking."
+  },
+  {
+   "t": 900.4,
+   "end": 901.73,
+   "type": "dialogue",
+   "who": "",
+   "text": "是啊  我是说 / Yes. I mean, um,"
+  },
+  {
+   "t": 902.35,
+   "end": 905.23,
+   "type": "dialogue",
+   "who": "",
+   "text": "为什么没请我去派对呢 / is there a reason I wasn't invited to the party?"
+  },
+  {
+   "t": 905.65,
+   "end": 908.24,
+   "type": "dialogue",
+   "who": "",
+   "text": "难道我不是团队一员吗 / Is there some sense that I'm not part of the gang?"
+  },
+  {
+   "t": 908.32,
+   "end": 910.88,
+   "type": "dialogue",
+   "who": "",
+   "text": "什么  贾里德 / What? Uh, Jared."
+  },
+  {
+   "t": 911.36,
+   "end": 914.77,
+   "type": "dialogue",
+   "who": "",
+   "text": "当然是  我只是不小心忘了 / Of course not. It was just an oversight."
+  },
+  {
+   "t": 914.78,
+   "end": 917.41,
+   "type": "dialogue",
+   "who": "",
+   "text": "我们自己还在犹豫去不去 / I mean, we weren't even sure if we were gonna go."
+  },
+  {
+   "t": 917.56,
+   "end": 920.43,
+   "type": "dialogue",
+   "who": "",
+   "text": "那边什么样 / Uh-huh. And what was it like there?"
+  },
+  {
+   "t": 920.9,
+   "end": 922.71,
+   "type": "dialogue",
+   "who": "",
+   "text": "有低酒精饮料吗 / Were there gelatin shots?"
+  },
+  {
+   "t": 923.48,
+   "end": 927.59,
+   "type": "dialogue",
+   "who": "",
+   "text": "没有  很蠢也很吵 / No. No, uh, it was stupid and loud."
+  },
+  {
+   "t": 927.59,
+   "end": 929.04,
+   "type": "dialogue",
+   "who": "",
+   "text": "说实话  幸亏你没去 / Uh, honestly, you're better off."
+  },
+  {
+   "t": 929.25,
+   "end": 931.51,
+   "type": "dialogue",
+   "who": "",
+   "text": "也许吧  我昨晚过得挺好 / I suppose. I had a fine night."
+  },
+  {
+   "t": 931.51,
+   "end": 933.68,
+   "type": "dialogue",
+   "who": "",
+   "text": "吃了菠菜芝士 / I... I had some palak paneer"
+  },
+  {
+   "t": 933.68,
+   "end": 935.92,
+   "type": "dialogue",
+   "who": "",
+   "text": "看了部讲利比亚的纪录片 / and I watched a documentary about Liberia."
+  },
+  {
+   "t": 936.96,
+   "end": 941.38,
+   "type": "dialogue",
+   "who": "",
+   "text": "结果醒来就听说了这个意外进展 / But then I woke up to this, um, unexpected development."
+  },
+  {
+   "t": 941.38,
+   "end": 943.76,
+   "type": "dialogue",
+   "who": "",
+   "text": "你真想让埃利希进董事会吗 / Do you...do you really want Erlich on the board?"
+  },
+  {
+   "t": 943.77,
+   "end": 947.11,
+   "type": "dialogue",
+   "who": "",
+   "text": "-我是支持你的  -不想  一点也不 / - Because I'll support you... - No. I don't. At all."
+  },
+  {
+   "t": 947.43,
+   "end": 949.2,
+   "type": "dialogue",
+   "who": "",
+   "text": "我就是喝多了 / I was just drunk."
+  },
+  {
+   "t": 950.33,
+   "end": 951.58,
+   "type": "dialogue",
+   "who": "",
+   "text": "我不知道该怎么解决 / I don't know how to get out of it."
+  },
+  {
+   "t": 951.74,
+   "end": 954.14,
+   "type": "dialogue",
+   "who": "",
+   "text": "我怎么跟彼得·格里高利说啊 / I mean, what am I going to say to Peter Gregory?"
+  },
+  {
+   "t": 954.96,
+   "end": 956.64,
+   "type": "dialogue",
+   "who": "",
+   "text": "你不在文件上面签字 / Well, if you don't sign the documents,"
+  },
+  {
+   "t": 956.64,
+   "end": 957.98,
+   "type": "dialogue",
+   "who": "",
+   "text": "也不拿给彼得·格里高利看 / and you don't give them to Peter Gregory,"
+  },
+  {
+   "t": 957.98,
+   "end": 959.88,
+   "type": "dialogue",
+   "who": "",
+   "text": "不就没问题了  多简单 / then it won't happen. Simple as that."
+  },
+  {
+   "t": 960.47,
+   "end": 964.22,
+   "type": "dialogue",
+   "who": "",
+   "text": "真的  我  太好了 / Really? I... Wow. OK."
+  },
+  {
+   "t": 965.39,
+   "end": 967.57,
+   "type": "dialogue",
+   "who": "",
+   "text": "松了口气  谢谢你  贾里德 / That is a relief, Jared. Thanks."
+  },
+  {
+   "t": 969.97,
+   "end": 971.84,
+   "type": "dialogue",
+   "who": "",
+   "text": "幸亏有你在 / I'm...I'm glad you're around."
+  },
+  {
+   "t": 972.72,
+   "end": 975.47,
+   "type": "dialogue",
+   "who": "",
+   "text": "再有派对时别忘了我就好 / Well, keep that in mind for future parties."
+  },
+  {
+   "t": 977.55,
+   "end": 980.08,
+   "type": "dialogue",
+   "who": "",
+   "text": "说实话  有时我们会忘了你的存在 / Honestly, sometimes we forget you're here."
+  },
+  {
+   "t": 980.08,
+   "end": 982.57,
+   "type": "dialogue",
+   "who": "",
+   "text": "到房子后边照公司全家福了  快出来 / You guys, company photo time out back. Let's go!"
+  },
+  {
+   "t": 982.67,
+   "end": 985.95,
+   "type": "dialogue",
+   "who": "",
+   "text": "吉尔弗约尔  别站中间 / Uh, Gilfoyle, OK, off to the center a little bit."
+  },
+  {
+   "t": 985.95,
+   "end": 987.71,
+   "type": "dialogue",
+   "who": "",
+   "text": "你就爱当焦点  不不不 / Like your personality. No, no, no, no."
+  },
+  {
+   "t": 987.77,
+   "end": 990.32,
+   "type": "dialogue",
+   "who": "",
+   "text": "迪尼希  别系扣子  你得邋遢点 / Dinesh, leave it unbuttoned. We want you to look like shit."
+  },
+  {
+   "t": 990.52,
+   "end": 992.19,
+   "type": "dialogue",
+   "who": "",
+   "text": "要有\"成名之前\"的效果 / Makes for a better \"before\" photo."
+  },
+  {
+   "t": 992.34,
+   "end": 993.68,
+   "type": "dialogue",
+   "who": "",
+   "text": "但你穿了西装外套 / But you're wearing a jacket."
+  },
+  {
+   "t": 994.32,
+   "end": 996.1,
+   "type": "dialogue",
+   "who": "",
+   "text": "当然  因为我是天才营销大师 / Yeah, because I'm the genius marketer."
+  },
+  {
+   "t": 996.28,
+   "end": 997.96,
+   "type": "dialogue",
+   "who": "",
+   "text": "跟你们这帮码农不一样 / I'm not a code freak like you guys."
+  },
+  {
+   "t": 997.96,
+   "end": 1001.87,
+   "type": "dialogue",
+   "who": "",
+   "text": "而且我配了凉鞋  所以还是很反传统的 / Besides, I'm wearing sandals so I am iconoclasting a little bit."
+  },
+  {
+   "t": 1002.07,
+   "end": 1005.3,
+   "type": "dialogue",
+   "who": "",
+   "text": "很好  贾里德  你穿的什么破马甲 / Oh, good. Jared. Ugh. What the fuck is with that vest?"
+  },
+  {
+   "t": 1005.3,
+   "end": 1008.17,
+   "type": "dialogue",
+   "who": "",
+   "text": "你站这儿  这样就显得你是最后加入的 / Right over here. As if you're sort of a late addition"
+  },
+  {
+   "t": 1008.17,
+   "end": 1011.62,
+   "type": "dialogue",
+   "who": "",
+   "text": "可能并未亲身见证公司成立的伟大时刻 / that may not stick around for the entire duration of the company."
+  },
+  {
+   "t": 1011.62,
+   "end": 1014.34,
+   "type": "dialogue",
+   "who": "",
+   "text": "然后理查德  你站这  我们的大明星 / And then, Richard. There you go. The man of the hour."
+  },
+  {
+   "t": 1014.41,
+   "end": 1016.93,
+   "type": "dialogue",
+   "who": "",
+   "text": "很好  我们拍几张合照 / OK. We'll take a few like this,"
+  },
+  {
+   "t": 1017.34,
+   "end": 1020.11,
+   "type": "dialogue",
+   "who": "",
+   "text": "然后  我和理查德再单独合影 / and then... just Richard and I."
+  },
+  {
+   "t": 1020.12,
+   "end": 1021.36,
+   "type": "dialogue",
+   "who": "",
+   "text": "因为到头来 / Because at the end of the day,"
+  },
+  {
+   "t": 1021.91,
+   "end": 1025.33,
+   "type": "dialogue",
+   "who": "",
+   "text": "人们只想看到董事会高层的尊容 / people only want to see a picture of the board members."
+  },
+  {
+   "t": 1026.47,
+   "end": 1029.07,
+   "type": "dialogue",
+   "who": "",
+   "text": "这个  其实吧 / It... Actually, it's, um..."
+  },
+  {
+   "t": 1030.07,
+   "end": 1031.81,
+   "type": "dialogue",
+   "who": "",
+   "text": "你不会进董事会的 / you're not gonna be a board member."
+  },
+  {
+   "t": 1032.21,
+   "end": 1033.17,
+   "type": "dialogue",
+   "who": "",
+   "text": "什么 / What?"
+  },
+  {
+   "t": 1035.73,
+   "end": 1037.69,
+   "type": "dialogue",
+   "who": "",
+   "text": "我的五年合同已经到了第三年 / I'm in year three of a five year deal"
+  },
+  {
+   "t": 1037.69,
+   "end": 1039.85,
+   "type": "dialogue",
+   "who": "",
+   "text": "马特  你还剩三年是吧 / and, Matt, you got what, like three years left?"
+  },
+  {
+   "t": 1039.95,
+   "end": 1042.25,
+   "type": "dialogue",
+   "who": "",
+   "text": "我们都被'互利'招募进来 / Yeah. We all got acquired by Hooli,"
+  },
+  {
+   "t": 1042.25,
+   "end": 1045.24,
+   "type": "dialogue",
+   "who": "",
+   "text": "当我们没法融入时  就没活干了 / when we didn't work out, none of us got reassigned."
+  },
+  {
+   "t": 1045.24,
+   "end": 1049.62,
+   "type": "dialogue",
+   "who": "",
+   "text": "因为盖文认为在他的日式管理模式下 / Because Gavin believes in this Japanese form of management"
+  },
+  {
+   "t": 1049.63,
+   "end": 1053.29,
+   "type": "dialogue",
+   "who": "",
+   "text": "没活干就是最大的耻辱 / where not being assigned is the most shameful outcome."
+  },
+  {
+   "t": 1055.79,
+   "end": 1057.57,
+   "type": "dialogue",
+   "who": "",
+   "text": "感觉是有点别扭 / Yeah, it does feel uncomfortable."
+  },
+  {
+   "t": 1057.65,
+   "end": 1060.28,
+   "type": "dialogue",
+   "who": "",
+   "text": "看着吧  过个一两周  你就麻木了 / Nah. Give it a week or two, you'll get, like, numb to it."
+  },
+  {
+   "t": 1060.51,
+   "end": 1062.12,
+   "type": "dialogue",
+   "who": "",
+   "text": "那你们还来上班干嘛 / Well, why are you guys still coming in?"
+  },
+  {
+   "t": 1062.22,
+   "end": 1063.95,
+   "type": "dialogue",
+   "who": "",
+   "text": "休憩并赚钱 / Rest and vest."
+  },
+  {
+   "t": 1064.42,
+   "end": 1067.89,
+   "type": "dialogue",
+   "who": "",
+   "text": "对哈  为了得到全额补偿 / Oh... Because in order to fully vest your options,"
+  },
+  {
+   "t": 1067.89,
+   "end": 1070.58,
+   "type": "dialogue",
+   "who": "",
+   "text": "你们要待到合同结束 / you've gotta wait until your contracts are up."
+  },
+  {
+   "t": 1070.58,
+   "end": 1072.51,
+   "type": "dialogue",
+   "who": "",
+   "text": "-我懂了  -懂得够慢的 / - I get it. - You catch on slow."
+  },
+  {
+   "t": 1073.04,
+   "end": 1074.38,
+   "type": "dialogue",
+   "who": "",
+   "text": "这里就是你的归属 / You'll fit right in here."
+  },
+  {
+   "t": 1074.5,
+   "end": 1075.37,
+   "type": "dialogue",
+   "who": "",
+   "text": "吃饭吧 / Lunch?"
+  },
+  {
+   "t": 1075.37,
+   "end": 1077.49,
+   "type": "dialogue",
+   "who": "",
+   "text": "艾尔卡米诺那边的阿贝家如何  我开车 / Arby's on El Camino? I'll drive. / [著名三明治连锁店]"
+  },
+  {
+   "t": 1077.83,
+   "end": 1079.62,
+   "type": "dialogue",
+   "who": "",
+   "text": "别  走着去吧  走着更慢 / No, let's walk. It'll take longer."
+  },
+  {
+   "t": 1079.91,
+   "end": 1081.52,
+   "type": "dialogue",
+   "who": "",
+   "text": "总得找点事做  对吧 / Gotta do something to fill the day, right?"
+  },
+  {
+   "t": 1081.75,
+   "end": 1083.94,
+   "type": "dialogue",
+   "who": "",
+   "text": "我当时喝醉了  你借机利用我 / I was drunk! You took advantage of me!"
+  },
+  {
+   "t": 1083.94,
+   "end": 1086.63,
+   "type": "dialogue",
+   "who": "",
+   "text": "他俩真是火力全开啊 / Man, they are really going at it."
+  },
+  {
+   "t": 1086.63,
+   "end": 1091.41,
+   "type": "dialogue",
+   "who": "",
+   "text": "这个  昨晚上的姑娘们如何 / So, um... last night, what was the girl situation?"
+  },
+  {
+   "t": 1091.48,
+   "end": 1093.85,
+   "type": "dialogue",
+   "who": "",
+   "text": "我为你这公司做了那么大的牺牲 / And after all I've given up for this company."
+  },
+  {
+   "t": 1093.86,
+   "end": 1095.47,
+   "type": "dialogue",
+   "who": "",
+   "text": "你倒说说你牺牲什么了 / Oh, what have you given up?"
+  },
+  {
+   "t": 1095.47,
+   "end": 1097.48,
+   "type": "dialogue",
+   "who": "",
+   "text": "迪尼希的软件我占一成股份 / I owned ten percent of Dinesh's app,"
+  },
+  {
+   "t": 1097.48,
+   "end": 1098.96,
+   "type": "dialogue",
+   "who": "",
+   "text": "吉尔弗约尔的软件也一样 / ten percent of Gilfoyle's app."
+  },
+  {
+   "t": 1098.96,
+   "end": 1101.41,
+   "type": "dialogue",
+   "who": "",
+   "text": "这都是潜在的收入来源 / Multiple potential streams of income."
+  },
+  {
+   "t": 1101.41,
+   "end": 1103.74,
+   "type": "dialogue",
+   "who": "",
+   "text": "更别提你公司里所有的员工 / Not to mention that a hundred percent of the team"
+  },
+  {
+   "t": 1103.74,
+   "end": 1106.97,
+   "type": "dialogue",
+   "who": "",
+   "text": "全都是我招进这间房子里的 / that you have, were all guys that I recruited for this house."
+  },
+  {
+   "t": 1106.99,
+   "end": 1108.97,
+   "type": "dialogue",
+   "who": "",
+   "text": "-我没功劳也有苦劳吧  -你有回报啊 / - That must be worth something to me. - It is!"
+  },
+  {
+   "t": 1109.26,
+   "end": 1110.96,
+   "type": "dialogue",
+   "who": "",
+   "text": "就是魔笛手的一成股份 / Ten percent of Pied Piper!"
+  },
+  {
+   "t": 1110.96,
+   "end": 1113.61,
+   "type": "dialogue",
+   "who": "",
+   "text": "我为此放弃了  对  就是如此 / For which I forewent, yes, that's a real word,"
+  },
+  {
+   "t": 1113.62,
+   "end": 1116.18,
+   "type": "dialogue",
+   "who": "",
+   "text": "整整一百万美元 / one million dollars."
+  },
+  {
+   "t": 1116.18,
+   "end": 1118.48,
+   "type": "dialogue",
+   "who": "",
+   "text": "我一直在支持你  理查德  我相信你 / I supported you, Richard. I bet on you."
+  },
+  {
+   "t": 1118.93,
+   "end": 1120.96,
+   "type": "dialogue",
+   "who": "",
+   "text": "而你的回报却是许诺我进入董事会之后 / And now you're just gonna give me a seat on the board,"
+  },
+  {
+   "t": 1120.96,
+   "end": 1122.79,
+   "type": "dialogue",
+   "who": "",
+   "text": "现在又反悔了 / only to retract that offer?!"
+  },
+  {
+   "t": 1122.79,
+   "end": 1125.05,
+   "type": "dialogue",
+   "who": "",
+   "text": "我根本就不记得那么说过 / I can't even remember doing that!"
+  },
+  {
+   "t": 1125.05,
+   "end": 1126.08,
+   "type": "dialogue",
+   "who": "",
+   "text": "是吗  那你记得 / Oh, really? Well, do you remember"
+  },
+  {
+   "t": 1126.08,
+   "end": 1128.57,
+   "type": "dialogue",
+   "who": "",
+   "text": "我录下来的这个混蛋说过的话吗 / this particular dick-bag I got on video?"
+  },
+  {
+   "t": 1129.33,
+   "end": 1130.54,
+   "type": "dialogue",
+   "who": "",
+   "text": "你就是说过 / Because you did."
+  },
+  {
+   "t": 1131.96,
+   "end": 1133.06,
+   "type": "dialogue",
+   "who": "",
+   "text": "没完了你 / Put it away."
+  },
+  {
+   "t": 1133.52,
+   "end": 1134.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "马上就找到了 / It's right here."
+  },
+  {
+   "t": 1136.37,
+   "end": 1137.49,
+   "type": "dialogue",
+   "who": "",
+   "text": "该死 / Goddammit."
+  },
+  {
+   "t": 1137.49,
+   "end": 1138.48,
+   "type": "dialogue",
+   "who": "",
+   "text": "视频我看过了 / I've seen the video."
+  },
+  {
+   "t": 1138.48,
+   "end": 1140.17,
+   "type": "dialogue",
+   "who": "",
+   "text": "我进错文件夹了  你等一下 / It's the wrong album, just give me a sec..."
+  },
+  {
+   "t": 1140.17,
+   "end": 1142.4,
+   "type": "dialogue",
+   "who": "",
+   "text": "可恶  去你妈的  你说过让我进董事会 / You know what? Fuck it! You offering me a position"
+  },
+  {
+   "t": 1142.4,
+   "end": 1143.96,
+   "type": "dialogue",
+   "who": "",
+   "text": "现在又出尔反尔 / on this board and reneging it"
+  },
+  {
+   "t": 1143.96,
+   "end": 1146.2,
+   "type": "dialogue",
+   "who": "",
+   "text": "这充分证明了你既没眼界 / is a perfect example of you having no vision,"
+  },
+  {
+   "t": 1146.2,
+   "end": 1148.47,
+   "type": "dialogue",
+   "who": "",
+   "text": "也没种  更没戏 / no balls and no game."
+  },
+  {
+   "t": 1149.22,
+   "end": 1150.42,
+   "type": "dialogue",
+   "who": "",
+   "text": "也许他确实给他吹箫了 / Maybe he did blow him."
+  },
+  {
+   "t": 1151.17,
+   "end": 1154.05,
+   "type": "dialogue",
+   "who": "",
+   "text": "好一出爱恨情仇  太有张力了 / Well, love and hate... it's all passion."
+  },
+  {
+   "t": 1154.39,
+   "end": 1156.15,
+   "type": "dialogue",
+   "who": "",
+   "text": "如果你要开的就是这种破公司 / And if that's the kind of company you wanna run,"
+  },
+  {
+   "t": 1156.15,
+   "end": 1157.36,
+   "type": "dialogue",
+   "who": "",
+   "text": "那随你便 / well, then, fine."
+  },
+  {
+   "t": 1157.37,
+   "end": 1160.23,
+   "type": "dialogue",
+   "who": "",
+   "text": "自求多福吧  我才不会帮你 / God help you. 'Cause I sure as hell ain't."
+  },
+  {
+   "t": 1160.65,
+   "end": 1161.84,
+   "type": "dialogue",
+   "who": "",
+   "text": "你干什么呢 / Uh, what are you doing?"
+  },
+  {
+   "t": 1162.05,
+   "end": 1163.44,
+   "type": "dialogue",
+   "who": "",
+   "text": "你对我表了忠心  却又 / You give your loyalty to somebody..."
+  },
+  {
+   "t": 1163.44,
+   "end": 1164.57,
+   "type": "dialogue",
+   "who": "",
+   "text": "-我帮你脱  -手拿开 / - Let me help you. - Don't touch!"
+  },
+  {
+   "t": 1165.12,
+   "end": 1167.56,
+   "type": "dialogue",
+   "who": "",
+   "text": "-我自己脱的下来  -好吧 / - I can do it myself. - All right."
+  },
+  {
+   "t": 1171.22,
+   "end": 1174.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "老子不脱了  该死 / I just put it back on. Goddammit!"
+  },
+  {
+   "t": 1176.6,
+   "end": 1177.88,
+   "type": "dialogue",
+   "who": "",
+   "text": "麻烦你再念一遍 / OK. Read that back to me."
+  },
+  {
+   "t": 1177.98,
+   "end": 1179.2,
+   "type": "dialogue",
+   "who": "",
+   "text": "'魔笛手'的使命就是 / \"Pied Piper's mission is"
+  },
+  {
+   "t": 1179.2,
+   "end": 1180.83,
+   "type": "dialogue",
+   "who": "",
+   "text": "以其独一无二的压缩算法 / to bring its unique compression algorithm"
+  },
+  {
+   "t": 1180.83,
+   "end": 1181.58,
+   "type": "dialogue",
+   "who": "",
+   "text": "-应对各种  -想住在我这 / - to a variety...\" - One thing you should know"
+  },
+  {
+   "t": 1181.58,
+   "end": 1182.81,
+   "type": "dialogue",
+   "who": "",
+   "text": "有件事你得清楚 / about living in this house"
+  },
+  {
+   "t": 1182.81,
+   "end": 1184.82,
+   "type": "dialogue",
+   "who": "",
+   "text": "那就是我绝对禁止嗑药过量 / is I do not tolerate substance abuse."
+  },
+  {
+   "t": 1184.82,
+   "end": 1187.46,
+   "type": "dialogue",
+   "who": "",
+   "text": "也不准酗酒和背叛兄弟 / There's no drinking and lying in this house."
+  },
+  {
+   "t": 1187.96,
+   "end": 1188.71,
+   "type": "dialogue",
+   "who": "",
+   "text": "我本该把这一点 / I should have made that"
+  },
+  {
+   "t": 1188.71,
+   "end": 1190.69,
+   "type": "dialogue",
+   "who": "",
+   "text": "跟现在住在这里的某些人说得更清楚些 / more clear to some of the current residents."
+  },
+  {
+   "t": 1190.69,
+   "end": 1192.92,
+   "type": "dialogue",
+   "who": "",
+   "text": "比如这位  不用管他 / Like this one. Don't mind him."
+  },
+  {
+   "t": 1192.92,
+   "end": 1195.87,
+   "type": "dialogue",
+   "who": "",
+   "text": "等他的公司一败涂地后  他很快就会搬走了 / He'll be gone soon when his company cakes its pants."
+  },
+  {
+   "t": 1196.01,
+   "end": 1197.28,
+   "type": "dialogue",
+   "who": "",
+   "text": "尤根  希望你能 / Hopefully, Jurgen, you'll be"
+  },
+  {
+   "t": 1197.29,
+   "end": 1199.65,
+   "type": "dialogue",
+   "who": "",
+   "text": "给这家里带来些正能量 / able to bring a more positive element to the house."
+  },
+  {
+   "t": 1199.96,
+   "end": 1201.52,
+   "type": "dialogue",
+   "who": "",
+   "text": "让我带你看看房间 / Let me show you the room I'm offering."
+  },
+  {
+   "t": 1201.52,
+   "end": 1203.17,
+   "type": "dialogue",
+   "who": "",
+   "text": "他的一些员工还住在这儿 / Some of his stuff is still in there,"
+  },
+  {
+   "t": 1203.17,
+   "end": 1205.39,
+   "type": "dialogue",
+   "who": "",
+   "text": "但如我所说  他们很快就会搬走 / but, as I mentioned, it will soon be gone."
+  },
+  {
+   "t": 1205.73,
+   "end": 1208.8,
+   "type": "dialogue",
+   "who": "",
+   "text": "等他的公司一败涂地之后 / Once his company cakes its pants."
+  },
+  {
+   "t": 1209.83,
+   "end": 1211.51,
+   "type": "dialogue",
+   "who": "",
+   "text": "没关系  深呼吸一下 / It's OK. Just take a breath."
+  },
+  {
+   "t": 1211.77,
+   "end": 1213.77,
+   "type": "dialogue",
+   "who": "",
+   "text": "没关系  我很好  我们... / It's fine. I'm fine. Uh, we just..."
+  },
+  {
+   "t": 1213.77,
+   "end": 1216.05,
+   "type": "dialogue",
+   "who": "",
+   "text": "先把这个做完吧  再给我念一遍 / Let's get through this. OK, so, read this back to me."
+  },
+  {
+   "t": 1216.22,
+   "end": 1217.73,
+   "type": "dialogue",
+   "who": "",
+   "text": "-'魔笛手'的使命...  -伙计们 / - \"Pied Piper's mission...\" - Hey, guys."
+  },
+  {
+   "t": 1217.93,
+   "end": 1219.89,
+   "type": "dialogue",
+   "who": "",
+   "text": "希望你们不要介意  前门没关 / Hope you don't mind, the front door was just open."
+  },
+  {
+   "t": 1221.11,
+   "end": 1222.2,
+   "type": "dialogue",
+   "who": "",
+   "text": "大头  怎么了 / Hi, Big Head. What's up?"
+  },
+  {
+   "t": 1222.4,
+   "end": 1226.36,
+   "type": "dialogue",
+   "who": "",
+   "text": "没怎么  我只是闲了一天 / Honestly? Nothing. I've just been sitting around all day."
+  },
+  {
+   "t": 1226.36,
+   "end": 1228.85,
+   "type": "dialogue",
+   "who": "",
+   "text": "没有事情做  感觉很奇怪 / Not working. It's weird, you know?"
+  },
+  {
+   "t": 1233.93,
+   "end": 1236.23,
+   "type": "dialogue",
+   "who": "",
+   "text": "你们怎么样了 / So, what's up with you guys?"
+  },
+  {
+   "t": 1236.5,
+   "end": 1237.81,
+   "type": "dialogue",
+   "who": "",
+   "text": "我们只是在... / We're just sort of..."
+  },
+  {
+   "t": 1237.81,
+   "end": 1240.37,
+   "type": "dialogue",
+   "who": "",
+   "text": "我们在准备和彼得·格里高利的重要会议 / We're getting ready for this big Peter Gregory meeting."
+  },
+  {
+   "t": 1240.37,
+   "end": 1242.99,
+   "type": "dialogue",
+   "who": "",
+   "text": "我们...我们还有好多事情要做 / And we have... we have a lot of work to do, so..."
+  },
+  {
+   "t": 1244.29,
+   "end": 1246.87,
+   "type": "dialogue",
+   "who": "",
+   "text": "很好  太好了 / Cool. Very cool."
+  },
+  {
+   "t": 1249.3,
+   "end": 1250.79,
+   "type": "dialogue",
+   "who": "",
+   "text": "你知道吗  理查德  讽刺的是 / You know, Richard, the irony"
+  },
+  {
+   "t": 1250.79,
+   "end": 1253.04,
+   "type": "dialogue",
+   "who": "",
+   "text": "如果你接受了那一千万 / is that if you had taken the ten million,"
+  },
+  {
+   "t": 1253.09,
+   "end": 1255.49,
+   "type": "dialogue",
+   "who": "",
+   "text": "你现在就能带着大把的钱逍遥自在 / you'd be kicking back with a ton of money right now"
+  },
+  {
+   "t": 1255.49,
+   "end": 1256.36,
+   "type": "dialogue",
+   "who": "",
+   "text": "而我在工作 / and I'd still be working."
+  },
+  {
+   "t": 1256.36,
+   "end": 1259.71,
+   "type": "dialogue",
+   "who": "",
+   "text": "但你没有  所以现在是我无所事事 / But you didn't, obviously. And now I've got nothing to do,"
+  },
+  {
+   "t": 1259.72,
+   "end": 1263.25,
+   "type": "dialogue",
+   "who": "",
+   "text": "坐享收入  而你却忙的四脚朝天 / I'm rolling in it, and you're working your ass off."
+  },
+  {
+   "t": 1264.71,
+   "end": 1265.86,
+   "type": "dialogue",
+   "who": "",
+   "text": "生活就是这么有意思 / Life's funny isn't it?"
+  },
+  {
+   "t": 1268.47,
+   "end": 1270.13,
+   "type": "dialogue",
+   "who": "",
+   "text": "你们想去阿贝家 / You guys want to walk to Arby's,"
+  },
+  {
+   "t": 1270.13,
+   "end": 1272.32,
+   "type": "dialogue",
+   "who": "",
+   "text": "吃点东西  踢会儿毽子吗 / maybe grab a bite, play a little hacky sack?"
+  },
+  {
+   "t": 1276.0,
+   "end": 1279.02,
+   "type": "dialogue",
+   "who": "",
+   "text": "好吧  我该回去工作了 / Yeah. I should probably get back to work, anyway."
+  },
+  {
+   "t": 1279.03,
+   "end": 1281.35,
+   "type": "dialogue",
+   "who": "",
+   "text": "确切说也不算工作 / I mean, not work, exactly, I don't..."
+  },
+  {
+   "t": 1281.35,
+   "end": 1284.78,
+   "type": "dialogue",
+   "who": "",
+   "text": "我并没有事情做  我只是该回'互利'了 / I don't work. But, you know, just get back to Hooli."
+  },
+  {
+   "t": 1286.45,
+   "end": 1289.25,
+   "type": "dialogue",
+   "who": "",
+   "text": "整天坐在那儿无所事事却有大笔收入 / Sit around all day and get paid a bunch of money to do nothing."
+  },
+  {
+   "t": 1289.82,
+   "end": 1290.74,
+   "type": "dialogue",
+   "who": "",
+   "text": "感觉真奇怪 / Weird."
+  },
+  {
+   "t": 1294.5,
+   "end": 1295.36,
+   "type": "dialogue",
+   "who": "",
+   "text": "准备好了吗 / You ready?"
+  },
+  {
+   "t": 1296.06,
+   "end": 1298.13,
+   "type": "dialogue",
+   "who": "",
+   "text": "知道自己要说什么吗  要先跟我练一下吗 / You know what you're going to say? You want to run it by me?"
+  },
+  {
+   "t": 1298.13,
+   "end": 1300.51,
+   "type": "dialogue",
+   "who": "",
+   "text": "不用  我能搞定  去他的埃利希 / No, no. I got this. Fuck Erlich."
+  },
+  {
+   "t": 1300.52,
+   "end": 1302.83,
+   "type": "dialogue",
+   "who": "",
+   "text": "我拒绝了一千万美元就为了创建这个公司 / You know, I turned down ten million dollars to build this thing."
+  },
+  {
+   "t": 1303.94,
+   "end": 1306.96,
+   "type": "dialogue",
+   "who": "",
+   "text": "你想要眼界  我就给你看看什么是眼界 / You want vision, I will show you fucking vision."
+  },
+  {
+   "t": 1306.96,
+   "end": 1309.26,
+   "type": "dialogue",
+   "who": "",
+   "text": "我喜欢你愤怒的这一面 / I like this new angry side to you."
+  },
+  {
+   "t": 1310.61,
+   "end": 1312.43,
+   "type": "dialogue",
+   "who": "",
+   "text": "呆在愤怒的人旁边会让我觉得放松 / Being around angry people relaxes me,"
+  },
+  {
+   "t": 1312.43,
+   "end": 1313.92,
+   "type": "dialogue",
+   "who": "",
+   "text": "因为我知道自己站在哪一边 / because I know where I stand."
+  },
+  {
+   "t": 1316.16,
+   "end": 1318.22,
+   "type": "dialogue",
+   "who": "",
+   "text": "该死  我觉得好像有东西卡在我牙里了 / Oh, shoot. I think I got something stuck in my teeth."
+  },
+  {
+   "t": 1318.22,
+   "end": 1319.17,
+   "type": "dialogue",
+   "who": "",
+   "text": "我得去洗手间看一下 / I'm just gonna go to the bathroom, check it out."
+  },
+  {
+   "t": 1319.17,
+   "end": 1320.82,
+   "type": "dialogue",
+   "who": "",
+   "text": "马上就回来 / I'll be back in a sec."
+  },
+  {
+   "t": 1338.63,
+   "end": 1340.56,
+   "type": "dialogue",
+   "who": "",
+   "text": "理查德  我是贾里德  你还好吗 / Richard, it's Jared. Are you OK?"
+  },
+  {
+   "t": 1350.55,
+   "end": 1354.93,
+   "type": "dialogue",
+   "who": "",
+   "text": "老兄  这是...怎么了 / Hey buddy, what's... what's going on here?"
+  },
+  {
+   "t": 1355.38,
+   "end": 1357.53,
+   "type": "dialogue",
+   "who": "",
+   "text": "我觉得牙齿里卡了东西 / I thought I had something in my teeth,"
+  },
+  {
+   "t": 1357.53,
+   "end": 1360.71,
+   "type": "dialogue",
+   "who": "",
+   "text": "但当我检查时  我像这样盯着镜子 / but when I looked over, right? I looked in the mirror like this,"
+  },
+  {
+   "t": 1360.79,
+   "end": 1362.72,
+   "type": "dialogue",
+   "who": "",
+   "text": "我的裤子碰到了洗手台 / uh, my pants they hit the countertop,"
+  },
+  {
+   "t": 1362.79,
+   "end": 1364.82,
+   "type": "dialogue",
+   "who": "",
+   "text": "洗手台上肯定会有水渍  对不对 / and it must have some water on there, right?"
+  },
+  {
+   "t": 1364.82,
+   "end": 1365.71,
+   "type": "dialogue",
+   "who": "",
+   "text": "我的裤子上就会湿一块 / so I got a spot on my pants,"
+  },
+  {
+   "t": 1365.71,
+   "end": 1367.84,
+   "type": "dialogue",
+   "who": "",
+   "text": "看起来就像我尿裤子了一样 / kinda looked like I pissed myself like a big baby."
+  },
+  {
+   "t": 1367.85,
+   "end": 1369.76,
+   "type": "dialogue",
+   "who": "",
+   "text": "所以我就脱下了我的裤子 / So what I did was, I just took off all my pants"
+  },
+  {
+   "t": 1369.77,
+   "end": 1371.79,
+   "type": "dialogue",
+   "who": "",
+   "text": "把它放进水里让它全部浸湿 / and I put it in the water just to make it all completely wet."
+  },
+  {
+   "t": 1371.79,
+   "end": 1373.71,
+   "type": "dialogue",
+   "who": "",
+   "text": "我想这样就没人会注意到了 / You know, that way I figured no one would really notice."
+  },
+  {
+   "t": 1373.71,
+   "end": 1375.61,
+   "type": "dialogue",
+   "who": "",
+   "text": "至少不会那么糟  一切都在掌握之中 / So, you know, it wouldn't be as bad. I've got it under control."
+  },
+  {
+   "t": 1375.62,
+   "end": 1377.02,
+   "type": "dialogue",
+   "who": "",
+   "text": "我能搞定的  没事 / I've sorted it out. We're good."
+  },
+  {
+   "t": 1377.46,
+   "end": 1381.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "所以你觉得这样看起来并不那么糟 / Yes. So you felt this wouldn't look as bad."
+  },
+  {
+   "t": 1381.98,
+   "end": 1383.09,
+   "type": "dialogue",
+   "who": "",
+   "text": "-我明白  -没错 / - Understood. - Yeah."
+  },
+  {
+   "t": 1383.69,
+   "end": 1385.56,
+   "type": "dialogue",
+   "who": "",
+   "text": "但是  理查德 / But, Richard?"
+  },
+  {
+   "t": 1386.66,
+   "end": 1387.9,
+   "type": "dialogue",
+   "who": "",
+   "text": "穿成这样 / Consider that maybe this"
+  },
+  {
+   "t": 1387.9,
+   "end": 1390.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "是不是不太适合参加会议呢 / might not be the best choice for the meeting?"
+  },
+  {
+   "t": 1390.95,
+   "end": 1393.67,
+   "type": "dialogue",
+   "who": "",
+   "text": "是啊  我操 / Yeah. Holy..."
+  },
+  {
+   "t": 1394.18,
+   "end": 1395.46,
+   "type": "dialogue",
+   "who": "",
+   "text": "我他妈这是在干什么 / What the fuck am I doing?"
+  },
+  {
+   "t": 1396.23,
+   "end": 1398.02,
+   "type": "dialogue",
+   "who": "",
+   "text": "我不能穿成这样去开会 / I can't go like this to the meeting."
+  },
+  {
+   "t": 1399.21,
+   "end": 1400.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "贾里德  我根本没眼界 / Jared. I have no vision."
+  },
+  {
+   "t": 1400.71,
+   "end": 1401.67,
+   "type": "dialogue",
+   "who": "",
+   "text": "不  你有 / Yes, you do."
+  },
+  {
+   "t": 1403.24,
+   "end": 1405.66,
+   "type": "dialogue",
+   "who": "",
+   "text": "-我相信你  -我真的一点眼界都没有 / - I believe in you... - No, no, I literally have no vision."
+  },
+  {
+   "t": 1405.66,
+   "end": 1409.18,
+   "type": "dialogue",
+   "who": "",
+   "text": "我现在真是眼冒金星  什么都看不到 / All I see is stars and swirls. I cannot see right now."
+  },
+  {
+   "t": 1409.18,
+   "end": 1410.81,
+   "type": "dialogue",
+   "who": "",
+   "text": "好吧  先把裤子穿上 / OK, let's get your pants on."
+  },
+  {
+   "t": 1411.7,
+   "end": 1413.42,
+   "type": "dialogue",
+   "who": "",
+   "text": "贾里德  理查德  你们在里面吗 / Jared? Richard? Are you in there?"
+  },
+  {
+   "t": 1417.14,
+   "end": 1419.38,
+   "type": "dialogue",
+   "who": "",
+   "text": "海上天气不太好 / Hey, there's some weather over the ocean"
+  },
+  {
+   "t": 1419.38,
+   "end": 1421.55,
+   "type": "dialogue",
+   "who": "",
+   "text": "所以彼得想赶快开始  你们准备好了吗 / so Peter would love to get started. Are you guys ready?"
+  },
+  {
+   "t": 1421.55,
+   "end": 1423.58,
+   "type": "dialogue",
+   "who": "",
+   "text": "是的  没事  马上就来 / Yep. All good. Be there in a jiffy."
+  },
+  {
+   "t": 1423.59,
+   "end": 1424.81,
+   "type": "dialogue",
+   "who": "",
+   "text": "好的 / OK."
+  },
+  {
+   "t": 1426.16,
+   "end": 1428.4,
+   "type": "dialogue",
+   "who": "",
+   "text": "贾里德  我趴在洗手间的地毯上 / Jared, I'm on a carpet in a bathroom."
+  },
+  {
+   "t": 1428.87,
+   "end": 1432.86,
+   "type": "dialogue",
+   "who": "",
+   "text": "好吧  我知道当一个人恐慌发作的时候 / Yeah, OK. Um, I know this isn't the best thing to say"
+  },
+  {
+   "t": 1432.86,
+   "end": 1434.61,
+   "type": "dialogue",
+   "who": "",
+   "text": "说这个不太合适 / to someone having a panic attack,"
+  },
+  {
+   "t": 1435.02,
+   "end": 1436.52,
+   "type": "dialogue",
+   "who": "",
+   "text": "但是我们需要抓紧时间了 / but we need to hurry here."
+  },
+  {
+   "t": 1437.72,
+   "end": 1439.49,
+   "type": "dialogue",
+   "who": "",
+   "text": "-还好吗  -好多了 / - Doing OK? - Yes, much better."
+  },
+  {
+   "t": 1440.01,
+   "end": 1441.3,
+   "type": "dialogue",
+   "who": "",
+   "text": "没有  更糟了 / Nope. Worse."
+  },
+  {
+   "t": 1443.32,
+   "end": 1444.58,
+   "type": "dialogue",
+   "who": "",
+   "text": "理查德  如果你要为自己负责 / Richard, you're gonna listen to me"
+  },
+  {
+   "t": 1444.58,
+   "end": 1445.71,
+   "type": "dialogue",
+   "who": "",
+   "text": "那就听我说完 / if you know what's good for you."
+  },
+  {
+   "t": 1445.71,
+   "end": 1448.84,
+   "type": "dialogue",
+   "who": "",
+   "text": "-埃利希  -也许成为董事会成员 / - Erlich. - I may have been wrong about being a board member"
+  },
+  {
+   "t": 1448.84,
+   "end": 1450.06,
+   "type": "dialogue",
+   "who": "",
+   "text": "还有成为我们之间的史蒂夫·乔布斯 / and I may be wrong about"
+  },
+  {
+   "t": 1450.06,
+   "end": 1452.13,
+   "type": "dialogue",
+   "who": "",
+   "text": "都是我想错了 / being the Steve Jobs in our relationship."
+  },
+  {
+   "t": 1452.13,
+   "end": 1455.1,
+   "type": "dialogue",
+   "who": "",
+   "text": "但我很确定  你就是史蒂夫·沃兹尼亚克 / But I do know this, you are the Steve Wozniak."
+  },
+  {
+   "t": 1455.1,
+   "end": 1458.19,
+   "type": "dialogue",
+   "who": "",
+   "text": "而沃兹不应该单独参加这样的会议 / And no Woz should go into a meeting like that alone."
+  },
+  {
+   "t": 1458.78,
+   "end": 1460.05,
+   "type": "dialogue",
+   "who": "",
+   "text": "-不  事实上  -所以 / - No. Actually... - So if"
+  },
+  {
+   "t": 1460.05,
+   "end": 1463.31,
+   "type": "dialogue",
+   "who": "",
+   "text": "让我陪你进去  我不说话 / you'll just let me come in, then I won't speak."
+  },
+  {
+   "t": 1463.31,
+   "end": 1465.62,
+   "type": "dialogue",
+   "who": "",
+   "text": "我只是认为需要有个真心支持你的人 / And I just think you should have somebody in there"
+  },
+  {
+   "t": 1465.62,
+   "end": 1467.36,
+   "type": "dialogue",
+   "who": "",
+   "text": "陪你一起去开会 / who will actually have your back."
+  },
+  {
+   "t": 1469.02,
+   "end": 1471.68,
+   "type": "dialogue",
+   "who": "",
+   "text": "好的  我  埃利希  我希望你陪我开会 / OK. No, I... Erlich, I want you to be in there."
+  },
+  {
+   "t": 1472.06,
+   "end": 1473.39,
+   "type": "dialogue",
+   "who": "",
+   "text": "好的  等等  什么 / OK... Wait, what?"
+  },
+  {
+   "t": 1473.39,
+   "end": 1474.83,
+   "type": "dialogue",
+   "who": "",
+   "text": "是的  我还需要你来讲解 / Yes, and I need you to do all the talking."
+  },
+  {
+   "t": 1474.83,
+   "end": 1475.71,
+   "type": "dialogue",
+   "who": "",
+   "text": "因为我觉得如果我来讲 / Because I feel like if I"
+  },
+  {
+   "t": 1475.71,
+   "end": 1477.56,
+   "type": "dialogue",
+   "who": "",
+   "text": "我会吐在彼得·格里高利身上 / do I'm gonna puke all over Peter Gregory."
+  },
+  {
+   "t": 1477.61,
+   "end": 1479.88,
+   "type": "dialogue",
+   "who": "",
+   "text": "好  好的 / Oh, OK. Wow."
+  },
+  {
+   "t": 1480.32,
+   "end": 1482.23,
+   "type": "dialogue",
+   "who": "",
+   "text": "比我想的容易  全部都由我讲 / That was easier than I... All the talking?"
+  },
+  {
+   "t": 1482.94,
+   "end": 1484.58,
+   "type": "dialogue",
+   "who": "",
+   "text": "埃利希  你也来啦 / Oh, Erlich, you're here too?"
+  },
+  {
+   "t": 1485.39,
+   "end": 1487.36,
+   "type": "dialogue",
+   "who": "",
+   "text": "好了  进来吧伙计们 / OK. Come on in, guys."
+  },
+  {
+   "t": 1487.36,
+   "end": 1488.57,
+   "type": "dialogue",
+   "who": "",
+   "text": "我想我还是留在这吧 / Um, I'm going to stay here, I think."
+  },
+  {
+   "t": 1488.57,
+   "end": 1489.72,
+   "type": "dialogue",
+   "who": "",
+   "text": "因为我看起来怪怪的 / Because I look absurd."
+  },
+  {
+   "t": 1491.85,
+   "end": 1493.31,
+   "type": "dialogue",
+   "who": "",
+   "text": "是的  好吧 / Yeah. Yeah, OK."
+  },
+  {
+   "t": 1493.95,
+   "end": 1496.89,
+   "type": "dialogue",
+   "who": "",
+   "text": "-所以你打算怎么说  -我不知道 / - So what are you going to say? - Fuck, I don't know."
+  },
+  {
+   "t": 1504.0,
+   "end": 1506.76,
+   "type": "dialogue",
+   "who": "",
+   "text": "现在的用户需要能即时访问 / Today's user wants access to all of their files"
+  },
+  {
+   "t": 1506.77,
+   "end": 1509.31,
+   "type": "dialogue",
+   "who": "",
+   "text": "他们所有设备里的所有文件 / from all their devices instantly."
+  },
+  {
+   "t": 1509.47,
+   "end": 1511.44,
+   "type": "dialogue",
+   "who": "",
+   "text": "所以云功能才会这么火爆 / That's why cloud-based is the Holy Grail."
+  },
+  {
+   "t": 1511.81,
+   "end": 1513.37,
+   "type": "dialogue",
+   "who": "",
+   "text": "'碉堡盒'已经先声夺人了 / Now Dropbox is winning,"
+  },
+  {
+   "t": 1513.81,
+   "end": 1515.91,
+   "type": "dialogue",
+   "who": "",
+   "text": "但在声音和视频文件方面 / but when it comes to audio and video files,"
+  },
+  {
+   "t": 1515.91,
+   "end": 1518.22,
+   "type": "dialogue",
+   "who": "",
+   "text": "它瞬间就变成了'弱爆盒' / they might as well be called Dripbox."
+  },
+  {
+   "t": 1520.38,
+   "end": 1523.02,
+   "type": "dialogue",
+   "who": "",
+   "text": "使用我们的平台  '魔笛手'的用户 / Using our platform, Pied Piper users"
+  },
+  {
+   "t": 1523.02,
+   "end": 1525.94,
+   "type": "dialogue",
+   "who": "",
+   "text": "可以将他们的所有文件 / would be able to compress all their files"
+  },
+  {
+   "t": 1525.98,
+   "end": 1529.77,
+   "type": "dialogue",
+   "who": "",
+   "text": "压缩至可以瞬间获取的大小 / to the point where they truly can access them instantly."
+  },
+  {
+   "t": 1530.46,
+   "end": 1531.67,
+   "type": "dialogue",
+   "who": "",
+   "text": "我们控制渠道 / We control the pipe,"
+  },
+  {
+   "t": 1532.46,
+   "end": 1533.55,
+   "type": "dialogue",
+   "who": "",
+   "text": "他们放心使用 / they just use it."
+  },
+  {
+   "t": 1534.35,
+   "end": 1536.65,
+   "type": "dialogue",
+   "who": "",
+   "text": "这就是理查德·亨德里克斯脑中的公司愿景 / That's the vision in Richard Hendricks' head."
+  },
+  {
+   "t": 1546.99,
+   "end": 1547.96,
+   "type": "dialogue",
+   "who": "",
+   "text": "有趣 / Sure."
+  },
+  {
+   "t": 1549.28,
+   "end": 1550.42,
+   "type": "dialogue",
+   "who": "",
+   "text": "听起来不错 / Sounds fine."
+  },
+  {
+   "t": 1551.53,
+   "end": 1556.02,
+   "type": "dialogue",
+   "who": "",
+   "text": "我收到了一封罗恩·拉弗兰梅发来的邮件 / Oh, I received an email from Ron LaFlamme"
+  },
+  {
+   "t": 1556.21,
+   "end": 1559.06,
+   "type": "dialogue",
+   "who": "",
+   "text": "上面说这位先生 / saying that this gentleman"
+  },
+  {
+   "t": 1559.6,
+   "end": 1561.8,
+   "type": "dialogue",
+   "who": "",
+   "text": "将会成为第三位董事会成员 / is going to be our third board member?"
+  },
+  {
+   "t": 1566.08,
+   "end": 1568.24,
+   "type": "dialogue",
+   "who": "",
+   "text": "是的  对 / Yes. Yes."
+  },
+  {
+   "t": 1568.25,
+   "end": 1571.65,
+   "type": "dialogue",
+   "who": "",
+   "text": "这些事都是埃利希帮我的  他很有才 / Uh, Erlich helped me with all this stuff. He's very talented."
+  },
+  {
+   "t": 1571.9,
+   "end": 1573.2,
+   "type": "dialogue",
+   "who": "",
+   "text": "我需要他成为我的合伙人 / I need him as a partner."
+  },
+  {
+   "t": 1576.36,
+   "end": 1577.23,
+   "type": "dialogue",
+   "who": "",
+   "text": "好吧 / Fine."
+  },
+  {
+   "t": 1585.16,
+   "end": 1586.96,
+   "type": "dialogue",
+   "who": "",
+   "text": "你们现在可以走了 / It's OK for you to leave now."
+  },
+  {
+   "t": 1587.45,
+   "end": 1588.67,
+   "type": "dialogue",
+   "who": "",
+   "text": "好的 / All right, OK."
+  },
+  {
+   "t": 1593.98,
+   "end": 1595.93,
+   "type": "dialogue",
+   "who": "",
+   "text": "等等  这是你和盖文·贝尔森吗 / Wait, is that you and Gavin Belson?"
+  },
+  {
+   "t": 1597.74,
+   "end": 1600.76,
+   "type": "dialogue",
+   "who": "",
+   "text": "是的  那是张老照片 / Yes. It's an old photograph."
+  },
+  {
+   "t": 1601.66,
+   "end": 1602.82,
+   "type": "dialogue",
+   "who": "",
+   "text": "你们以前是朋友吗 / Were you guys friends?"
+  },
+  {
+   "t": 1603.17,
+   "end": 1604.22,
+   "type": "dialogue",
+   "who": "",
+   "text": "我曾经那么认为 / I thought so."
+  },
+  {
+   "t": 1606.35,
+   "end": 1607.16,
+   "type": "dialogue",
+   "who": "",
+   "text": "再见 / Good-bye."
+  },
+  {
+   "t": 1611.24,
+   "end": 1612.13,
+   "type": "dialogue",
+   "who": "",
+   "text": "会议怎么样 / How'd it go?"
+  },
+  {
+   "t": 1612.36,
+   "end": 1614.05,
+   "type": "dialogue",
+   "who": "",
+   "text": "棒极了  我是说 / That was amazing. I mean,"
+  },
+  {
+   "t": 1614.05,
+   "end": 1616.31,
+   "type": "dialogue",
+   "who": "",
+   "text": "跟我脑子里想的一模一样  但表达地更清晰 / that was like everything in my head but, like, clear."
+  },
+  {
+   "t": 1616.31,
+   "end": 1618.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "你是临场发挥的吗 / Did you just make that up on the spot?"
+  },
+  {
+   "t": 1618.15,
+   "end": 1621.28,
+   "type": "dialogue",
+   "who": "",
+   "text": "是啊  我们也许应该记下来 / Yeah. We should probably write some of it down."
+  },
+  {
+   "t": 1621.28,
+   "end": 1624.18,
+   "type": "dialogue",
+   "who": "",
+   "text": "是啊  听着  我实话实说 / Yeah. Well, look. I gotta be honest,"
+  },
+  {
+   "t": 1624.18,
+   "end": 1626.51,
+   "type": "dialogue",
+   "who": "",
+   "text": "我无法形容这有多重要 / I mean, I can't tell you how much this means."
+  },
+  {
+   "t": 1626.88,
+   "end": 1629.42,
+   "type": "dialogue",
+   "who": "",
+   "text": "尽管我对你犯了混  你还是帮了我 / You really saved my ass even after I was such a dick to you."
+  },
+  {
+   "t": 1629.52,
+   "end": 1631.92,
+   "type": "dialogue",
+   "who": "",
+   "text": "-你们和好了  -我还能怎样呢  理查德 / - You're making up! - What else could I do, Richard?"
+  },
+  {
+   "t": 1631.95,
+   "end": 1633.41,
+   "type": "dialogue",
+   "who": "",
+   "text": "你是我的沃兹尼亚克 / You're my Wozniak."
+  },
+  {
+   "t": 1634.57,
+   "end": 1635.85,
+   "type": "dialogue",
+   "who": "",
+   "text": "我会永远当你的 / And I will always be..."
+  },
+  {
+   "t": 1640.22,
+   "end": 1641.13,
+   "type": "dialogue",
+   "who": "",
+   "text": "妈了个 / Motherfu..."
+  }
+ ],
+ "chunks": []
+}

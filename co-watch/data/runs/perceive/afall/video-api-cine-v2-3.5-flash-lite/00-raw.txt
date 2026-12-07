@@ -1,0 +1,222 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "[画面] 室内暗光，低角度特写一台显示器屏幕，正在播放音频波形。随后切到法庭场景，戴眼镜的女法官正在电脑前操作。"
+    },
+    {
+      "t": "0.0",
+      "type": "dialogue",
+      "text": "[原声] You need to reorganize yourself.",
+      "end": "1.9"
+    },
+    {
+      "t": "1.9",
+      "type": "dialogue",
+      "text": "[原声] I'm not cancelling.",
+      "end": "5.4"
+    },
+    {
+      "t": "5.4",
+      "type": "dialogue",
+      "text": "[原声] You know we need plan things together.",
+      "end": "7.9"
+    },
+    {
+      "t": "10.2",
+      "type": "dialogue",
+      "text": "[原声] I won't leave Daniel alone because you have to go.",
+      "end": "13.1"
+    },
+    {
+      "t": "13.1",
+      "type": "dialogue",
+      "text": "[原声] Leave him with Monica, What's the problem?",
+      "end": "15.5"
+    },
+    {
+      "t": "16.1",
+      "type": "dialogue",
+      "text": "[原声] Three days a week? We would have to pay it.",
+      "end": "19.4"
+    },
+    {
+      "t": "19.4",
+      "type": "dialogue",
+      "text": "[原声] We have no conditions.",
+      "end": "20.9"
+    },
+    {
+      "t": "23.8",
+      "type": "dialogue",
+      "text": "[原声] I need time.",
+      "end": "25.1"
+    },
+    {
+      "t": "25.4",
+      "type": "dialogue",
+      "text": "[原声] Not just a few hours.",
+      "end": "27.3"
+    },
+    {
+      "t": "25.0",
+      "type": "shot",
+      "text": "[画面] 镜头切至厨房与餐厅区域，P1站在厨房台面旁，身穿红棕色毛衣，正在倒酒。P2坐在餐桌旁，身穿粉色衬衫内搭白T恤，正在吃东西。"
+    },
+    {
+      "t": "27.9",
+      "type": "dialogue",
+      "text": "[原声] And yes, take time for me throughout the year.",
+      "end": "30.6"
+    },
+    {
+      "t": "31.7",
+      "type": "dialogue",
+      "text": "[原声] For me it doesn't work like that anymore.",
+      "end": "33.5"
+    },
+    {
+      "t": "37.7",
+      "type": "dialogue",
+      "text": "[原声] Organize your time appropriately different, it depends on you.",
+      "end": "40.5"
+    },
+    {
+      "t": "40.5",
+      "type": "dialogue",
+      "text": "[原声] When was the last time Who helped you with your homework?",
+      "end": "43.4"
+    },
+    {
+      "t": "43.4",
+      "type": "dialogue",
+      "text": "[原声] There are so many things that you don't care, but it's at that time what I'm referring to.",
+      "end": "47.0"
+    },
+    {
+      "t": "48.2",
+      "type": "dialogue",
+      "text": "[原声] Baby, the book just came out. You know well it's just this once.",
+      "end": "51.9"
+    },
+    {
+      "t": "51.9",
+      "type": "dialogue",
+      "text": "[原声] It's always \"just this once.\"",
+      "end": "54.5"
+    },
+    {
+      "t": "56.6",
+      "type": "dialogue",
+      "text": "[原声] Whether you launched a book or are writing, or do you need space to think about what to write.",
+      "end": "63.0"
+    },
+    {
+      "t": "65.4",
+      "type": "dialogue",
+      "text": "[原声] I've been following your lead for years!",
+      "end": "68.0"
+    },
+    {
+      "t": "68.9",
+      "type": "dialogue",
+      "text": "[原声] I can't do anything with my time.",
+      "end": "70.9"
+    },
+    {
+      "t": "71.5",
+      "type": "dialogue",
+      "text": "[原声] He understands?",
+      "end": "72.7"
+    },
+    {
+      "t": "76.5",
+      "type": "dialogue",
+      "text": "[原声] It's not my time, it's yours!",
+      "end": "78.8"
+    },
+    {
+      "t": "83.4",
+      "type": "dialogue",
+      "text": "[原声] Do I force you to be a teacher?",
+      "end": "86.1"
+    },
+    {
+      "t": "87.9",
+      "type": "dialogue",
+      "text": "[原声] I force you to teach at home for Daniel?",
+      "end": "90.8"
+    },
+    {
+      "t": "91.6",
+      "type": "dialogue",
+      "text": "[原声] Nobody forces you to do anything.",
+      "end": "93.1"
+    },
+    {
+      "t": "93.5",
+      "type": "dialogue",
+      "text": "[原声] If you want more time for yourself, I never stopped it.",
+      "end": "95.7"
+    },
+    {
+      "t": "95.7",
+      "type": "dialogue",
+      "text": "[原声] Damn, are you serious?",
+      "end": "97.6"
+    },
+    {
+      "t": "98.2",
+      "type": "dialogue",
+      "text": "[原声] I cut my workload in half to have more time and it's still not enough.",
+      "end": "102.9"
+    },
+    {
+      "t": "102.9",
+      "type": "dialogue",
+      "text": "[原声] I have to finish the renovation and I still have to take care from everything else!",
+      "end": "106.9"
+    },
+    {
+      "t": "108.3",
+      "type": "dialogue",
+      "text": "[原声] Why do you refuse talking about it?",
+      "end": "110.9"
+    },
+    {
+      "t": "110.9",
+      "type": "dialogue",
+      "text": "[原声] Why don't you admit that this is How do we divide things?",
+      "end": "114.6"
+    },
+    {
+      "t": "114.6",
+      "type": "dialogue",
+      "text": "[原声] Because you are wrong.",
+      "end": "116.0"
+    },
+    {
+      "t": "116.0",
+      "type": "dialogue",
+      "text": "[原声] I don't owe you any time. I do my part.",
+      "end": "118.8"
+    },
+    {
+      "t": "119.4",
+      "type": "dialogue",
+      "text": "[原声] Let's not take stock of life, please.",
+      "end": "122.4"
+    }
+  ],
+  "roster": [
+    {
+      "label": "P1",
+      "look": "中长发男性，身穿红棕色毛衣"
+    },
+    {
+      "label": "P2",
+      "look": "短金发女性，戴眼镜，身穿粉色衬衫内搭白色T恤"
+    }
+  ]
+}

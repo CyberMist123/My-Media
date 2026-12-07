@@ -1,0 +1,97 @@
+你负责记录这一段影片中实际可见、可听的内容，供另一位观众按时间顺序观看。
+你的任务是提供具体感知，不替观众选择立场、理解人物或解释作品。
+
+【输入范围与时钟】
+这一段对应影片 1:31:00–1:33:00，长度 120 秒。
+附件是这一段的低清视频（含原声）。视频内 0 秒 = 影片 1:31:00。「t」「end」填视频内的秒数（数字字符串，如 "37.5"），范围 0–120。
+只记录附件包含的这一段，不调用作品知识补全。
+t 与 end 必须使用上述同一种时钟；end 是这条记录最后一个细节实际发生的时刻。
+一条包含先后动作、整句对白或持续变化的记录必须填写 end。
+不要把后面才发生的动作、才听全的句子或才确认的身份放进更早的记录。
+
+【证据边界】
+1. 每条 text 以来源开头：[画面]、[原声]、[字幕]。同一事件有多个来源时可写 [原声+画面]，但只有你确实获得这些来源时才能使用。
+2. 写看见、听见的具体样子。例如「嘴角一侧抬起，停了约一秒后呼气」，不要改写成「不屑、讽刺、释然」。
+   不写动机、关系结论、谁对谁错、象征、暗示、主题或观众应有的感受。对白中的人物判断照录，并明确它是人物说的话。
+3. 看不清就写看不清，听不清就保留缺口。不从随后拿着的物品倒推此前拿起的动作；不把两张静态画面之间可能发生的动作写成已经看见。
+4. 每条围绕一个事件或一次连续变化。对白按可定位的短语或短句拆分，保留打断、重叠、未说完、画外起声。不用一个起始时间承载后面十几秒的多个新事件。
+
+【人物】
+使用稳定人物编号 P1、P2……，并附简短外观。此前编号：
+- P7：穿酒红色长袖毛衣、灰白夹杂中短发的男性，在厨房备菜台后
+- P8：穿浅紫灰色衬衫外套、白色内搭的短金发女性，坐在餐桌旁木椅上
+只有本段画面文字或对白明确提供名字，且能确认对应人物时，才另写一条带时间的 text 或 dialogue，记录「编号—名字」的对应和来源；此前各条仍使用编号，不回填名字。
+名字出现但无法对应到人时，只记录出现了该名字。不要凭片名、演员外貌或作品常识识别人名。
+
+【记录内容】type 可用：
+dialogue：原话；外语保留原文并附中文。标明说话者是否确定、是否画外；语气写可听的音高、音量、重音、停顿。
+action：身体、手、物品、走位的实际变化。
+expression：眉、眼、嘴、下巴等实际可见变化。
+gaze：视线朝向；没有足够证据时不要确定在看谁。
+proximity：相对位置、朝向、靠近、后退、接触；不猜精确米数。
+shot：实际可见的景别、构图、机位、焦点、运动、切镜。
+scene：地点、光线或画面环境变化；不要直接命名为回忆、幻想或真相。
+music / sound / silence：实际听见的声音、进入退出、停顿；沉默要说明是无人说话还是所有声音停止。
+text：画面上确实可读的文字；与外部字幕分开。
+
+【连续性与密度】
+按时间顺序记录。每约十秒检查一次：对白、听者反应、动作、视线、空间、声音是否有遗漏。
+这是检查步骤，不是产出配额；没有可辨变化的类别不必硬写。发生了变化就具体记录；没有变化就不换词重复。
+不要用剧情概括句替代连续事件，也不要把每条记录扩成面面俱到的描述。
+【镜头细节】镜头发生变化时，记录能清楚辨认的拍法：人物在画面的位置、景别、前景遮挡、光线（方向、明暗、谁在暗处、冷暖）、焦点（谁实谁虚、是否转移）、机位和运动、剪辑节奏。
+只写这一镜新增或改变的部分；看不清的项目省略。不要解释这种拍法表达什么、象征什么或令观众产生什么感受。
+
+【参考字幕】
+下面字幕只作为待核对的辅助输入，可能有 OCR 错误、误译或时间偏移。时间已换成和你输出相同的时钟。
+[0.3–2.8] - 一个星期一次。 / - 周二我们有莫妮卡。 / - Once a week. / - We have Monica on Tuesdays.
+[2.8–4.2] 桑德拉，别不诚实。 / Sandra, don't be dishonest.
+[4.6–7.1] - 你说得很详细。 / - 我放弃了太多。 / - You are very detailed. / - I gave too much away.
+[7.1–9.7] 太多时间， / 太多的让步。 / Too much time, / too many concessions.
+[9.7–11.4] 我想要回到那段时光。 / I want that time back.
+[11.4–13.4] 而你欠我的。 / 平心而论！ / And you owe me. / Be fair!
+[13.4–15.8] 对不起，不行。 / 你疯了？ / Sorry but no. / You are crazy?
+[15.8–17.6] 我不欠你什么。 / I don't owe you anything.
+[17.6–18.9] 严肃的。 / Serious.
+[18.9–21.1] 问题是 / 您与孩子的关系。 / The question is / your relationship with your child.
+[21.1–22.4] 还有自我保护和安慰， / And self-protection and comfort,
+[22.4–24.8] 因为你害怕 / 把自己置于那个位置。 / because you fear / put yourself in that position.
+[25.5–28.8] 来到这里是你的选择 / 并启动这项改革。 / It was your choice to come here / and initiate this reform.
+[29.2–31.3] 这是你自己设下的陷阱！ / It's your own trap!
+[31.3–33.7] - 可以，然后呢... / - 这是你自己的陷阱。不。 / - Okay, so... / - It's your own trap. No.
+[33.7–36.1] 我不会偷走你的时间 / 你这个浪费自己的人！ / I don't steal your time, / you who waste yours!
+[36.1–40.4] 我现在希望事情能够改变。 / 我想有时间再写。 / I want things to change now. / I want time to write again.
+[40.4–42.0] 出色的。前进。 / Excellent. Go ahead.
+[42.5–45.2] 如果你需要我的建议， / 把你扔掉的东西拿回来。 / If you want my advice, / take back the one you threw away.
+[46.1–47.4] 这是你的建议吗？ / Is that your advice?
+[48.1–49.6] 继续看书 / 你偷的？ / Resume the book / that you stole?
+[50.2–52.1] 现在它已被盗。 / Now it's been stolen.
+[52.1–53.9] 我们谈过。 / 你放弃了吗？ / We talked. / Did you give up.
+[55.1–57.5] 你抓住了 / 书中最好的主意。 / You caught / the best idea in the book.
+[57.5–59.7] 正如我 / 简单地恢复？ / As I / simply resume?
+[60.1–62.3] 你发现 / 你怎么这么愤世嫉俗？ / You realize / How are you being cynical?
+[62.3–64.9] 发布您自己的版本。 / 告诉我你启发了我。 / Post your own version. / Tell me you inspired me.
+[64.9–66.2] 我承认。 / I admit.
+[66.6–69.2] 如果一定要写点什么的话 / 必须有人写。 / If something must be written, / Someone has to write.
+[70.2–73.5] 你有动物视觉。 / 假装很高​​兴，但是…… / You have animal vision. / Pretends to be pleased, but...
+[73.5–75.8] 看着你。 / 甚至你的虚假道德主义... / Look at you. / Even your false moralism...
+[75.8–77.4] 它所做的是虚假的道德主义。 / What it does is false moralism.
+[77.4–80.8] 是的，这是另一种方式。 / 你浪费了更多的时间。 / Yes. It's another way / of you wasting more time.
+[81.3–83.8] 你应该感到受宠若惊 / 为了激励我。 / You should feel flattered / for inspiring me.
+[83.8–85.7] 这就是生活， / 事物都在移动，你知道吗？ / This is life, / things move around, you know?
+[85.7–87.3] - 和。 / - 和？ / - AND. / - AND?
+[87.9–91.1] 坦白说，我想要 / 他会因为偷我的东西而受到启发。 / And frankly, I wanted / that he would be inspired by stealing from me.
+[91.1–94.2] 在丛林中，你并不孤单。 / 我生活在其中，但你强加了一切。 / You are not alone in your jungle. / I live in it, but you impose everything.
+[94.2–98.6] 你强加你的节奏， / 你对时间的使用，甚至你的语言。 / You impose your rhythm, / your use of time, even your language.
+[98.6–101.5] 即使在语言方面， / 我在你的草坪上吃草。 / Even when it comes to language, / I graze on your lawn.
+[101.5–103.7] 我们在家说英语。 / We speak English at home.
+[103.7–106.1] 这不是我的草坪。 / 我不会说我的母语。 / It's not my lawn. / I don't speak my native language.
+[106.1–108.5] 也不是我的， / 尽管我住在这里。 / Neither mine, / even though I live here.
+[108.5–110.8] 这是中立领土 / 事实上。 / It's neutral territory, / in truth.
+[111.2–114.2] 因为我不是法国人 / 而且你不是德国人。 / Because I'm not French / and you are not German.
+[114.2–117.8] 所以我们创建了中立领土 / 以免去别人的草坪上。 / So we created neutral territory / to not go on someone else's lawn.
+[117.8–121.6] 英语是一个交汇点。 / 别为此责怪我。 / English is a meeting point. / Don't blame me for this.
+有音轨时：以可辨原声确定实际说了什么、何时说；字幕与原声冲突时保留两者差异和不确定性，不强行拼成一句。
+连续多句明显对不上时，注明「参考字幕可能错位」，不要跟随字幕移动画面事件。
+
+输出 JSON，不附前言：{"entries":[{"t":"时间","end":"结束时间","type":"类型","who":"人物编号或空字符串","text":"[来源] 具体记录"}],
+"roster":[{"label":"P1","look":"用于继续识别的外观；不写心理、关系或未经确认的名字"}]}

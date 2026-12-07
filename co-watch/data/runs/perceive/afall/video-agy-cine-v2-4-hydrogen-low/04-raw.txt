@@ -1,0 +1,278 @@
+```json
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "end": "2.3",
+      "type": "dialogue",
+      "who": "P8",
+      "text": "[原声] 画外女声（P8）说：\"without sex, but not forever.\"（没有性，但不会永远。）"
+    },
+    {
+      "t": "0.0",
+      "end": "5.5",
+      "type": "shot",
+      "who": "P7",
+      "text": "[画面] 逆光近景，P7背对镜头站在亮着白光的窗户前，右侧脸微侧，背景窗户过曝呈白色。"
+    },
+    {
+      "t": "0.0",
+      "end": "3.0",
+      "type": "action",
+      "who": "P7",
+      "text": "[画面] P7抬起左手在头部左侧附近，随后放下。"
+    },
+    {
+      "t": "3.1",
+      "end": "5.5",
+      "type": "dialogue",
+      "who": "P7",
+      "text": "[原声+画面] P7转头向左侧说话，语气低沉平稳：\"So what, you're blaming me? I'm the one frustrating you?\"（所以呢，你在怪我？是我让你失望吗？）"
+    },
+    {
+      "t": "5.5",
+      "end": "13.6",
+      "type": "shot",
+      "who": "P8",
+      "text": "[画面] 切至P8中近景，正面平视，背景为木质楼梯。"
+    },
+    {
+      "t": "5.6",
+      "end": "13.6",
+      "type": "dialogue",
+      "who": "P8",
+      "text": "[原声+画面] P8双手抬起做手势，右手拿白色细长物（似香烟），语速较快且有重复卡顿：\"It's not about who's, who's, who's... who's blaming who or who's frustrating who. The frustration is there and we're both dealing with it, you see.\"（问题不在于谁在怪谁，或谁让谁沮丧。挫败感就在那里，我们都在处理它，你看。）"
+    },
+    {
+      "t": "13.6",
+      "end": "17.5",
+      "type": "shot",
+      "who": "P7",
+      "text": "[画面] 切回P7侧背影中景，站在窗边，右侧墙上贴有多张照片。"
+    },
+    {
+      "t": "14.0",
+      "end": "17.5",
+      "type": "dialogue",
+      "who": "P8",
+      "text": "[原声] 画外女声（P8）吸气后提高音量：\"Me personally... I refuse to rot inside!\"（我个人来说……我拒绝在里面腐烂！）"
+    },
+    {
+      "t": "17.5",
+      "end": "22.2",
+      "type": "shot",
+      "who": "P8",
+      "text": "[画面] 切回P8中近景，镜头略微跟拍其头部微动。"
+    },
+    {
+      "t": "17.5",
+      "end": "22.2",
+      "type": "dialogue",
+      "who": "P8",
+      "text": "[原声+画面] P8语速加快、音调升高：\"So I find solutions! And at this point sex was just a question of personal hygiene!\"（所以我寻找解决方案！在这个节点上，性只是个人卫生问题！）"
+    },
+    {
+      "t": "22.2",
+      "end": "28.8",
+      "type": "shot",
+      "who": "P7",
+      "text": "[画面] 切至P7中近景，P7伏在桌边面向左前方，前景左侧边缘可见P8背影，背景窗户过曝。"
+    },
+    {
+      "t": "22.2",
+      "end": "28.8",
+      "type": "dialogue",
+      "who": "P7",
+      "text": "[原声+画面] P7右手摊开比划，音量升高：\"Yes, but you impose your solutions, which are solutions for you only. You don't give a shit if it hurts me and Daniel.\"（是的，但你强加你的解决方案，那是只为你自己服务的方案。你根本不在乎这会不会伤害我和丹尼尔。）"
+    },
+    {
+      "t": "28.8",
+      "end": "70.5",
+      "type": "shot",
+      "who": "P8",
+      "text": "[画面] 切回P8中近景，固定机位，背景为木质楼梯。"
+    },
+    {
+      "t": "28.8",
+      "end": "42.0",
+      "type": "dialogue",
+      "who": "P8",
+      "text": "[原声+画面] P8连续大声反驳，右手频繁指向左侧及前方，表情激动、眉头紧锁：\"You leave Daniel out of the game here! This is not about Daniel! I do not impose anything on Daniel! You made us live here, among the goats! You complain about a life that you chose! You are not a victim! Not at all!\"（把丹尼尔排除在外！这与丹尼尔无关！我没有强加任何东西给丹尼尔！是你让我们住在这里，在山羊中间！你抱怨你自己选择的生活！你不是受害者！一点也不！）"
+    },
+    {
+      "t": "42.2",
+      "end": "54.5",
+      "type": "dialogue",
+      "who": "P8",
+      "text": "[原声+画面] P8继续高声说话，颈部青筋明显：\"Your generosity conceals something dirtier and meaner. You're incapable of facing your ambitions and you resent me for it, but I'm not the one who put you where you are. I've nothing to do with it!\"（你的慷慨隐藏着更肮脏、更卑鄙的东西。你无法面对自己的野心，因此怨恨我，但不是我把你放在现在这个位置的。我与此无关！）"
+    },
+    {
+      "t": "54.8",
+      "end": "70.5",
+      "type": "dialogue",
+      "who": "P8",
+      "text": "[原声+画面] P8情绪更加激动，双手抱头后又挥手指向前方，声音嘶哑：\"You're not sacrificing yourself as you say. You choose to sit on the sidelines because you're afraid! Because your pride makes your head explode before you can even come up with a little germ of an idea! And now you wake up and you're 40 and you need someone to blame, and you're the one to blame!\"（你并没有像你说的那样牺牲自己。你选择坐在场边，因为你害怕！因为你的骄傲让你的头在你想出一点点想法的萌芽之前就爆炸了！现在你醒来发现自己40岁了，你需要找个人来责怪，而你才是那个该怪的人！）"
+    },
+    {
+      "t": "70.5",
+      "end": "84.8",
+      "type": "shot",
+      "who": "P7",
+      "text": "[画面] 切至P7中近景，P7伏在桌边，左手扶着桌面上的水果盘，一动不动地看着左前方，面部处于阴影中。"
+    },
+    {
+      "t": "72.8",
+      "end": "84.8",
+      "type": "dialogue",
+      "who": "P8",
+      "text": "[原声] 画外女声（P8）继续高声喊叫：\"You're petrified by your own fucking standards and your fear of failure! This is the truth! You're smart, I know you know I'm right, and Daniel has nothing to do with it! Stop it!\"（你被自己该死的标准和对失败的恐惧吓呆了！这就是事实！你很聪明，我知道你知道我是对的，丹尼尔与此无关！停下来！）"
+    },
+    {
+      "t": "84.8",
+      "end": "88.0",
+      "type": "shot",
+      "who": "P9",
+      "text": "[画面] 切至室内旁听席中景，P9坐在中间，戴金属框眼镜、穿灰色西装外套，直视前方，周围坐着其他旁听者。"
+    },
+    {
+      "t": "88.0",
+      "end": "90.5",
+      "type": "shot",
+      "who": "P10",
+      "text": "[画面] 切至另一处旁听席中景，P10坐在右侧，穿棕色上衣、围格子围巾，身体前倾看着前方。"
+    },
+    {
+      "t": "89.0",
+      "end": "90.5",
+      "type": "dialogue",
+      "who": "P7",
+      "text": "[原声] 画外男声（P7）低声说：\"You're a monster.\"（你是个怪物。）"
+    },
+    {
+      "t": "90.5",
+      "end": "92.5",
+      "type": "shot",
+      "who": "P11",
+      "text": "[画面] 切至另一处旁听席中景，P11坐在中间，穿深色上衣，抿嘴看着前方。"
+    },
+    {
+      "t": "92.0",
+      "end": "94.2",
+      "type": "dialogue",
+      "who": "P7",
+      "text": "[原声] 画外男声（P7）继续说：\"Even Daniel says it, in his own words.\"（就连丹尼尔也这么说，用他自己的话说。）"
+    },
+    {
+      "t": "92.5",
+      "end": "104.5",
+      "type": "shot",
+      "who": "P12",
+      "text": "[画面] 切至P12侧面近景，P12坐在木质长椅边，低着头垂眼向下看，背景旁听席虚化。"
+    },
+    {
+      "t": "94.2",
+      "end": "96.2",
+      "type": "dialogue",
+      "who": "P8",
+      "text": "[原声] 画外女声（P8）压低声音急促说：\"You take that back, you piece of shit. You take that back.\"（你把那话收回去，你这个混蛋。你收回去。）"
+    },
+    {
+      "t": "96.2",
+      "end": "99.5",
+      "type": "dialogue",
+      "who": "P7",
+      "text": "[原声] 画外男声（P7）说：\"He's told me countless times how hard you are, do you know that?\"（他跟我说过无数次你有多严厉，你知道吗？）"
+    },
+    {
+      "t": "99.5",
+      "end": "108.8",
+      "type": "dialogue",
+      "who": "P8",
+      "text": "[原声] 画外女声（P8）高声说：\"He's telling you what you want to hear! He can feel your guilt and he's trying to reassure you, don't you see that? You've never stopped feeling guilty about him!\"（他在说你想听的话！他能感受到你的负罪感，他在试图安慰你，你不明白吗？你从来没有停止过对他感到愧疚！）"
+    },
+    {
+      "t": "104.5",
+      "end": "109.0",
+      "type": "shot",
+      "who": "",
+      "text": "[画面] 切至两块并排悬挂的黑色显示屏近景，屏幕上显示法语对话文字记录。"
+    },
+    {
+      "t": "104.5",
+      "end": "109.0",
+      "type": "text",
+      "who": "",
+      "text": "[画面] 屏幕上显示带有 \"SANDRA :\" 与 \"SAMUEL :\" 前缀的法语对话文本，末尾可见 \"SANDRA : Oui, je suis violente !\"（无法仅凭屏幕文字确认与P7、P8的对应关系）。"
+    },
+    {
+      "t": "109.0",
+      "end": "120.0",
+      "type": "shot",
+      "who": "",
+      "text": "[画面] 切至法庭大厅全景，机位位于旁听席后方高处，俯拍整个大厅，前景为坐满的旁听席，前方中央站着一名背对镜头的穿深色外套男性。"
+    },
+    {
+      "t": "109.0",
+      "end": "111.8",
+      "type": "dialogue",
+      "who": "P7",
+      "text": "[原声] 画外男声（P7）说：\"You're cold-hearted. You have no pity.\"（你冷酷无情。你没有怜悯之心。）"
+    },
+    {
+      "t": "111.8",
+      "end": "114.2",
+      "type": "dialogue",
+      "who": "P8",
+      "text": "[原声] 画外女声（P8）说：\"Yes, and you have way too much for yourself! I can't...\"（是的，而你对自己太宽容了！我不能……）"
+    },
+    {
+      "t": "114.2",
+      "end": "116.5",
+      "type": "dialogue",
+      "who": "P7",
+      "text": "[原声] 画外男声（P7）打断并大声吼叫：\"I can't stand any more of your fucking ice!\"（我再也受不了你该死的冷漠了！）"
+    },
+    {
+      "t": "116.5",
+      "end": "119.0",
+      "type": "sound",
+      "who": "",
+      "text": "[原声] 响起一阵剧烈的物品摔碎、碰撞声，随后短暂安静。"
+    },
+    {
+      "t": "119.0",
+      "end": "120.0",
+      "type": "dialogue",
+      "who": "P7",
+      "text": "[原声] 画外男声（P7）大声喊：\"You're violent!\"（你很暴力！）"
+    }
+  ],
+  "roster": [
+    {
+      "label": "P7",
+      "look": "穿酒红色长袖毛衣、灰白夹杂中短发的男性，在厨房及客厅活动"
+    },
+    {
+      "label": "P8",
+      "look": "穿浅紫灰色衬衫外套、白色内搭、蓝色牛仔裤的短金发女性，在餐桌、客厅与厨房活动"
+    },
+    {
+      "label": "P9",
+      "look": "戴金属框眼镜、穿灰色西装外套和条纹内搭的年轻女性，坐在法庭旁听席"
+    },
+    {
+      "label": "P10",
+      "look": "穿棕色上衣、围格子围巾的男性，坐在法庭旁听席"
+    },
+    {
+      "label": "P11",
+      "look": "穿深色上衣、齐肩棕色长发的女性，坐在法庭旁听席"
+    },
+    {
+      "label": "P12",
+      "look": "深色齐耳短发、穿深色毛衣的男孩，低头坐在法庭旁听席"
+    }
+  ]
+}
+```
+{"entries":[{"end":"2.3","t":"0.0","text":"[原声] 画外女声（P8）说：\"without sex, but not forever.\"（没有性，但不会永远。）","type":"dialogue","who":"P8"},{"end":"5.5","t":"0.0","text":"[画面] 逆光近景，P7背对镜头站在亮着白光的窗户前，右侧脸微侧，背景窗户过曝呈白色。","type":"shot","who":"P7"},{"end":"3.0","t":"0.0","text":"[画面] P7抬起左手在头部左侧附近，随后放下。","type":"action","who":"P7"},{"end":"5.5","t":"3.1","text":"[原声+画面] P7转头向左侧说话，语气低沉平稳：\"So what, you're blaming me? I'm the one frustrating you?\"（所以呢，你在怪我？是我让你失望吗？）","type":"dialogue","who":"P7"},{"end":"13.6","t":"5.5","text":"[画面] 切至P8中近景，正面平视，背景为木质楼梯。","type":"shot","who":"P8"},{"end":"13.6","t":"5.6","text":"[原声+画面] P8双手抬起做手势，右手拿白色细长物（似香烟），语速较快且有重复卡顿：\"It's not about who's, who's, who's... who's blaming who or who's frustrating who. The frustration is there and we're both dealing with it, you see.\"（问题不在于谁在怪谁，或谁让谁沮丧。挫败感就在那里，我们都在处理它，你看。）","type":"dialogue","who":"P8"},{"end":"17.5","t":"13.6","text":"[画面] 切回P7侧背影中景，站在窗边，右侧墙上贴有多张照片。","type":"shot","who":"P7"},{"end":"17.5","t":"14.0","text":"[原声] 画外女声（P8）吸气后提高音量：\"Me personally... I refuse to rot inside!\"（我个人来说……我拒绝在里面腐烂！）","type":"dialogue","who":"P8"},{"end":"22.2","t":"17.5","text":"[画面] 切回P8中近景，镜头略微跟拍其头部微动。","type":"shot","who":"P8"},{"end":"22.2","t":"17.5","text":"[原声+画面] P8语速加快、音调升高：\"So I find solutions! And at this point sex was just a question of personal hygiene!\"（所以我寻找解决方案！在这个节点上，性只是个人卫生问题！）","type":"dialogue","who":"P8"},{"end":"28.8","t":"22.2","text":"[画面] 切至P7中近景，P7伏在桌边面向左前方，前景左侧边缘可见P8背影，背景窗户过曝。","type":"shot","who":"P7"},{"end":"28.8","t":"22.2","text":"[原声+画面] P7右手摊开比划，音量升高：\"Yes, but you impose your solutions, which are solutions for you only. You don't give a shit if it hurts me and Daniel.\"（是的，但你强加你的解决方案，那是只为你自己服务的方案。你根本不在乎这会不会伤害我和丹尼尔。）","type":"dialogue","who":"P7"},{"end":"70.5","t":"28.8","text":"[画面] 切回P8中近景，固定机位，背景为木质楼梯。","type":"shot","who":"P8"},{"end":"42.0","t":"28.8","text":"[原声+画面] P8连续大声反驳，右手频繁指向左侧及前方，表情激动、眉头紧锁：\"You leave Daniel out of the game here! This is not about Daniel! I do not impose anything on Daniel! You made us live here, among the goats! You complain about a life that you chose! You are not a victim! Not at all!\"（把丹尼尔排除在外！这与丹尼尔无关！我没有强加任何东西给丹尼尔！是你让我们住在这里，在山羊中间！你抱怨你自己选择的生活！你不是受害者！一点也不！）","type":"dialogue","who":"P8"},{"end":"54.5","t":"42.2","text":"[原声+画面] P8继续高声说话，颈部青筋明显：\"Your generosity conceals something dirtier and meaner. You're incapable of facing your ambitions and you resent me for it, but I'm not the one who put you where you are. I've nothing to do with it!\"（你的慷慨隐藏着更肮脏、更卑鄙的东西。你无法面对自己的野心，因此怨恨我，但不是我把你放在现在这个位置的。我与此无关！）","type":"dialogue","who":"P8"},{"end":"70.5","t":"54.8","text":"[原声+画面] P8情绪更加激动，双手抱头后又挥手指向前方，声音嘶哑：\"You're not sacrificing yourself as you say. You choose to sit on the sidelines because you're afraid! Because your pride makes your head explode before you can even come up with a little germ of an idea! And now you wake up and you're 40 and you need someone to blame, and you're the one to blame!\"（你并没有像你说的那样牺牲自己。你选择坐在场边，因为你害怕！因为你的骄傲让你的头在你想出一点点想法的萌芽之前就爆炸了！现在你醒来发现自己40岁了，你需要找个人来责怪，而你才是那个该怪的人！）","type":"dialogue","who":"P8"},{"end":"84.8","t":"70.5","text":"[画面] 切至P7中近景，P7伏在桌边，左手扶着桌面上的水果盘，一动不动地看着左前方，面部处于阴影中。","type":"shot","who":"P7"},{"end":"84.8","t":"72.8","text":"[原声] 画外女声（P8）继续高声喊叫：\"You're petrified by your own fucking standards and your fear of failure! This is the truth! You're smart, I know you know I'm right, and Daniel has nothing to do with it! Stop it!\"（你被自己该死的标准和对失败的恐惧吓呆了！这就是事实！你很聪明，我知道你知道我是对的，丹尼尔与此无关！停下来！）","type":"dialogue","who":"P8"},{"end":"88.0","t":"84.8","text":"[画面] 切至室内旁听席中景，P9坐在中间，戴金属框眼镜、穿灰色西装外套，直视前方，周围坐着其他旁听者。","type":"shot","who":"P9"},{"end":"90.5","t":"88.0","text":"[画面] 切至另一处旁听席中景，P10坐在右侧，穿棕色上衣、围格子围巾，身体前倾看着前方。","type":"shot","who":"P10"},{"end":"90.5","t":"89.0","text":"[原声] 画外男声（P7）低声说：\"You're a monster.\"（你是个怪物。）","type":"dialogue","who":"P7"},{"end":"92.5","t":"90.5","text":"[画面] 切至另一处旁听席中景，P11坐在中间，穿深色上衣，抿嘴看着前方。","type":"shot","who":"P11"},{"end":"94.2","t":"92.0","text":"[原声] 画外男声（P7）继续说：\"Even Daniel says it, in his own words.\"（就连丹尼尔也这么说，用他自己的话说。）","type":"dialogue","who":"P7"},{"end":"104.5","t":"92.5","text":"[画面] 切至P12侧面近景，P12坐在木质长椅边，低着头垂眼向下看，背景旁听席虚化。","type":"shot","who":"P12"},{"end":"96.2","t":"94.2","text":"[原声] 画外女声（P8）压低声音急促说：\"You take that back, you piece of shit. You take that back.\"（你把那话收回去，你这个混蛋。你收回去。）","type":"dialogue","who":"P8"},{"end":"99.5","t":"96.2","text":"[原声] 画外男声（P7）说：\"He's told me countless times how hard you are, do you know that?\"（他跟我说过无数次你有多严厉，你知道吗？）","type":"dialogue","who":"P7"},{"end":"108.8","t":"99.5","text":"[原声] 画外女声（P8）高声说：\"He's telling you what you want to hear! He can feel your guilt and he's trying to reassure you, don't you see that? You've never stopped feeling guilty about him!\"（他在说你想听的话！他能感受到你的负罪感，他在试图安慰你，你不明白吗？你从来没有停止过对他感到愧疚！）","type":"dialogue","who":"P8"},{"end":"109.0","t":"104.5","text":"[画面] 切至两块并排悬挂的黑色显示屏近景，屏幕上显示法语对话文字记录。","type":"shot","who":""},{"end":"109.0","t":"104.5","text":"[画面] 屏幕上显示带有 \"SANDRA :\" 与 \"SAMUEL :\" 前缀的法语对话文本，末尾可见 \"SANDRA : Oui, je suis violente !\"（无法仅凭屏幕文字确认与P7、P8的对应关系）。","type":"text","who":""},{"end":"120.0","t":"109.0","text":"[画面] 切至法庭大厅全景，机位位于旁听席后方高处，俯拍整个大厅，前景为坐满的旁听席，前方中央站着一名背对镜头的穿深色外套男性。","type":"shot","who":""},{"end":"111.8","t":"109.0","text":"[原声] 画外男声（P7）说：\"You're cold-hearted. You have no pity.\"（你冷酷无情。你没有怜悯之心。）","type":"dialogue","who":"P7"},{"end":"114.2","t":"111.8","text":"[原声] 画外女声（P8）说：\"Yes, and you have way too much for yourself! I can't...\"（是的，而你对自己太宽容了！我不能……）","type":"dialogue","who":"P8"},{"end":"116.5","t":"114.2","text":"[原声] 画外男声（P7）打断并大声吼叫：\"I can't stand any more of your fucking ice!\"（我再也受不了你该死的冷漠了！）","type":"dialogue","who":"P7"},{"end":"119.0","t":"116.5","text":"[原声] 响起一阵剧烈的物品摔碎、碰撞声，随后短暂安静。","type":"sound","who":""},{"end":"120.0","t":"119.0","text":"[原声] 画外男声（P7）大声喊：\"You're violent!\"（你很暴力！）","type":"dialogue","who":"P7"}],"roster":[{"label":"P7","look":"穿酒红色长袖毛衣、灰白夹杂中短发的男性，在厨房及客厅活动"},{"label":"P8","look":"穿浅紫灰色衬衫外套、白色内搭、蓝色牛仔裤的短金发女性，在餐桌、客厅与厨房活动"},{"label":"P9","look":"戴金属框眼镜、穿灰色西装外套和条纹内搭的年轻女性，坐在法庭旁听席"},{"label":"P10","look":"穿棕色上衣、围格子围巾的男性，坐在法庭旁听席"},{"label":"P11","look":"穿深色上衣、齐肩棕色长发的女性，坐在法庭旁听席"},{"label":"P12","look":"深色齐耳短发、穿深色毛衣的男孩，低头坐在法庭旁听席"}]}

@@ -1,0 +1,38 @@
+{
+  "entries": [
+    {
+      "t": "0.3",
+      "type": "dialogue",
+      "text": "[原声] Once a week.",
+      "who": "P1"
+    },
+    {
+      "t": "1.3",
+      "type": "dialogue",
+      "text": "[原声] We have Monica on Tuesdays.",
+      "who": "P2"
+    },
+    {
+      "t": "2.8",
+      "type": "dialogue",
+      "text": "[原声] Sandra, don't be dishonest.",
+      "who": "P1"
+    },
+    {
+      "t": "4.6",
+      "type": "dialogue",
+      "text": "[原声] I gave too much away.",
+      "who": "P2"
+    }
+  ],
+  "roster": [
+    {
+      "label": "P1",
+      "look": "中长发男性，身穿红棕色毛衣"
+    },
+    {
+      "label": "P2",
+      "look": "短金发女性，戴眼镜，身穿粉色衬衫内搭白色T恤"
+    }
+  ]
+}

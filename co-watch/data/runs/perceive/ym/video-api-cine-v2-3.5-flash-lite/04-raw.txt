@@ -1,0 +1,139 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "[画面] 中景，木质墙面与深色大门，地面铺浅色地毯，右侧有办公桌与台灯"
+    },
+    {
+      "t": "0.0",
+      "type": "action",
+      "text": "[画面] P1穿着深色西装，站在门边微笑"
+    },
+    {
+      "t": "1.0",
+      "type": "action",
+      "text": "0.0",
+      "end": "4.0",
+      "who": "P1-伯拿"
+    },
+    {
+      "t": "1.0",
+      "type": "dialogue",
+      "text": "[原声] \"Well, I think if it was all the same to you, I would prefer to call you Minister, Minister.\"",
+      "end": "4.5",
+      "who": "P1"
+    },
+    {
+      "t": "1.5",
+      "type": "action",
+      "text": "[画面] P1转身走向桌子旁拿起一个小瓶和酒杯",
+      "end": "4.0"
+    },
+    {
+      "t": "5.0",
+      "type": "dialogue",
+      "text": "[原声] \"Minister, Minister?\"",
+      "end": "6.0",
+      "who": "P2"
+    },
+    {
+      "t": "5.0",
+      "type": "shot",
+      "text": "[画面] 切到P2的上半身特写，身穿深色西装内搭白色衬衫与领带"
+    },
+    {
+      "t": "7.0",
+      "type": "dialogue",
+      "text": "[原声] \"Oh, quite, quite. I see what you mean.\"",
+      "end": "8.5",
+      "who": "P2"
+    },
+    {
+      "t": "8.5",
+      "type": "dialogue",
+      "text": "[原声] \"Does that mean I have to call you Private Secretary, Private Secretary?\"",
+      "end": "11.5",
+      "who": "P2"
+    },
+    {
+      "t": "12.0",
+      "type": "shot",
+      "text": "[画面] 切回全景，P1端着酒杯走回房间中央"
+    },
+    {
+      "t": "12.5",
+      "type": "dialogue",
+      "text": "[原声] \"No, do call me Bernard.\"",
+      "end": "13.5",
+      "who": "P1"
+    },
+    {
+      "t": "13.5",
+      "type": "dialogue",
+      "text": "[原声] \"Thank you, Bernard.\"",
+      "end": "14.5",
+      "who": "P2"
+    },
+    {
+      "t": "15.0",
+      "type": "dialogue",
+      "text": "[原声] \"You're most welcome. Your health, Minister.\"",
+      "end": "17.5",
+      "who": "P1"
+    },
+    {
+      "t": "16.0",
+      "type": "action",
+      "text": "[画面] P1将手中的酒杯递给P2",
+      "end": "18.0"
+    },
+    {
+      "t": "17.5",
+      "type": "dialogue",
+      "text": "[原声] \"Your health, Minister.\"",
+      "end": "19.0",
+      "who": "P2"
+    },
+    {
+      "t": "18.5",
+      "type": "action",
+      "text": "[画面] 两人同时举杯饮酒",
+      "end": "19.5"
+    },
+    {
+      "t": "20.0",
+      "type": "dialogue",
+      "text": "[原声] \"Well, what now?\"",
+      "end": "21.5",
+      "who": "P2"
+    },
+    {
+      "t": "22.5",
+      "type": "action",
+      "text": "[画面] P3从背景的门走进房间，手里拿着文件夹",
+      "end": "25.0"
+    },
+    {
+      "t": "23.5",
+      "type": "dialogue",
+      "text": "[原声] \"Minister, allow me to present Sir Humphrey Appleby...\"",
+      "end": "28.5",
+      "who": "P1"
+    }
+  ],
+  "roster": [
+    {
+      "label": "P1",
+      "look": "微胖，卷发，穿呢子西装与围巾"
+    },
+    {
+      "label": "P2",
+      "look": "短发，穿深色西装与领带"
+    },
+    {
+      "label": "P3",
+      "look": "短发，穿深色西装，手持文件夹"
+    }
+  ]
+}

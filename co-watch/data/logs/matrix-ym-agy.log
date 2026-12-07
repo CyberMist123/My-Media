@@ -1,0 +1,10 @@
+{"chunk": 0, "t0": 0, "dur": 120, "files": ["v_0.mp4"], "in": 30014, "out": 5622, "usd": 0, "status": "SUCCESS", "ok": true, "n": 64, "secs": 85.5}
+{"chunk": 1, "t0": 120, "dur": 120, "files": ["v_120.mp4"], "in": 30526, "out": 6486, "usd": 0, "status": "SUCCESS", "ok": true, "n": 80, "secs": 93.4}
+{"chunk": 2, "t0": 240, "dur": 120, "files": ["v_240.mp4"], "in": 47889, "out": 10001, "usd": 0, "status": "SUCCESS", "ok": true, "n": 54, "secs": 104.5}
+{"chunk": 3, "t0": 360, "dur": 120, "files": ["v_360.mp4"], "in": 30130, "out": 7032, "usd": 0, "status": "SUCCESS", "ok": true, "n": 68, "secs": 95.9}
+{"chunk": 4, "t0": 480, "dur": 120, "files": ["v_480.mp4"], "in": 48877, "out": 7454, "usd": 0, "status": "SUCCESS", "ok": true, "n": 67, "secs": 84.1}
+{"chunk": 0, "t0": 0, "dur": 120, "files": ["f_0_01.jpg", "f_0_02.jpg", "f_0_03.jpg", "f_0_04.jpg", "f_0_05.jpg", "f_0_06.jpg", "f_0_07.jpg"], "in": 25933, "out": 5991, "usd": 0, "status": "SUCCESS", "ok": true, "n": 81, "secs": 66.4}
+{"chunk": 1, "t0": 120, "dur": 120, "files": ["f_120_01.jpg", "f_120_02.jpg", "f_120_03.jpg", "f_120_04.jpg", "f_120_05.jpg", "f_120_06.jpg", "f_120_07.jpg"], "in": 26439, "out": 6829, "usd": 0, "status": "SUCCESS", "ok": true, "n": 97, "secs": 73.3}
+{"chunk": 2, "t0": 240, "dur": 120, "files": ["f_240_01.jpg", "f_240_02.jpg", "f_240_03.jpg", "f_240_04.jpg", "f_240_05.jpg", "f_240_06.jpg", "f_240_07.jpg"], "in": 25940, "out": 11664, "usd": 0, "status": "SUCCESS", "ok": true, "n": 79, "secs": 85.3}
+{"chunk": 3, "t0": 360, "dur": 120, "files": ["f_360_01.jpg", "f_360_02.jpg", "f_360_03.jpg", "f_360_04.jpg", "f_360_05.jpg", "f_360_06.jpg", "f_360_07.jpg"], "in": 26041, "out": 18243, "usd": 0, "status": "SUCCESS", "ok": true, "n": 100, "secs": 116.2}
+{"chunk": 4, "t0": 480, "dur": 120, "files": ["f_480_01.jpg", "f_480_02.jpg", "f_480_03.jpg", "f_480_04.jpg", "f_480_05.jpg", "f_480_06.jpg", "f_480_07.jpg"], "in": 26397, "out": 7505, "usd": 0, "status": "SUCCESS", "ok": true, "n": 103, "secs": 73.1}

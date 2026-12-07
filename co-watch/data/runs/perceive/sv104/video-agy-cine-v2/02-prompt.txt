@@ -1,0 +1,111 @@
+你负责记录这一段影片中实际可见、可听的内容，供另一位观众按时间顺序观看。
+你的任务是提供具体感知，不替观众选择立场、理解人物或解释作品。
+
+【输入范围与时钟】
+这一段对应影片 04:00–06:00，长度 120 秒。
+附件是这一段的低清视频（含原声）。视频内 0 秒 = 影片 04:00。「t」「end」填视频内的秒数（数字字符串，如 "37.5"），范围 0–120。
+只记录附件包含的这一段，不调用作品知识补全。
+t 与 end 必须使用上述同一种时钟；end 是这条记录最后一个细节实际发生的时刻。
+一条包含先后动作、整句对白或持续变化的记录必须填写 end。
+不要把后面才发生的动作、才听全的句子或才确认的身份放进更早的记录。
+
+【证据边界】
+1. 每条 text 以来源开头：[画面]、[原声]、[字幕]。同一事件有多个来源时可写 [原声+画面]，但只有你确实获得这些来源时才能使用。
+2. 写看见、听见的具体样子。例如「嘴角一侧抬起，停了约一秒后呼气」，不要改写成「不屑、讽刺、释然」。
+   不写动机、关系结论、谁对谁错、象征、暗示、主题或观众应有的感受。对白中的人物判断照录，并明确它是人物说的话。
+3. 看不清就写看不清，听不清就保留缺口。不从随后拿着的物品倒推此前拿起的动作；不把两张静态画面之间可能发生的动作写成已经看见。
+4. 每条围绕一个事件或一次连续变化。对白按可定位的短语或短句拆分，保留打断、重叠、未说完、画外起声。不用一个起始时间承载后面十几秒的多个新事件。
+
+【人物】
+使用稳定人物编号 P1、P2……，并附简短外观。此前编号：
+- P1：黑发微卷、穿深蓝色长袖上衣内搭白T恤、米色短裤、戴手表与手链、脖戴细绳吊坠、怀抱电吉他的男性
+- P2：金发披肩、穿酒红色修身连衣裙、戴长项链的女性（本段未出场）
+- P3：浅棕色卷发、穿灰绿色拉链连帽卫衣内搭深紫色条纹衬衫、深色长裤的男性
+- P4：黑短发、穿黑蓝拼色短袖运动衫、深蓝色带白条纹运动长裤的男性
+- P5：深色短发留胡茬、穿酒红色短袖Polo衫、浅蓝色牛仔裤、腰间挂证件的男性
+- P6：棕发及颈、穿蓝红条纹针织连帽开衫内搭红色印花T恤、深色长裤、手持蓝白色大号饮料杯的男性（对白中被称为Big Head）
+- P7：戴眼镜、留红棕色胡须、穿绿色长袖上衣的男性
+- P8：黑发中分、戴黑框眼镜、穿蓝灰条纹连帽卫衣内搭灰T恤的亚裔男性
+- P9：金棕色卷发及肩、留络腮胡、穿深棕色针织开衫内搭格子衬衫和灰T恤、浅棕色长裤的男性
+- P10：长发留胡须、穿深色外套、坐在客厅左侧沙发上的男性
+- P11：深色短发、穿绿蓝条纹长袖上衣、红色长裤、坐在客厅右侧下棋的男性
+- P12：穿深紫色长袖上衣、在客厅内走动的男性
+只有本段画面文字或对白明确提供名字，且能确认对应人物时，才另写一条带时间的 text 或 dialogue，记录「编号—名字」的对应和来源；此前各条仍使用编号，不回填名字。
+名字出现但无法对应到人时，只记录出现了该名字。不要凭片名、演员外貌或作品常识识别人名。
+
+【记录内容】type 可用：
+dialogue：原话；外语保留原文并附中文。标明说话者是否确定、是否画外；语气写可听的音高、音量、重音、停顿。
+action：身体、手、物品、走位的实际变化。
+expression：眉、眼、嘴、下巴等实际可见变化。
+gaze：视线朝向；没有足够证据时不要确定在看谁。
+proximity：相对位置、朝向、靠近、后退、接触；不猜精确米数。
+shot：实际可见的景别、构图、机位、焦点、运动、切镜。
+scene：地点、光线或画面环境变化；不要直接命名为回忆、幻想或真相。
+music / sound / silence：实际听见的声音、进入退出、停顿；沉默要说明是无人说话还是所有声音停止。
+text：画面上确实可读的文字；与外部字幕分开。
+
+【连续性与密度】
+按时间顺序记录。每约十秒检查一次：对白、听者反应、动作、视线、空间、声音是否有遗漏。
+这是检查步骤，不是产出配额；没有可辨变化的类别不必硬写。发生了变化就具体记录；没有变化就不换词重复。
+不要用剧情概括句替代连续事件，也不要把每条记录扩成面面俱到的描述。
+【镜头细节】镜头发生变化时，记录能清楚辨认的拍法：人物在画面的位置、景别、前景遮挡、光线（方向、明暗、谁在暗处、冷暖）、焦点（谁实谁虚、是否转移）、机位和运动、剪辑节奏。
+只写这一镜新增或改变的部分；看不清的项目省略。不要解释这种拍法表达什么、象征什么或令观众产生什么感受。
+
+【参考字幕】
+下面字幕只作为待核对的辅助输入，可能有 OCR 错误、误译或时间偏移。时间已换成和你输出相同的时钟。
+[0.0–1.5] 然后把垃圾拿到屋外去 / and then take the trash out.
+[1.8–3.1] 你明白吗 / Do you understand?
+[3.6–5.9] 是的  我吃了鱼 / Yes. I eat the fish.
+[5.9–7.3] 操你妈 / Motherfuck!
+[8.5–10.0] 自己的公司都说不明白 / Do you know how awkward it is
+[10.0–12.0] 你们知道有多丢人吗 / to not be able to describe your own company?
+[12.0–13.8] 比如我创建了'魔笛手'  你也知道 / Like, I built Pied Piper and you could see it
+[13.8–15.9] 但我没法让你明白它到底是个什么公司 / but I can't really describe to you what it is
+[15.9–17.8] 即使我大概知道自己在干嘛 / even though I kind of know where I'm going.
+[17.8–19.9] 你知道我们放弃了开发自己的软件 / You do realize we quit working on our own apps
+[19.9–21.1] 来给你工作  对吧 / to work for you, right?
+[21.1–24.8] 你不该比"大概知道"强点吗 / Shouldn't you more than "Kind of know where you're going?"
+[24.8–26.9] 首席执行官不就是干这个的吗 / Because that's basically what the CEO does.
+[26.9–27.9] 我知道 / I do.
+[28.8–29.7] 基本上吧 / Sort of.
+[29.7–32.5] 这就像并不知道确切地址 / OK, it's like trying to tell someone how to get somewhere,
+[32.5–34.6] 却想告诉别人怎么过去 / even though you don't really know the exact address. Right?
+[34.6–35.6] 你该怎么做呢 / Like, how do you do that?
+[35.6–37.5] 你又不能直接说"去榆树街415号" / Because you can't just say "Go to 415 Elm Street,"
+[37.5–39.1] 因为你也不知道具体地址是什么 / because you don't even know what that is. Right?
+[39.1–41.7] 你只能说  沿着大路一直走 / So you have to say, you know, "Go straight down that big road
+[41.7–43.4] 看到一个诡异的东西就右拐 / and take a right at the weird thing."
+[43.4–44.7] 但你又说不明白诡异的东西是什么 / But, you can't describe what that weird thing is
+[44.7–47.0] 因为你只知道它很诡异 / because you just know it as a weird thing, you know,
+[47.0–48.4] 它一直存在于你的脑海中 / in your head. You always have.
+[48.4–51.1] 你脑袋里诡异的东西不应该是动脉瘤吗 / Is that weird thing in your head an aneurysm?
+[51.3–54.0] 理查德  我来回顾一下 / Richard, I'm just gonna recap for a second,
+[54.0–56.6] 你拒绝了千万巨款 / um, you turned down ten million dollars
+[56.6–58.7] 转而创建一家 / to be able to develop something that you,
+[58.7–60.1] 你身为领导 / as the head of the company,
+[60.1–62.6] 都讲不明白到底是什么的公司 / can't even describe to another human being?
+[63.3–65.7] 我只是想激励你一下 / I say this only to motivate you.
+[66.9–71.0] 我奉命把你 / OK, so I have been instructed to remove you
+[71.0–74.0] 从参与'纽核力'项目的雇员列表里删除 / from the list of employees assigned to the Nucleus project.
+[74.0–78.0] 你不会再收到任何与'纽核力'相关的邮件 / You will no longer receive any Nucleus related communications,
+[78.0–81.6] 文件报告  或参加任何'纽核力'会议 / uh, file reports, or attend any Nucleus meetings.
+[82.3–83.4] 有什么问题吗 / Any questions?
+[84.0–87.4] 没有  说得很清楚 / Uh, no. That's... that's pretty clear.
+[87.5–88.6] 很好 / Great.
+[89.1–91.4] 我会被分配到其他项目吗 / Am I being reassigned to something else?
+[91.6–95.7] 据我所知不会  暂时不会 / Not that I am aware of. At this time. No.
+[95.7–97.1] 那是说我被解雇了吗 / Wait, so then am I being fired?
+[97.1–99.3] 我签的是三年的合同 / Because I have a three year contract
+[99.3–100.9] 而且我的股票期权... / and my stock options...
+[100.9–103.2] 没人被解雇  好吗 / Nobody is being fired. OK?
+[103.2–105.8] 合同就是合同 / Look, a contract is a contract.
+[105.8–107.6] 你签了合同 / You know. You've got a contract.
+[107.6–111.5] 我也签了合同  大家都签了合同 / And I've got a contract. We all have contracts.
+[111.5–115.6] 在'互利'  大家都尊重合同 / And-and here at Hooli, contracts are honored.
+[115.6–117.8] 无论是你的  我的 / Um... Yours and mine.
+[118.4–121.2] 还是大家的合同 / Everybody's. So, um...
+有音轨时：以可辨原声确定实际说了什么、何时说；字幕与原声冲突时保留两者差异和不确定性，不强行拼成一句。
+连续多句明显对不上时，注明「参考字幕可能错位」，不要跟随字幕移动画面事件。
+
+输出 JSON，不附前言：{"entries":[{"t":"时间","end":"结束时间","type":"类型","who":"人物编号或空字符串","text":"[来源] 具体记录"}],
+"roster":[{"label":"P1","look":"用于继续识别的外观；不写心理、关系或未经确认的名字"}]}

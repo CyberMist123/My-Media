@@ -1,0 +1,230 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "dialogue",
+      "text": "[原声] P1: Let's not take stock of life, please.",
+      "end": "2.0",
+      "who": "P1"
+    },
+    {
+      "t": "2.0",
+      "type": "action",
+      "text": "[画面] P1 拿着酒杯从桌边站起，转身向左侧走去。",
+      "end": "4.0",
+      "who": "P1"
+    },
+    {
+      "t": "3.5",
+      "type": "dialogue",
+      "text": "[原声] P1: Let's relax.",
+      "end": "4.5",
+      "who": "P1"
+    },
+    {
+      "t": "6.0",
+      "type": "shot",
+      "text": "[画面] 镜头切至近景，P2 的手在画面中，正往酒杯里倒酒。",
+      "end": "10.0"
+    },
+    {
+      "t": "11.5",
+      "type": "dialogue",
+      "text": "[原声] P1: I love you.",
+      "end": "12.0",
+      "who": "P1"
+    },
+    {
+      "t": "19.5",
+      "type": "dialogue",
+      "text": "[原声] P1: When you decided to home school Daniel, I told you to be careful.",
+      "end": "23.0",
+      "who": "P1"
+    },
+    {
+      "t": "24.0",
+      "type": "dialogue",
+      "text": "[原声] P1: It's a beautiful and generous choice, and I thank you for it, but you didn't have to do it.",
+      "end": "28.0",
+      "who": "P1"
+    },
+    {
+      "t": "28.0",
+      "type": "dialogue",
+      "text": "[原声] P1: And I told you it would force you to...",
+      "end": "30.0",
+      "who": "P1"
+    },
+    {
+      "t": "30.5",
+      "type": "dialogue",
+      "text": "[原声] P2: What?",
+      "end": "31.0",
+      "who": "P2"
+    },
+    {
+      "t": "31.0",
+      "type": "dialogue",
+      "text": "[原声] P2: You'd force me to spend more time with my son?",
+      "end": "33.5",
+      "who": "P2"
+    },
+    {
+      "t": "35.0",
+      "type": "dialogue",
+      "text": "[原声] P2: And I'm glad I did.",
+      "end": "36.5",
+      "who": "P2"
+    },
+    {
+      "t": "37.5",
+      "type": "dialogue",
+      "text": "[原声] P2: I wouldn't have the relationship I have with him today if I didn't.",
+      "end": "41.0",
+      "who": "P2"
+    },
+    {
+      "t": "44.0",
+      "type": "dialogue",
+      "text": "[原声] P1: The relationship I don't have with him, to mean?",
+      "end": "47.0",
+      "who": "P1"
+    },
+    {
+      "t": "47.5",
+      "type": "dialogue",
+      "text": "[原声] P2: I did not say that.",
+      "end": "48.5",
+      "who": "P2"
+    },
+    {
+      "t": "48.5",
+      "type": "dialogue",
+      "text": "[原声] P1: No.",
+      "end": "49.0",
+      "who": "P1"
+    },
+    {
+      "t": "53.5",
+      "type": "dialogue",
+      "text": "[原声] P1: I'm saying maybe, who knows, things are a little out of balance between us.",
+      "end": "60.0",
+      "who": "P1"
+    },
+    {
+      "t": "60.0",
+      "type": "dialogue",
+      "text": "[原声] P1: And I want you to take a look at that. Why is this so hard to discuss?",
+      "end": "63.0",
+      "who": "P1"
+    },
+    {
+      "t": "63.0",
+      "type": "dialogue",
+      "text": "[原声] P1: I don't believe in the notion of reciprocity in a couple. It's naive and frankly, it's depressing.",
+      "end": "68.0",
+      "who": "P1"
+    },
+    {
+      "t": "68.0",
+      "type": "dialogue",
+      "text": "[原声] P1: Yes.",
+      "end": "68.5",
+      "who": "P1"
+    },
+    {
+      "t": "69.0",
+      "type": "dialogue",
+      "text": "[原声] P1: And I think discussing it is a waste of time, considering the state you're in, seriously.",
+      "end": "74.0",
+      "who": "P1"
+    },
+    {
+      "t": "75.0",
+      "type": "dialogue",
+      "text": "[原声] P1: All this blah-blah-blah here, and more time is gone.",
+      "end": "78.0",
+      "who": "P1"
+    },
+    {
+      "t": "79.0",
+      "type": "dialogue",
+      "text": "[原声] P1: All this time spent chit-chatting could be spent in silence doing whatever you want to do, if only you knew what it is you want.",
+      "end": "85.0",
+      "who": "P1"
+    },
+    {
+      "t": "85.0",
+      "type": "dialogue",
+      "text": "[原声] P2: I want time to start writing, just the same as you.",
+      "end": "88.0",
+      "who": "P2"
+    },
+    {
+      "t": "88.0",
+      "type": "dialogue",
+      "text": "[原声] P1: Do it. I don't know a single writer who doesn't write just because he has a son in the house and groceries to buy.",
+      "end": "95.0",
+      "who": "P1"
+    },
+    {
+      "t": "95.0",
+      "type": "dialogue",
+      "text": "[原声] P1: Stop whining about your scattling bullshit and drop this logic which comes down to casting blame on me for what you did or didn't do.",
+      "end": "100.0",
+      "who": "P1"
+    },
+    {
+      "t": "100.0",
+      "type": "dialogue",
+      "text": "[原声] P2: I live with you. I plan my life around you.",
+      "end": "103.0",
+      "who": "P2"
+    },
+    {
+      "t": "104.0",
+      "type": "dialogue",
+      "text": "[原声] P2: If I imposed on you what you're imposing on me, neither of us would be able to write.",
+      "end": "109.0",
+      "who": "P2"
+    },
+    {
+      "t": "109.5",
+      "type": "dialogue",
+      "text": "[原声] P1: Don't worry about me, I'll always manage to write.",
+      "end": "112.0",
+      "who": "P1"
+    },
+    {
+      "t": "112.5",
+      "type": "dialogue",
+      "text": "[原声] P2: Great. Perfect.",
+      "end": "114.0",
+      "who": "P2"
+    },
+    {
+      "t": "114.0",
+      "type": "dialogue",
+      "text": "[原声] P2: I mean, if you're so sure of yourself, adapt. That's all I'm asking.",
+      "end": "117.5",
+      "who": "P2"
+    },
+    {
+      "t": "117.5",
+      "type": "dialogue",
+      "text": "[原声] P1: I do adapt. I take Daniel to school.",
+      "end": "120.0",
+      "who": "P1"
+    }
+  ],
+  "roster": [
+    {
+      "label": "P1",
+      "look": "女性，短发，戴眼镜，身穿浅色衬衫。"
+    },
+    {
+      "label": "P2",
+      "look": "男性，深色毛衣，灰发。"
+    }
+  ]
+}

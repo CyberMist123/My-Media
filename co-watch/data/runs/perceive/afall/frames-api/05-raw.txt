@@ -1,0 +1,127 @@
+{
+  "entries": [
+    {
+      "t": "01:37:00",
+      "type": "shot",
+      "text": "法庭内，桑德拉的正面特写，背景是法庭的木质护墙板与绿色嵌板。桑德拉身穿深灰色西装外套与深色内搭。"
+    },
+    {
+      "t": "01:37:00",
+      "type": "expression",
+      "text": "桑德拉面部紧绷，双唇紧闭微向下撇，眼皮微垂，神情沉郁、静止。"
+    },
+    {
+      "t": "01:37:00",
+      "type": "dialogue",
+      "text": "（录音中萨穆埃尔的声音）\"You are a monster.\""
+    },
+    {
+      "t": "01:37:03",
+      "type": "dialogue",
+      "text": "（录音中萨穆埃尔的声音）\"Even Daniel says this, in his words.\""
+    },
+    {
+      "t": "01:37:04",
+      "type": "expression",
+      "text": "桑德拉眼睛完全闭合了片刻，眉头略微蹙起，随后眼帘再次微微抬起低垂。"
+    },
+    {
+      "t": "01:37:06",
+      "type": "dialogue",
+      "text": "（录音中桑德拉的声音）\"Take back what he said, you piece of shit.\""
+    },
+    {
+      "t": "01:37:07",
+      "type": "dialogue",
+      "text": "（录音中萨穆埃尔的声音）\"He told me several times that you are very strict.\""
+    },
+    {
+      "t": "01:37:08",
+      "type": "gaze",
+      "text": "桑德拉目光始终向下落空，没有直视前方任何人。"
+    },
+    {
+      "t": "01:37:10",
+      "type": "shot",
+      "text": "切至中景：辩护席。桑德拉双手抱胸站立在后排，前方坐着戴眼镜的女律师和手托下巴的文森特（男律师）。"
+    },
+    {
+      "t": "01:37:11",
+      "type": "dialogue",
+      "text": "（录音中桑德拉的声音）\"He is saying what you want to hear.\""
+    },
+    {
+      "t": "01:37:13",
+      "type": "dialogue",
+      "text": "（录音中桑德拉的声音）\"He feels your guilt and tries to comfort you.\""
+    },
+    {
+      "t": "01:37:14",
+      "type": "action",
+      "text": "文森特右手托着下巴，手指搭在脸颊边，低头看着桌面；戴眼镜的女律师微微侧头看着前方。"
+    },
+    {
+      "t": "01:37:16",
+      "type": "dialogue",
+      "text": "（录音中桑德拉的声音）\"Don't you understand?\""
+    },
+    {
+      "t": "01:37:18",
+      "type": "dialogue",
+      "text": "（录音中萨穆埃尔的声音）\"Never left to blame yourself for it.\""
+    },
+    {
+      "t": "01:37:20",
+      "type": "action",
+      "text": "桑德拉保持双臂抱胸的站姿一动不动，视线低垂注视着地面或桌案。"
+    },
+    {
+      "t": "01:37:21",
+      "type": "dialogue",
+      "text": "（录音中萨穆埃尔的声音）\"You are cold. No mercy.\""
+    },
+    {
+      "t": "01:37:22",
+      "type": "action",
+      "text": "文森特换为用拳头/手掌支着太阳穴，低着头。"
+    },
+    {
+      "t": "01:37:23",
+      "type": "dialogue",
+      "text": "（录音中桑德拉的声音）\"Things you have too much of by yourself.\""
+    },
+    {
+      "t": "01:37:25",
+      "type": "dialogue",
+      "text": "（录音中萨穆埃尔的声音）\"I can't take your ice anymore damn!\""
+    },
+    {
+      "t": "01:37:26",
+      "type": "shot",
+      "text": "切至法官席全景，多位身穿红色或黑色法官袍的法官坐在木质长条高台上，桌上堆叠着文件卷宗。"
+    },
+    {
+      "t": "01:37:28",
+      "type": "shot",
+      "text": "切至女主审法官的中景特写。她身穿红黑法袍，黑长发垂在肩前，低着头看着桌面上的卷宗材料。"
+    }
+  ],
+  "roster": [
+    {
+      "label": "桑德拉",
+      "look": "金色短发，在法庭上身穿深灰色西装外套，内搭深色衬衫"
+    },
+    {
+      "label": "文森特",
+      "look": "桑德拉的辩护律师，灰白微鬈中发，穿黑色法袍带白领巾"
+    },
+    {
+      "label": "女律师",
+      "look": "辩护团队助手，扎深色马尾，戴圆框眼镜，穿黑色法袍带白领巾"
+    },
+    {
+      "label": "女法官",
+      "look": "主审法官，深色长直发中分，穿红黑拼色法袍配白色褶领"
+    }
+  ]
+}

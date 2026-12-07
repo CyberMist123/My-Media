@@ -1,0 +1,949 @@
+{
+ "version": 2,
+ "clip": "afall",
+ "title": "坠落的审判（Anatomie d'une chute, 2023）",
+ "mode": "video",
+ "backend": "api",
+ "model": "gemini-3.5-flash-lite",
+ "rich": false,
+ "cine": true,
+ "start": 5220,
+ "end": 5850,
+ "entries": [
+  {
+   "t": 5220.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 室内暗光，低角度特写一台显示器屏幕，正在播放音频波形。随后切到法庭场景，戴眼镜的女法官正在电脑前操作。"
+  },
+  {
+   "t": 5220.0,
+   "end": 5221.9,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] You need to reorganize yourself."
+  },
+  {
+   "t": 5221.9,
+   "end": 5225.4,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] I'm not cancelling."
+  },
+  {
+   "t": 5225.4,
+   "end": 5227.9,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] You know we need plan things together."
+  },
+  {
+   "t": 5230.2,
+   "end": 5233.1,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] I won't leave Daniel alone because you have to go."
+  },
+  {
+   "t": 5233.1,
+   "end": 5235.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] Leave him with Monica, What's the problem?"
+  },
+  {
+   "t": 5236.1,
+   "end": 5239.4,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] Three days a week? We would have to pay it."
+  },
+  {
+   "t": 5239.4,
+   "end": 5240.9,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] We have no conditions."
+  },
+  {
+   "t": 5243.8,
+   "end": 5245.1,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] I need time."
+  },
+  {
+   "t": 5245.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 镜头切至厨房与餐厅区域，P1站在厨房台面旁，身穿红棕色毛衣，正在倒酒。P2坐在餐桌旁，身穿粉色衬衫内搭白T恤，正在吃东西。"
+  },
+  {
+   "t": 5245.4,
+   "end": 5247.3,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] Not just a few hours."
+  },
+  {
+   "t": 5247.9,
+   "end": 5250.6,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] And yes, take time for me throughout the year."
+  },
+  {
+   "t": 5251.7,
+   "end": 5253.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] For me it doesn't work like that anymore."
+  },
+  {
+   "t": 5257.7,
+   "end": 5260.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] Organize your time appropriately different, it depends on you."
+  },
+  {
+   "t": 5260.5,
+   "end": 5263.4,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] When was the last time Who helped you with your homework?"
+  },
+  {
+   "t": 5263.4,
+   "end": 5267.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] There are so many things that you don't care, but it's at that time what I'm referring to."
+  },
+  {
+   "t": 5268.2,
+   "end": 5271.9,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] Baby, the book just came out. You know well it's just this once."
+  },
+  {
+   "t": 5271.9,
+   "end": 5274.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] It's always \"just this once.\""
+  },
+  {
+   "t": 5276.6,
+   "end": 5283.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] Whether you launched a book or are writing, or do you need space to think about what to write."
+  },
+  {
+   "t": 5285.4,
+   "end": 5288.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] I've been following your lead for years!"
+  },
+  {
+   "t": 5288.9,
+   "end": 5290.9,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] I can't do anything with my time."
+  },
+  {
+   "t": 5291.5,
+   "end": 5292.7,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] He understands?"
+  },
+  {
+   "t": 5296.5,
+   "end": 5298.8,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] It's not my time, it's yours!"
+  },
+  {
+   "t": 5303.4,
+   "end": 5306.1,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] Do I force you to be a teacher?"
+  },
+  {
+   "t": 5307.9,
+   "end": 5310.8,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] I force you to teach at home for Daniel?"
+  },
+  {
+   "t": 5311.6,
+   "end": 5313.1,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] Nobody forces you to do anything."
+  },
+  {
+   "t": 5313.5,
+   "end": 5315.7,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] If you want more time for yourself, I never stopped it."
+  },
+  {
+   "t": 5315.7,
+   "end": 5317.6,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] Damn, are you serious?"
+  },
+  {
+   "t": 5318.2,
+   "end": 5322.9,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] I cut my workload in half to have more time and it's still not enough."
+  },
+  {
+   "t": 5322.9,
+   "end": 5326.9,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] I have to finish the renovation and I still have to take care from everything else!"
+  },
+  {
+   "t": 5328.3,
+   "end": 5330.9,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] Why do you refuse talking about it?"
+  },
+  {
+   "t": 5330.9,
+   "end": 5334.6,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] Why don't you admit that this is How do we divide things?"
+  },
+  {
+   "t": 5334.6,
+   "end": 5336.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] Because you are wrong."
+  },
+  {
+   "t": 5336.0,
+   "end": 5338.8,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] I don't owe you any time. I do my part."
+  },
+  {
+   "t": 5339.4,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] Let's not take stock of life, please."
+  },
+  {
+   "t": 5340.0,
+   "end": 5342.4,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] Let's not take stock of life, please."
+  },
+  {
+   "t": 5340.0,
+   "end": 5345.0,
+   "type": "action",
+   "who": "",
+   "text": "[画面] P2手持酒杯在房间内走动。"
+  },
+  {
+   "t": 5343.5,
+   "end": 5344.7,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] Let's Chill."
+  },
+  {
+   "t": 5351.5,
+   "end": 5352.7,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] I love you."
+  },
+  {
+   "t": 5359.5,
+   "end": 5362.4,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] When you decided to teach Daniel at home,"
+  },
+  {
+   "t": 5362.4,
+   "end": 5364.1,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] I told you to be careful."
+  },
+  {
+   "t": 5364.8,
+   "end": 5367.6,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] It's a beautiful and generous choice. I am grateful for that,"
+  },
+  {
+   "t": 5367.6,
+   "end": 5370.6,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] but you didn't have to."
+  },
+  {
+   "t": 5370.6,
+   "end": 5373.7,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] What? Spending more time with my son?"
+  },
+  {
+   "t": 5375.4,
+   "end": 5376.9,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] I'm happy with this choice."
+  },
+  {
+   "t": 5377.8,
+   "end": 5380.9,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] Or I wouldn't have the relationship that I have with him today."
+  },
+  {
+   "t": 5384.0,
+   "end": 5387.2,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] The relationship I don't have with him, to mean?"
+  },
+  {
+   "t": 5387.2,
+   "end": 5389.2,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] - I did not say that. - No."
+  },
+  {
+   "t": 5393.8,
+   "end": 5395.3,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] I'm saying maybe,"
+  },
+  {
+   "t": 5395.7,
+   "end": 5400.1,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] who knows things will be a little unbalanced between us."
+  },
+  {
+   "t": 5400.1,
+   "end": 5403.1,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] And I want you to look at this. Why is it so difficult to discuss?"
+  },
+  {
+   "t": 5403.1,
+   "end": 5405.8,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] I don't believe in the notion of reciprocity between couples."
+  },
+  {
+   "t": 5405.8,
+   "end": 5408.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] It's naive and frankly, depressing."
+  },
+  {
+   "t": 5408.0,
+   "end": 5409.3,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] That's right."
+  },
+  {
+   "t": 5409.3,
+   "end": 5412.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] And I think discussing this It's a waste of time,"
+  },
+  {
+   "t": 5412.5,
+   "end": 5414.7,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] considering your mood, sincerely."
+  },
+  {
+   "t": 5415.2,
+   "end": 5418.2,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] All this blah-blah-blah and time passes."
+  },
+  {
+   "t": 5419.3,
+   "end": 5420.9,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] All this time of small talk"
+  },
+  {
+   "t": 5420.9,
+   "end": 5423.6,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] could be spent in silence doing whatever you wanted,"
+  },
+  {
+   "t": 5423.6,
+   "end": 5425.1,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] If you knew what you wanted."
+  },
+  {
+   "t": 5425.1,
+   "end": 5427.8,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] I want time to write. The same as you."
+  },
+  {
+   "t": 5428.4,
+   "end": 5429.7,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] Write."
+  },
+  {
+   "t": 5429.7,
+   "end": 5431.7,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] Writers don't stop because they have children,"
+  },
+  {
+   "t": 5431.7,
+   "end": 5433.2,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] a house and market purchases."
+  },
+  {
+   "t": 5433.2,
+   "end": 5435.8,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] Stop complaining your lack of time"
+  },
+  {
+   "t": 5435.8,
+   "end": 5439.8,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] and stop blaming me for what he did or didn't do."
+  },
+  {
+   "t": 5439.8,
+   "end": 5442.8,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] I live with you. I plan my life with you."
+  },
+  {
+   "t": 5444.1,
+   "end": 5447.4,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] If I imposed on you what you impose on me,"
+  },
+  {
+   "t": 5447.7,
+   "end": 5449.6,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] none of us could write."
+  },
+  {
+   "t": 5449.6,
+   "end": 5452.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] Don't worry, I always find a way to write."
+  },
+  {
+   "t": 5452.5,
+   "end": 5453.8,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] Excellent."
+  },
+  {
+   "t": 5454.3,
+   "end": 5457.6,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] Perfect. If you guarantee yourself so much, adapt, that's all I ask."
+  },
+  {
+   "t": 5457.6,
+   "end": 5459.9,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] I adapt. I take Daniel to school."
+  },
+  {
+   "t": 5460.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] Once a week."
+  },
+  {
+   "t": 5461.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] We have Monica on Tuesdays."
+  },
+  {
+   "t": 5462.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] Sandra, don't be dishonest."
+  },
+  {
+   "t": 5464.6,
+   "end": null,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] I gave too much away."
+  },
+  {
+   "t": 5580.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 中景，P2坐在室内桌前讲话"
+  },
+  {
+   "t": 5580.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] English is a meeting point. Don't blame me for this."
+  },
+  {
+   "t": 5581.6,
+   "end": null,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] But we live in France."
+  },
+  {
+   "t": 5583.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] This is our reality."
+  },
+  {
+   "t": 5584.9,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切到P1，身穿红棕色毛衣站在室内窗前"
+  },
+  {
+   "t": 5584.9,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] Daniel hears a language that has nothing to do with his life..."
+  },
+  {
+   "t": 5593.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切回P2，坐在桌旁向左侧挥手"
+  },
+  {
+   "t": 5593.4,
+   "end": null,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] In your country!"
+  },
+  {
+   "t": 5613.9,
+   "end": null,
+   "type": "action",
+   "who": "P2",
+   "text": "[画面] P2起身离开座位"
+  },
+  {
+   "t": 5636.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] You impose your way to live, speak..."
+  },
+  {
+   "t": 5700.0,
+   "end": 5703.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 中景，P1 背对镜头站在窗前看风景。"
+  },
+  {
+   "t": 5700.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] I can live without sex, but not forever."
+  },
+  {
+   "t": 5703.0,
+   "end": 5705.5,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 镜头切到 P1 侧面，转头看向房间内。"
+  },
+  {
+   "t": 5703.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] So it's my fault? Am I frustrating you?"
+  },
+  {
+   "t": 5705.5,
+   "end": 5713.5,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切到 P2，身穿粉色衬衫内搭白色T恤，双手挥舞说话。"
+  },
+  {
+   "t": 5705.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] The question is not who... who is blaming or frustrating the other."
+  },
+  {
+   "t": 5713.5,
+   "end": 5717.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切回 P1 背影，站在窗前。"
+  },
+  {
+   "t": 5713.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] The frustration is there and we are dealing with it, you see."
+  },
+  {
+   "t": 5717.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] I personally, I refuse to rot inside."
+  },
+  {
+   "t": 5717.5,
+   "end": 5722.5,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切到 P2 面部特写说话。"
+  },
+  {
+   "t": 5718.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] So, I look for solutions. At this point, sex was just a matter of personal hygiene!"
+  },
+  {
+   "t": 5722.5,
+   "end": 5728.5,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切到 P1 端着装有水果的盘子说话。"
+  },
+  {
+   "t": 5722.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] Yes, but you impose your solutions that serve only you. You don't give a shit if it hurts me and Daniel."
+  },
+  {
+   "t": 5728.5,
+   "end": 5747.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切回 P2 说话。"
+  },
+  {
+   "t": 5728.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] You leave Daniel out of the game here. This is not about Daniel..."
+  },
+  {
+   "t": 5747.0,
+   "end": 5754.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 镜头切到法庭旁听席，人群坐在木椅上。"
+  },
+  {
+   "t": 5754.0,
+   "end": 5770.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切回 P2 在室内说话。"
+  },
+  {
+   "t": 5770.0,
+   "end": 5821.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切回 P1 端着盘子站立。"
+  },
+  {
+   "t": 5820.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "[原声] 听到激烈的击打声和呼喊声"
+  },
+  {
+   "t": 5820.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 远景，法庭内部，P2背对镜头站在中央，正前方坐着旁听席人群，法官席位于上方"
+  },
+  {
+   "t": 5821.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切至中景，P2正面特写，面无表情，低头注视前方"
+  },
+  {
+   "t": 5821.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "[原声] 持续的重击声与呼吸声"
+  },
+  {
+   "t": 5831.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 镜头拉远并向右稍微调整，显示P2站在座位旁，双手抱胸，旁边坐着戴眼镜的女性和一位长发男性"
+  },
+  {
+   "t": 5845.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 镜头切到法官席，三位身穿法袍的法官坐在桌前，桌上堆满卷宗"
+  },
+  {
+   "t": 5848.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 镜头切向中间的女法官近景，正在说话"
+  },
+  {
+   "t": 5848.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] 00:28-00:29 法官说话声"
+  }
+ ],
+ "chunks": [
+  {
+   "chunk": 0,
+   "t0": 5220,
+   "dur": 120,
+   "files": [
+    "v_5220.mp4"
+   ],
+   "in": 13605,
+   "audio_in": 3000,
+   "out": 2135,
+   "usd": 0.00942,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 35,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 7.3
+  },
+  {
+   "chunk": 1,
+   "t0": 5340,
+   "dur": 120,
+   "files": [
+    "v_5340.mp4"
+   ],
+   "in": 13646,
+   "audio_in": 3000,
+   "out": 2545,
+   "usd": 0.01046,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 38,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 9.0
+  },
+  {
+   "chunk": 2,
+   "t0": 5460,
+   "dur": 120,
+   "files": [
+    "v_5460.mp4"
+   ],
+   "in": 14045,
+   "audio_in": 3000,
+   "out": 293,
+   "usd": 0.00495,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 4,
+   "dropped": 0,
+   "gaps": [
+    [
+     5464.6,
+     5580
+    ]
+   ],
+   "secs": 3.9
+  },
+  {
+   "chunk": 3,
+   "t0": 5580,
+   "dur": 120,
+   "files": [
+    "v_5580.mp4"
+   ],
+   "in": 13777,
+   "audio_in": 3000,
+   "out": 595,
+   "usd": 0.00562,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 10,
+   "dropped": 0,
+   "gaps": [
+    [
+     5593.4,
+     5613.9
+    ],
+    [
+     5613.9,
+     5636.3
+    ],
+    [
+     5636.3,
+     5700
+    ]
+   ],
+   "secs": 5.2
+  },
+  {
+   "chunk": 4,
+   "t0": 5700,
+   "dur": 120,
+   "files": [
+    "v_5700.mp4"
+   ],
+   "in": 13882,
+   "audio_in": 3000,
+   "out": 1511,
+   "usd": 0.00794,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 18,
+   "dropped": 6,
+   "gaps": [
+    [
+     5770.0,
+     5820
+    ]
+   ],
+   "secs": 8.2
+  },
+  {
+   "chunk": 5,
+   "t0": 5820,
+   "dur": 30,
+   "files": [
+    "v_5820.mp4"
+   ],
+   "in": 4271,
+   "audio_in": 750,
+   "out": 535,
+   "usd": 0.00262,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 8,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 3.7
+  }
+ ],
+ "roster": [
+  {
+   "label": "P1",
+   "look": "中长发男性，身穿红棕色毛衣"
+  },
+  {
+   "label": "P2",
+   "look": "短金发女性，戴眼镜，身穿粉色衬衫内搭白色T恤"
+  }
+ ],
+ "complete": true
+}

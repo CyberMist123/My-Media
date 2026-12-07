@@ -1,0 +1,371 @@
+{
+  "entries": [
+    {
+      "t": "01:35:00",
+      "type": "shot",
+      "text": "中近景，背光，萨穆埃尔背对镜头靠在窗边，窗外是泛白的雪山远景。"
+    },
+    {
+      "t": "01:35:01",
+      "type": "action",
+      "text": "萨穆埃尔抬起右手摸了摸脸颊和耳朵旁，保持背对镜头看着窗外。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:35:05",
+      "type": "dialogue",
+      "text": "All.（全部。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:35:06",
+      "type": "shot",
+      "text": "切到桑德拉的中景，她站在木质楼梯前，右手夹着点燃的烟。"
+    },
+    {
+      "t": "01:35:06",
+      "type": "action",
+      "text": "桑德拉把烟送到嘴边吸了一口，接着将烟拿开，双手抬起在胸前挥动比划。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:35:08",
+      "type": "dialogue",
+      "text": "All. I still have to accept that you have sex with other people.（全部。我还是不得不接受您与其他人发生性关系。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:35:11",
+      "type": "dialogue",
+      "text": "I don't have sex with no one else.（我没有和别人发生关系。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:35:13",
+      "type": "dialogue",
+      "text": "Don't deny it. - Just once!（别否认。- 就一次！）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:35:14",
+      "type": "shot",
+      "text": "切到萨穆埃尔侧身近景，他侧靠在窗框旁，侧脸迎着窗外白光，转头看向画面左侧。"
+    },
+    {
+      "t": "01:35:15",
+      "type": "dialogue",
+      "text": "And you hold on to it to suffer!（而你却死抓着它不放，让自己受苦！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:35:17",
+      "type": "dialogue",
+      "text": "You cheated. Several times. - You play the victim!（你出轨了，好几次。- 你在扮演受害者！）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:35:18",
+      "type": "shot",
+      "text": "切回桑德拉中近景，背景是斜向的木楼梯台阶。"
+    },
+    {
+      "t": "01:35:20",
+      "type": "dialogue",
+      "text": "I'm not a victim.（我不是受害者。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:35:22",
+      "type": "dialogue",
+      "text": "I am a man who was betrayed.（我是个被背叛的人。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:35:24",
+      "type": "shot",
+      "text": "切到萨穆埃尔，他在桌台后双手扶着桌面倾身向前，左侧前景虚焦处露出桑德拉的浅紫衬衫肩膀。"
+    },
+    {
+      "t": "01:35:24",
+      "type": "dialogue",
+      "text": "Robbed and betrayed.（被掠夺，被背叛。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:35:28",
+      "type": "shot",
+      "text": "切到桑德拉中景，镜头对准她，她站定微侧着头注视着萨穆埃尔的方向。"
+    },
+    {
+      "t": "01:35:30",
+      "type": "action",
+      "text": "桑德拉边说话边抬起双手向两侧平推展开，语气加快。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:35:30",
+      "type": "dialogue",
+      "text": "I can live without sex, but not forever.（没有性我也能活，但不能永远这样。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:35:34",
+      "type": "dialogue",
+      "text": "So it's my fault? Am I frustrating you?（所以是我的错？是我让你沮丧失望吗？）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:35:37",
+      "type": "dialogue",
+      "text": "The question is not who, who who...（问题不在于谁，谁谁……）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:35:38",
+      "type": "action",
+      "text": "桑德拉右手食指向前连点数下，表情紧绷。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:35:40",
+      "type": "dialogue",
+      "text": "who is blaming or frustrating the other.（谁在责怪谁，或者谁让谁沮丧。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:35:43",
+      "type": "dialogue",
+      "text": "The frustration is there and we are dealing with it.（挫败感摆在那里，我们正在面对它。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:35:46",
+      "type": "dialogue",
+      "text": "I personally, I refuse to rot inside.（对我个人来说，我拒绝从内部烂掉。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:35:50",
+      "type": "dialogue",
+      "text": "So, I look for solutions.（所以，我寻找解决办法。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:35:51",
+      "type": "dialogue",
+      "text": "At this point, sex was just a matter of personal hygiene!（到了这种地步，性不过是个人的生理卫生问题！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:35:54",
+      "type": "dialogue",
+      "text": "Yes, but you impose your solutions（对，但你把你的解决办法强加于人）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:35:57",
+      "type": "dialogue",
+      "text": "that serve only you.（那些只服务于你一个人的办法。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:35:58",
+      "type": "dialogue",
+      "text": "Don't care if it hurts me or Daniel.（根本不管它会不会伤害我或丹尼尔。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:36:00",
+      "type": "dialogue",
+      "text": "Leave Daniel out of this. This has nothing to do with him.（别扯上丹尼尔。这与他无关。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:36:02",
+      "type": "action",
+      "text": "桑德拉双手突然抬起捂住脸揉搓了一下，又迅速甩开，情绪显得激动。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:36:04",
+      "type": "dialogue",
+      "text": "I don't impose anything on him.（我没有强加给他任何东西。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:36:05",
+      "type": "dialogue",
+      "text": "You made us live here, next to the goats.（是你让我们住在这里，挨着山羊住。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:36:06",
+      "type": "action",
+      "text": "桑德拉举起食指向前指，脖子青筋微微鼓起。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:36:08",
+      "type": "dialogue",
+      "text": "You complain about life that you chose yourself!（你抱怨着你自己选择的生活！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:36:10",
+      "type": "shot",
+      "text": "切到萨穆埃尔中景，他双手撑在吧台上，低头微微向前倾，眼神凝视着前方。"
+    },
+    {
+      "t": "01:36:10",
+      "type": "dialogue",
+      "text": "You are not a victim.（你不是受害者。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:36:12",
+      "type": "dialogue",
+      "text": "Not at all!（一点也不是！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:36:14",
+      "type": "dialogue",
+      "text": "Your generosity hides rot and evil.（你的大度掩盖的是腐烂和怨毒。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:36:19",
+      "type": "dialogue",
+      "text": "Unable to face your ambitions and you have a grudge against me for that.（你无法面对自己的野心，反而因此记恨我。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:36:22",
+      "type": "shot",
+      "text": "切到法庭旁听席的观众，镜头对准前排戴眼镜的年轻女子和周围听众，背景传来录音中的争吵声。"
+    },
+    {
+      "t": "01:36:22",
+      "type": "dialogue",
+      "text": "But I didn't put it here where are you.（但我没有把你推到今天这个境地。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:36:24",
+      "type": "dialogue",
+      "text": "I do not have anything to do with this!（我跟这毫无关系！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:36:26",
+      "type": "shot",
+      "text": "镜头微移，扫过另一侧旁听席的几位听众，他们神色严肃、静止不动地听着录音播放。"
+    },
+    {
+      "t": "01:36:26",
+      "type": "dialogue",
+      "text": "You're not sacrificing yourself, how do you say.（你根本不是在自我牺牲，你怎么说得出口。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:36:29",
+      "type": "dialogue",
+      "text": "You choose behind the scenes why you are scared!（你选择退居幕后是因为你害怕！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:36:30",
+      "type": "shot",
+      "text": "切到旁听席另一排，一位中年妇女面无表情直视前方，所有人保持安静倾听。"
+    },
+    {
+      "t": "01:36:32",
+      "type": "dialogue",
+      "text": "Because your pride makes your head explode（因为你的骄傲让你的头脑发昏）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:36:34",
+      "type": "shot",
+      "text": "切到近景俯拍丹尼尔，黑色微鬈短发的男孩低垂着头，双手扶在身前的木栏上。"
+    },
+    {
+      "t": "01:36:35",
+      "type": "dialogue",
+      "text": "before getting not even form an idea.（甚至在成型一个完整想法之前就爆掉了。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:36:38",
+      "type": "dialogue",
+      "text": "Now you wake up at 40 needing someone to blame.（现在你到了40岁醒悟过来，急需找个人来责备。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:36:40",
+      "type": "dialogue",
+      "text": "Blame yourself!（怪你自己吧！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:36:44",
+      "type": "dialogue",
+      "text": "It's petrified by its own standards（被你自己的高标准吓瘫了）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:36:46",
+      "type": "shot",
+      "text": "切到法庭显示屏特写，屏幕上正实时滚动显示着这段争吵录音的法语法语听抄字幕。"
+    },
+    {
+      "t": "01:36:47",
+      "type": "dialogue",
+      "text": "and the fear of failure.（还有对失败的恐惧。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:36:49",
+      "type": "dialogue",
+      "text": "That's the truth.（这就是事实。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:36:50",
+      "type": "shot",
+      "text": "切到法庭全景远景，俯瞰整个宏大的法庭大厅，所有人坐在各自席位上，中央站着的人影一动不动。"
+    },
+    {
+      "t": "01:36:50",
+      "type": "dialogue",
+      "text": "You are smart. You know I'm right.（你很聪明。你知道我是对的。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:36:52",
+      "type": "dialogue",
+      "text": "And Daniel doesn't have nothing to do with that!（而丹尼尔跟这一切毫无关系！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:36:55",
+      "type": "dialogue",
+      "text": "Stop!（停下！）",
+      "who": "萨穆埃尔"
+    }
+  ],
+  "roster": [
+    {
+      "label": "桑德拉",
+      "look": "金色短发，身穿浅紫粉色衬衫内搭白T恤"
+    },
+    {
+      "label": "萨穆埃尔",
+      "look": "灰色微鬈中发，穿酒红色针织毛衣"
+    },
+    {
+      "label": "丹尼尔",
+      "look": "深色短发盲童小男孩，穿深蓝色针织毛衣"
+    }
+  ]
+}

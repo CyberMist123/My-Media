@@ -1,0 +1,1451 @@
+{
+ "version": 2,
+ "clip": "afall",
+ "title": "坠落的审判（Anatomie d'une chute, 2023）",
+ "mode": "subs",
+ "backend": "api",
+ "model": "gemini-3.8-flash",
+ "rich": false,
+ "cine": false,
+ "start": 5220,
+ "end": 5850,
+ "entries": [
+  {
+   "t": 5219.71,
+   "end": 5221.91,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你需要重新调整自己。 / You need to reorganize yourself."
+  },
+  {
+   "t": 5221.91,
+   "end": 5225.42,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] - 我不会取消。 / - 我该如何组织自己？ / - I'm not cancelling. / - How can I organize myself?"
+  },
+  {
+   "t": 5225.42,
+   "end": 5227.93,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你知道我们需要 / 一起计划事情。 / You know we need / plan things together."
+  },
+  {
+   "t": 5230.2,
+   "end": 5233.11,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我不会丢下丹尼尔一个人 / 因为你必须走。 / I won't leave Daniel alone / because you have to go."
+  },
+  {
+   "t": 5233.11,
+   "end": 5235.51,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 把他留给莫妮卡， / 有什么问题吗？ / Leave him with Monica, / What's the problem?"
+  },
+  {
+   "t": 5236.14,
+   "end": 5239.35,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 每周三天？ / 我们必须付钱。 / Three days a week? / We would have to pay it."
+  },
+  {
+   "t": 5239.35,
+   "end": 5240.87,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我们没有条件。 / We have no conditions."
+  },
+  {
+   "t": 5243.75,
+   "end": 5245.13,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我需要时间。 / I need time."
+  },
+  {
+   "t": 5245.43,
+   "end": 5247.31,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 不只是几个小时。 / Not just a few hours."
+  },
+  {
+   "t": 5247.91,
+   "end": 5250.63,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 是的，请给我时间 / 全年。 / And yes, take time for me / throughout the year."
+  },
+  {
+   "t": 5251.71,
+   "end": 5253.47,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 对我来说，它不再那样工作了。 / For me it doesn't work like that anymore."
+  },
+  {
+   "t": 5257.67,
+   "end": 5260.51,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 适当安排你的时间 / 不同，这取决于你。 / Organize your time appropriately / different, it depends on you."
+  },
+  {
+   "t": 5260.51,
+   "end": 5263.39,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 最后一次是什么时候 / 谁帮助你做作业？ / When was the last time / Who helped you with your homework?"
+  },
+  {
+   "t": 5263.39,
+   "end": 5265.41,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 有很多事情 / 你不在乎， / There are so many things / that you don't care,"
+  },
+  {
+   "t": 5265.41,
+   "end": 5267.03,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 但就在那时 / 我指的是什么。 / but it's at that time / what I'm referring to."
+  },
+  {
+   "t": 5268.19,
+   "end": 5271.95,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 宝贝，书刚刚出版。 / 你很清楚，这只是一次。 / Baby, the book just came out. / You know well it's just this once."
+  },
+  {
+   "t": 5271.95,
+   "end": 5274.47,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 总是“就这一次”。 / It's always \"just this once.\""
+  },
+  {
+   "t": 5276.59,
+   "end": 5279.91,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 无论你推出 / 一本书或正在写作， / Whether you launched / a book or are writing,"
+  },
+  {
+   "t": 5279.91,
+   "end": 5282.99,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 或者你需要空间吗 / 思考要写什么。 / or do you need space / to think about what to write."
+  },
+  {
+   "t": 5285.35,
+   "end": 5287.99,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 多年来我一直遵循您的指导！ / I've been following your lead for years!"
+  },
+  {
+   "t": 5288.87,
+   "end": 5290.95,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我什么也做不了 / 用我的时间。 / I can't do anything / with my time."
+  },
+  {
+   "t": 5291.51,
+   "end": 5292.71,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 他明白吗？ / He understands?"
+  },
+  {
+   "t": 5296.47,
+   "end": 5298.83,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 这不是我的时间，这是你的时间！ / It's not my time, it's yours!"
+  },
+  {
+   "t": 5303.35,
+   "end": 5306.15,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我强迫你当老师吗？ / Do I force you to be a teacher?"
+  },
+  {
+   "t": 5307.87,
+   "end": 5310.83,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我强迫你在家教书 / 为了丹尼尔？ / I force you to teach at home / for Daniel?"
+  },
+  {
+   "t": 5311.59,
+   "end": 5313.11,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 没有人强迫你做任何事情。 / Nobody forces you to do anything."
+  },
+  {
+   "t": 5313.51,
+   "end": 5315.73,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 如果你想要更多属于自己的时间， / 我从来没有停止过。 / If you want more time for yourself, / I never stopped it."
+  },
+  {
+   "t": 5315.73,
+   "end": 5317.61,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 该死的，你是认真的吗？ / Damn, are you serious?"
+  },
+  {
+   "t": 5318.22,
+   "end": 5321.31,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我减少了工作量 / 减半以获得更多时间 / I cut my workload / in half to have more time"
+  },
+  {
+   "t": 5321.31,
+   "end": 5322.95,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 但这还不够。 / and it's still not enough."
+  },
+  {
+   "t": 5322.95,
+   "end": 5324.72,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我必须完成装修 / I have to finish the renovation"
+  },
+  {
+   "t": 5324.72,
+   "end": 5326.88,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我还得照顾 / 从其他一切！ / and I still have to take care / from everything else!"
+  },
+  {
+   "t": 5328.27,
+   "end": 5330.87,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你为什么拒绝 / 谈论它吗？ / Why do you refuse / talking about it?"
+  },
+  {
+   "t": 5330.87,
+   "end": 5334.57,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你为什么不承认这是 / 我们如何划分事物？ / Why don't you admit that this is / How do we divide things?"
+  },
+  {
+   "t": 5334.58,
+   "end": 5335.99,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 因为你错了。 / Because you are wrong."
+  },
+  {
+   "t": 5335.99,
+   "end": 5338.75,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我不欠你任何时间。 / 我尽自己的一份力量。 / I don't owe you any time. / I do my part."
+  },
+  {
+   "t": 5339.35,
+   "end": 5342.35,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我们不要去估价生活， / 请。 / Let's not take stock of life, / please."
+  },
+  {
+   "t": 5343.46,
+   "end": 5344.71,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 让我们冷静一下。 / Let's Chill."
+  },
+  {
+   "t": 5351.51,
+   "end": 5352.71,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我爱你。 / I love you."
+  },
+  {
+   "t": 5359.51,
+   "end": 5362.43,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 当你决定的时候 / 在家教丹尼尔， / When you decided / teach Daniel at home,"
+  },
+  {
+   "t": 5362.43,
+   "end": 5364.11,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我告诉过你要小心。 / I told you to be careful."
+  },
+  {
+   "t": 5364.79,
+   "end": 5367.55,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 这是一个美丽而慷慨的选择。 / 对此我深表感激， / It's a beautiful and generous choice. / I am gratefull for that,"
+  },
+  {
+   "t": 5367.55,
+   "end": 5370.55,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 但你不必这样做。 / 我说这会强迫你... / but you didn't have to. / I said it would force you..."
+  },
+  {
+   "t": 5370.55,
+   "end": 5373.71,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 什么？ / 花更多时间陪伴我的孩子？ / What? / Spending more time with my son?"
+  },
+  {
+   "t": 5375.35,
+   "end": 5376.93,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我对这个选择很满意。 / I'm happy with this choice."
+  },
+  {
+   "t": 5377.83,
+   "end": 5380.95,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 不然我不会有这种关系 / 我今天和他在一起。 / Or I wouldn't have the relationship / that I have with him today."
+  },
+  {
+   "t": 5384.03,
+   "end": 5387.23,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我和他没有关系， / 意思是？ / The relationship I don't have with him, / to mean?"
+  },
+  {
+   "t": 5387.23,
+   "end": 5389.23,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] - 我没那么说过。 / - 不。 / - I did not say that. / - No."
+  },
+  {
+   "t": 5393.79,
+   "end": 5395.29,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我是说也许， / I'm saying maybe,"
+  },
+  {
+   "t": 5395.7,
+   "end": 5400.15,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 谁知道事情会怎样 / 我们之间有点不平衡。 / who knows things will be / a little unbalanced between us."
+  },
+  {
+   "t": 5400.15,
+   "end": 5403.1,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我想让你看看这个。 / 为什么讨论这么难？ / And I want you to look at this. / Why is it so difficult to discuss?"
+  },
+  {
+   "t": 5403.1,
+   "end": 5405.75,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我不相信这个观念 / 夫妻之间的互惠互利。 / I don't believe in the notion / of reciprocity between couples."
+  },
+  {
+   "t": 5405.75,
+   "end": 5407.97,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 真是天真又坦率 / 压抑。 / It's naive and frankly, / depressing."
+  },
+  {
+   "t": 5407.97,
+   "end": 5409.27,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 这是正确的。 / That's right."
+  },
+  {
+   "t": 5409.27,
+   "end": 5412.47,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我认为讨论这个 / 这是浪费时间， / And I think discussing this / It's a waste of time,"
+  },
+  {
+   "t": 5412.47,
+   "end": 5414.71,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 考虑到你的心情， / 真挚地。 / considering your mood, / sincerely."
+  },
+  {
+   "t": 5415.24,
+   "end": 5418.18,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 所有这些等等等等 / 时间流逝。 / All this blah-blah-blah / and time passes."
+  },
+  {
+   "t": 5419.26,
+   "end": 5420.91,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 一直以来 / 闲聊的 / All this time / of small talk"
+  },
+  {
+   "t": 5420.91,
+   "end": 5423.55,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 可以默默地度过 / 做任何你想做的事 / could be spent in silence / doing whatever you wanted,"
+  },
+  {
+   "t": 5423.55,
+   "end": 5425.05,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 如果你知道自己想要什么。 / If you knew what you wanted."
+  },
+  {
+   "t": 5425.05,
+   "end": 5427.81,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我想要时间写。 / 和你一样。 / I want time to write. / The same as you."
+  },
+  {
+   "t": 5428.36,
+   "end": 5429.67,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 写。 / Write."
+  },
+  {
+   "t": 5429.67,
+   "end": 5431.66,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 作家们不停歇 / 因为他们有孩子， / Writers don't stop / because they have children,"
+  },
+  {
+   "t": 5431.66,
+   "end": 5433.24,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 一个房子 / 和市场采购。 / a house / and market purchases."
+  },
+  {
+   "t": 5433.24,
+   "end": 5435.81,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 停止抱怨 / 你没时间 / Stop complaining / your lack of time"
+  },
+  {
+   "t": 5435.81,
+   "end": 5439.76,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 别再责怪我了 / 对于他所做或没有做的事情。 / and stop blaming me / for what he did or didn't do."
+  },
+  {
+   "t": 5439.76,
+   "end": 5442.75,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我和你住在一起。 / 我和你一起规划我的人生。 / I live with you. / I plan my life with you."
+  },
+  {
+   "t": 5444.1,
+   "end": 5447.38,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 如果我强加给你 / 你强加给我的， / If I imposed on you / what you impose on me,"
+  },
+  {
+   "t": 5447.73,
+   "end": 5449.56,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我们没有人 / 可以写。 / none of us / could write."
+  },
+  {
+   "t": 5449.56,
+   "end": 5451.98,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 不用担心， / 我总能找到一种写作的方式。 / Don't worry, / I always find a way to write."
+  },
+  {
+   "t": 5452.46,
+   "end": 5453.76,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 出色的。 / Excellent."
+  },
+  {
+   "t": 5454.33,
+   "end": 5457.55,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 完美的。如果你对自己这么保证的话 / 适应，这就是我所要求的。 / Perfect. If you guarantee yourself so much, / adapt, that's all I ask."
+  },
+  {
+   "t": 5457.55,
+   "end": 5459.91,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我适应了。 / 我送丹尼尔去学校。 / I adapt. / I take Daniel to school."
+  },
+  {
+   "t": 5460.34,
+   "end": 5462.79,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] - 一个星期一次。 / - 周二我们有莫妮卡。 / - Once a week. / - We have Monica on Tuesdays."
+  },
+  {
+   "t": 5462.79,
+   "end": 5464.19,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 桑德拉，别不诚实。 / Sandra, don't be dishonest."
+  },
+  {
+   "t": 5464.64,
+   "end": 5467.05,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] - 你说得很详细。 / - 我放弃了太多。 / - You are very detailed. / - I gave too much away."
+  },
+  {
+   "t": 5467.05,
+   "end": 5469.67,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 太多时间， / 太多的让步。 / Too much time, / too many concessions."
+  },
+  {
+   "t": 5469.67,
+   "end": 5471.35,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我想要回到那段时光。 / I want that time back."
+  },
+  {
+   "t": 5471.35,
+   "end": 5473.38,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 而你欠我的。 / 平心而论！ / And you owe me. / Be fair!"
+  },
+  {
+   "t": 5473.38,
+   "end": 5475.82,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 对不起，不行。 / 你疯了？ / Sorry but no. / You are crazy?"
+  },
+  {
+   "t": 5475.82,
+   "end": 5477.6,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我不欠你什么。 / I don't owe you anything."
+  },
+  {
+   "t": 5477.6,
+   "end": 5478.9,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 严肃的。 / Serious."
+  },
+  {
+   "t": 5478.9,
+   "end": 5481.06,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 问题是 / 您与孩子的关系。 / The question is / your relationship with your child."
+  },
+  {
+   "t": 5481.06,
+   "end": 5482.36,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 还有自我保护和安慰， / And self-protection and comfort,"
+  },
+  {
+   "t": 5482.36,
+   "end": 5484.8,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 因为你害怕 / 把自己置于那个位置。 / because you fear / put yourself in that position."
+  },
+  {
+   "t": 5485.52,
+   "end": 5488.8,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 来到这里是你的选择 / 并启动这项改革。 / It was your choice to come here / and initiate this reform."
+  },
+  {
+   "t": 5489.19,
+   "end": 5491.31,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 这是你自己设下的陷阱！ / It's your own trap!"
+  },
+  {
+   "t": 5491.31,
+   "end": 5493.66,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] - 可以，然后呢... / - 这是你自己的陷阱。不。 / - Okay, so... / - It's your own trap. No."
+  },
+  {
+   "t": 5493.66,
+   "end": 5496.13,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我不会偷走你的时间 / 你这个浪费自己的人！ / I don't steal your time, / you who waste yours!"
+  },
+  {
+   "t": 5496.13,
+   "end": 5500.35,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我现在希望事情能够改变。 / 我想有时间再写。 / I want things to change now. / I want time to write again."
+  },
+  {
+   "t": 5500.35,
+   "end": 5502.01,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 出色的。前进。 / Excellent. Go ahead."
+  },
+  {
+   "t": 5502.47,
+   "end": 5505.23,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 如果你需要我的建议， / 把你扔掉的东西拿回来。 / If you want my advice, / take back the one you threw away."
+  },
+  {
+   "t": 5506.1,
+   "end": 5507.4,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 这是你的建议吗？ / Is that your advice?"
+  },
+  {
+   "t": 5508.07,
+   "end": 5509.63,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 继续看书 / 你偷的？ / Resume the book / that you stole?"
+  },
+  {
+   "t": 5510.21,
+   "end": 5512.09,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 现在它已被盗。 / Now it's been stolen."
+  },
+  {
+   "t": 5512.09,
+   "end": 5513.93,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我们谈过。 / 你放弃了吗？ / We talked. / Did you give up."
+  },
+  {
+   "t": 5515.09,
+   "end": 5517.46,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你抓住了 / 书中最好的主意。 / You caught / the best idea in the book."
+  },
+  {
+   "t": 5517.47,
+   "end": 5519.72,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 正如我 / 简单地恢复？ / As I / simply resume?"
+  },
+  {
+   "t": 5520.09,
+   "end": 5522.26,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你发现 / 你怎么这么愤世嫉俗？ / You realize / How are you being cynical?"
+  },
+  {
+   "t": 5522.26,
+   "end": 5524.95,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 发布您自己的版本。 / 告诉我你启发了我。 / Post your own version. / Tell me you inspired me."
+  },
+  {
+   "t": 5524.95,
+   "end": 5526.25,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我承认。 / I admit."
+  },
+  {
+   "t": 5526.55,
+   "end": 5529.22,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 如果一定要写点什么的话 / 必须有人写。 / If something must be written, / Someone has to write."
+  },
+  {
+   "t": 5530.22,
+   "end": 5533.47,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你有动物视觉。 / 假装很高​​兴，但是…… / You have animal vision. / Pretends to be pleased, but..."
+  },
+  {
+   "t": 5533.47,
+   "end": 5535.76,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 看着你。 / 甚至你的虚假道德主义... / Look at you. / Even your false moralism..."
+  },
+  {
+   "t": 5535.76,
+   "end": 5537.36,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 它所做的是虚假的道德主义。 / What it does is false moralism."
+  },
+  {
+   "t": 5537.36,
+   "end": 5540.84,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 是的，这是另一种方式。 / 你浪费了更多的时间。 / Yes. It's another way / of you wasting more time."
+  },
+  {
+   "t": 5541.29,
+   "end": 5543.75,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你应该感到受宠若惊 / 为了激励我。 / You should feel flattered / for inspiring me."
+  },
+  {
+   "t": 5543.75,
+   "end": 5545.7,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 这就是生活， / 事物都在移动，你知道吗？ / This is life, / things move around, you know?"
+  },
+  {
+   "t": 5545.7,
+   "end": 5547.33,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] - 和。 / - 和？ / - AND. / - AND?"
+  },
+  {
+   "t": 5547.86,
+   "end": 5551.07,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 坦白说，我想要 / 他会因为偷我的东西而受到启发。 / And frankly, I wanted / that he would be inspired by stealing from me."
+  },
+  {
+   "t": 5551.07,
+   "end": 5554.22,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 在丛林中，你并不孤单。 / 我生活在其中，但你强加了一切。 / You are not alone in your jungle. / I live in it, but you impose everything."
+  },
+  {
+   "t": 5554.22,
+   "end": 5558.64,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你强加你的节奏， / 你对时间的使用，甚至你的语言。 / You impose your rhythm, / your use of time, even your language."
+  },
+  {
+   "t": 5558.64,
+   "end": 5561.48,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 即使在语言方面， / 我在你的草坪上吃草。 / Even when it comes to language, / I graze on your lawn."
+  },
+  {
+   "t": 5561.48,
+   "end": 5563.69,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我们在家说英语。 / We speak English at home."
+  },
+  {
+   "t": 5563.7,
+   "end": 5566.09,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 这不是我的草坪。 / 我不会说我的母语。 / It's not my lawn. / I don't speak my native language."
+  },
+  {
+   "t": 5566.09,
+   "end": 5568.46,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 也不是我的， / 尽管我住在这里。 / Neither mine, / even though I live here."
+  },
+  {
+   "t": 5568.46,
+   "end": 5570.83,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 这是中立领土 / 事实上。 / It's neutral territory, / in truth."
+  },
+  {
+   "t": 5571.16,
+   "end": 5574.16,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 因为我不是法国人 / 而且你不是德国人。 / Because I'm not French / and you are not German."
+  },
+  {
+   "t": 5574.16,
+   "end": 5577.82,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 所以我们创建了中立领土 / 以免去别人的草坪上。 / So we created neutral territory / to not go on someone else's lawn."
+  },
+  {
+   "t": 5577.82,
+   "end": 5581.56,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 英语是一个交汇点。 / 别为此责怪我。 / English is a meeting point. / Don't blame me for this."
+  },
+  {
+   "t": 5581.56,
+   "end": 5583.25,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 但我们住在法国。 / But we live in France."
+  },
+  {
+   "t": 5583.25,
+   "end": 5584.84,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 这就是我们的现实。 / This is our reality."
+  },
+  {
+   "t": 5584.84,
+   "end": 5587.85,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 丹尼尔听到一种语言 / 这与他的生活无关 / Daniel hears a language / that has nothing to do with his life,"
+  },
+  {
+   "t": 5587.85,
+   "end": 5591.35,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 因为这是你强加的， / 就像其他一切一样。 / because it was your imposition, / like everything else."
+  },
+  {
+   "t": 5591.35,
+   "end": 5593.38,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我们在你的草坪上， / 每时每刻。 / We're on his lawn, / all the time."
+  },
+  {
+   "t": 5593.38,
+   "end": 5595.05,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 在你的国家！ / In your country!"
+  },
+  {
+   "t": 5595.74,
+   "end": 5600.66,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 每一天我都必须接受 / 我们住在你的家乡。 / Every day I have to accept / that we live in your hometown."
+  },
+  {
+   "t": 5600.66,
+   "end": 5603.09,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 和你一起长大的人 / 他们贬低我 / The people you grew up with / they belittle me"
+  },
+  {
+   "t": 5603.09,
+   "end": 5606.18,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 当我不尝试的时候 / 对他们微笑。 / when I don't try / to smile at them."
+  },
+  {
+   "t": 5607.27,
+   "end": 5611.54,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你不觉得住在这里 / 就像在你的草坪上一样吗？ / Don't you think living here / Is it like being on your lawn?"
+  },
+  {
+   "t": 5611.54,
+   "end": 5613.86,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] - 你从不对任何人微笑。 / - 和。 / - You never smile at anyone. / - AND."
+  },
+  {
+   "t": 5614.19,
+   "end": 5616.46,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 这就是为什么 / 你爱我，不是吗？ / That's why / that you love me, don't you?"
+  },
+  {
+   "t": 5616.46,
+   "end": 5620.16,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 如果你想要一个愚蠢的母狗 / 给他的朋友带来困难的人， / If you wanted a dumb bitch / who gives a hard time to his friends,"
+  },
+  {
+   "t": 5620.16,
+   "end": 5621.76,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我会选择其他人。 / I would have chosen someone else."
+  },
+  {
+   "t": 5626.99,
+   "end": 5628.67,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你确实不感到羞耻。 / You really aren't ashamed."
+  },
+  {
+   "t": 5628.67,
+   "end": 5632.16,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 这是一种超能力，可以让 / 你只看到你自己。 / It's a superpower that allows / that you only see yourself."
+  },
+  {
+   "t": 5632.17,
+   "end": 5635.09,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我看你很好。 / 只是不作为受害者。 / I see you very well. / Just not as a victim."
+  },
+  {
+   "t": 5636.3,
+   "end": 5639.96,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你强加你的方式 / 去生活、去说话、 / You impose your way / to live, speak,"
+  },
+  {
+   "t": 5639.96,
+   "end": 5641.96,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 吃饭，甚至做爱。 / eating and even having sex."
+  },
+  {
+   "t": 5641.96,
+   "end": 5644.21,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我从来没能让她发生性关系 / 其他方式。 / I never managed to get her to have sex / another way."
+  },
+  {
+   "t": 5644.21,
+   "end": 5648.16,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你要我听从你的命令。 / 这就是你们心目中的情侣关系。 / You want me to follow your command. / It's your notion of a couple."
+  },
+  {
+   "t": 5648.16,
+   "end": 5649.66,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我不这样做。 / I do not do this."
+  },
+  {
+   "t": 5649.98,
+   "end": 5654.22,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我不知道。 / 我根本不关心情侣！ / I don't have a clue. / I don't give a shit about couples!"
+  },
+  {
+   "t": 5656.29,
+   "end": 5659.53,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 所以你是说 / 我阻止你 / So you're saying / that I stop you"
+  },
+  {
+   "t": 5659.53,
+   "end": 5661.9,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 发生性行为 / 你想要的方式。 / to have sex / the way you want."
+  },
+  {
+   "t": 5661.9,
+   "end": 5663.47,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] - 严肃的？ / - 是的。 / - Serious? / - Yes."
+  },
+  {
+   "t": 5663.7,
+   "end": 5666.45,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 要真诚。谁拒绝 / 事故发生后有过性行为吗？ / Be sincere. Who refuses / having sex since the accident?"
+  },
+  {
+   "t": 5666.46,
+   "end": 5668.06,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你知道我的意思 / 在那之前。 / You know what I mean / before that."
+  },
+  {
+   "t": 5668.06,
+   "end": 5671.51,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我已经拒绝的 / 在性爱中做什么？ / What I have already refused / to do in sex?"
+  },
+  {
+   "t": 5674.05,
+   "end": 5675.35,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 全部。 / All."
+  },
+  {
+   "t": 5676.73,
+   "end": 5679.93,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 全部。我还是不得不接受 / 您与其他人发生性关系。 / All. I still have to accept / that you have sex with other people."
+  },
+  {
+   "t": 5679.93,
+   "end": 5681.53,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我没有性行为 / 没有其他人。 / I don't have sex / with no one else."
+  },
+  {
+   "t": 5681.76,
+   "end": 5683.43,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] - 别否认。 / - 就一次！ / - Don't deny it. / - Just once!"
+  },
+  {
+   "t": 5683.43,
+   "end": 5685.56,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 而你坚持下去 / 受苦！ / And you hold on to it / to suffer!"
+  },
+  {
+   "t": 5685.56,
+   "end": 5689.06,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] - 你作弊。几次。 / - 你扮演受害者！ / - You cheated. Several times. / - You play the victim!"
+  },
+  {
+   "t": 5689.06,
+   "end": 5690.55,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我不是受害者。 / I'm not a victim."
+  },
+  {
+   "t": 5690.55,
+   "end": 5692.55,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我是一个被背叛的人。 / I am a man who was betrayed."
+  },
+  {
+   "t": 5692.55,
+   "end": 5694.03,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 被抢劫和背叛。 / Robbed and betrayed."
+  },
+  {
+   "t": 5698.95,
+   "end": 5702.33,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 没有性我也能活下去 / 但不会永远。 / I can live without sex, / but not forever."
+  },
+  {
+   "t": 5703.07,
+   "end": 5705.84,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 所以这是我的错？ / 我让你失望了吗？ / So it's my fault? / Am I frustrating you?"
+  },
+  {
+   "t": 5705.84,
+   "end": 5708.66,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 问题不是谁， / 谁谁... / The question is not who, / who who..."
+  },
+  {
+   "t": 5708.67,
+   "end": 5711.38,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 谁在责怪 / 或令对方沮丧。 / who is blaming / or frustrating the other."
+  },
+  {
+   "t": 5711.38,
+   "end": 5714.87,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 挫败感就在那里 / 我们正在处理这个问题。 / The frustration is there / and we are dealing with it."
+  },
+  {
+   "t": 5714.87,
+   "end": 5718.38,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我个人来说， / 我拒绝在里面腐烂。 / I personally, / I refuse to rot inside."
+  },
+  {
+   "t": 5718.38,
+   "end": 5719.68,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 所以，我寻找解决方案。 / So, I look for solutions."
+  },
+  {
+   "t": 5719.68,
+   "end": 5722.56,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 此时，性只是 / 个人卫生问题！ / At this point, sex was just / a matter of personal hygiene!"
+  },
+  {
+   "t": 5722.56,
+   "end": 5725.26,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 是的，但你强加 / 您的解决方案 / Yes, but you impose / your solutions"
+  },
+  {
+   "t": 5725.26,
+   "end": 5726.99,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 只为您服务。 / that serve only you."
+  },
+  {
+   "t": 5726.99,
+   "end": 5729.15,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 不在乎是否痛 / 我或丹尼尔。 / Don't care if it hurts / me or Daniel."
+  },
+  {
+   "t": 5729.15,
+   "end": 5732.39,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 把丹尼尔排除在外。 / 这与他无关。 / Leave Daniel out of this. / This has nothing to do with him."
+  },
+  {
+   "t": 5732.39,
+   "end": 5734.02,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我不会强加任何东西给他。 / I don't impose anything on him."
+  },
+  {
+   "t": 5734.02,
+   "end": 5736.24,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你让我们住在这里， / 在山羊旁边。 / You made us live here, / next to the goats."
+  },
+  {
+   "t": 5736.24,
+   "end": 5738.63,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你抱怨生活 / 那是你自己选择的！ / You complain about life / that you chose yourself!"
+  },
+  {
+   "t": 5738.63,
+   "end": 5740.34,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你不是受害者。 / You are not a victim."
+  },
+  {
+   "t": 5740.34,
+   "end": 5742.09,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 一点也不！ / Not at all!"
+  },
+  {
+   "t": 5742.36,
+   "end": 5746.22,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你的慷慨 / 隐藏腐烂和邪恶。 / Your generosity / hides rot and evil."
+  },
+  {
+   "t": 5747.32,
+   "end": 5750.47,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 无法面对自己的野心 / 他因此对我怀恨在心。 / Unable to face your ambitions / and he has a grudge against me for that."
+  },
+  {
+   "t": 5750.47,
+   "end": 5752.52,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 但我没有把它放在这里 / 你在哪。 / But I didn't put it here / where are you."
+  },
+  {
+   "t": 5752.52,
+   "end": 5754.59,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我什么都没有 / 与此有关！ / I do not have anything / to do with this!"
+  },
+  {
+   "t": 5754.96,
+   "end": 5757.68,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你并没有牺牲自己， / 你怎么说。 / You're not sacrificing yourself, / how do you say."
+  },
+  {
+   "t": 5757.68,
+   "end": 5761.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你选择幕后 / 你为何害怕！ / You choose behind the scenes / why are you scared!"
+  },
+  {
+   "t": 5761.0,
+   "end": 5763.25,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 因为你的骄傲 / 让你的头爆炸 / Because your pride / makes your head explode"
+  },
+  {
+   "t": 5763.25,
+   "end": 5766.38,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 在得到之前 / 甚至没有形成一个想法。 / before getting / not even form an idea."
+  },
+  {
+   "t": 5766.38,
+   "end": 5769.17,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 现在你40岁起床 / 需要有人来责备。 / Now you wake up at 40 / needing someone to blame."
+  },
+  {
+   "t": 5769.17,
+   "end": 5770.88,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 怪你自己！ / Blame yourself!"
+  },
+  {
+   "t": 5773.06,
+   "end": 5775.81,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 已经石化了 / 按照自己的标准 / It's petrified / by its own standards"
+  },
+  {
+   "t": 5775.81,
+   "end": 5777.38,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 和对失败的恐惧。 / and the fear of failure."
+  },
+  {
+   "t": 5777.38,
+   "end": 5778.59,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 这是事实。 / That's the truth."
+  },
+  {
+   "t": 5778.6,
+   "end": 5780.4,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你很聪明。 / 你知道我是对的。 / You are smart. / You know I'm right."
+  },
+  {
+   "t": 5780.4,
+   "end": 5781.6,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 而丹尼尔没有 / And Daniel doesn't have"
+  },
+  {
+   "t": 5781.6,
+   "end": 5783.35,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 与此无关！ / nothing to do with that!"
+  },
+  {
+   "t": 5783.36,
+   "end": 5784.66,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 停下来！ / Stop!"
+  },
+  {
+   "t": 5789.1,
+   "end": 5790.68,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你是一个怪物。 / You are a monster."
+  },
+  {
+   "t": 5791.95,
+   "end": 5794.26,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 就连丹尼尔也这么说， / 用他的话说。 / Even Daniel says this, / in his words."
+  },
+  {
+   "t": 5794.26,
+   "end": 5796.14,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 收回我说过的话 / 你这个混蛋。 / Take back what he said, / you piece of shit."
+  },
+  {
+   "t": 5796.14,
+   "end": 5799.36,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 他告诉过我好几次了 / 你很严格。 / He told me several times / that you are very strict."
+  },
+  {
+   "t": 5799.36,
+   "end": 5801.67,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 他在说 / 你想听什么。 / He is saying / what you want to hear."
+  },
+  {
+   "t": 5801.67,
+   "end": 5804.97,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 他感到你有负罪感 / 并试图安慰你。 / He feels your guilt / and tries to comfort you."
+  },
+  {
+   "t": 5804.97,
+   "end": 5806.33,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你不明白吗？ / Don't you understand?"
+  },
+  {
+   "t": 5806.33,
+   "end": 5809.22,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 从未离开过 / 为此责备自己。 / Never left / to blame yourself for it."
+  },
+  {
+   "t": 5809.22,
+   "end": 5811.76,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你很冷。 / 没有怜悯。 / You are cold. / No mercy."
+  },
+  {
+   "t": 5811.77,
+   "end": 5813.67,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你拥有太多的东西 / 靠你自己。 / Things you have too much of / by yourself."
+  },
+  {
+   "t": 5813.67,
+   "end": 5816.93,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我不能再接受你的冰块了 / 该死！ / I can't take your ice anymore / damn!"
+  },
+  {
+   "t": 5819.11,
+   "end": 5820.93,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] - 你很暴力！ / - 我真的是！ / - You are violent! / - I really am!"
+  },
+  {
+   "t": 5849.43,
+   "end": 5850.73,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 然后... / Then..."
+  }
+ ],
+ "chunks": [],
+ "complete": true
+}

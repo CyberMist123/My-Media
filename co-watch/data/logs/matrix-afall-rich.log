@@ -1,0 +1,6 @@
+{"chunk": 0, "t0": 5220, "dur": 120, "files": ["v_5220.mp4"], "in": 13000, "out": 3307, "usd": 0.02215, "backend": "vertex-ai", "ok": true, "n": 42, "secs": 37.8}
+{"chunk": 1, "t0": 5340, "dur": 120, "files": ["v_5340.mp4"], "in": 13238, "out": 5530, "usd": 0.03067, "backend": "vertex-ai", "ok": true, "n": 75, "secs": 44.2}
+{"chunk": 2, "t0": 5460, "dur": 120, "files": ["v_5460.mp4"], "in": 13584, "out": 4436, "usd": 0.02682, "backend": "vertex-ai", "ok": true, "n": 62, "secs": 55.1}
+{"chunk": 3, "t0": 5580, "dur": 120, "files": ["v_5580.mp4"], "in": 13434, "out": 5016, "usd": 0.02889, "backend": "vertex-ai", "ok": true, "n": 72, "secs": 35.6}
+{"chunk": 4, "t0": 5700, "dur": 120, "files": ["v_5700.mp4"], "in": 13360, "out": 3961, "usd": 0.02487, "backend": "vertex-ai", "ok": true, "n": 50, "secs": 29.7}
+{"chunk": 5, "t0": 5820, "dur": 30, "files": ["v_5820.mp4"], "in": 4237, "out": 1378, "usd": 0.00835, "backend": "vertex-ai", "ok": true, "n": 24, "secs": 15.0}

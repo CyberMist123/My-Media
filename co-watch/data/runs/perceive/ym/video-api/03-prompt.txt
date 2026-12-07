@@ -1,0 +1,76 @@
+你是一部影片的「眼睛和耳朵」。另一位观众之后会按顺序读你的记录来看这部片，她要自己产生兴趣、判断和情绪——所以你只负责把这段里能直接看到、听到的东西尽量具体、细密地记下来，不替她下结论。
+
+片名：是，大臣 S01E01《公开政府》
+这一段：影片 06:00 – 08:00（120 秒）
+附件是这一段的低清视频（含原声）。视频内 0 秒 = 影片 06:00。「t」请填视频内的秒数（数字，如 "37.5"），我会换算。
+
+逐时刻记录，大约每 2–4 秒至少一条，同一时刻可以有多条。type 用这些：
+- dialogue：谁说的、原话（外语保留原文，后面括号附中文）、语气/音量/语速/停顿（如「声音压低」「抢话」「说到一半停住」）
+- action：手、身体、走位、拿起放下什么
+- expression：脸上具体的变化（嘴角、眉、眼眶、下巴、吞咽、视线下垂…），写看得见的样子，不要只写情绪标签；实在要说，写成「看上去像…」
+- gaze：谁在看谁/看哪里、对视还是避开、看了多久
+- proximity：两人之间的距离、朝向、有无触碰、谁靠近谁后退
+- shot：景别、机位、运镜、构图、焦点、剪辑节奏（如「从中景切到她的特写，手持轻晃」）
+- scene：地点或时间的变化、光线
+- music / sound / silence：配乐的有无和性质、环境声、动作声、明显的沉默有多长
+- text：画面里出现的文字
+
+规矩：
+1. 只写有证据的。看不清、听不清、拿不准就照实写（「可能是…」「看不清他手里是什么」），保留歧义，不要替它选一个解释。
+2. 不写剧情摘要，不评价人物，不判断两人关系或谁对谁错，不解读这段的意义或象征。
+3. 人物：画面或对白里叫出了名字才用名字，否则用稳定的外观称呼（如「金发女人」「戴眼镜的男人」）。下面是前几段已用过的称呼，沿用：
+- 哈克：中年男子，深色短发微秃，身穿卡其棕色拉链针织开衫与浅色西裤，外貌神态略显神经质与焦虑。
+- 安妮：短发女人，哈克的妻子，身穿棕白相间花纹的高领毛衣与深色长裤，神情干练冷淡。
+- 弗兰克：年轻政治顾问/助理，深色厚刘海短发，身穿深灰色西装、浅色衬衫并系领带，进门时穿着双排扣深色大衣。
+- BBC制作人：BBC电台工作人员，中年男子，发际线后退，身穿深蓝色西装外套、浅蓝色衬衫系领带，坐在办公室桌前戴耳机或接电话。
+4. 下面是这一段的字幕，台词以它为准对时；字幕没有、但你听到/看到的话也要记。字幕有翻译错误时以原声为准并注明。
+[06:04] 一把手是吉姆 / 哈克 / 行政部的一 / Top tip for The Department of Administrative / Affairs isJimHacker.
+[06:08] 不儿 / 难道不是很年轻吗？ / Kenneth, isn't he on the young s / sideforaCabinet / post?
+[06:12] 是啊不过他已经快步入五十了 / Yes, well, he's in his late forties.
+[06:16] 不过这对于他来说绝对是一个飞跃 / .But it's certainly a jump up for him.
+[06:18] 话又说回来 这个部门最近 / On the otherhand, this department's been
+[06:21] 已经快成为政治坟墓了 / a bit of a political graveyard recently.
+[06:24] 01
+[06:26] NMA
+[06:26] NMK42
+[06:27] 30L
+[06:28] 10号宣布了一组 / A further group of Cabinet appointments
+[06:28] 10号宣布了一组 /  group of Cabinet appointments. / Afurther
+[06:28] 10号宣布了一 / 组 / A further group of Cabinet appointments
+[06:30] 新的内阁职位 / been announced from Number Ten. / hasnow-b
+[06:32] 吉姆 / 行政部大臣的职位 / 怡克 / Z / The post of the Ministry of Administrative / Affairs goes to Jim Hacker,
+[06:36] 原影子内阁农业大臣 / the former ShadowMinister for Agricultura.
+[06:46] 下午好 大臣 / 下午好 / Good afternoon,Minister. / Goodafternoon.
+[06:49] 内·伍列首席私人秘书 / 伯纳 / Bernard Wooley, Principal Private Secretary.
+[06:52] 普雷查德先生副私人秘书 / 劳埃德 / · / Mr. Lloyd Pritchard, Assistant Private Secretary.
+[06:55] 这是我的政治顾问.. / This is my political adviser..
+[06:57] 哦是的当然了威瑟尔先生 / Oh yes, of course, Mr. Weasel.
+[06:59] 埃瑟尔 / Wiesel.
+[07:10] (行政部)
+[07:12] 我是上届大臣的 / the Minister's Principal Private Secretary / Iwast
+[07:15] 首席私人秘书 / in the last goverment.
+[07:16] 不过如果你想.... / However if you...
+[07:18] 我相信你会胜任的 / I'm sure you'll be just the thing.
+[07:20] 非常感谢 大臣 您真是仁慈 / Thank you, Minister, / howkind.
+[07:22] 0000
+[07:24] 0000
+[07:25] 现在是去你的办公室 / 我们这是要去哪？ / Wherearewe allg / Youare / going to youroffice. / goingto?
+[07:26] 我们这是要去哪？ / 现在是去你的办公室 / Whereareweall / going to youroffice. / Youare / going to?
+[07:26] 现在是去你的办公室 / 我们这是要去哪？ / Where arewe allg / Youare / going to youroffice. / going to?
+[07:28] 我们这是要去哪？ / 现在是去你的办公室 / - Where are we all going to? / Youare / going to youroffice.
+[07:30] 弗兰克呢? / WhataboutFrank?
+[07:33] 弗兰克呢？ / 他会被安排好的 / He's being taken care of. / -Where'sFrank?
+[07:36] 你可以在这里等着吗？ / 这是等待室 / This is theWaiting Room. / Would you wait here?
+[07:36] 这是等待室 / 你可以在这里等着吗? / -This is theWaiting / Would you wait here? / Room.
+[07:37] 你可以在这里等着吗? / 这是等待室 / This is the Waiting Room. / Would you wait here?
+[07:38] HFLL用C五 / 我是吉姆·哈克的特别顺问 / I'mJimHacker'sadviser. / Precisely,sir.
+[07:42] 他现在有整个部门来做他顾问了 / He has a whole department to advise him.
+[07:44] 他需要我 / 当然了 / Ofcourse. / He needs me.
+[07:46] 不过在他叫你之前请在这里等着 / But until he sends foryou, please, wait.
+[07:52] 来杯雪利酒大臣？ / A sherry, Minister?
+[07:54] 吉姆 / Jim.
+[07:56] 峨鸡尾酒 / Oh Gin.
+[07:57] 不不吉姆吉姆叫我吉姆好了 / No, no, Jim, Jim. Call me Jim.
+
+
+输出 JSON：{"entries":[{"t":时间,"end":结束时间(可省),"type":类型,"who":人物(可省),"text":内容}...], "roster":[{"label":称呼,"look":外观要点}...]}

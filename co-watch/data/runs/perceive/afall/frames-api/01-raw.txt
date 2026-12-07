@@ -1,0 +1,207 @@
+{
+  "entries": [
+    {
+      "t": "01:29:00",
+      "type": "shot",
+      "text": "中景，桑德拉手拿白葡萄酒杯，站在屋内桌旁，视线看向画外萨穆埃尔的方向。"
+    },
+    {
+      "t": "01:29:03",
+      "type": "dialogue",
+      "text": "Nobody forces you to do anything.（没有人强迫你做任何事情。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:29:04",
+      "type": "action",
+      "text": "镜头切为侧面中景，桑德拉端着酒杯走向窗边的餐桌并在桌边坐下。"
+    },
+    {
+      "t": "01:29:06",
+      "type": "shot",
+      "text": "特写，逆光模糊人影晃动，转为倒酒和酒杯的近景特写。"
+    },
+    {
+      "t": "01:29:07",
+      "type": "dialogue",
+      "text": "Damn, are you serious?（该死的，你是认真的吗？）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:29:10",
+      "type": "dialogue",
+      "text": "I cut my workload in half to have more time...（我把工作量减半以获得更多时间……）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:29:14",
+      "type": "action",
+      "text": "酒瓶拿起，倒酒入杯，镜头持续近距离对准酒瓶与杯子。"
+    },
+    {
+      "t": "01:29:20",
+      "type": "dialogue",
+      "text": "Why do you refuse talking about it?（你为什么拒绝谈论它？）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:29:22",
+      "type": "shot",
+      "text": "双人中景，萨穆埃尔与桑德拉并排坐在桌前，萨穆埃尔微侧头，桑德拉边说边转头看他。"
+    },
+    {
+      "t": "01:29:26",
+      "type": "dialogue",
+      "text": "Because you are wrong. I don't owe you any time. I do my part.（因为你错了。我不欠你任何时间。我尽了我的一份力。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:29:30",
+      "type": "gaze",
+      "text": "萨穆埃尔转头正视桑德拉，眼神紧迫；桑德拉也直视着他回答。"
+    },
+    {
+      "t": "01:29:31",
+      "type": "dialogue",
+      "text": "Let's not take stock of life, please. Let's chill.（我们不要去估价生活，请。让我们冷静一下。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:29:43",
+      "type": "dialogue",
+      "text": "I love you.（我爱你。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:29:44",
+      "type": "expression",
+      "text": "桑德拉嘴角略收紧，说完后移开目光低头；萨穆埃尔仍盯着她。"
+    },
+    {
+      "t": "01:29:48",
+      "type": "action",
+      "text": "桑德拉站起身离开座位，缓步从窗边走过室内。"
+    },
+    {
+      "t": "01:29:54",
+      "type": "shot",
+      "text": "中景单人镜头，桑德拉回到桌前另一侧坐下，手扶着杯子。"
+    },
+    {
+      "t": "01:29:56",
+      "type": "dialogue",
+      "text": "When you decided teach Daniel at home, I told you to be careful. It's a beautiful and generous choice. I am grateful for that...（当你决定在家教丹尼尔时，我告诉过你要小心。这是一个美丽而慷慨的选择。对此我深表感激……）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:30:00",
+      "type": "action",
+      "text": "桑德拉端起酒杯抿了一口酒，然后放下酒杯继续说话。"
+    },
+    {
+      "t": "01:30:02",
+      "type": "dialogue",
+      "text": "What? Spending more time with my son? I'm happy with this choice.（什么？花更多时间陪伴我的儿子？我对这个选择很满意。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:30:08",
+      "type": "shot",
+      "text": "切至萨穆埃尔的单人中景，他身体前倾趴在桌上，目光紧盯着画外的桑德拉。"
+    },
+    {
+      "t": "01:30:15",
+      "type": "dialogue",
+      "text": "The relationship I don't have with him, to mean?（意思是，我和他没有的那种关系？）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:30:16",
+      "type": "shot",
+      "text": "切回桑德拉中景，她一边说话一边抬手比划，情绪显得有些激动。"
+    },
+    {
+      "t": "01:30:19",
+      "type": "dialogue",
+      "text": "- I did not say that. - No.（- 我没那么说过。 - 不。）",
+      "who": "萨穆埃尔、桑德拉"
+    },
+    {
+      "t": "01:30:26",
+      "type": "action",
+      "text": "全景/过肩视角，萨穆埃尔突然弯下身，头埋到桌下拾取物品，随后起身走向后方。"
+    },
+    {
+      "t": "01:30:30",
+      "type": "shot",
+      "text": "中景，桑德拉看着萨穆埃尔走动，眼神跟随着他。"
+    },
+    {
+      "t": "01:30:34",
+      "type": "shot",
+      "text": "切至萨穆埃尔的过肩侧逆光中景，他走到一侧立定，仰起头长舒了一口气。"
+    },
+    {
+      "t": "01:30:37",
+      "type": "dialogue",
+      "text": "I don't believe in the notion of reciprocity between couples. It's naive and frankly, depressing.（我不相信夫妻之间的互惠互利。这既天真，坦白说，又令人压抑。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:30:39",
+      "type": "dialogue",
+      "text": "That's right.（确实如此。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:30:40",
+      "type": "action",
+      "text": "萨穆埃尔转过身，双手撑在桌面上，倾身向前面对桑德拉坐下。"
+    },
+    {
+      "t": "01:30:44",
+      "type": "dialogue",
+      "text": "And I think discussing this is a waste of time, considering your mood, sincerely.（而且我认为讨论这个是浪费时间，坦白讲，考虑到你现在的心情。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:30:47",
+      "type": "dialogue",
+      "text": "All this blah-blah-blah and time passes.（所有这些喋喋不休，而时间在流逝。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:30:52",
+      "type": "dialogue",
+      "text": "could be spent in silence doing whatever you wanted, if you knew what you wanted.（完全可以在沉默中做任何你想做的事，如果你知道自己想要什么。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:30:56",
+      "type": "dialogue",
+      "text": "I want time to write. The same as you.（我想要时间写作。和你一样。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:30:58",
+      "type": "shot",
+      "text": "切至桑德拉中景特写，她面色凝重地看着萨穆埃尔。"
+    },
+    {
+      "t": "01:31:00",
+      "type": "dialogue",
+      "text": "Write.（写吧。）",
+      "who": "桑德拉"
+    }
+  ],
+  "roster": [
+    {
+      "label": "桑德拉",
+      "look": "金色短发，身穿浅紫粉色衬衫内搭白T恤"
+    },
+    {
+      "label": "萨穆埃尔",
+      "look": "灰色微鬈中发，穿酒红色针织毛衣"
+    }
+  ]
+}

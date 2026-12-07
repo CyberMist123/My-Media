@@ -1,0 +1,245 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "dialogue",
+      "text": "[原声] English is a meeting point. Don't blame me for this.",
+      "end": "1.6",
+      "who": "P1"
+    },
+    {
+      "t": "1.6",
+      "type": "dialogue",
+      "text": "[原声] But we live in France.",
+      "end": "3.2",
+      "who": "P2"
+    },
+    {
+      "t": "3.2",
+      "type": "dialogue",
+      "text": "[原声] That is our reality.",
+      "end": "4.8",
+      "who": "P2"
+    },
+    {
+      "t": "4.8",
+      "type": "dialogue",
+      "text": "[原声] Daniel hears a language that has nothing to do with his life, just because you imposed this on him, just like everything else.",
+      "end": "11.4",
+      "who": "P2"
+    },
+    {
+      "t": "11.4",
+      "type": "dialogue",
+      "text": "[原声] We're on your turf, all the time.",
+      "end": "13.4",
+      "who": "P2"
+    },
+    {
+      "t": "13.4",
+      "type": "dialogue",
+      "text": "[原声] Yeah, in your country!",
+      "end": "15.1",
+      "who": "P1"
+    },
+    {
+      "t": "15.7",
+      "type": "dialogue",
+      "text": "[原声] Every single day I have to accept that we live in your hometown.",
+      "end": "20.7",
+      "who": "P1"
+    },
+    {
+      "t": "20.7",
+      "type": "dialogue",
+      "text": "[原声] The people that you grew up with, they look down on me whenever I don't make the effort to smile at them.",
+      "end": "26.2",
+      "who": "P1"
+    },
+    {
+      "t": "27.3",
+      "type": "dialogue",
+      "text": "[原声] Don't you think me living here counts as meeting you on your turf?",
+      "end": "31.5",
+      "who": "P1"
+    },
+    {
+      "t": "31.5",
+      "type": "dialogue",
+      "text": "[原声] You never smile at anyone.",
+      "end": "33.9",
+      "who": "P2"
+    },
+    {
+      "t": "33.9",
+      "type": "dialogue",
+      "text": "[原声] Yeah. That's why you love me, right?",
+      "end": "36.5",
+      "who": "P1"
+    },
+    {
+      "t": "36.5",
+      "type": "dialogue",
+      "text": "[原声] Because if you wanted a dumb bitch who brings a hard time to his friends at the ski slopes, you'd have picked someone else.",
+      "end": "41.8",
+      "who": "P1"
+    },
+    {
+      "t": "47.0",
+      "type": "dialogue",
+      "text": "[原声] You really have no shame. That's a superpower.",
+      "end": "49.5",
+      "who": "P2"
+    },
+    {
+      "t": "49.5",
+      "type": "dialogue",
+      "text": "[原声] That allows you to see no one but yourself.",
+      "end": "52.2",
+      "who": "P2"
+    },
+    {
+      "t": "52.2",
+      "type": "dialogue",
+      "text": "[原声] I see you very clearly. I just don't see you as a victim.",
+      "end": "55.1",
+      "who": "P1"
+    },
+    {
+      "t": "56.3",
+      "type": "dialogue",
+      "text": "[原声] You impose your way of living, speaking, eating, even fucking.",
+      "end": "62.0",
+      "who": "P2"
+    },
+    {
+      "t": "62.0",
+      "type": "dialogue",
+      "text": "[原声] I could never get you to fuck any other way.",
+      "end": "64.2",
+      "who": "P2"
+    },
+    {
+      "t": "64.2",
+      "type": "dialogue",
+      "text": "[原声] Because you just expect me to follow your lead. That's your notion of what a couple is.",
+      "end": "68.2",
+      "who": "P2"
+    },
+    {
+      "t": "68.2",
+      "type": "dialogue",
+      "text": "[原声] I don't do this.",
+      "end": "69.7",
+      "who": "P2"
+    },
+    {
+      "t": "70.0",
+      "type": "dialogue",
+      "text": "[原声] I don't have a clue. I don't give a fuck about couples, really.",
+      "end": "74.2",
+      "who": "P1"
+    },
+    {
+      "t": "76.3",
+      "type": "dialogue",
+      "text": "[原声] So, you say I'm stopping you from fucking the way you want.",
+      "end": "81.9",
+      "who": "P1"
+    },
+    {
+      "t": "81.9",
+      "type": "dialogue",
+      "text": "[原声] Serious? Yes.",
+      "end": "83.5",
+      "who": "P2"
+    },
+    {
+      "t": "83.7",
+      "type": "dialogue",
+      "text": "[原声] Be honest. Who's been refusing to fuck since the accident?",
+      "end": "86.4",
+      "who": "P1"
+    },
+    {
+      "t": "86.5",
+      "type": "dialogue",
+      "text": "[原声] You know what I mean, before that.",
+      "end": "88.1",
+      "who": "P2"
+    },
+    {
+      "t": "88.1",
+      "type": "dialogue",
+      "text": "[原声] What have I already refused to do in sex?",
+      "end": "91.5",
+      "who": "P1"
+    },
+    {
+      "t": "94.1",
+      "type": "dialogue",
+      "text": "[原声] All.",
+      "end": "95.4",
+      "who": "P2"
+    },
+    {
+      "t": "96.7",
+      "type": "dialogue",
+      "text": "[原声] All. I still have to accept that you fuck other people.",
+      "end": "99.9",
+      "who": "P2"
+    },
+    {
+      "t": "99.9",
+      "type": "dialogue",
+      "text": "[原声] I do not fuck with anyone else.",
+      "end": "101.5",
+      "who": "P1"
+    },
+    {
+      "t": "101.8",
+      "type": "dialogue",
+      "text": "[原声] Don't deny it. Just once!",
+      "end": "103.4",
+      "who": "P2"
+    },
+    {
+      "t": "103.4",
+      "type": "dialogue",
+      "text": "[原声] And you cling to it to suffer!",
+      "end": "105.6",
+      "who": "P1"
+    },
+    {
+      "t": "105.6",
+      "type": "dialogue",
+      "text": "[原声] You cheated. Several times. You play the victim!",
+      "end": "109.1",
+      "who": "P2"
+    },
+    {
+      "t": "109.1",
+      "type": "dialogue",
+      "text": "[原声] I'm not a victim. I'm a man who's been cheated on, robbed and cheated on.",
+      "end": "114.0",
+      "who": "P2"
+    },
+    {
+      "t": "118.9",
+      "type": "dialogue",
+      "text": "[原声] I can live without sex, but not forever.",
+      "end": "122.3",
+      "who": "P2"
+    }
+  ],
+  "roster": [
+    {
+      "label": "P1",
+      "look": "female, short hair, glasses, light-colored shirt"
+    },
+    {
+      "label": "P2",
+      "look": "male, dark sweater, gray hair"
+    }
+  ]
+}

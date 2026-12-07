@@ -1,0 +1,100 @@
+你负责记录这一段影片中实际可见、可听的内容，供另一位观众按时间顺序观看。
+你的任务是提供具体感知，不替观众选择立场、理解人物或解释作品。
+
+【输入范围与时钟】
+这一段对应影片 16:00–18:00，长度 120 秒。
+附件是这一段的低清视频（含原声）。视频内 0 秒 = 影片 16:00。「t」「end」填视频内的秒数（数字字符串，如 "37.5"），范围 0–120。
+只记录附件包含的这一段，不调用作品知识补全。
+t 与 end 必须使用上述同一种时钟；end 是这条记录最后一个细节实际发生的时刻。
+一条包含先后动作、整句对白或持续变化的记录必须填写 end。
+不要把后面才发生的动作、才听全的句子或才确认的身份放进更早的记录。
+
+【证据边界】
+1. 每条 text 以来源开头：[画面]、[原声]、[字幕]。同一事件有多个来源时可写 [原声+画面]，但只有你确实获得这些来源时才能使用。
+2. 写看见、听见的具体样子。例如「嘴角一侧抬起，停了约一秒后呼气」，不要改写成「不屑、讽刺、释然」。
+   不写动机、关系结论、谁对谁错、象征、暗示、主题或观众应有的感受。对白中的人物判断照录，并明确它是人物说的话。
+3. 看不清就写看不清，听不清就保留缺口。不从随后拿着的物品倒推此前拿起的动作；不把两张静态画面之间可能发生的动作写成已经看见。
+4. 每条围绕一个事件或一次连续变化。对白按可定位的短语或短句拆分，保留打断、重叠、未说完、画外起声。不用一个起始时间承载后面十几秒的多个新事件。
+
+【人物】
+使用稳定人物编号 P1、P2……，并附简短外观。此前编号：
+- P26：深色中短卷发男性，穿灰身红袖七分袖插肩T恤、灰色长裤
+- P27：浅棕色短发男性，穿土黄色连帽卫衣、绿色长裤
+- P28：深色中短发男性，穿浅卡其色外套与蓝色牛仔裤，坐在天台办公椅上，手持蓝银色易拉罐
+- P29：浅棕色短发男性，穿浅米色长袖上衣与深蓝色长裤，坐在天台办公椅上，手持深色瓶子
+- P30：浅棕色短发男性，穿深绿色长袖上衣与深色裤子，坐在天台折叠椅上
+- P31：深色短发、深色肤色男性，穿红灰横条纹白色翻领长袖POLO衫
+- P32：齐肩棕色微卷长发、留络腮胡、戴眼镜男性，穿深色格子长袖衬衫内搭深红色T恤，手持棕色玻璃瓶
+- P33：浅棕色卷发男性，穿蓝色长袖扣子衬衫、卡其色长裤
+- P34：深色短发男性，穿深绿色无袖抓绒马甲（左胸有小标）、浅色格纹长袖衬衫、深灰色长裤
+只有本段画面文字或对白明确提供名字，且能确认对应人物时，才另写一条带时间的 text 或 dialogue，记录「编号—名字」的对应和来源；此前各条仍使用编号，不回填名字。
+名字出现但无法对应到人时，只记录出现了该名字。不要凭片名、演员外貌或作品常识识别人名。
+
+【记录内容】type 可用：
+dialogue：原话；外语保留原文并附中文。标明说话者是否确定、是否画外；语气写可听的音高、音量、重音、停顿。
+action：身体、手、物品、走位的实际变化。
+expression：眉、眼、嘴、下巴等实际可见变化。
+gaze：视线朝向；没有足够证据时不要确定在看谁。
+proximity：相对位置、朝向、靠近、后退、接触；不猜精确米数。
+shot：实际可见的景别、构图、机位、焦点、运动、切镜。
+scene：地点、光线或画面环境变化；不要直接命名为回忆、幻想或真相。
+music / sound / silence：实际听见的声音、进入退出、停顿；沉默要说明是无人说话还是所有声音停止。
+text：画面上确实可读的文字；与外部字幕分开。
+
+【连续性与密度】
+按时间顺序记录。每约十秒检查一次：对白、听者反应、动作、视线、空间、声音是否有遗漏。
+这是检查步骤，不是产出配额；没有可辨变化的类别不必硬写。发生了变化就具体记录；没有变化就不换词重复。
+不要用剧情概括句替代连续事件，也不要把每条记录扩成面面俱到的描述。
+【镜头细节】镜头发生变化时，记录能清楚辨认的拍法：人物在画面的位置、景别、前景遮挡、光线（方向、明暗、谁在暗处、冷暖）、焦点（谁实谁虚、是否转移）、机位和运动、剪辑节奏。
+只写这一镜新增或改变的部分；看不清的项目省略。不要解释这种拍法表达什么、象征什么或令观众产生什么感受。
+
+【参考字幕】
+下面字幕只作为待核对的辅助输入，可能有 OCR 错误、误译或时间偏移。时间已换成和你输出相同的时钟。
+[0.5–4.2] 真的  我  太好了 / Really? I... Wow. OK.
+[5.4–7.6] 松了口气  谢谢你  贾里德 / That is a relief, Jared. Thanks.
+[10.0–11.8] 幸亏有你在 / I'm...I'm glad you're around.
+[12.7–15.5] 再有派对时别忘了我就好 / Well, keep that in mind for future parties.
+[17.5–20.1] 说实话  有时我们会忘了你的存在 / Honestly, sometimes we forget you're here.
+[20.1–22.6] 到房子后边照公司全家福了  快出来 / You guys, company photo time out back. Let's go!
+[22.7–26.0] 吉尔弗约尔  别站中间 / Uh, Gilfoyle, OK, off to the center a little bit.
+[26.0–27.7] 你就爱当焦点  不不不 / Like your personality. No, no, no, no.
+[27.8–30.3] 迪尼希  别系扣子  你得邋遢点 / Dinesh, leave it unbuttoned. We want you to look like shit.
+[30.5–32.2] 要有"成名之前"的效果 / Makes for a better "before" photo.
+[32.3–33.7] 但你穿了西装外套 / But you're wearing a jacket.
+[34.3–36.1] 当然  因为我是天才营销大师 / Yeah, because I'm the genius marketer.
+[36.3–38.0] 跟你们这帮码农不一样 / I'm not a code freak like you guys.
+[38.0–41.9] 而且我配了凉鞋  所以还是很反传统的 / Besides, I'm wearing sandals so I am iconoclasting a little bit.
+[42.1–45.3] 很好  贾里德  你穿的什么破马甲 / Oh, good. Jared. Ugh. What the fuck is with that vest?
+[45.3–48.2] 你站这儿  这样就显得你是最后加入的 / Right over here. As if you're sort of a late addition
+[48.2–51.6] 可能并未亲身见证公司成立的伟大时刻 / that may not stick around for the entire duration of the company.
+[51.6–54.3] 然后理查德  你站这  我们的大明星 / And then, Richard. There you go. The man of the hour.
+[54.4–56.9] 很好  我们拍几张合照 / OK. We'll take a few like this,
+[57.3–60.1] 然后  我和理查德再单独合影 / and then... just Richard and I.
+[60.1–61.4] 因为到头来 / Because at the end of the day,
+[61.9–65.3] 人们只想看到董事会高层的尊容 / people only want to see a picture of the board members.
+[66.5–69.1] 这个  其实吧 / It... Actually, it's, um...
+[70.1–71.8] 你不会进董事会的 / you're not gonna be a board member.
+[72.2–73.2] 什么 / What?
+[75.7–77.7] 我的五年合同已经到了第三年 / I'm in year three of a five year deal
+[77.7–79.8] 马特  你还剩三年是吧 / and, Matt, you got what, like three years left?
+[80.0–82.2] 我们都被'互利'招募进来 / Yeah. We all got acquired by Hooli,
+[82.2–85.2] 当我们没法融入时  就没活干了 / when we didn't work out, none of us got reassigned.
+[85.2–89.6] 因为盖文认为在他的日式管理模式下 / Because Gavin believes in this Japanese form of management
+[89.6–93.3] 没活干就是最大的耻辱 / where not being assigned is the most shameful outcome.
+[95.8–97.6] 感觉是有点别扭 / Yeah, it does feel uncomfortable.
+[97.7–100.3] 看着吧  过个一两周  你就麻木了 / Nah. Give it a week or two, you'll get, like, numb to it.
+[100.5–102.1] 那你们还来上班干嘛 / Well, why are you guys still coming in?
+[102.2–104.0] 休憩并赚钱 / Rest and vest.
+[104.4–107.9] 对哈  为了得到全额补偿 / Oh... Because in order to fully vest your options,
+[107.9–110.6] 你们要待到合同结束 / you've gotta wait until your contracts are up.
+[110.6–112.5] -我懂了  -懂得够慢的 / - I get it. - You catch on slow.
+[113.0–114.4] 这里就是你的归属 / You'll fit right in here.
+[114.5–115.4] 吃饭吧 / Lunch?
+[115.4–117.5] 艾尔卡米诺那边的阿贝家如何  我开车 / Arby's on El Camino? I'll drive. / [著名三明治连锁店]
+[117.8–119.6] 别  走着去吧  走着更慢 / No, let's walk. It'll take longer.
+[119.9–121.5] 总得找点事做  对吧 / Gotta do something to fill the day, right?
+有音轨时：以可辨原声确定实际说了什么、何时说；字幕与原声冲突时保留两者差异和不确定性，不强行拼成一句。
+连续多句明显对不上时，注明「参考字幕可能错位」，不要跟随字幕移动画面事件。
+
+输出 JSON，不附前言：{"entries":[{"t":"时间","end":"结束时间","type":"类型","who":"人物编号或空字符串","text":"[来源] 具体记录"}],
+"roster":[{"label":"P1","look":"用于继续识别的外观；不写心理、关系或未经确认的名字"}]}

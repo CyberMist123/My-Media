@@ -1,0 +1,952 @@
+{
+ "version": 2,
+ "clip": "ym",
+ "title": "是，大臣 S01E01《透明政府》",
+ "mode": "video",
+ "backend": "api",
+ "model": "gemini-3.5-flash-lite",
+ "rich": false,
+ "cine": true,
+ "start": 0,
+ "end": 600,
+ "entries": [
+  {
+   "t": 0.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 夜晚，全黑镜头。"
+  },
+  {
+   "t": 1.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 夜间外观，一栋建筑的阳台上站着一群人，正中间的人手持话筒说话。"
+  },
+  {
+   "t": 2.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] 21,793 votes."
+  },
+  {
+   "t": 14.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 镜头切近，阳台上的人鼓掌、握手。"
+  },
+  {
+   "t": 19.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "[画面] P1（微胖，卷发，穿呢子西装和围巾）举起右手挥手致意，微笑着张嘴。"
+  },
+  {
+   "t": 22.0,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "[画面] 转换为黑白线条动画，画中人物模仿P1挥手。"
+  },
+  {
+   "t": 25.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "[字幕] YES MINISTER"
+  },
+  {
+   "t": 43.5,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "[字幕] OPEN GOVERNMENT"
+  },
+  {
+   "t": 47.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 室内场景，一张桌子上放着黑色老式电话机，右侧背景中P1坐在一旁。"
+  },
+  {
+   "t": 55.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] I haven't had a call yet."
+  },
+  {
+   "t": 57.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] Who from?"
+  },
+  {
+   "t": 58.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] Our new Prime Minister."
+  },
+  {
+   "t": 120.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] 我是个不准闹情绪的政治家的妻子"
+  },
+  {
+   "t": 123.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] 一个快乐的无忧无虑的政治家的妻子"
+  },
+  {
+   "t": 126.0,
+   "end": null,
+   "type": "action",
+   "who": "P2",
+   "text": "[画面] P2跪在茶几旁翻找地上的物品，P1坐在左侧单人沙发上端着茶杯饮茶"
+  },
+  {
+   "t": 128.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 你在找什么？ / 烟 我一根都找不到"
+  },
+  {
+   "t": 131.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 看看烟盒"
+  },
+  {
+   "t": 132.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] 是空的"
+  },
+  {
+   "t": 133.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 吃片安定药"
+  },
+  {
+   "t": 134.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] 我找不到安定片所以我才找烟"
+  },
+  {
+   "t": 139.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] 哦吉姆我受够了你能不能出去买点？"
+  },
+  {
+   "t": 143.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 抱歉我可不敢离开电话"
+  },
+  {
+   "t": 146.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] 听着如果首相想让你进什么愚蠢内阁的话..."
+  },
+  {
+   "t": 149.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] 他就一定会再给你打的或者你可以给他打"
+  },
+  {
+   "t": 151.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 关键是我发起过反对首相任职的运动"
+  },
+  {
+   "t": 155.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 如果我出去了谁知道呢 / 我可以转话"
+  },
+  {
+   "t": 157.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] 我可以转话"
+  },
+  {
+   "t": 159.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "[原声] 电话铃声响起"
+  },
+  {
+   "t": 161.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 来了"
+  },
+  {
+   "t": 161.5,
+   "end": null,
+   "type": "action",
+   "who": "P1",
+   "text": "[画面] P1迅速起身快步走向左侧书桌接起电话"
+  },
+  {
+   "t": 164.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 你好是的请讲"
+  },
+  {
+   "t": 166.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 哦是你啊迈克尔..."
+  },
+  {
+   "t": 169.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 我还没接到电话呢你接到了吗?"
+  },
+  {
+   "t": 171.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 比尔接到电话了？"
+  },
+  {
+   "t": 172.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 他得到什么差事了？欧洲?"
+  },
+  {
+   "t": 175.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 比尔得了欧洲 幸运的欧洲"
+  },
+  {
+   "t": 176.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] 幸运的欧洲"
+  },
+  {
+   "t": 178.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 他连英语都说不好 / 比尔会说法语吗？"
+  },
+  {
+   "t": 182.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 我一有消息就给你打过去好的再见"
+  },
+  {
+   "t": 186.0,
+   "end": null,
+   "type": "action",
+   "who": "P1",
+   "text": "[画面] P1放下电话，转身走回沙发坐下"
+  },
+  {
+   "t": 191.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 祷告吧"
+  },
+  {
+   "t": 192.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "[原声] 电话铃声再次响起"
+  },
+  {
+   "t": 192.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 你好 是的 请讲"
+  },
+  {
+   "t": 195.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 气暖部"
+  },
+  {
+   "t": 199.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 上帝啊那都是几周前的事了"
+  },
+  {
+   "t": 202.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 你不介意的话我在等一个很重要的电话"
+  },
+  {
+   "t": 206.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 听着弗兰克林昨天有一个选举"
+  },
+  {
+   "t": 210.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 哦你投的是另一方是吗?"
+  },
+  {
+   "t": 213.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 你居然能在正确的日期找到投票点？"
+  },
+  {
+   "t": 217.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 带着两个助手来回跑了三次找空位？"
+  },
+  {
+   "t": 220.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 听着弗兰克林先生...事实上弗兰克林"
+  },
+  {
+   "t": 222.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 我才不关心整个取暖系统会不会垮掉"
+  },
+  {
+   "t": 225.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 我必须要挂电话了再见"
+  },
+  {
+   "t": 228.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] 他们现在不会过来"
+  },
+  {
+   "t": 230.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 如果我去了消费者事务部他们就会来了"
+  },
+  {
+   "t": 233.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 你好？"
+  },
+  {
+   "t": 235.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 喂？喂？"
+  },
+  {
+   "t": 237.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] 亲爱的是门铃响"
+  },
+  {
+   "t": 240.0,
+   "end": 242.0,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 应该是弗兰克 / It'll be Frank."
+  },
+  {
+   "t": 246.0,
+   "end": 248.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] 门被打开，穿棕色呢子大衣的男子进入房间"
+  },
+  {
+   "t": 247.0,
+   "end": 249.0,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声] 你知道马丁得了外交部吗？"
+  },
+  {
+   "t": 249.0,
+   "end": 251.0,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声] 真的吗？杰克得了卫生部弗雷德得了资源部"
+  },
+  {
+   "t": 251.5,
+   "end": 254.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] 有人得了大脑吗？你是说教育部吗？"
+  },
+  {
+   "t": 256.0,
+   "end": 258.5,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 剩下什么了？我还有什么？韵律？"
+  },
+  {
+   "t": 261.0,
+   "end": 265.0,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 弗兰克，我一点消息都没有，一点也不奇怪"
+  },
+  {
+   "t": 265.5,
+   "end": 271.0,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 我的职业开始走下坡路，因为首相打不进我的电话"
+  },
+  {
+   "t": 272.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "[原声] 电话铃声响起"
+  },
+  {
+   "t": 274.0,
+   "end": 275.0,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 你接吧，亲爱的"
+  },
+  {
+   "t": 279.0,
+   "end": 281.0,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] 你好，这是BBC"
+  },
+  {
+   "t": 281.0,
+   "end": 285.0,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] 不知哈克先生是否愿意在今天下午接受我们的PM节目的采访？"
+  },
+  {
+   "t": 286.0,
+   "end": 288.0,
+   "type": "action",
+   "who": "P1",
+   "text": "[画面] P1迅速冲向电话并抢过话筒"
+  },
+  {
+   "t": 288.5,
+   "end": 289.5,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 这是吉姆·哈克"
+  },
+  {
+   "t": 290.0,
+   "end": 292.0,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] 你今天下午有空吗？"
+  },
+  {
+   "t": 292.5,
+   "end": 294.0,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 是的，什么时间都可以"
+  },
+  {
+   "t": 295.0,
+   "end": 298.0,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] 我们可以采访你吗？我一直在等您的电话"
+  },
+  {
+   "t": 300.0,
+   "end": 302.0,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] 你认为你会得到什么职位？"
+  },
+  {
+   "t": 303.0,
+   "end": 304.5,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 请您再说一遍？"
+  },
+  {
+   "t": 306.5,
+   "end": 308.5,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] 你觉得你可能会得到哪个职位？"
+  },
+  {
+   "t": 309.5,
+   "end": 311.5,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 这不是我决定的事啊，应该是你告诉我"
+  },
+  {
+   "t": 312.0,
+   "end": 315.0,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] 什么？这不是我决定的事啊"
+  },
+  {
+   "t": 316.0,
+   "end": 319.0,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 应该是PM决定的，你是PM办公室的…"
+  },
+  {
+   "t": 320.0,
+   "end": 323.5,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 哦我知道了，是BBC的PM办公室"
+  },
+  {
+   "t": 324.0,
+   "end": 327.5,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 多傻的误会啊，是的，是的，再见"
+  },
+  {
+   "t": 330.5,
+   "end": 332.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] 我试着告诉过你了"
+  },
+  {
+   "t": 334.0,
+   "end": 335.5,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 你去接这该死的东西"
+  },
+  {
+   "t": 338.0,
+   "end": 341.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] 你好……我是哈克夫人"
+  },
+  {
+   "t": 342.5,
+   "end": 345.5,
+   "type": "dialogue",
+   "who": "P5",
+   "text": "[原声] 我是安妮，哦恭喜您，「首相」"
+  },
+  {
+   "t": 347.0,
+   "end": 348.0,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 给我电话"
+  },
+  {
+   "t": 349.0,
+   "end": 351.5,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 你好……是的，首相"
+  },
+  {
+   "t": 352.5,
+   "end": 357.5,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] 当然了，是的，我……好的，我会坐下一班火车的"
+  },
+  {
+   "t": 363.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 全景，车站站台，P1穿呢子西装与围巾，P3穿棕色大衣，两人并行向前走，周围有其他行人和列车"
+  },
+  {
+   "t": 364.0,
+   "end": 367.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] Top tip for The Department of Administrative Affairs is Jim Hacker."
+  },
+  {
+   "t": 368.0,
+   "end": 371.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] Kenneth, isn't he on the young side for a Cabinet post?"
+  },
+  {
+   "t": 372.5,
+   "end": 375.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] Yes, well, he's in his late forties."
+  },
+  {
+   "t": 376.0,
+   "end": 378.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] But it's certainly a jump up for him."
+  },
+  {
+   "t": 378.5,
+   "end": 383.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] On the other hand, this department's been a bit of a political graveyard recently."
+  },
+  {
+   "t": 406.5,
+   "end": 408.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] Good afternoon, Minister. - Good afternoon."
+  },
+  {
+   "t": 480.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 中景，木质墙面与深色大门，地面铺浅色地毯，右侧有办公桌与台灯"
+  },
+  {
+   "t": 480.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "[画面] P1穿着深色西装，站在门边微笑"
+  },
+  {
+   "t": 481.0,
+   "end": 484.0,
+   "type": "action",
+   "who": "P1-伯拿",
+   "text": "0.0"
+  },
+  {
+   "t": 481.0,
+   "end": 484.5,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] \"Well, I think if it was all the same to you, I would prefer to call you Minister, Minister.\""
+  },
+  {
+   "t": 481.5,
+   "end": 484.0,
+   "type": "action",
+   "who": "",
+   "text": "[画面] P1转身走向桌子旁拿起一个小瓶和酒杯"
+  },
+  {
+   "t": 485.0,
+   "end": 486.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] \"Minister, Minister?\""
+  },
+  {
+   "t": 485.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切到P2的上半身特写，身穿深色西装内搭白色衬衫与领带"
+  },
+  {
+   "t": 487.0,
+   "end": 488.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] \"Oh, quite, quite. I see what you mean.\""
+  },
+  {
+   "t": 488.5,
+   "end": 491.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] \"Does that mean I have to call you Private Secretary, Private Secretary?\""
+  },
+  {
+   "t": 492.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切回全景，P1端着酒杯走回房间中央"
+  },
+  {
+   "t": 492.5,
+   "end": 493.5,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] \"No, do call me Bernard.\""
+  },
+  {
+   "t": 493.5,
+   "end": 494.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] \"Thank you, Bernard.\""
+  },
+  {
+   "t": 495.0,
+   "end": 497.5,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] \"You're most welcome. Your health, Minister.\""
+  },
+  {
+   "t": 496.0,
+   "end": 498.0,
+   "type": "action",
+   "who": "",
+   "text": "[画面] P1将手中的酒杯递给P2"
+  },
+  {
+   "t": 497.5,
+   "end": 499.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] \"Your health, Minister.\""
+  },
+  {
+   "t": 498.5,
+   "end": 499.5,
+   "type": "action",
+   "who": "",
+   "text": "[画面] 两人同时举杯饮酒"
+  },
+  {
+   "t": 500.0,
+   "end": 501.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] \"Well, what now?\""
+  },
+  {
+   "t": 502.5,
+   "end": 505.0,
+   "type": "action",
+   "who": "",
+   "text": "[画面] P3从背景的门走进房间，手里拿着文件夹"
+  },
+  {
+   "t": 503.5,
+   "end": 508.5,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] \"Minister, allow me to present Sir Humphrey Appleby...\""
+  }
+ ],
+ "chunks": [
+  {
+   "chunk": 0,
+   "t0": 0,
+   "dur": 120,
+   "files": [
+    "v_0.mp4"
+   ],
+   "in": 13498,
+   "audio_in": 3000,
+   "out": 655,
+   "usd": 0.00569,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 12,
+   "dropped": 1,
+   "gaps": [
+    [
+     58.0,
+     120
+    ]
+   ],
+   "secs": 7.5
+  },
+  {
+   "chunk": 1,
+   "t0": 120,
+   "dur": 120,
+   "files": [
+    "v_120.mp4"
+   ],
+   "in": 13973,
+   "audio_in": 3000,
+   "out": 2551,
+   "usd": 0.01057,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 46,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 11.3
+  },
+  {
+   "chunk": 2,
+   "t0": 240,
+   "dur": 120,
+   "files": [
+    "v_240.mp4"
+   ],
+   "in": 13447,
+   "audio_in": 3000,
+   "out": 1699,
+   "usd": 0.00828,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 32,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 9.1
+  },
+  {
+   "chunk": 3,
+   "t0": 360,
+   "dur": 120,
+   "files": [
+    "v_360.mp4"
+   ],
+   "in": 13495,
+   "audio_in": 3000,
+   "out": 655,
+   "usd": 0.00569,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 7,
+   "dropped": 0,
+   "gaps": [
+    [
+     378.5,
+     406.5
+    ],
+    [
+     406.5,
+     480
+    ]
+   ],
+   "secs": 7.0
+  },
+  {
+   "chunk": 4,
+   "t0": 480,
+   "dur": 120,
+   "files": [
+    "v_480.mp4"
+   ],
+   "in": 13828,
+   "audio_in": 3000,
+   "out": 1273,
+   "usd": 0.00733,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 19,
+   "dropped": 0,
+   "gaps": [
+    [
+     503.5,
+     600
+    ]
+   ],
+   "secs": 8.0
+  }
+ ],
+ "roster": [
+  {
+   "label": "P1",
+   "look": "微胖，卷发，穿呢子西装与围巾"
+  },
+  {
+   "label": "P2",
+   "look": "短发，穿深色西装与领带"
+  },
+  {
+   "label": "P3",
+   "look": "短发，穿深色西装，手持文件夹"
+  }
+ ],
+ "complete": true
+}

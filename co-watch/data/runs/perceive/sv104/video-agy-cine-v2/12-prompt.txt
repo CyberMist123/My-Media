@@ -1,0 +1,93 @@
+你负责记录这一段影片中实际可见、可听的内容，供另一位观众按时间顺序观看。
+你的任务是提供具体感知，不替观众选择立场、理解人物或解释作品。
+
+【输入范围与时钟】
+这一段对应影片 24:00–26:00，长度 120 秒。
+附件是这一段的低清视频（含原声）。视频内 0 秒 = 影片 24:00。「t」「end」填视频内的秒数（数字字符串，如 "37.5"），范围 0–120。
+只记录附件包含的这一段，不调用作品知识补全。
+t 与 end 必须使用上述同一种时钟；end 是这条记录最后一个细节实际发生的时刻。
+一条包含先后动作、整句对白或持续变化的记录必须填写 end。
+不要把后面才发生的动作、才听全的句子或才确认的身份放进更早的记录。
+
+【证据边界】
+1. 每条 text 以来源开头：[画面]、[原声]、[字幕]。同一事件有多个来源时可写 [原声+画面]，但只有你确实获得这些来源时才能使用。
+2. 写看见、听见的具体样子。例如「嘴角一侧抬起，停了约一秒后呼气」，不要改写成「不屑、讽刺、释然」。
+   不写动机、关系结论、谁对谁错、象征、暗示、主题或观众应有的感受。对白中的人物判断照录，并明确它是人物说的话。
+3. 看不清就写看不清，听不清就保留缺口。不从随后拿着的物品倒推此前拿起的动作；不把两张静态画面之间可能发生的动作写成已经看见。
+4. 每条围绕一个事件或一次连续变化。对白按可定位的短语或短句拆分，保留打断、重叠、未说完、画外起声。不用一个起始时间承载后面十几秒的多个新事件。
+
+【人物】
+使用稳定人物编号 P1、P2……，并附简短外观。此前编号：
+- P33：浅棕色卷发男性，穿蓝色圆领长袖卫衣内搭浅灰色扣子衬衫；开场穿灰色长裤与黑色运动鞋，在洗手间内脱去长裤和鞋仅穿黑白格纹平角内裤和白色袜子，结尾换穿卡其色长裤与黑色运动鞋；本段对白中被称为 Richard（理查德）
+- P34：深色短发男性，穿浅蓝白细格纹长袖扣子衬衫内搭白T恤、棕色皮鞋；前中段穿卡其色长裤，结尾换穿深灰色长裤；本段对白中自称并被称为 Jared（贾里德）
+- P38：深色长发女性，穿深蓝色上衣
+只有本段画面文字或对白明确提供名字，且能确认对应人物时，才另写一条带时间的 text 或 dialogue，记录「编号—名字」的对应和来源；此前各条仍使用编号，不回填名字。
+名字出现但无法对应到人时，只记录出现了该名字。不要凭片名、演员外貌或作品常识识别人名。
+
+【记录内容】type 可用：
+dialogue：原话；外语保留原文并附中文。标明说话者是否确定、是否画外；语气写可听的音高、音量、重音、停顿。
+action：身体、手、物品、走位的实际变化。
+expression：眉、眼、嘴、下巴等实际可见变化。
+gaze：视线朝向；没有足够证据时不要确定在看谁。
+proximity：相对位置、朝向、靠近、后退、接触；不猜精确米数。
+shot：实际可见的景别、构图、机位、焦点、运动、切镜。
+scene：地点、光线或画面环境变化；不要直接命名为回忆、幻想或真相。
+music / sound / silence：实际听见的声音、进入退出、停顿；沉默要说明是无人说话还是所有声音停止。
+text：画面上确实可读的文字；与外部字幕分开。
+
+【连续性与密度】
+按时间顺序记录。每约十秒检查一次：对白、听者反应、动作、视线、空间、声音是否有遗漏。
+这是检查步骤，不是产出配额；没有可辨变化的类别不必硬写。发生了变化就具体记录；没有变化就不换词重复。
+不要用剧情概括句替代连续事件，也不要把每条记录扩成面面俱到的描述。
+【镜头细节】镜头发生变化时，记录能清楚辨认的拍法：人物在画面的位置、景别、前景遮挡、光线（方向、明暗、谁在暗处、冷暖）、焦点（谁实谁虚、是否转移）、机位和运动、剪辑节奏。
+只写这一镜新增或改变的部分；看不清的项目省略。不要解释这种拍法表达什么、象征什么或令观众产生什么感受。
+
+【参考字幕】
+下面字幕只作为待核对的辅助输入，可能有 OCR 错误、误译或时间偏移。时间已换成和你输出相同的时钟。
+[0.0–1.3] 没有  更糟了 / Nope. Worse.
+[3.3–4.6] 理查德  如果你要为自己负责 / Richard, you're gonna listen to me
+[4.6–5.7] 那就听我说完 / if you know what's good for you.
+[5.7–8.8] -埃利希  -也许成为董事会成员 / - Erlich. - I may have been wrong about being a board member
+[8.8–10.1] 还有成为我们之间的史蒂夫·乔布斯 / and I may be wrong about
+[10.1–12.1] 都是我想错了 / being the Steve Jobs in our relationship.
+[12.1–15.1] 但我很确定  你就是史蒂夫·沃兹尼亚克 / But I do know this, you are the Steve Wozniak.
+[15.1–18.2] 而沃兹不应该单独参加这样的会议 / And no Woz should go into a meeting like that alone.
+[18.8–20.0] -不  事实上  -所以 / - No. Actually... - So if
+[20.0–23.3] 让我陪你进去  我不说话 / you'll just let me come in, then I won't speak.
+[23.3–25.6] 我只是认为需要有个真心支持你的人 / And I just think you should have somebody in there
+[25.6–27.4] 陪你一起去开会 / who will actually have your back.
+[29.0–31.7] 好的  我  埃利希  我希望你陪我开会 / OK. No, I... Erlich, I want you to be in there.
+[32.1–33.4] 好的  等等  什么 / OK... Wait, what?
+[33.4–34.8] 是的  我还需要你来讲解 / Yes, and I need you to do all the talking.
+[34.8–35.7] 因为我觉得如果我来讲 / Because I feel like if I
+[35.7–37.6] 我会吐在彼得·格里高利身上 / do I'm gonna puke all over Peter Gregory.
+[37.6–39.9] 好  好的 / Oh, OK. Wow.
+[40.3–42.2] 比我想的容易  全部都由我讲 / That was easier than I... All the talking?
+[42.9–44.6] 埃利希  你也来啦 / Oh, Erlich, you're here too?
+[45.4–47.4] 好了  进来吧伙计们 / OK. Come on in, guys.
+[47.4–48.6] 我想我还是留在这吧 / Um, I'm going to stay here, I think.
+[48.6–49.7] 因为我看起来怪怪的 / Because I look absurd.
+[51.8–53.3] 是的  好吧 / Yeah. Yeah, OK.
+[54.0–56.9] -所以你打算怎么说  -我不知道 / - So what are you going to say? - Fuck, I don't know.
+[64.0–66.8] 现在的用户需要能即时访问 / Today's user wants access to all of their files
+[66.8–69.3] 他们所有设备里的所有文件 / from all their devices instantly.
+[69.5–71.4] 所以云功能才会这么火爆 / That's why cloud-based is the Holy Grail.
+[71.8–73.4] '碉堡盒'已经先声夺人了 / Now Dropbox is winning,
+[73.8–75.9] 但在声音和视频文件方面 / but when it comes to audio and video files,
+[75.9–78.2] 它瞬间就变成了'弱爆盒' / they might as well be called Dripbox.
+[80.4–83.0] 使用我们的平台  '魔笛手'的用户 / Using our platform, Pied Piper users
+[83.0–85.9] 可以将他们的所有文件 / would be able to compress all their files
+[86.0–89.8] 压缩至可以瞬间获取的大小 / to the point where they truly can access them instantly.
+[90.5–91.7] 我们控制渠道 / We control the pipe,
+[92.5–93.5] 他们放心使用 / they just use it.
+[94.3–96.7] 这就是理查德·亨德里克斯脑中的公司愿景 / That's the vision in Richard Hendricks' head.
+[107.0–108.0] 有趣 / Sure.
+[109.3–110.4] 听起来不错 / Sounds fine.
+[111.5–116.0] 我收到了一封罗恩·拉弗兰梅发来的邮件 / Oh, I received an email from Ron LaFlamme
+[116.2–119.1] 上面说这位先生 / saying that this gentleman
+[119.6–121.8] 将会成为第三位董事会成员 / is going to be our third board member?
+有音轨时：以可辨原声确定实际说了什么、何时说；字幕与原声冲突时保留两者差异和不确定性，不强行拼成一句。
+连续多句明显对不上时，注明「参考字幕可能错位」，不要跟随字幕移动画面事件。
+
+输出 JSON，不附前言：{"entries":[{"t":"时间","end":"结束时间","type":"类型","who":"人物编号或空字符串","text":"[来源] 具体记录"}],
+"roster":[{"label":"P1","look":"用于继续识别的外观；不写心理、关系或未经确认的名字"}]}

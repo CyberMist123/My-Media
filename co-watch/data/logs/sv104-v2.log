@@ -1,0 +1,15 @@
+{"chunk": 0, "t0": 0, "dur": 120, "files": ["v_0.mp4"], "in": 49485, "out": 7928, "usd": 0, "status": "SUCCESS", "ok": true, "n": 37, "dropped": 0, "gaps": [], "secs": 98.2}
+{"chunk": 1, "t0": 120, "dur": 120, "files": ["v_120.mp4"], "in": 30841, "out": 13142, "usd": 0, "status": "SUCCESS", "ok": true, "n": 41, "dropped": 0, "gaps": [], "secs": 100.9}
+{"chunk": 2, "t0": 240, "dur": 120, "files": ["v_240.mp4"], "in": 31435, "out": 13391, "usd": 0, "status": "SUCCESS", "ok": true, "n": 40, "dropped": 0, "gaps": [], "secs": 108.1}
+{"chunk": 3, "t0": 360, "dur": 120, "files": ["v_360.mp4"], "in": 30900, "out": 11251, "usd": 0, "status": "SUCCESS", "ok": true, "n": 38, "dropped": 0, "gaps": [], "secs": 104.1}
+{"chunk": 4, "t0": 480, "dur": 120, "files": ["v_480.mp4"], "in": 36037, "out": 13642, "usd": 0, "status": "SUCCESS", "ok": true, "n": 44, "dropped": 0, "gaps": [], "secs": 125.3}
+{"chunk": 5, "t0": 600, "dur": 120, "files": ["v_600.mp4"], "in": 37097, "out": 13679, "usd": 0, "status": "SUCCESS", "ok": true, "n": 38, "dropped": 0, "gaps": [], "secs": 122.9}
+{"chunk": 6, "t0": 720, "dur": 120, "files": ["v_720.mp4"], "in": 34553, "out": 15427, "usd": 0, "status": "SUCCESS", "ok": true, "n": 48, "dropped": 0, "gaps": [], "secs": 116.4}
+{"chunk": 7, "t0": 840, "dur": 120, "files": ["v_840.mp4"], "in": 49935, "out": 12225, "usd": 0, "status": "SUCCESS", "ok": true, "n": 39, "dropped": 0, "gaps": [], "secs": 93.9}
+{"chunk": 8, "t0": 960, "dur": 120, "files": ["v_960.mp4"], "in": 31390, "out": 13555, "usd": 0, "status": "SUCCESS", "ok": true, "n": 37, "dropped": 0, "gaps": [], "secs": 98.1}
+{"chunk": 9, "t0": 1080, "dur": 120, "files": ["v_1080.mp4"], "in": 21099, "out": 8037, "usd": 0, "status": "SUCCESS", "ok": true, "n": 53, "dropped": 0, "gaps": [], "secs": 89.2}
+{"chunk": 10, "t0": 1200, "dur": 120, "files": ["v_1200.mp4"], "in": 17820, "out": 12864, "usd": 0, "status": "SUCCESS", "ok": true, "n": 36, "dropped": 0, "gaps": [], "secs": 111.3}
+{"chunk": 11, "t0": 1320, "dur": 120, "files": ["v_1320.mp4"], "in": 17715, "out": 13384, "usd": 0, "status": "SUCCESS", "ok": true, "n": 35, "dropped": 0, "gaps": [], "secs": 107.1}
+{"chunk": 12, "t0": 1440, "dur": 120, "files": ["v_1440.mp4"], "in": 34809, "out": 10487, "usd": 0, "status": "SUCCESS", "ok": true, "n": 36, "dropped": 0, "gaps": [], "secs": 89.9}
+{"chunk": 13, "t0": 1560, "dur": 120, "files": ["v_1560.mp4"], "in": 15523, "out": 10322, "usd": 0, "status": "SUCCESS", "ok": true, "n": 35, "dropped": 0, "gaps": [[1641.2, 1680]], "secs": 84.3}
+{"chunk": 14, "t0": 1680, "dur": 30, "files": ["v_1680.mp4"], "in": 5579, "out": 2687, "usd": 0, "status": "SUCCESS", "ok": true, "n": 12, "dropped": 0, "gaps": [], "secs": 44.4}

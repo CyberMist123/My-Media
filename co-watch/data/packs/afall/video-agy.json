@@ -1,0 +1,2111 @@
+{
+ "version": 1,
+ "clip": "afall",
+ "title": "坠落的审判（Anatomie d'une chute, 2023）",
+ "mode": "video",
+ "backend": "agy",
+ "model": "gemini-4-neon-low",
+ "start": 5220,
+ "end": 5850,
+ "entries": [
+  {
+   "t": 5220.0,
+   "end": 5222.5,
+   "type": "shot",
+   "who": "",
+   "text": "画面从一台显示绿色音频波形条跳动的电脑显示器切至中景：一位戴粗框眼镜、穿黑色法袍配白色领巾的年轻女书记员坐在木质护墙板前，双手放在笔记本电脑键盘上，目视屏幕。"
+  },
+  {
+   "t": 5220.0,
+   "end": 5223.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "画外音（带轻微室内混响的录音，英文，女声 Sandra）：\"...to organize yourself differently. I'm not going to cancel.\"（……以不同的方式安排自己。我不会取消。）语速平稳。"
+  },
+  {
+   "t": 5223.0,
+   "end": 5225.5,
+   "type": "shot",
+   "who": "",
+   "text": "切至仰拍中景，法庭墙上悬挂着两块大屏幕，右侧屏幕完整入画，显示法语字幕转录文件。"
+  },
+  {
+   "t": 5223.0,
+   "end": 5225.5,
+   "type": "text",
+   "who": "",
+   "text": "屏幕顶部标题：「TRADUCTION DE L'ÉCHANGE ENTRE M. MALESKI ET MME VOYTER / DU 04 MARS 2018」（2018年3月4日马莱斯基先生与沃伊特女士对话译文），下方依次列出「SANDRA :」与「SAMUEL :」的法语对白。"
+  },
+  {
+   "t": 5223.0,
+   "end": 5228.0,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "录音男声（Samuel，英文）紧接着女声响起：\"How am I supposed to get organized differently on my own? You know we have to plan things together.\"（我一个人怎么重新安排？你知道我们得一起计划事情。）语气略显急促。"
+  },
+  {
+   "t": 5226.0,
+   "end": 5230.0,
+   "type": "shot",
+   "who": "",
+   "text": "切至法庭旁听席正面全景，木质长椅上坐满观众，面向镜头方向安静聆听，几乎无人走动。"
+  },
+  {
+   "t": 5228.0,
+   "end": 5230.0,
+   "type": "sound",
+   "who": "",
+   "text": "录音中传出清晰的餐具碰撞声与轻微翻动杂音，持续约两秒。"
+  },
+  {
+   "t": 5230.0,
+   "end": 5235.5,
+   "type": "shot",
+   "who": "",
+   "text": "切至法庭后方全景，越过旁听席拍向法官席，正中墙面挂着巨幅古典风格壁画，左右两侧墙上各挂一块显示转录文字的屏幕。前排有人起身或微微侧身。"
+  },
+  {
+   "t": 5230.0,
+   "end": 5233.0,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "录音男声（Samuel）：\"I'm not just going to leave Daniel alone because you're off doing your own thing.\"（我不会因为你要去做自己的事就把丹尼尔一个人留下。）"
+  },
+  {
+   "t": 5233.0,
+   "end": 5235.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "录音女声（Sandra）语速较快地接话：\"Leave him with Monica, what's the big deal?\"（把他留给莫妮卡，有什么大不了的？）"
+  },
+  {
+   "t": 5236.0,
+   "end": 5244.5,
+   "type": "shot",
+   "who": "",
+   "text": "切至被告席与律师席中景：Sandra 穿深色西装外套站在后排木栏内，双臂交叉抱在胸前；前排坐着戴眼镜女律师与灰白卷发男律师（均穿黑袍白领巾），左侧一名扎马尾的穿黑袍者低头翻动文件。"
+  },
+  {
+   "t": 5236.0,
+   "end": 5240.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "录音男声（Samuel）：\"Three days a week? We'd have to pay her for that. We can't afford it.\"（一周三天？我们得付钱给她。我们负担不起。）"
+  },
+  {
+   "t": 5236.0,
+   "end": 5244.5,
+   "type": "gaze",
+   "who": "Sandra",
+   "text": "Sandra 嘴唇微抿，目光定格在斜前方，身体几乎纹丝不动；灰白卷发男律师左手托在胸前/下巴处，侧头注视前方。"
+  },
+  {
+   "t": 5240.5,
+   "end": 5243.5,
+   "type": "sound",
+   "who": "",
+   "text": "对话停顿约三秒，录音里持续传出类似厨房收拾碗碟、脚步移动的背景声。"
+  },
+  {
+   "t": 5243.5,
+   "end": 5245.0,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "录音男声（Samuel），音量放低、语速放慢：\"I need time.\"（我需要时间。）"
+  },
+  {
+   "t": 5245.0,
+   "end": 5250.5,
+   "type": "scene",
+   "who": "",
+   "text": "画面直接从法庭切入室内厨房（暖色调自然光），中景。Samuel 穿酒红色长袖毛衣站在操作台后，身后是贴着儿童画的银色冰箱与米色吊柜。"
+  },
+  {
+   "t": 5245.0,
+   "end": 5250.5,
+   "type": "action",
+   "who": "Samuel",
+   "text": "Samuel 右手拿着小刀/厨具，左手伸向画面右侧拿起一瓶白葡萄酒，往台面上的高脚杯里倒酒，随后将酒瓶放回原处。"
+  },
+  {
+   "t": 5245.5,
+   "end": 5250.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "\"Not just a few hours. I'm talking about blocking out time for myself for the whole year.\"（不只是几个小时。我说的是为我自己留出一整年的时间。）边倒酒边说，语气低沉。"
+  },
+  {
+   "t": 5251.0,
+   "end": 5262.5,
+   "type": "shot",
+   "who": "",
+   "text": "切至 Sandra 中近景，她穿浅紫灰色宽松衬衫内搭白色T恤，坐在木质餐桌前，面前放着一杯白葡萄酒，身后是暖光台灯与贴满照片的木墙。"
+  },
+  {
+   "t": 5251.0,
+   "end": 5253.0,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "画外音（Samuel）：\"This isn't working for me anymore.\"（这对我来说行不通了。）"
+  },
+  {
+   "t": 5251.0,
+   "end": 5256.0,
+   "type": "action",
+   "who": "Sandra",
+   "text": "Sandra 低头吃着盘里的食物，听到这句话后停下咀嚼动作，抬起右手用手背擦了擦嘴，随后双手向外摊开。"
+  },
+  {
+   "t": 5256.5,
+   "end": 5260.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "\"Well, organize your time differently if you want to, it's up to you.\"（那你想怎么重新安排时间就怎么安排吧，取决于你。）嘴里还含着食物，语调平淡，双手摊开着晃了晃。"
+  },
+  {
+   "t": 5260.5,
+   "end": 5262.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "画外音（Samuel）：\"When's the last time you've helped him doing his homework?\"（你上次帮他做作业是什么时候？）"
+  },
+  {
+   "t": 5262.5,
+   "end": 5263.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "Sandra 垂下眼皮收回双手，小声说了一句：\"It's delicious.\"（很好吃。）（参考字幕未收录此句）"
+  },
+  {
+   "t": 5263.0,
+   "end": 5274.5,
+   "type": "shot",
+   "who": "",
+   "text": "切回 Samuel 中景，他俯身靠在厨房中岛台前，用叉子在绿碗里卷起一大叉子意大利面。"
+  },
+  {
+   "t": 5263.5,
+   "end": 5266.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "\"There's a ton of things you don't give a shit about, but that's the time I'm talking about.\"（有一大堆事你根本不在乎，但我说的就是那些时间。）边卷面边抬头看向 Sandra，说完把面塞进嘴里大口咀嚼。"
+  },
+  {
+   "t": 5268.0,
+   "end": 5271.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "画外音（Sandra），语速放缓、声音变轻：\"Darling, the book just came out. You know very well it's just this time.\"（亲爱的，书刚出版。你很清楚就这一次。）"
+  },
+  {
+   "t": 5272.0,
+   "end": 5274.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "Samuel 嘴里嚼着食物，停顿半拍，头微微一偏，语气拉长：\"It's always... 'just this time'.\"（总是……“就这一次”。）说完低下头。"
+  },
+  {
+   "t": 5275.0,
+   "end": 5292.5,
+   "type": "action",
+   "who": "Sandra",
+   "text": "切回 Sandra 中近景，她低头用叉子吃了一口食物，用手背蹭了蹭鼻子下方，继续低头慢慢咀嚼，目光停留在餐盘上。"
+  },
+  {
+   "t": 5276.0,
+   "end": 5283.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "画外音（Samuel）：\"Whether you have a book out, or you're writing, or you need space to figure out what to write...\"（不管你是刚出书，还是正在写书，还是你需要空间去想该写什么……）语调起伏，带有一点停顿。"
+  },
+  {
+   "t": 5283.5,
+   "end": 5285.0,
+   "type": "sound",
+   "who": "",
+   "text": "短暂停顿约一秒半，背景有叉子碰到盘子的清脆声响。"
+  },
+  {
+   "t": 5285.0,
+   "end": 5292.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "画外音（Samuel），音量明显提高、语速加快：\"I mean, I've been following your lead for YEARS! I can't do anything with my time. Do you understand?\"（我是说，我跟着你的步调走了好几年了！我的时间什么都干不了。你明白吗？）"
+  },
+  {
+   "t": 5288.0,
+   "end": 5292.5,
+   "type": "action",
+   "who": "Sandra",
+   "text": "Sandra 始终没有抬头看他，右手拿起高脚杯喝了一口白葡萄酒，再轻轻放回桌面，嘴唇紧闭。"
+  },
+  {
+   "t": 5293.0,
+   "end": 5298.5,
+   "type": "expression",
+   "who": "Samuel",
+   "text": "切至 Samuel 近景，机位更近，他双目直视 Sandra，先深吸一口气、紧闭双唇用力吞咽了一下，眉头拧紧。"
+  },
+  {
+   "t": 5296.0,
+   "end": 5298.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "\"It's not my time, it's YOURS!\"（那不是我的时间，是你的！）右手手掌拍在自己胸口，声音发紧提高。"
+  },
+  {
+   "t": 5299.0,
+   "end": 5302.5,
+   "type": "action",
+   "who": "Sandra",
+   "text": "切至 Sandra 中近景。她放下手里餐具，向后靠在椅背上，右臂搭在椅背边缘，抬起头直视 Samuel，沉默约两秒。"
+  },
+  {
+   "t": 5303.0,
+   "end": 5315.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "\"Do I force you to teach? Do I force you to homeschool Daniel? No one's forcing you. If you want to make more time for yourself, I've never stopped you.\"（我强迫你去教书了吗？我强迫你在家教丹尼尔了吗？没人在强迫你。如果你想给自己腾出更多时间，我从来没拦着你。）语速慢而清晰，右手一直半抬着摊开。（注：从 \"No one's forcing you\" 起超出参考字幕范围）"
+  },
+  {
+   "t": 5315.5,
+   "end": 5317.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "在 Sandra 话音刚落时，画外音（Samuel）突然爆发打断：\"Are you fucking serious?\"（你他妈是认真的吗？）伴随餐具重重砸/放在台面上的响声。Sandra 嘴唇立刻抿紧，眼神直盯着他。"
+  },
+  {
+   "t": 5318.0,
+   "end": 5325.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "切至 Samuel 近景，他身体前倾，情绪激动，音量大、语速极快，一边说话一边激烈地拍打胸口、挥手比划：\"I cut my course load in half this year to gain more time, and it's still not enough! I have to finish the renovation! Plus I'm dealing with everything else!\"（我今年把课时减了一半就是为了腾出更多时间，可还是不够！我得把装修做完！再加上我还得处理其他所有事！）"
+  },
+  {
+   "t": 5326.0,
+   "end": 5332.5,
+   "type": "expression",
+   "who": "Sandra",
+   "text": "切至 Sandra 近景，她坐在椅子上保持静止，左手悬在桌边微握，眉头微皱，直视 Samuel 方向，没有插话。"
+  },
+  {
+   "t": 5328.0,
+   "end": 5332.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "画外音（Samuel）继续质问，声音略带嘶哑：\"Why do you refuse to talk about it? Why can't you just admit that it has to do...\"（你为什么拒绝谈这个？你为什么就不能承认这有关……）"
+  },
+  {
+   "t": 5333.0,
+   "end": 5334.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "切回 Samuel 近景，他接着喊完后半句，手掌比划：\"with how things are divided between us?\"（……我们之间事情是怎么分工的？）"
+  },
+  {
+   "t": 5334.5,
+   "end": 5338.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "画外音（Sandra）立刻冷冷打断，语速平直：\"Because you are wrong. I don't owe you any time. I do my part.\"（因为你错了。我不欠你任何时间。我做了我该做的那份。）"
+  },
+  {
+   "t": 5335.5,
+   "end": 5338.5,
+   "type": "action",
+   "who": "Samuel",
+   "text": "听到 Sandra 的话，Samuel 闭上眼睛，发出一声短促沉重的喘气/叹息，抬起左手捂住自己的额头和双眼，微微低下头。"
+  },
+  {
+   "t": 5339.0,
+   "end": 5340.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "切回 Sandra 近景，她眉头微蹙，看着他，轻声说了一句：\"Come on...\"（得了吧…… / 拜托……），镜头随即结束。"
+  },
+  {
+   "t": 5340.0,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "室内厨房兼餐厅，白昼自然光从窗户照入，室内为暖色调木质墙面与家具，背景木墙上贴着多张照片和画作。"
+  },
+  {
+   "t": 5340.0,
+   "end": 5345.5,
+   "type": "shot",
+   "who": "",
+   "text": "中近景起幅，手持镜头略微晃动；随后跟拍Sandra从左侧餐桌起身，向右穿过门廊与明亮窗前，走到厨房操作台边。"
+  },
+  {
+   "t": 5340.0,
+   "end": 5342.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "\"Let's not take an inventory here, please.\"（我们别在这儿算账了，求你了。）语气平稳偏轻，尾音略带叹息。"
+  },
+  {
+   "t": 5340.8,
+   "end": 5345.5,
+   "type": "action",
+   "who": "Sandra",
+   "text": "手持盛着白葡萄酒的高脚杯从木椅上起身，向右走到厨房操作台旁，拿起台面上的绿色酒瓶。"
+  },
+  {
+   "t": 5340.8,
+   "end": 5345.0,
+   "type": "sound",
+   "who": "",
+   "text": "椅子挪动声和脚步声，无背景音乐。"
+  },
+  {
+   "t": 5343.0,
+   "end": 5344.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "\"Let's relax.\"（我们放松一下。）语速放缓，音量较轻。"
+  },
+  {
+   "t": 5345.8,
+   "end": 5361.5,
+   "type": "shot",
+   "who": "",
+   "text": "切至逆光特写：前景是Samuel背对强光窗户的剪影，7.5秒起镜头略向下移，聚焦在桌面上的白葡萄酒高脚杯与绿色酒瓶。"
+  },
+  {
+   "t": 5345.8,
+   "end": 5348.0,
+   "type": "action",
+   "who": "Samuel",
+   "text": "坐在窗前低头，抬起右手扶住额头并向后拨了拨头发。"
+  },
+  {
+   "t": 5348.5,
+   "end": 5350.8,
+   "type": "sound",
+   "who": "",
+   "text": "清晰的白葡萄酒倒入高脚杯的水流声。"
+  },
+  {
+   "t": 5351.2,
+   "end": 5352.8,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "\"I love you.\"（我爱你。）声音压得很轻，语速缓慢。"
+  },
+  {
+   "t": 5353.0,
+   "end": 5358.8,
+   "type": "action",
+   "who": "Sandra",
+   "text": "在逆光剪影中拿起另一只高脚杯，提起酒瓶往杯中倒酒，随后将酒瓶放回台面。"
+  },
+  {
+   "t": 5355.0,
+   "end": 5358.8,
+   "type": "sound",
+   "who": "",
+   "text": "一声轻微的吸鼻声，随后是第二次倒酒的水流声及酒瓶落桌的轻响。"
+  },
+  {
+   "t": 5359.5,
+   "end": 5361.8,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "\"When you decided to homeschool Daniel...\"（当你决定在家教丹尼尔的时候……）语气放柔，节奏缓慢。"
+  },
+  {
+   "t": 5362.0,
+   "end": 5389.5,
+   "type": "shot",
+   "who": "",
+   "text": "切为双人中近景，Samuel在左、Sandra在右，背景为米白色墙面及右侧可见石墙的木框小窗。"
+  },
+  {
+   "t": 5362.0,
+   "end": null,
+   "type": "proximity",
+   "who": "",
+   "text": "两人并肩立在厨房台面旁，肩部相距很近，无肢体触碰。"
+  },
+  {
+   "t": 5362.0,
+   "end": 5370.2,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "\"I told you, be careful. It's a beautiful and generous choice, and I thank you for it, but you don't have to do it. And I told you it would force you to cut your...\"（我告诉过你，要小心。这是一个美好而慷慨的选择，我为此感谢你，但你不必这么做。我说过这会迫使你削减你的……）语速平稳，后半句被打断。"
+  },
+  {
+   "t": 5362.0,
+   "end": 5369.8,
+   "type": "gaze",
+   "who": "Samuel",
+   "text": "低头盯着下方，未看Sandra；Sandra则偏头注视着他的侧脸。"
+  },
+  {
+   "t": 5370.0,
+   "end": 5373.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "抢话打断：\"What? Force me to spend more time with my son?\"（什么？迫使我花更多时间陪我儿子？）音量不高但语调上扬。"
+  },
+  {
+   "t": 5370.2,
+   "end": 5378.0,
+   "type": "gaze",
+   "who": "Samuel",
+   "text": "转头直视Sandra，两人近距离对视；Sandra停住话头，嘴唇抿紧回望他。"
+  },
+  {
+   "t": 5373.8,
+   "end": 5375.5,
+   "type": "silence",
+   "who": "",
+   "text": "约1.5秒的沉默，两人保持对视。"
+  },
+  {
+   "t": 5375.5,
+   "end": 5380.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "\"I'm glad I did. I wouldn't have the relationship I have with him today if I didn't.\"（我很高兴我这么做了。不然我今天不会和他有这样的关系。）语速较慢，声音低沉，目光未离Sandra。"
+  },
+  {
+   "t": 5378.0,
+   "end": 5384.0,
+   "type": "expression",
+   "who": "Sandra",
+   "text": "视线下垂避开他的目光，嘴角紧抿；42.5秒时闭上双眼深吸一口气，随后微微向右转头。"
+  },
+  {
+   "t": 5384.0,
+   "end": 5387.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "\"Yeah, the relationship that I don't have with him, is what you're trying to say.\"（是啊，你是想说我和他没有这种关系。）语速加快，语气变冷，右手抬起朝自己比划了一下。"
+  },
+  {
+   "t": 5386.5,
+   "end": 5393.0,
+   "type": "proximity",
+   "who": "Sandra",
+   "text": "端起酒杯向后退开并向右转身离开台面，拉开与Samuel的距离，走回餐桌旁；镜头横摇跟拍。"
+  },
+  {
+   "t": 5387.0,
+   "end": 5388.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "抢话：\"No, I didn't say that.\"（不，我没那么说。）"
+  },
+  {
+   "t": 5388.5,
+   "end": 5389.2,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "边走边短促地回了一句：\"No.\"（没有。）"
+  },
+  {
+   "t": 5389.5,
+   "end": 5393.5,
+   "type": "action",
+   "who": "Sandra",
+   "text": "端着酒杯走回木餐桌旁，坐回木椅上，伴随脚步声和椅子轻响。"
+  },
+  {
+   "t": 5393.0,
+   "end": 5408.8,
+   "type": "shot",
+   "who": "",
+   "text": "镜头定格在坐下的Sandra的中近景，背景为贴满照片的木墙和明亮窗户。"
+  },
+  {
+   "t": 5393.5,
+   "end": 5402.8,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "画外音：\"I'm saying maybe... just maybe, things are a little out of balance between us. And I want you to take a look at that. Why is this so hard to discuss?\"（我是说也许……只是也许，我们之间有点失衡了。我想让你看看这一点。为什么这这么难讨论？）前半句放缓停顿，最后一句音量略微抬高。"
+  },
+  {
+   "t": 5394.5,
+   "end": 5402.5,
+   "type": "action",
+   "who": "Sandra",
+   "text": "先微仰头叹气、视线向上偏转，58.0秒时端起高脚杯喝了一口白葡萄酒，随后放下杯子低头看桌面。"
+  },
+  {
+   "t": 5403.0,
+   "end": 5408.8,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "\"First of all, I don't believe in the notion of reciprocity in a couple. It's naive and frankly, it's depressing. Yes.\"（首先，我不相信伴侣之间所谓互惠的观念。这很天真，坦白说，令人沮丧。是的。）抬头直视画外Samuel方向，双手在胸前摊开比划，咬字清晰笃定。"
+  },
+  {
+   "t": 5409.0,
+   "end": 5415.4,
+   "type": "shot",
+   "who": "",
+   "text": "切至Samuel的中近景特写，背景为米白墙与木质护墙板。"
+  },
+  {
+   "t": 5409.0,
+   "end": 5415.4,
+   "type": "expression",
+   "who": "Samuel",
+   "text": "伏在桌前，眼神直直盯着画外右侧Sandra的方向，眼眶微红；73.5秒时眉头微挑，嘴唇抿紧。"
+  },
+  {
+   "t": 5409.5,
+   "end": 5415.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "画外音：\"And I think discussing it is a waste of time considering the state you're in, seriously.\"（而且考虑到你现在的状态，我觉得讨论这个纯粹是浪费时间，说真的。）语气平直。"
+  },
+  {
+   "t": 5415.5,
+   "end": 5424.8,
+   "type": "shot",
+   "who": "",
+   "text": "切回Sandra的中近景。"
+  },
+  {
+   "t": 5415.5,
+   "end": 5424.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "\"All this blah-blah-blah here and more time is gone! All this time spent chit-chatting could be spent in silence doing whatever you want to do, if only you knew what it is you want.\"（在这儿没完没了地胡扯，更多时间就这么没了！所有用来闲聊的时间，本来都可以在安静中做任何你想做的事，只要你知道自己想要什么。）语速加快，音量提高，右手大幅向外挥动，随后双手摊开。"
+  },
+  {
+   "t": 5418.0,
+   "end": 5424.8,
+   "type": "sound",
+   "who": "",
+   "text": "画外传来清脆的器皿碰撞声与翻动橱柜的响声；Sandra说到最后一句时偏头朝声音方向看了一眼。"
+  },
+  {
+   "t": 5425.0,
+   "end": 5429.4,
+   "type": "shot",
+   "who": "",
+   "text": "切至厨房操作台方向的中景，前景桌面摆着酒杯、蔬菜与酒瓶，Samuel背对镜头弯腰在台面下翻找。"
+  },
+  {
+   "t": 5425.2,
+   "end": 5427.8,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "弯着腰大声说：\"I want time to start writing, just the same as you!\"（我想要时间开始写作，就跟你一样！）音量明显提高，语速急促。"
+  },
+  {
+   "t": 5427.5,
+   "end": 5429.4,
+   "type": "action",
+   "who": "Samuel",
+   "text": "伴随翻找器皿的哐当声直起身，仍背对镜头在操作台前移动。"
+  },
+  {
+   "t": 5429.5,
+   "end": 5434.8,
+   "type": "shot",
+   "who": "",
+   "text": "切回餐桌前Sandra的中近景，她手里拿着餐具。"
+  },
+  {
+   "t": 5429.5,
+   "end": 5434.8,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "\"Do it! I don't know a single writer who doesn't write just because he has a son and a house and groceries to buy. Stop...\"（那就写啊！我没听说过哪个作家不写作，只是因为他有个儿子、有房子要管、有菜要买。别再……）语速极快，93.5秒时右手高举挥动。"
+  },
+  {
+   "t": 5435.0,
+   "end": 5457.6,
+   "type": "shot",
+   "who": "",
+   "text": "切至Samuel的中近景，他从厨房台面旁转身面向画外右侧的Sandra，98.5秒时走向餐桌并俯身/坐下，镜头略微跟移。"
+  },
+  {
+   "t": 5435.0,
+   "end": 5439.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "画外音续前句：\"...whining about your scheduling bullshit and drop this logic which comes down to casting blame on me for what you did or didn't do!\"（……为你的日程安排鬼话抱怨了，放弃这种归根结底把你做了或没做的事都怪到我头上的逻辑！）语速快、音量高。"
+  },
+  {
+   "t": 5435.2,
+   "end": 5438.5,
+   "type": "expression",
+   "who": "Samuel",
+   "text": "听着Sandra的话，嘴角向一侧扯动（看上去像冷笑或无奈地笑），轻轻摇头，97.0秒时短暂闭眼。"
+  },
+  {
+   "t": 5439.5,
+   "end": 5449.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "\"I live with you, I plan my life around you. If I imposed on you what you're imposing on me, neither of us would be able to write.\"（我和你一起生活，我围绕着你规划我的生活。如果我把你强加给我的东西强加给你，我们俩谁也写不了。）音量放低但咬字很重，102.5至104.0秒间停顿换气，目光紧盯画外Sandra。"
+  },
+  {
+   "t": 5449.5,
+   "end": 5451.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "画外音：\"Don't worry about me, I'll always manage to write.\"（别担心我，我总能挤出时间写出来的。）语速快，语气平稳。"
+  },
+  {
+   "t": 5452.0,
+   "end": 5457.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "\"Great. Perfect. I mean, if you're so sure of yourself, adapt! That's all I'm asking.\"（太好了。完美。我是说，如果你对自己这么有把握，那就适应调整一下！我要求的就这么多。）前两句语调平缓，后半句音量抬高、语速加快。"
+  },
+  {
+   "t": 5454.8,
+   "end": 5455.2,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "画外音，轻声接了一句：\"Yeah.\"（是啊。）"
+  },
+  {
+   "t": 5455.5,
+   "end": 5457.5,
+   "type": "action",
+   "who": "Samuel",
+   "text": "从桌前直起身子站起来，视线短暂向下偏转又抬起。"
+  },
+  {
+   "t": 5457.8,
+   "end": 5460.0,
+   "type": "shot",
+   "who": "",
+   "text": "切回Sandra的中近景。"
+  },
+  {
+   "t": 5457.8,
+   "end": 5459.8,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "\"I do adapt! I take Daniel to school...\"（我确实在适应！我送丹尼尔上学……）语速快，立刻反驳，眉头紧锁，身体微向前倾。"
+  },
+  {
+   "t": 5460.0,
+   "end": 5466.2,
+   "type": "shot",
+   "who": "",
+   "text": "室内厨房，近景对准Sandra，手持轻晃。背景左侧木门/柜面贴着照片与蓝白画作，右侧有米色台灯、窗边绿植和自然光。"
+  },
+  {
+   "t": 5460.0,
+   "end": 5461.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "Once a week.（一周一次。）声音来自画外，语气平淡带否定。"
+  },
+  {
+   "t": 5460.0,
+   "end": 5461.5,
+   "type": "expression",
+   "who": "Sandra",
+   "text": "看着画外左侧，抿着嘴，轻微偏头。"
+  },
+  {
+   "t": 5461.5,
+   "end": 5462.8,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "We have Monica on Tuesdays.（我们周二有莫妮卡。）语速平稳，音量不大。"
+  },
+  {
+   "t": 5462.8,
+   "end": 5464.0,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "No, Sandra, don't be dishonest.（不，桑德拉，别不诚实。）画外抢话，语气加重。"
+  },
+  {
+   "t": 5464.0,
+   "end": 5464.5,
+   "type": "action",
+   "who": "Sandra",
+   "text": "仰头轻笑并叹气一声，身体微向后仰随即前倾，伸出右手指向画外左侧。"
+  },
+  {
+   "t": 5464.5,
+   "end": 5466.2,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "I'm not, you're the one nitpicking.（我没有，是你一直在吹毛求疵。注：原声为nitpicking，非字幕的detailed。）语速较快，语气不耐。"
+  },
+  {
+   "t": 5466.2,
+   "end": 5472.8,
+   "type": "shot",
+   "who": "",
+   "text": "切到Samuel的近景，他在画面左侧偏中，背景是浅色墙面与右侧发亮的木框门洞，轻微逆光。"
+  },
+  {
+   "t": 5466.2,
+   "end": 5469.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "I've given you too much, too much time, too many concessions!（我给了你太多，太多时间，太多让步！）抢话切入，语速急促，音量逐渐抬高。"
+  },
+  {
+   "t": 5469.5,
+   "end": 5472.8,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "I want this time back. And you owe it to me. Be fair!（我想要回这段时间。这是你欠我的。公平点！）咬字加重，身体前倾，直视画外右侧。"
+  },
+  {
+   "t": 5472.8,
+   "end": 5495.8,
+   "type": "shot",
+   "who": "",
+   "text": "切回Sandra的近景。"
+  },
+  {
+   "t": 5472.8,
+   "end": 5474.0,
+   "type": "expression",
+   "who": "Sandra",
+   "text": "发出一声短促的轻笑，嘴角上扬，摇头看着画外左侧。"
+  },
+  {
+   "t": 5473.5,
+   "end": 5477.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "I'm sorry, but no! Are you insane? I don't owe you anything.（抱歉，不行！你疯了吗？我不欠你任何东西。）带笑意，双手在胸前摊开抬起。"
+  },
+  {
+   "t": 5477.5,
+   "end": 5479.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "Really.（说真的。）笑容收起，表情转严肃，眼神直视画外。"
+  },
+  {
+   "t": 5479.0,
+   "end": 5484.8,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "This is about your relationship with your son, and to protect yourself and your comfort, and because you got scared you put yourself in that position.（这是关于你和你儿子的关系，是为了保护你自己和你的舒适感，因为你害怕才把自己放在那个位置上。）语速加快，身体前倾，偶有抬手比划。"
+  },
+  {
+   "t": 5485.5,
+   "end": 5488.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "It was your choice to come here and start this renovation.（来这里、开始这项翻修是你的选择。）短暂停顿后突然向左前倾、抬手指向画外，提高音量强调“your choice”。"
+  },
+  {
+   "t": 5488.8,
+   "end": 5491.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "This is your own trap!（这是你自己设下的陷阱！）先微扯嘴角冷笑，随即皱眉、张大嘴、双手在身前张开并加重语气。"
+  },
+  {
+   "t": 5491.5,
+   "end": 5495.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "Okay, so now you're talking about the past...（好，现在你又说起过去了……）画外插话，与Sandra声音重叠。"
+  },
+  {
+   "t": 5491.8,
+   "end": 5495.8,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "It's your own trap! No, I'm not taking time from you, you've wasted it all on your own!（这就是你自己的陷阱！不，我没有偷走你的时间，是你自己把时间全浪费了！）提高音量压过对方，双手摊开，语速极快。"
+  },
+  {
+   "t": 5495.8,
+   "end": 5510.0,
+   "type": "shot",
+   "who": "",
+   "text": "切到Samuel的近景。"
+  },
+  {
+   "t": 5495.8,
+   "end": 5500.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "Fuck that! I want things to change now. I want time, to start writing again.（少来这套！我现在希望事情改变。我需要时间，重新开始写作。注：原声开头有Fuck that，字幕未译。）开头大声打断，随后语速放缓、咬字坚决，下巴微抬。"
+  },
+  {
+   "t": 5500.5,
+   "end": 5505.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "Great, go for it. If you want my advice, go back to the one you ditched.（太好了，去写吧。如果你要我的建议，回去写你放弃的那本。）画外传来，声音压低、语调平淡。"
+  },
+  {
+   "t": 5501.0,
+   "end": 5505.8,
+   "type": "expression",
+   "who": "Samuel",
+   "text": "一动不动地盯着画外右侧，嘴唇微抿，面部肌肉绷紧。"
+  },
+  {
+   "t": 5505.8,
+   "end": 5509.8,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "That's your advice? Go back to a book that you plundered?（这就是你的建议？回去写一本被你掠夺的书？注：原声为plundered。）沉默约1秒后开口，声音明显压低，语速缓慢。"
+  },
+  {
+   "t": 5510.0,
+   "end": 5515.5,
+   "type": "shot",
+   "who": "",
+   "text": "切回Sandra的近景。"
+  },
+  {
+   "t": 5510.0,
+   "end": 5514.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "Okay, now it sounds plundering. Okay, we've discussed it, you'd given up.（好吧，现在成掠夺了。好吧，我们讨论过了，你当时已经放弃了。）先低头看了一下下方，随即抬头看向画外，身体向右后靠、抬臂耸肩。"
+  },
+  {
+   "t": 5514.0,
+   "end": 5515.5,
+   "type": "sound",
+   "who": "",
+   "text": "画外传来Samuel一声短促的干笑；Sandra抿嘴看着画外。"
+  },
+  {
+   "t": 5515.5,
+   "end": 5522.0,
+   "type": "shot",
+   "who": "",
+   "text": "切到Samuel的近景。"
+  },
+  {
+   "t": 5515.5,
+   "end": 5519.0,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "You took the book's best idea. How am I supposed to just go back to it?（你拿走了那本书里最好的点子。我怎么可能就这么回去接着写？）嘴角咧开露出苦笑/嘲讽的笑，轻微摇头。"
+  },
+  {
+   "t": 5519.5,
+   "end": 5522.0,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "Do you realize how cynical that is of you?（你意识到你这样有多冷酷/犬儒吗？）笑容消失，视线短暂下垂后再抬眼看画外，声音低沉。"
+  },
+  {
+   "t": 5522.0,
+   "end": 5530.0,
+   "type": "shot",
+   "who": "",
+   "text": "切回Sandra的近景。"
+  },
+  {
+   "t": 5522.0,
+   "end": 5526.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "You can publish your own version, say it inspired me, I'll admit to it.（你可以出版你自己的版本，说它启发了我，我会承认的。）右手抬起伸向画外做手势，神情平静，语速平稳。"
+  },
+  {
+   "t": 5526.5,
+   "end": 5530.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "If something needs to be written, someone has to write it, you know? It's almost...（如果有什么东西需要被写出来，总得有人去写，你知道吗？这几乎……）画外Samuel嗤笑一声后，Sandra挑眉前倾，语气加重。"
+  },
+  {
+   "t": 5530.0,
+   "end": 5533.5,
+   "type": "shot",
+   "who": "",
+   "text": "切到Samuel的近景。"
+  },
+  {
+   "t": 5530.0,
+   "end": 5533.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "Oh wow! You know what? You have animal vision! You pretend to be obliging, but your logic is...（哦哇！你知道吗？你真是动物般的视角！你假装通情达理，但你的逻辑是……）抢话切入，摇头并抬起双手比划，语速快、语气激烈。"
+  },
+  {
+   "t": 5533.5,
+   "end": 5553.5,
+   "type": "shot",
+   "who": "",
+   "text": "切回Sandra的近景。"
+  },
+  {
+   "t": 5533.5,
+   "end": 5541.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "Look at you, even your bullshit moral... It's bullshit moralizing what you do, and it's... yeah, and this, really, is a way for you to waste more time.（看看你，连你那套狗屁道德……你干的就是狗屁道德说教，而且，对，这真的只是你浪费更多时间的另一种方式。）抬起右手在脸侧挥动，打断并压过对方，语速快、语气犀利。"
+  },
+  {
+   "t": 5541.0,
+   "end": 5542.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "Each one in his turn...（各占其位/轮流来……，画外低声插话，与Sandra重叠，后半句听不清。）"
+  },
+  {
+   "t": 5541.5,
+   "end": 5545.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "You should be flattered that I was inspired by you. This is life, things circulate, you know?（你应该因为启发了我而感到受宠若惊。这就是生活，事物都是流通的，你知道吗？）双手在身前比划，语速略缓但语气肯定。"
+  },
+  {
+   "t": 5545.5,
+   "end": 5546.0,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "Yes.（是。）画外轻声回应。"
+  },
+  {
+   "t": 5546.0,
+   "end": 5546.8,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "Yes?（是？）盯着画外反问，嘴角微动。"
+  },
+  {
+   "t": 5546.8,
+   "end": 5548.0,
+   "type": "silence",
+   "who": "",
+   "text": "短暂沉默约1.2秒，Sandra眼神紧盯画外左侧。"
+  },
+  {
+   "t": 5548.0,
+   "end": 5552.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "And frankly, I wish you'd be inspired... to plunder me someday.（坦白说，我真希望有一天你能受到启发……来掠夺我。）抬起右手指向画外，身体前倾，咬牙咧嘴，一字一顿说完。"
+  },
+  {
+   "t": 5552.0,
+   "end": 5553.5,
+   "type": "gaze",
+   "who": "Sandra",
+   "text": "说完后移开视线，低头看向下方。"
+  },
+  {
+   "t": 5552.5,
+   "end": 5559.0,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "You're not alone in your jungle, I live with you and you impose everything. You impose your rhythm, your use of time, you... even impose your language.（你不是独自待在你的丛林里，我和你住在一起，你把一切都强加于人。你强加你的节奏、你的时间安排，你……甚至强加你的语言。）画外起声，切入画面后语速平稳但压抑，说到language前深吸一口气。"
+  },
+  {
+   "t": 5553.5,
+   "end": 5565.5,
+   "type": "shot",
+   "who": "",
+   "text": "切到Samuel的近景。他原本俯身，随后直起身向画面右侧走动几步，镜头横移跟随，背景露出架上的瓶罐与黑色抽油烟机。"
+  },
+  {
+   "t": 5559.0,
+   "end": 5564.0,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "When even when it comes to language, I'm the one meeting you on your turf. We speak English at home!（甚至说到语言，也是我在迁就你的地盘。我们在家说英语！）停下脚步直视画外，语气带讽刺地短促笑了一声。"
+  },
+  {
+   "t": 5564.0,
+   "end": 5565.5,
+   "type": "action",
+   "who": "Samuel",
+   "text": "说完转过身背对镜头，走向背景深处的纸箱方向。"
+  },
+  {
+   "t": 5565.5,
+   "end": 5580.0,
+   "type": "shot",
+   "who": "",
+   "text": "切回Sandra的近景。"
+  },
+  {
+   "t": 5565.5,
+   "end": 5566.8,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "I'm not on my turf, I don't speak my mother tongue.（我不在我的地盘上，我说的也不是我的母语。）直视画外，表情冷静，语速平缓。"
+  },
+  {
+   "t": 5566.8,
+   "end": 5568.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "You don't speak mine either, even though we live here.（你也不说我的母语，尽管我们住在这里。）画外立刻回应。"
+  },
+  {
+   "t": 5568.5,
+   "end": 5580.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "Yes! It's a middle ground in fact. You know? Because I'm not French, you're not German, so we create a middle ground so nobody has to meet the other on their turf. This is what English is for, it's...（对！事实上这是一个中间地带。你知道吗？因为我不是法国人，你不是德国人，所以我们创造了一个中间地带，这样谁也不用去迁就对方的地盘。这就是英语的作用，它是……）先轻嗤/叹气一声，随后双手在胸前比划出中间的空间，语气解释性较强，说到“it's”时片段结束。"
+  },
+  {
+   "t": 5570.5,
+   "end": 5571.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "Yes.（是。）画外轻声应了一句。"
+  },
+  {
+   "t": 5580.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中近景固定/轻晃镜头对着坐在室内木墙前的Sandra，背景有贴在木板上的照片、画作和一盏台灯。"
+  },
+  {
+   "t": 5580.0,
+   "end": 5582.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "\"...meeting point, you can't blame me for that.\"（「……交汇点，你不能为此责怪我。」）语速平稳，语气略带强调。"
+  },
+  {
+   "t": 5580.5,
+   "end": null,
+   "type": "action",
+   "who": "Sandra",
+   "text": "双手抬起至胸前和脸侧，掌心相对比划，说完后放下。"
+  },
+  {
+   "t": 5582.0,
+   "end": 5584.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "画外音接话：\"But we live in France. That is our reality.\"（「但我们住在法国。这就是我们的现实。」）语气克制但生硬，两句之间有短暂顿挫。"
+  },
+  {
+   "t": 5583.5,
+   "end": null,
+   "type": "expression",
+   "who": "Sandra",
+   "text": "嘴角微微向右上方抿起一个极轻的弧度，随后视线向下低垂避开前方。"
+  },
+  {
+   "t": 5584.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至Samuel的中近景，他站在厨房里，身后是透出明亮室外雪山光线的窗户、石墙和左侧的黑色油烟机。"
+  },
+  {
+   "t": 5585.0,
+   "end": 5590.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "\"Daniel hears you speak a language that has nothing to do with his life, just because you imposed this on him, just like everything else.\"（「丹尼尔听你说着一种与他生活无关的语言，只是因为你把这强加给了他，就像其他一切一样。」）语速加快，音量逐渐抬高。"
+  },
+  {
+   "t": 5585.5,
+   "end": null,
+   "type": "action",
+   "who": "Samuel",
+   "text": "说话时身体微微前倾，头部随重音晃动，视线紧盯画外Sandra的方向。"
+  },
+  {
+   "t": 5590.5,
+   "end": 5593.0,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "\"We're on your turf, all the time!\"（「我们一直在你的地盘上，每时每刻！」注：原声为 your turf，附带英文字幕误作 his lawn，中文字幕作「你的草坪」。）说完双手在胸前抬起、掌心向上摊开。"
+  },
+  {
+   "t": 5593.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回Sandra的中景，她坐在木桌旁，画面右下角前景桌上放着一杯白葡萄酒。"
+  },
+  {
+   "t": 5593.0,
+   "end": 5595.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "紧接着反驳：\"Yeah, in your country!\"（「是啊，在你的国家！」）声音尖锐提高，右臂向画外伸出指点。"
+  },
+  {
+   "t": 5595.5,
+   "end": 5600.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "\"Every single day I have to accept that we live in your hometown!\"（「每一天我都必须接受我们住在你的家乡！」）眉头紧锁，右手随节奏上下挥动，在 \"your hometown\" 上明显加重音量。"
+  },
+  {
+   "t": 5600.5,
+   "end": 5605.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "\"The people that you grew up with, they look down on me whenever I don't make the effort to smile at them!\"（「和你一起长大的人，只要我不费力对他们微笑，他们就看不起我！」）右臂大幅张开比划，说到 \"whenever\" 附近发出一声短促的嗤笑式吸气。"
+  },
+  {
+   "t": 5605.5,
+   "end": 5607.0,
+   "type": "silence",
+   "who": "",
+   "text": "约1.5秒停顿，可听到Sandra略重的呼吸声，她盯着画外Samuel的方向。"
+  },
+  {
+   "t": 5607.0,
+   "end": 5610.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "\"You don't think me living here counts as me meeting you on your turf?\"（「你不觉得我住在这里，就算是在你的地盘上迁就你吗？」）身体前倾，双手合拢又摊开比划，尾音上扬。"
+  },
+  {
+   "t": 5611.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至Samuel的中景，背景为米色吊柜和黑色油烟机。"
+  },
+  {
+   "t": 5611.0,
+   "end": 5613.0,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "\"You never smile at anyone.\"（「你从不对任何人微笑。」）语调平缓带点讥讽，嘴角微撇。"
+  },
+  {
+   "t": 5612.0,
+   "end": null,
+   "type": "action",
+   "who": "Samuel",
+   "text": "右手端起一杯白葡萄酒，说完后在33.5秒左右送到嘴边抿了一口。"
+  },
+  {
+   "t": 5613.0,
+   "end": 5614.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "画外音大声接话：\"Yeah!\"（「是啊！」）"
+  },
+  {
+   "t": 5614.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回Sandra，镜头随她起身走动而跟拍。"
+  },
+  {
+   "t": 5614.5,
+   "end": 5616.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "\"That's why you love me, right?\"（「这就是你爱我的原因，不是吗？」）语气带刺。"
+  },
+  {
+   "t": 5615.0,
+   "end": null,
+   "type": "action",
+   "who": "Sandra",
+   "text": "从木椅上站起（伴随椅子轻微摩擦声），俯身在桌上拿了东西（看不清具体是什么，疑似烟或打火机），随后转身朝房间另一侧走去。"
+  },
+  {
+   "t": 5617.0,
+   "end": 5621.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "\"Because if you wanted to have some stupid bitch who grins at your friends at the ski slopes, you'd have picked someone else.\"（「因为如果你想要一个在滑雪场上对你朋友咧嘴笑的蠢女人，你早就选别人了。」注：原声为 grins at your friends at the ski slopes，附带字幕翻译有误。）边走边低头弄手里的东西，语速较快。"
+  },
+  {
+   "t": 5620.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "镜头摇向站在厨房中岛台旁的Samuel，前景台面上有一瓶绿瓶白葡萄酒和一盘水果。"
+  },
+  {
+   "t": 5621.5,
+   "end": null,
+   "type": "sound",
+   "who": "Samuel",
+   "text": "Samuel端着酒杯目送她离开，发出一声短促干涩的笑声（“呵哼”）。"
+  },
+  {
+   "t": 5623.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至较宽的景别，光线较暗的客厅区域，木墙、布艺扶手椅、电视机和右侧壁炉入画。Sandra背对镜头走向壁炉台。"
+  },
+  {
+   "t": 5624.5,
+   "end": null,
+   "type": "action",
+   "who": "Sandra",
+   "text": "走到壁炉台前，将一支香烟叼在嘴里，拿起台面上的打火机，在47秒处打火点烟（火光短暂照亮她的侧脸）。"
+  },
+  {
+   "t": 5627.0,
+   "end": 5632.0,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "画外音，语速放慢、声线压低：\"You really have no shame. That's a superpower, that allows you to see no one but yourself.\"（「你真是不知羞耻。这是一种超能力，让你眼里只有你自己。」）"
+  },
+  {
+   "t": 5631.0,
+   "end": null,
+   "type": "action",
+   "who": "Sandra",
+   "text": "把打火机放回壁炉台，转身朝镜头（Samuel所在方向）走回。"
+  },
+  {
+   "t": 5632.5,
+   "end": 5635.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "\"I see you very clearly, I just don't see you as a victim.\"（「我看你很清楚，我只是不把你当成受害者。」）语气相对平缓清晰，说完在55.5秒抬手吸了一口烟。"
+  },
+  {
+   "t": 5636.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至Samuel的中景，镜头随他从厨房迈步走向Sandra而横向移动。"
+  },
+  {
+   "t": 5636.5,
+   "end": 5641.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "\"You impose your way of living, speaking, eating, even fucking.\"（「你强加你的生活方式、说话方式、吃饭方式，甚至做爱方式。」）左手配合每个词节奏性挥动，右手仍拿着酒杯。"
+  },
+  {
+   "t": 5640.0,
+   "end": null,
+   "type": "proximity",
+   "who": "",
+   "text": "Samuel大步逼近Sandra面前停下，两人面对面距离很近，Sandra的背影进入画面左前景。"
+  },
+  {
+   "t": 5641.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至过肩近景，画面右侧前景是Samuel酒红色毛衣的肩膀，焦点对准正面仰视他的Sandra。"
+  },
+  {
+   "t": 5641.5,
+   "end": 5647.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "\"I could never get you to fuck any other way. Because you just expect me to follow your lead, that's your notion of what a couple is.\"（「我从来没法让你用别的方式做爱。因为你只指望我听从你的安排，这就是你对伴侣的理解。」）语速急促、语气紧绷。"
+  },
+  {
+   "t": 5642.0,
+   "end": null,
+   "type": "gaze",
+   "who": "Sandra",
+   "text": "Sandra一动不动地直视Samuel的眼睛，嘴唇微张，大约在65秒Samuel略微侧身让出部分右前景时，她眉头轻皱。"
+  },
+  {
+   "t": 5648.0,
+   "end": 5653.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "打断对方，开头略微结巴，声音拔高：\"I don't believe— I don't— I don't have a notion, I don't give a fuck about couples, really!\"（「我不相信——我没——我没有什么概念，我根本不在乎什么伴侣，真的！」）"
+  },
+  {
+   "t": 5648.5,
+   "end": null,
+   "type": "action",
+   "who": "Sandra",
+   "text": "双手抬起摊开，右手指间夹着点燃的香烟，眉头紧锁、五官挤在一起，看上去像极度不耐烦。"
+  },
+  {
+   "t": 5654.0,
+   "end": null,
+   "type": "sound",
+   "who": "Samuel",
+   "text": "Samuel的肩膀重新进入右前景，发出很轻的一声敷衍似的鼻音“嗯哼”。随后有约1.5秒短暂沉默。"
+  },
+  {
+   "t": 5656.5,
+   "end": 5662.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "\"So, you say I'm stopping you from fucking the way you want? Seriously?\"（「所以，你是说我阻止你按你想要的方式做爱？认真的？」）双手再次抬起比划，说到 \"Seriously?\" 时嘴角扯出一个短促的笑，视线略微下移又抬起。"
+  },
+  {
+   "t": 5662.5,
+   "end": 5663.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "画外音，干脆简短地回答：\"Yes.\"（「是的。」）"
+  },
+  {
+   "t": 5664.0,
+   "end": 5666.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "\"Be honest, who's been refusing to fuck since the accident?\"（「说实话，事故之后是谁一直拒绝做爱？」）头微微一歪，眉头皱紧，语气咄咄逼人。"
+  },
+  {
+   "t": 5666.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至Samuel的侧面/四分之三侧面近景，身后是明亮过曝的窗户。"
+  },
+  {
+   "t": 5666.5,
+   "end": 5668.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "立刻回击：\"You know damn well I meant before.\"（「你他妈很清楚我指的是那之前。」）语速很快。"
+  },
+  {
+   "t": 5668.5,
+   "end": 5671.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "画外音，语速放慢、逐字重读：\"What did I ever refuse to do sexually?\"（「我在性方面到底拒绝过做什么？」）"
+  },
+  {
+   "t": 5671.5,
+   "end": 5674.0,
+   "type": "silence",
+   "who": "",
+   "text": "约2.5秒明显沉默。Samuel紧盯着画外Sandra的方向，下颌绷紧，几乎没有眨眼。"
+  },
+  {
+   "t": 5674.0,
+   "end": 5675.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "压低声音、平直地说：\"Everything.\"（「一切。」）"
+  },
+  {
+   "t": 5675.5,
+   "end": 5677.0,
+   "type": "silence",
+   "who": "",
+   "text": "约1.5秒停顿，Samuel仍直视对方。"
+  },
+  {
+   "t": 5677.0,
+   "end": 5679.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "\"Everything, plus I have to accept that you fuck other people.\"（「一切，而且我还得接受你跟别人上床。」）语速加快，说完视线略微向下移开。"
+  },
+  {
+   "t": 5679.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回Sandra的中近景，她站在室内，身后是亮着的暖色台灯和暗色木墙。"
+  },
+  {
+   "t": 5679.5,
+   "end": 5681.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "立刻大声反驳：\"I do not fuck other people!\"（「我没有跟别人上床！」）双手向身体两侧摊开。"
+  },
+  {
+   "t": 5681.5,
+   "end": 5682.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "画外音发出一声轻嗤，紧接着沉声说：\"Don't deny it.\"（「别否认。」）"
+  },
+  {
+   "t": 5682.5,
+   "end": 5686.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "\"Once! And you cling to it in order to suffer!\"（「就一次！而你死抓着不放，好让自己受苦！」）声音尖锐抬高，身体前倾，左手先竖起一根食指，随后直指Samuel方向。"
+  },
+  {
+   "t": 5686.0,
+   "end": 5689.0,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "与Sandra重叠抢话、大声喊道：\"You have fucked other people several times!\"（「你跟别人上床过好几次！」）"
+  },
+  {
+   "t": 5686.5,
+   "end": 5689.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "与Samuel同时重叠喊出：\"You do the suffering to make yourself the victim!\"（「你故意受苦好把自己塑造成受害者！」）双手在脸侧用力比划。"
+  },
+  {
+   "t": 5689.0,
+   "end": 5694.0,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "音量进一步拔高、近乎咆哮：\"I'm not a victim! I'm a man who's been cheated on! Plundered and cheated on!\"（「我不是受害者！我是一个被背叛的男人！被掠夺、被背叛的男人！」）酒红色衣袖和手掌进入画面右前景用力挥动。"
+  },
+  {
+   "t": 5690.0,
+   "end": null,
+   "type": "expression",
+   "who": "Sandra",
+   "text": "Sandra停住手势站定，微张着嘴直视对方，双眼睁大、眼眶似乎微微发亮。"
+  },
+  {
+   "t": 5694.0,
+   "end": null,
+   "type": "action",
+   "who": "Sandra",
+   "text": "猛地闭上眼睛，将头大幅甩向画面左侧，同时发出一声长而响亮的叹气/低哼声。"
+  },
+  {
+   "t": 5695.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至Samuel的近景，他面朝Sandra方向短暂停留一拍，随后转身背对镜头朝明亮的窗户走去，在逆光中呈深色剪影。"
+  },
+  {
+   "t": 5695.0,
+   "end": 5699.0,
+   "type": "sound",
+   "who": "Samuel",
+   "text": "清晰可闻Samuel粗重急促的喘息声，伴随脚步声。"
+  },
+  {
+   "t": 5699.0,
+   "end": 5700.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "画外音开口：\"I can live...\"（「我可以生活……」话音未落，视频片段结束。）"
+  },
+  {
+   "t": 5700.0,
+   "end": 5702.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "画外音，语速平稳、声音略低：“...without sex, but not forever.”（……没有性，但不会永远。）"
+  },
+  {
+   "t": 5700.0,
+   "end": 5705.5,
+   "type": "shot",
+   "who": "",
+   "text": "逆光中近景，机位在Samuel背后偏右。他站在明亮的大玻璃窗前，窗外白茫茫过曝，身体呈暗剪影。"
+  },
+  {
+   "t": 5700.5,
+   "end": 5704.5,
+   "type": "action",
+   "who": "Samuel",
+   "text": "抬起左手摸了摸额头与太阳穴，随后放下；约4秒时左手微微抬起比划了一下，转头向左露出左侧脸轮廓。"
+  },
+  {
+   "t": 5703.0,
+   "end": 5705.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "声音低沉、带反问语调：“So what, you're blaming me? I'm the one frustrating you?”（所以呢，你在怪我？是我让你感到挫败？）"
+  },
+  {
+   "t": 5705.5,
+   "end": 5713.5,
+   "type": "shot",
+   "who": "",
+   "text": "切到室内浅色木楼梯前的Sandra中近景，手持镜头轻晃，背景白墙上可见一个小温控器。"
+  },
+  {
+   "t": 5705.5,
+   "end": 5713.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "抢话，语速很快，开头结巴重复多次：“It's not about who's... who's... who's... who's blaming who or who's frustrating who. The frustration is there and we're both dealing with it, you see. Me personally...”（重点不是谁……谁……谁在怪谁或谁让谁挫败。挫败感就在那里，我们都在面对它，你明白吗。就我个人而言……）"
+  },
+  {
+   "t": 5706.0,
+   "end": 5713.0,
+   "type": "action",
+   "who": "Sandra",
+   "text": "双手摊开在身前急促比划，右手手指间夹着一根烟，身体微微前倾。"
+  },
+  {
+   "t": 5708.0,
+   "end": 5713.5,
+   "type": "expression",
+   "who": "Sandra",
+   "text": "眉头微皱，眼睛紧盯画外右前方（Samuel方向），说话时嘴角微微扯动。"
+  },
+  {
+   "t": 5714.0,
+   "end": 5717.5,
+   "type": "shot",
+   "who": "",
+   "text": "切回逆光中景。Samuel背对镜头站在明亮的玻璃门/窗前，双手插在裤袋里，侧头向左看，右侧墙上贴着几张照片。"
+  },
+  {
+   "t": 5715.5,
+   "end": 5717.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "画外音，先发出一声急促的深吸气，随后音量陡然拔高：“I refuse to rot inside...”（我拒绝在里面腐烂……）"
+  },
+  {
+   "t": 5718.0,
+   "end": 5722.5,
+   "type": "shot",
+   "who": "",
+   "text": "切回木楼梯前的Sandra近景。"
+  },
+  {
+   "t": 5718.0,
+   "end": 5722.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "语速快、音量大，尾音高扬：“...so I find solutions, and at this point sex was just a question of personal hygiene!”（……所以我寻找解决办法，到这个地步，性只是个人卫生问题！）"
+  },
+  {
+   "t": 5719.0,
+   "end": 5722.5,
+   "type": "expression",
+   "who": "Sandra",
+   "text": "眼睛睁大，嘴角扯出类似苦笑或讽刺的弧度，头随着说话轻轻摇晃。"
+  },
+  {
+   "t": 5723.0,
+   "end": 5728.5,
+   "type": "shot",
+   "who": "",
+   "text": "切到厨房台面旁的Samuel中近景，采用过肩镜头（前景左侧可见Sandra浅紫灰色衬衫的肩膀和后颈）。Samuel前倾撑在台面上，台面摆着装有橙子等水果的金属高脚盘，背后是明亮的窗户。"
+  },
+  {
+   "t": 5723.0,
+   "end": 5728.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "声音压低但加重，语速较慢、逐字强调：“Yes, but you impose your solutions. Which are solutions for you only. You don't give a shit if it hurts me and Daniel.”（是的，但你强加你的解决办法。那些办法只为你自己服务。你根本不在乎它会不会伤害我和丹尼尔。）"
+  },
+  {
+   "t": 5725.0,
+   "end": 5728.5,
+   "type": "action",
+   "who": "Samuel",
+   "text": "直视Sandra，抬起右手张开五指配合语气比划。"
+  },
+  {
+   "t": 5729.0,
+   "end": 5770.5,
+   "type": "shot",
+   "who": "",
+   "text": "切回木楼梯前的Sandra中近景，此后连续约41秒保持单人镜头，手持随她动作轻晃。"
+  },
+  {
+   "t": 5729.0,
+   "end": 5734.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "语速急促、音量升高：“You leave Daniel out of the game here. This is not about Daniel. I do not impose anything on Daniel!”（把丹尼尔从这事里摘出去。这跟丹尼尔无关。我没强加任何东西给丹尼尔！）"
+  },
+  {
+   "t": 5729.0,
+   "end": 5734.0,
+   "type": "action",
+   "who": "Sandra",
+   "text": "抬起左手在身前向下压了压，眼神紧盯画外右侧。"
+  },
+  {
+   "t": 5734.5,
+   "end": 5739.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "声音持续高亢，左手食指指向周围及上方，颈部青筋微现：“You made us live here, among the goats! You complain about a life that you chose! You're not a victim!”（是你让我们住在这儿，跟山羊作伴！你抱怨的是你自己选的生活！你不是受害者！）"
+  },
+  {
+   "t": 5740.0,
+   "end": 5746.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "短暂停顿半秒后张大嘴高声喊出，随后咬字极重：“Not at all! Your generosity conceals something dirtier and meaner.”（一点也不！你的慷慨掩盖着更肮脏、更卑劣的东西。）"
+  },
+  {
+   "t": 5747.0,
+   "end": 5754.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "急促吸气后语速加快，约52秒时左手食指指向画外并甩动，声音嘶哑地喊：“You're incapable of facing your ambitions and you resent me for it, but I'm not the one who put you where you are! I've nothing to do with it!”（你无法面对自己的野心，于是为此怨恨我，但不是我把你弄到今天这地步的！我跟这毫无关系！）"
+  },
+  {
+   "t": 5755.0,
+   "end": 5761.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "左手握拳微颤，约58秒右手向旁挥出，喊到“afraid”时张大嘴：“You're not sacrificing yourself as you say. You choose to sit on the sidelines because you're afraid!”（你根本不是像你说的那样在牺牲自己。你选择退居幕后是因为你害怕！）"
+  },
+  {
+   "t": 5761.5,
+   "end": 5766.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "约62秒双手抬至太阳穴两侧张开做“爆炸”手势，约64秒身体猛地向下一沉又弹起，声音尖利近乎破音：“Because your pride makes your head explode before you can even come up with a little germ of an idea!”（因为你的自尊心在你连一点想法的萌芽都还没想出来之前，就先把你的头撑爆了！）"
+  },
+  {
+   "t": 5767.0,
+   "end": 5770.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "微微喘气，约69秒举起左手握拳用力向下挥动，咬牙喊出：“And now you wake up and you're 40 and you need someone to blame. And you're the one to blame!”（现在你一觉醒来40岁了，需要找个人来怪。该怪的人是你自己！）"
+  },
+  {
+   "t": 5771.0,
+   "end": 5780.5,
+   "type": "shot",
+   "who": "",
+   "text": "切回厨房台面旁的Samuel单人中近景。他仍前倾撑在台面上，右手握着水果盘底座边缘。"
+  },
+  {
+   "t": 5771.0,
+   "end": 5780.5,
+   "type": "gaze",
+   "who": "Samuel",
+   "text": "一动不动，嘴唇微张，眼神直直盯着画外左侧（Sandra方向），没有移开视线。"
+  },
+  {
+   "t": 5773.0,
+   "end": 5780.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "画外音，夹杂急促喘息声高声喊叫：“You're petrified by your own fucking standards! And your fear of failure! This is the truth! You're smart, I know you know I'm right.”（你被你自己那套该死的标准和对失败的恐惧吓僵了！这就是真相！你很聪明，我知道你明白我说得对。）"
+  },
+  {
+   "t": 5781.0,
+   "end": 5785.5,
+   "type": "scene",
+   "who": "",
+   "text": "场景切至法庭旁听席。室内暖光，人物静止坐着。"
+  },
+  {
+   "t": 5781.0,
+   "end": 5785.5,
+   "type": "shot",
+   "who": "",
+   "text": "中近景，前景中央是一名戴细框眼镜的长棕发年轻女性，身旁及后排坐着多名旁听者（右侧一名卷发戴眼镜的年长女性右手托着下巴），众人表情凝重、朝前看。"
+  },
+  {
+   "t": 5781.0,
+   "end": 5785.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "画外录音在法庭内回放（带空间混响），Sandra尖声大喊：“And Daniel has nothing to do with it! Stop it!”（而且丹尼尔跟这毫无关系！住口！）"
+  },
+  {
+   "t": 5786.0,
+   "end": 5789.5,
+   "type": "shot",
+   "who": "",
+   "text": "切到旁听席另一处中近景：前景右侧一名穿焦糖色上衣、戴格纹围巾的寸头黑人男子双手交叠趴在前排椅背上，眉头紧锁直视前方；左侧一名戴黑框眼镜的大胡子男子右手摸着胡子。"
+  },
+  {
+   "t": 5786.0,
+   "end": 5789.0,
+   "type": "silence",
+   "who": "",
+   "text": "录音中出现约3秒的停顿，夹杂轻微的摩擦声与环境底噪。"
+  },
+  {
+   "t": 5789.5,
+   "end": 5792.0,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "录音中声音低沉、缓慢：“You're a monster.”（你是个怪物。）"
+  },
+  {
+   "t": 5790.0,
+   "end": 5792.5,
+   "type": "shot",
+   "who": "",
+   "text": "切到旁听席中一名留齐肩棕发、穿深色上衣的中年女性近景，她嘴唇紧闭、直视前方，前后景有虚化的其他旁听者。"
+  },
+  {
+   "t": 5792.5,
+   "end": 5794.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "录音中低沉说道：“Even Daniel says it, in his own words.”（连丹尼尔都这么说，用他自己的话说。）"
+  },
+  {
+   "t": 5793.0,
+   "end": 5804.5,
+   "type": "shot",
+   "who": "",
+   "text": "切到法庭长椅上深棕齐耳短发男孩（穿深色针织衫）的侧面近景，镜头微微右移。他一直低着头、视线下垂，嘴唇微抿，保持不动。"
+  },
+  {
+   "t": 5794.5,
+   "end": 5797.0,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "录音中抢话、压低声音嘶吼，伴随急促摩擦声：“You take that back, you piece of shit! You take it back!”（把话收回去，你这混蛋！把话收回去！）"
+  },
+  {
+   "t": 5797.0,
+   "end": 5799.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "录音中提高音量：“He's told me countless times how hard you are, do you know that?”（他跟我说过无数次你有多冷酷，你知道吗？）"
+  },
+  {
+   "t": 5799.5,
+   "end": 5804.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "录音中抢话、高声反驳，声音发颤：“He's telling you what you want to hear! He can feel your guilt and he's trying to reassure you, don't you see that?”（他只是在说你想听的话！他能感觉到你的愧疚，他在试图安慰你，你看不出来吗？）"
+  },
+  {
+   "t": 5805.0,
+   "end": 5808.5,
+   "type": "text",
+   "who": "",
+   "text": "切到法庭墙上并排悬挂的两块液晶显示屏，屏幕上显示着这段录音的法语文字转录（以“SANDRA :”和“SAMUEL :”开头的逐段对话）。"
+  },
+  {
+   "t": 5806.0,
+   "end": 5808.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "录音中高声嘶喊：“You've never stopped feeling guilty about him!”（你从来没停止过对他感到愧疚！）"
+  },
+  {
+   "t": 5809.0,
+   "end": 5820.0,
+   "type": "shot",
+   "who": "",
+   "text": "切到法庭高机位全景，从旁听席后方向前俯拍。木质护墙板、正前方法官席与大型古典油画、左右两块亮着的屏幕、中央过道站着一名背对镜头的深色西装男子，旁听席坐满观众。"
+  },
+  {
+   "t": 5809.0,
+   "end": 5811.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "录音中声音低沉：“You're cold-hearted. You have no pity.”（你冷血无情。你没有怜悯心。）"
+  },
+  {
+   "t": 5811.5,
+   "end": 5813.5,
+   "type": "dialogue",
+   "who": "Sandra",
+   "text": "录音中急促反击：“Yes, and you have way too much for yourself, I can't...”（对，而你对自己的怜悯太多了，我受不……）"
+  },
+  {
+   "t": 5814.0,
+   "end": 5816.5,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "录音中突然暴怒嘶吼，盖过Sandra：“I can't stand anymore of your fucking lies!”（原声听感也可能是“your fucking eyes”——我再也受不了你他妈的谎言/眼神了！）"
+  },
+  {
+   "t": 5816.5,
+   "end": 5818.5,
+   "type": "sound",
+   "who": "",
+   "text": "录音中爆发出巨大的重击声和玻璃/瓷器碎裂的哗啦声，随后是碎片滚动和碰撞声。"
+  },
+  {
+   "t": 5819.0,
+   "end": 5820.0,
+   "type": "dialogue",
+   "who": "Samuel",
+   "text": "录音中高声大喊：“You're violent!”（你很暴力！）"
+  },
+  {
+   "t": 5820.0,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "法庭内，光线偏暗，木质护墙板与旁听席长椅呈暖棕色，两侧高墙上挂着两块亮着的白色屏幕。"
+  },
+  {
+   "t": 5820.0,
+   "end": 5821.0,
+   "type": "shot",
+   "who": "",
+   "text": "全景，从法庭旁听席后方拍摄。一名穿深色外套的男子背对镜头站在中央过道，面向前方的法官席；两侧旁听席坐满观众。"
+  },
+  {
+   "t": 5820.0,
+   "end": 5821.5,
+   "type": "sound",
+   "who": "",
+   "text": "法庭内正在播放一段录音（注：本段原声与提示所附字幕完全不对应，整段并无字幕中的对白）。录音中先传出一声尖锐、急促的女性喊叫（听不清具体词句），紧接着是一声清脆的拍击/巴掌声。"
+  },
+  {
+   "t": 5821.0,
+   "end": 5830.5,
+   "type": "shot",
+   "who": "",
+   "text": "切至Sandra的正面特写，固定机位，背景为虚化的法庭木墙与深绿色护墙板。她身穿深灰色西装外套、内搭黑色立领/扣领衬衫，金发向后梳拢。"
+  },
+  {
+   "t": 5821.5,
+   "end": 5830.5,
+   "type": "gaze",
+   "who": "Sandra",
+   "text": "视线低垂看向下方，未与任何人对视，持续整个特写镜头。"
+  },
+  {
+   "t": 5821.5,
+   "end": 5830.5,
+   "type": "expression",
+   "who": "Sandra",
+   "text": "面部几乎静止，嘴唇紧闭、嘴角微向下垂，眉间微蹙，下巴收紧，没有明显眨眼或情绪起伏。"
+  },
+  {
+   "t": 5822.0,
+   "end": 5825.5,
+   "type": "sound",
+   "who": "",
+   "text": "录音中持续传出沉闷的撞击声、杂乱的脚步与拖拽摩擦声、物体磕碰声，夹杂着低沉的喘息和用力的闷哼。"
+  },
+  {
+   "t": 5826.0,
+   "end": 5828.5,
+   "type": "sound",
+   "who": "",
+   "text": "录音中传出一声响亮的器物倾倒/碎裂声（类似玻璃或餐具砸落），伴随一声短促的女性尖叫，随后又是几声撞击与脚步声。"
+  },
+  {
+   "t": 5829.0,
+   "end": 5830.5,
+   "type": "sound",
+   "who": "",
+   "text": "录音中传出更响的拍击声、撞击声以及男性的低吼和喘息。"
+  },
+  {
+   "t": 5831.0,
+   "end": 5844.5,
+   "type": "shot",
+   "who": "",
+   "text": "切至辩护席的中景，微仰拍。Sandra站在后排（或较高位置），双臂交叉抱在胸前；前排左侧坐着戴眼镜女律师，右侧坐着灰白卷发男律师，两人均穿黑色律师袍配白色领结。"
+  },
+  {
+   "t": 5831.0,
+   "end": 5844.5,
+   "type": "proximity",
+   "who": "Sandra",
+   "text": "Sandra位于两名辩护律师身后略偏左的位置，与两人隔着一排木质护栏，彼此没有肢体接触或眼神交流。"
+  },
+  {
+   "t": 5831.0,
+   "end": 5835.5,
+   "type": "sound",
+   "who": "",
+   "text": "录音中传出男性粗重的吼叫/闷哼、连续几声响亮的拍击或撞击声，随后是沉重急促的喘息声。"
+  },
+  {
+   "t": 5831.5,
+   "end": 5841.0,
+   "type": "action",
+   "who": "灰白卷发男律师",
+   "text": "低着头，左手食指与拇指抵在嘴唇和下巴处，身体保持不动。"
+  },
+  {
+   "t": 5831.5,
+   "end": 5844.5,
+   "type": "gaze",
+   "who": "戴眼镜女律师",
+   "text": "视线朝向斜前方或低垂，神情平静，几乎一动不动。"
+  },
+  {
+   "t": 5836.0,
+   "end": 5838.5,
+   "type": "sound",
+   "who": "",
+   "text": "录音中剧烈声响暂歇，转为女性急促、带着哭腔般的抽气和喘息声。"
+  },
+  {
+   "t": 5839.0,
+   "end": 5840.5,
+   "type": "sound",
+   "who": "",
+   "text": "录音中再次响起一声沉闷的重击声，伴随一声男性的低沉闷哼。"
+  },
+  {
+   "t": 5841.0,
+   "end": 5844.5,
+   "type": "action",
+   "who": "灰白卷发男律师",
+   "text": "将左手从下巴移至左侧太阳穴与脸颊旁支撑着头部，头略微更低。"
+  },
+  {
+   "t": 5841.0,
+   "end": 5844.5,
+   "type": "sound",
+   "who": "",
+   "text": "录音中持续传来男女交错的粗重喘息与急促呼气声，女性的喘息尤为明显。"
+  },
+  {
+   "t": 5845.0,
+   "end": 5847.5,
+   "type": "shot",
+   "who": "",
+   "text": "切至法官席的中全景，微仰拍。木质高台后坐着三名法官：中间是穿红袍的长发女审判长，左侧是穿黑袍的金发女法官，右侧是穿黑袍的光头男法官；最右侧角落隐约可见一名穿深色衣服的书记员。桌上堆放着厚厚的卷宗。"
+  },
+  {
+   "t": 5845.0,
+   "end": 5846.5,
+   "type": "sound",
+   "who": "",
+   "text": "录音中的沉重呼气声逐渐减弱，约26.5秒时一声轻响，录音停止播放。"
+  },
+  {
+   "t": 5846.5,
+   "end": 5848.8,
+   "type": "silence",
+   "who": "",
+   "text": "法庭内陷入约2秒的寂静，仅能听到极轻微的桌椅挪动或纸张摩擦声。"
+  },
+  {
+   "t": 5848.0,
+   "end": 5849.8,
+   "type": "shot",
+   "who": "",
+   "text": "切至红袍女审判长的正面中近景，她面前立着一支黑色鹅颈麦克风。"
+  },
+  {
+   "t": 5848.2,
+   "end": 5849.8,
+   "type": "action",
+   "who": "红袍女审判长",
+   "text": "微微抬起头，身体略向前倾，看向法庭前方，张口准备发言。"
+  },
+  {
+   "t": 5849.0,
+   "end": 5849.8,
+   "type": "dialogue",
+   "who": "红袍女审判长",
+   "text": "Bon.（好吧 / 好了）——语调平稳、声音不大，简短地打破沉默。"
+  }
+ ],
+ "chunks": [
+  {
+   "chunk": 0,
+   "t0": 5220,
+   "dur": 120,
+   "files": [
+    "v_5220.mp4"
+   ],
+   "in": 30103,
+   "out": 8586,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 45,
+   "secs": 77.0
+  },
+  {
+   "chunk": 1,
+   "t0": 5340,
+   "dur": 120,
+   "files": [
+    "v_5340.mp4"
+   ],
+   "in": 30417,
+   "out": 11385,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 52,
+   "secs": 98.2
+  },
+  {
+   "chunk": 2,
+   "t0": 5460,
+   "dur": 120,
+   "files": [
+    "v_5460.mp4"
+   ],
+   "in": 48846,
+   "out": 10875,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 53,
+   "secs": 101.0
+  },
+  {
+   "chunk": 3,
+   "t0": 5580,
+   "dur": 120,
+   "files": [
+    "v_5580.mp4"
+   ],
+   "in": 48665,
+   "out": 10947,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 61,
+   "secs": 93.0
+  },
+  {
+   "chunk": 4,
+   "t0": 5700,
+   "dur": 120,
+   "files": [
+    "v_5700.mp4"
+   ],
+   "in": 30440,
+   "out": 10616,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 48,
+   "secs": 103.6
+  },
+  {
+   "chunk": 5,
+   "t0": 5820,
+   "dur": 30,
+   "files": [
+    "v_5820.mp4"
+   ],
+   "in": 20196,
+   "out": 4317,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 24,
+   "secs": 51.2
+  }
+ ],
+ "roster": [
+  {
+   "label": "Sandra",
+   "look": "金发短发女人，本段在法庭中穿深灰色西装外套、内搭黑色衬衫，头发向后梳拢"
+  },
+  {
+   "label": "戴眼镜女律师",
+   "look": "深色长发扎起、戴细框眼镜的中年女性，穿黑色律师袍配白色领结，坐在辩护席前排左侧"
+  },
+  {
+   "label": "灰白卷发男律师",
+   "look": "灰白微卷中短发的男性，穿黑色律师袍配白色领结，坐在辩护席前排右侧"
+  },
+  {
+   "label": "红袍女审判长",
+   "look": "留长直棕发的中年女性，穿红色法袍配白色领结，坐在法官席正中"
+  },
+  {
+   "label": "金发女法官",
+   "look": "留齐肩金发微卷的女性，穿黑色法袍配白色领结，坐在法官席左侧"
+  },
+  {
+   "label": "光头男法官",
+   "look": "光头中年男性，穿黑色法袍配白色领结，坐在法官席右侧"
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "[画面] 室内，P2背对镜头站在窗前，窗外是山景。"
+    },
+    {
+      "t": "0.0",
+      "type": "dialogue",
+      "text": "[原声] I can live without sex, but not forever. (没有性我也能活下去，但不会永远。)",
+      "end": "2.3",
+      "who": "P2"
+    },
+    {
+      "t": "3.1",
+      "type": "dialogue",
+      "text": "[原声] So what, you're blaming me? I'm the one frustrating you? (所以这是我的错？我让你失望了吗？)",
+      "end": "5.8",
+      "who": "P2"
+    },
+    {
+      "t": "5.8",
+      "type": "shot",
+      "text": "[画面] 切镜，P1在室内，背景是木质楼梯，P1正在说话。"
+    },
+    {
+      "t": "5.8",
+      "type": "dialogue",
+      "text": "[原声] It's not about who's, who's, who's, who's blaming who or who's frustrating who. The frustration is there and we're both dealing with it, you see. (问题不是谁，谁谁...谁在责怪或令对方沮丧。挫败感就在那里，我们正在处理这个问题。)",
+      "end": "14.9",
+      "who": "P1"
+    },
+    {
+      "t": "14.9",
+      "type": "shot",
+      "text": "[画面] 切镜，P2站在窗前，侧身看向P1。"
+    },
+    {
+      "t": "14.9",
+      "type": "dialogue",
+      "text": "[原声] Me personally, I refuse to rot inside. (我个人来说，我拒绝在里面腐烂。)",
+      "end": "18.4",
+      "who": "P2"
+    },
+    {
+      "t": "18.4",
+      "type": "shot",
+      "text": "[画面] 切镜，P1在说话。"
+    },
+    {
+      "t": "18.4",
+      "type": "dialogue",
+      "text": "[原声] So I look for solutions. And at this point, sex was just a matter of personal hygiene. (所以，我寻找解决方案。此时，性只是个人卫生问题！)",
+      "end": "22.6",
+      "who": "P1"
+    },
+    {
+      "t": "22.6",
+      "type": "shot",
+      "text": "[画面] 切镜，P2在说话。"
+    },
+    {
+      "t": "22.6",
+      "type": "dialogue",
+      "text": "[原声] Yes, but you impose your solutions, which are solutions for you only. You don't give a shit if it hurts me and Daniel. (是的，但你强加您的解决方案，只为您服务。不在乎是否痛我或丹尼尔。)",
+      "end": "29.1",
+      "who": "P2"
+    },
+    {
+      "t": "29.1",
+      "type": "shot",
+      "text": "[画面] 切镜，P1在说话。"
+    },
+    {
+      "t": "29.1",
+      "type": "dialogue",
+      "text": "[原声] You leave Daniel out of the game here. This is not about Daniel. I do not impose anything on Daniel. (把丹尼尔排除在外。这与他无关。我不会强加任何东西给他。)",
+      "end": "34.0",
+      "who": "P1"
+    },
+    {
+      "t": "34.0",
+      "type": "dialogue",
+      "text": "[原声] You made us live here, among the goats. You complain about a life that you chose. You are not a victim. Not at all. (你让我们住在这里，在山羊旁边。你抱怨生活，那是你自己选择的！你不是受害者。一点也不！)",
+      "end": "42.1",
+      "who": "P1"
+    },
+    {
+      "t": "42.4",
+      "type": "dialogue",
+      "text": "[原声] Your generosity conceals something dirtier and meaner. (你的慷慨隐藏腐烂和邪恶。)",
+      "end": "46.2",
+      "who": "P1"
+    },
+    {
+      "t": "47.3",
+      "type": "dialogue",
+      "text": "[原声] You're incapable of facing your ambitions and you resent me for it, but I'm not the one who put you where you are. I have nothing to do with it. (无法面对自己的野心，他因此对我怀恨在心。但我没有把它放在这里，你在哪。我什么都没有与此有关！)",
+      "end": "54.6",
+      "who": "P1"
+    },
+    {
+      "t": "55.0",
+      "type": "dialogue",
+      "text": "[原声] You're not sacrificing yourself as you say. You choose to sit on the sidelines because you're afraid. Because your pride makes your head explode before you can even come up with the little germ of an idea. (你并没有牺牲自己，你怎么说。你选择幕后，你为何害怕！因为你的骄傲让你的头爆炸，在得到之前，甚至没有形成一个想法。)",
+      "end": "66.4",
+      "who": "P1"
+    },
+    {
+      "t": "66.4",
+      "type": "dialogue",
+      "text": "[原声] And now you wake up at 40 and you need someone to blame. And you're the one to blame. (现在你40岁起床，需要有人来责备。怪你自己！)",
+      "end": "70.9",
+      "who": "P1"
+    },
+    {
+      "t": "73.1",
+      "type": "shot",
+      "text": "[画面] 切镜，P2在说话。"
+    },
+    {
+      "t": "73.1",
+      "type": "dialogue",
+      "text": "[原声] You're petrified by your own fucking standards and your fear of failure. This is the truth. (已经石化了，按照自己的标准，和对失败的恐惧。这是事实。)",
+      "end": "78.6",
+      "who": "P2"
+    },
+    {
+      "t": "78.6",
+      "type": "dialogue",
+      "text": "[原声] You're smart. I know you know I'm right. And Daniel has nothing to do with it. (你很聪明。你知道我是对的。而丹尼尔没有与此无关！)",
+      "end": "83.4",
+      "who": "P2"
+    },
+    {
+      "t": "83.4",
+      "type": "dialogue",
+      "text": "[原声] Stop it. (停下来！)",
+      "end": "84.7",
+      "who": "P2"
+    },
+    {
+      "t": "89.1",
+      "type": "dialogue",
+      "text": "[原声] You're a monster. (你是一个怪物。)",
+      "end": "90.7",
+      "who": "P2"
+    },
+    {
+      "t": "91.9",
+      "type": "dialogue",
+      "text": "[原声] Even Daniel says it, in his own words. (就连丹尼尔也这么说，用他的话说。)",
+      "end": "94.3",
+      "who": "P2"
+    },
+    {
+      "t": "94.3",
+      "type": "shot",
+      "text": "[画面] 切镜，P1在说话。"
+    },
+    {
+      "t": "94.3",
+      "type": "dialogue",
+      "text": "[原声] You take that back, you piece of shit. (收回我说过的话，你这个混蛋。)",
+      "end": "96.1",
+      "who": "P1"
+    },
+    {
+      "t": "96.1",
+      "type": "shot",
+      "text": "[画面] 切镜，P2在说话。"
+    },
+    {
+      "t": "96.1",
+      "type": "dialogue",
+      "text": "[原声] He told me several times that you're very strict. He's telling you what you want to hear. He can feel your guilt and he's trying to reassure you. Don't you see that? (他告诉过我好几次了，你很严格。他在说你想听什么。他感到你有负罪感，并试图安慰你。你不明白吗？)",
+      "end": "105.0",
+      "who": "P2"
+    },
+    {
+      "t": "105.0",
+      "type": "dialogue",
+      "text": "[原声] You've never stopped feeling guilty about him. (从未离开过，为此责备自己。)",
+      "end": "109.2",
+      "who": "P2"
+    },
+    {
+      "t": "109.2",
+      "type": "dialogue",
+      "text": "[原声] You're cold. You have no pity. You have way too much for yourself. (你很冷。没有怜悯。你拥有太多的东西，靠你自己。)",
+      "end": "113.7",
+      "who": "P2"
+    },
+    {
+      "t": "113.7",
+      "type": "dialogue",
+      "text": "[原声] I can't take your ice anymore, damn it. (我不能再接受你的冰块了，该死！)",
+      "end": "116.9",
+      "who": "P2"
+    },
+    {
+      "t": "119.1",
+      "type": "dialogue",
+      "text": "[原声] - You're violent! - I really am! (- 你很暴力！ - 我真的是！)",
+      "end": "120.9",
+      "who": "P1"
+    }
+  ],
+  "roster": [
+    {
+      "label": "P1",
+      "look": "female, short hair, glasses, light-colored shirt"
+    },
+    {
+      "label": "P2",
+      "look": "male, dark sweater, gray hair"
+    }
+  ]
+}

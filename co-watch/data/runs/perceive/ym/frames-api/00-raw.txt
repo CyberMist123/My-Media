@@ -1,0 +1,329 @@
+{
+  "entries": [
+    {
+      "t": "00:00:00",
+      "type": "shot",
+      "text": "夜间全景，一处带拱门的老式建筑二层露台上站着一群人，露台栏杆上挂着彩旗。"
+    },
+    {
+      "t": "00:00:02",
+      "type": "dialogue",
+      "text": "旁白男声：“在西伯明翰，选举主任宣布了投票结果……”（At Birmingham East, the Returning Officer is declaring the result.）"
+    },
+    {
+      "t": "00:00:06",
+      "type": "dialogue",
+      "text": "旁白男声：“詹姆斯·乔治·哈克：2万1千793票。”（James George Hacker: 21,793.）"
+    },
+    {
+      "t": "00:00:11",
+      "type": "dialogue",
+      "text": "旁白男声：“亚瑟·威廉·冈特：1万9千321票。”（Arthur William Gaunt: 19,321.）"
+    },
+    {
+      "t": "00:00:14",
+      "type": "dialogue",
+      "text": "旁白男声：“所以在当了这么多年影子大臣后，哈克又回来了……”（So Jim Hacker's back, and after many years as a Shadow Minister...）"
+    },
+    {
+      "t": "00:00:16",
+      "type": "shot",
+      "text": "露台上众人拥簇鼓掌，穿着格纹大衣的哈克举手回应致意。"
+    },
+    {
+      "t": "00:00:18",
+      "type": "shot",
+      "text": "切至哈克的特写，他微微低头凑近话筒，随后抬起头。"
+    },
+    {
+      "t": "00:00:20",
+      "type": "action",
+      "text": "哈克微笑着举起右手挥手致意。"
+    },
+    {
+      "t": "00:00:20",
+      "type": "dialogue",
+      "text": "旁白男声：“……而且看来肯定能在新政府中有一席之地。”（...seems almost certain to get a post in the new Government.）"
+    },
+    {
+      "t": "00:00:22",
+      "type": "shot",
+      "text": "画面淡化转为黑白线条讽刺漫画风格片头：哈克的漫画形象举着手在演讲台前。"
+    },
+    {
+      "t": "00:00:24",
+      "type": "text",
+      "text": "画面上方出现片名字幕：“YES MINISTER”。"
+    },
+    {
+      "t": "00:00:26",
+      "type": "text",
+      "text": "片名下方出现主创字样：“Written by ANTONY JAY and JONATHAN LYNN”。"
+    },
+    {
+      "t": "00:00:28",
+      "type": "text",
+      "text": "画面切换为大本钟与议会大厦前，提着公文包行走的公务员漫画形象，字幕：“STARRING PAUL EDDINGTON”。"
+    },
+    {
+      "t": "00:00:32",
+      "type": "text",
+      "text": "画面切换为办公室内两位官员站在办公桌前，字幕：“WITH NIGEL HAWTHORNE / JOHN NETTLETON”。"
+    },
+    {
+      "t": "00:00:36",
+      "type": "text",
+      "text": "画面切换为官员弯腰审阅桌上文件的漫画，字幕：“DEREK FOWLDS / EDWARD JEWESBURY”。"
+    },
+    {
+      "t": "00:00:40",
+      "type": "text",
+      "text": "画面切换为端着茶盘的女性与打电话的男士，字幕：“AND DIANA HODDINOTT / NEIL FITZWILLIAM”。"
+    },
+    {
+      "t": "00:00:44",
+      "type": "text",
+      "text": "画面切换为一本印有英国皇家徽章的文件封面，印着标题：“OPEN GOVERNMENT”。"
+    },
+    {
+      "t": "00:00:46",
+      "type": "shot",
+      "text": "白底漫画标题淡出，叠印转为实景中一台黑色老式转盘电话机。"
+    },
+    {
+      "t": "00:00:50",
+      "type": "scene",
+      "text": "白天，哈克家书房兼客厅。暖黄色调，木质书桌与沙发。"
+    },
+    {
+      "t": "00:00:50",
+      "type": "action",
+      "text": "哈克身穿灰色开衫毛衣，坐在书桌前，两手支在桌沿，身体前倾盯着桌上的黑色电话机。"
+    },
+    {
+      "t": "00:00:52",
+      "type": "action",
+      "text": "安妮端着托盘从背景走过。哈克将手背移到嘴边咬着手指，眼神焦躁。"
+    },
+    {
+      "t": "00:00:54",
+      "type": "action",
+      "text": "哈克转头看向身后的安妮，用右手抓了抓耳朵。"
+    },
+    {
+      "t": "00:00:56",
+      "type": "dialogue",
+      "text": "哈克：“我到现在都没接到个电话。”（I haven't had a call yet.）"
+    },
+    {
+      "t": "00:00:57",
+      "type": "dialogue",
+      "text": "安妮在身后弯腰整理茶几，头也不抬：“谁的电话？”（Who from?）"
+    },
+    {
+      "t": "00:00:58",
+      "type": "dialogue",
+      "text": "哈克皱眉：“我们的新首相，你以为是谁？你等什么呢？”（Our new Prime Minister. What do you expect?）"
+    },
+    {
+      "t": "00:01:01",
+      "type": "dialogue",
+      "text": "哈克：“车队刚从王宫回来，我在新闻上看到的。”（The car's only just got back from the Palace.）"
+    },
+    {
+      "t": "00:01:04",
+      "type": "dialogue",
+      "text": "哈克视线转回桌上的电话机：“那随时都会打来了。”（Any moment now, then.）"
+    },
+    {
+      "t": "00:01:06",
+      "type": "action",
+      "text": "哈克右手托腮，目光紧紧锁在黑色电话机上。"
+    },
+    {
+      "t": "00:01:08",
+      "type": "action",
+      "text": "安妮端着一杯茶走上前来，递到哈克面前的书桌上。"
+    },
+    {
+      "t": "00:01:08",
+      "type": "dialogue",
+      "text": "安妮：“刚才是谁打过来？”（So who was on the phone?）"
+    },
+    {
+      "t": "00:01:10",
+      "type": "dialogue",
+      "text": "哈克仍托着腮：“弗兰克·埃瑟尔。他马上就过来。”（Frank Weisel. He's coming right over.）"
+    },
+    {
+      "t": "00:01:12",
+      "type": "dialogue",
+      "text": "安妮收回托盘直起身子：“他干吗不直接搬过来住？”（Why doesn't he just move in?）"
+    },
+    {
+      "t": "00:01:14",
+      "type": "shot",
+      "text": "切至哈克的近景正反打镜头。"
+    },
+    {
+      "t": "00:01:14",
+      "type": "dialogue",
+      "text": "哈克转头看向安妮：“安妮，他是我的政治顾问。”（Annie, he's my political adviser.）"
+    },
+    {
+      "t": "00:01:16",
+      "type": "dialogue",
+      "text": "安妮站在一旁插嘴：“你干吗不和他结婚？”（Why don't you marry him?）"
+    },
+    {
+      "t": "00:01:17",
+      "type": "dialogue",
+      "text": "哈克语速飞快反驳：“我依赖他。”（I depend on him.）"
+    },
+    {
+      "t": "00:01:18",
+      "type": "shot",
+      "text": "切回双人中景，安妮双手抱胸站在哈克身侧。"
+    },
+    {
+      "t": "00:01:20",
+      "type": "dialogue",
+      "text": "安妮微扬下巴：“亲爱的，你对事情总是反应过于强烈。”（Darling, you do over-react to everything, so.）"
+    },
+    {
+      "t": "00:01:21",
+      "type": "sound",
+      "text": "书桌上的电话铃声突然尖锐地响了一声：“叮铃——”"
+    },
+    {
+      "t": "00:01:22",
+      "type": "action",
+      "text": "哈克整个人从椅子上弹了一下，伸手飞快抓起听筒。"
+    },
+    {
+      "t": "00:01:22",
+      "type": "dialogue",
+      "text": "哈克兴奋地喊道：“来了！”（Here we are!）"
+    },
+    {
+      "t": "00:01:24",
+      "type": "dialogue",
+      "text": "哈克对着听筒一本正经：“吉姆·哈克……是的。”随即神情迅速耷拉下来，“哦，是你啊。”（Jim Hacker... yes. Oh, it's you.）"
+    },
+    {
+      "t": "00:01:28",
+      "type": "dialogue",
+      "text": "哈克强挤出一丝假笑客套：“是的，派对很棒，不是吗？”（Yes, was a good party, wasn't it?）"
+    },
+    {
+      "t": "00:01:30",
+      "type": "dialogue",
+      "text": "哈克摸了摸额头：“是的，我最后也有点头疼了……”（Yes, I've got a bit of a headache, too...）"
+    },
+    {
+      "t": "00:01:32",
+      "type": "dialogue",
+      "text": "哈克急切地打断对方：“听着，你介意我等一下再打给你吗？我在等一个很重要的电话，是的，再见。”（Look, do you mind if I ring you back? I'm waiting for a rather important call... bye bye.）"
+    },
+    {
+      "t": "00:01:35",
+      "type": "action",
+      "text": "哈克迅速挂断电话，低下头叹了口气。"
+    },
+    {
+      "t": "00:01:38",
+      "type": "action",
+      "text": "哈克站起身，离开书桌走向客厅一侧。"
+    },
+    {
+      "t": "00:01:38",
+      "type": "dialogue",
+      "text": "哈克没好气地嘟囔：“斯伯特斯伍德参议员。”（Alderman Spottiswood.）"
+    },
+    {
+      "t": "00:01:41",
+      "type": "dialogue",
+      "text": "哈克端着茶杯在屋内踱步：“我希望人们别打电话过来祝贺我。”（I wish people wouldn't ring to congratulate me.）"
+    },
+    {
+      "t": "00:01:43",
+      "type": "action",
+      "text": "哈克走到沙发旁，弯下腰拿起茶几上的碟子。"
+    },
+    {
+      "t": "00:01:44",
+      "type": "dialogue",
+      "text": "哈克抬起头抱怨：“他们不知道我在等电话吗？”（Doesn't they realise I'm waiting for the call?）"
+    },
+    {
+      "t": "00:01:46",
+      "type": "dialogue",
+      "text": "安妮抱着靠垫斜靠在楼梯栏杆边：“感觉就像是你要做大臣一样。”（It's as if you're about to enter the Ministry.）"
+    },
+    {
+      "t": "00:01:48",
+      "type": "dialogue",
+      "text": "哈克坐进单人扶手椅里：“是的，不过关键是哪个大臣。”（Yes, but which Ministry, that's the point.）"
+    },
+    {
+      "t": "00:01:50",
+      "type": "shot",
+      "text": "切至安妮中景，她抱着沙发垫站在楼梯口。"
+    },
+    {
+      "t": "00:01:50",
+      "type": "dialogue",
+      "text": "安妮面无表情地挑眉：“这是个玩笑！”（It was a joke!）"
+    },
+    {
+      "t": "00:01:52",
+      "type": "shot",
+      "text": "切至哈克近景，他端起茶杯啜饮了一口。"
+    },
+    {
+      "t": "00:01:52",
+      "type": "dialogue",
+      "text": "哈克顿了一下：“哦，这样啊。”（Oh, I see.）"
+    },
+    {
+      "t": "00:01:54",
+      "type": "action",
+      "text": "安妮将靠垫扔到沙发上，弯腰收拾茶几上的物品。"
+    },
+    {
+      "t": "00:01:56",
+      "type": "expression",
+      "text": "哈克手端茶杯停在半空，眼神呆滞地斜向下看着地面，陷入沉思。"
+    },
+    {
+      "t": "00:01:58",
+      "type": "shot",
+      "text": "安妮弯腰整理茶几，哈克坐在左侧扶手椅中。"
+    },
+    {
+      "t": "00:01:58",
+      "type": "dialogue",
+      "text": "哈克看向安妮：“你很紧张吗？”（Are you very tense?）"
+    },
+    {
+      "t": "00:01:59",
+      "type": "dialogue",
+      "text": "安妮干脆利落地回答：“不，我不紧张。”（No, I'm not.）"
+    },
+    {
+      "t": "00:02:00",
+      "type": "dialogue",
+      "text": "安妮直起身：“我只是个不准闹情绪的政治家的妻子。”（I'm just a politician's wife who is not allowed to have feelings.）"
+    }
+  ],
+  "roster": [
+    {
+      "label": "哈克",
+      "look": "中年男性，微卷深褐色短发，两鬓微白，身穿灰色针织开衫内搭浅色衬衫。"
+    },
+    {
+      "label": "安妮",
+      "look": "中年女性，留深色波波头短发，穿着红白棕色花纹长袖上衣与黑色长裤。"
+    }
+  ]
+}

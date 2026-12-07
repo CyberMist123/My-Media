@@ -1,0 +1,300 @@
+{
+  "entries": [
+    {
+      "t": "00:02:00",
+      "type": "dialogue",
+      "text": "我只是个不准闹情绪的政治家的妻子 (I'm just a politician's wife who is not allowed to have feelings.)",
+      "who": "安妮"
+    },
+    {
+      "t": "00:02:03",
+      "type": "dialogue",
+      "text": "一个快乐的无忧无虑的政治家妻子 (A happy, carefree politician's wife.)",
+      "who": "安妮"
+    },
+    {
+      "t": "00:02:06",
+      "type": "shot",
+      "text": "全景，哈克坐在左侧扶手椅上端着咖啡杯，安妮伏在茶几旁翻找东西。"
+    },
+    {
+      "t": "00:02:08",
+      "type": "dialogue",
+      "text": "- 你在找什么？ - 烟，我一根都找不到。 (- What are you looking for? - A cigarette. I can't find any.)",
+      "who": "哈克 / 安妮"
+    },
+    {
+      "t": "00:02:11",
+      "type": "dialogue",
+      "text": "看看烟盒。 (Try the cigarette box.)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:02:12",
+      "type": "dialogue",
+      "text": "- 是空的。 - 吃片安定药。 (- It's empty. - Take a librium.)",
+      "who": "安妮 / 哈克"
+    },
+    {
+      "t": "00:02:15",
+      "type": "dialogue",
+      "text": "我找不到安定片，所以我才找烟。 (I can't find the librium, that's why I'm looking for a cigarette.)",
+      "who": "安妮"
+    },
+    {
+      "t": "00:02:18",
+      "type": "action",
+      "text": "安妮站起身，哈克端着茶杯托盘看着她。"
+    },
+    {
+      "t": "00:02:20",
+      "type": "dialogue",
+      "text": "哦吉姆我受够了，你能不能出去买点？ (Oh, Jim, I've had it. Would you pop out and get some?)",
+      "who": "安妮"
+    },
+    {
+      "t": "00:02:24",
+      "type": "dialogue",
+      "text": "抱歉我可不敢离开电话。 (Sorry, I daren't leave the phone.)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:02:26",
+      "type": "dialogue",
+      "text": "听着如果首相想让你进什么愚蠢内阁的话…… (Look, if the PM wants you to be in the cabinet...)",
+      "who": "安妮"
+    },
+    {
+      "t": "00:02:29",
+      "type": "dialogue",
+      "text": "他就一定会再给你打的，或者你可以给他打。 (he'll phone back. Or you can phone back.)",
+      "who": "安妮"
+    },
+    {
+      "t": "00:02:32",
+      "type": "dialogue",
+      "text": "关键是我发起过反对首相任职的运动。 (I ran the campaign against the PM for the leadership.)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:02:36",
+      "type": "dialogue",
+      "text": "如果我出去了，谁知道呢。 (If I'm out, well, who knows.)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:02:38",
+      "type": "dialogue",
+      "text": "我可以转话。 (I could take a message.)",
+      "who": "安妮"
+    },
+    {
+      "t": "00:02:40",
+      "type": "sound",
+      "text": "电话铃声响起。"
+    },
+    {
+      "t": "00:02:41",
+      "type": "dialogue",
+      "text": "来了。 (There it is.)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:02:42",
+      "type": "action",
+      "text": "哈克放下杯子，起身快步走向电话桌。"
+    },
+    {
+      "t": "00:02:44",
+      "type": "dialogue",
+      "text": "你好，是的，请讲。 (Hello... yes, speaking...)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:02:46",
+      "type": "dialogue",
+      "text": "哦是你啊迈克尔…… (Oh, it's you Michael...)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:02:49",
+      "type": "dialogue",
+      "text": "我还没接到电话呢，你接到了吗？ (I haven't had a call, have you had a call?)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:02:51",
+      "type": "dialogue",
+      "text": "比尔接到电话了？ (Bill's had a call?)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:02:52",
+      "type": "dialogue",
+      "text": "他得到什么差事了？欧洲？ (What's he got? Europe?)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:02:55",
+      "type": "dialogue",
+      "text": "比尔得了欧洲。 (Bill's got Europe.)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:02:56",
+      "type": "dialogue",
+      "text": "幸运的欧洲。 (Lucky Europe.)",
+      "who": "安妮"
+    },
+    {
+      "t": "00:02:58",
+      "type": "dialogue",
+      "text": "比尔会说法语吗？ (Does Bill speak French?)",
+      "who": "安妮"
+    },
+    {
+      "t": "00:03:00",
+      "type": "dialogue",
+      "text": "他连英语都说不好。 (He can hardly speak English.)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:03:02",
+      "type": "dialogue",
+      "text": "我一有消息就给你打过去。好的……再见。 (I'll call you back if I hear anything. Right... Bye.)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:03:06",
+      "type": "action",
+      "text": "哈克挂掉电话，转身在房间里踱步。"
+    },
+    {
+      "t": "00:03:10",
+      "type": "sound",
+      "text": "电话铃声再次响起。"
+    },
+    {
+      "t": "00:03:11",
+      "type": "dialogue",
+      "text": "祷告吧。 (Fingers crossed.)",
+      "who": "安妮"
+    },
+    {
+      "t": "00:03:12",
+      "type": "dialogue",
+      "text": "你好，是的，请讲。 (Hello... Yes, speaking...)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:03:16",
+      "type": "dialogue",
+      "text": "气暖部。 (The Gas Board.)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:03:20",
+      "type": "dialogue",
+      "text": "上帝啊，那都是几周前的事了。 (Good Lord man, that was weeks ago.)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:03:22",
+      "type": "dialogue",
+      "text": "你不介意的话我在等一个很重要的电话…… (Would you mind I'm waiting for a rather important call...)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:03:26",
+      "type": "dialogue",
+      "text": "听着弗兰克林，昨天碰巧有大选…… (Look, Franklin, there happened to be a general election yesterday...)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:03:30",
+      "type": "dialogue",
+      "text": "哦，你投的是另一方，是吗？ (You voted for the other side, did you?)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:03:34",
+      "type": "dialogue",
+      "text": "你居然能在正确的日期找到投票站？ (How did you get to the polling booth on the right day?)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:03:37",
+      "type": "dialogue",
+      "text": "带了两个助手，来回跑了三次找备件？ (With two assistants, three return visits for spare parts?)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:03:40",
+      "type": "dialogue",
+      "text": "听着弗兰克林先生……坦白说弗兰克林， (Look, Mr. Franklin... Frankly Franklin,)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:03:42",
+      "type": "dialogue",
+      "text": "我才不关心整个取暖系统会不会垮掉。 (I don't care if the whole central heating system collapses in ruins.)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:03:46",
+      "type": "dialogue",
+      "text": "我必须要挂电话了，再见。 (I've got to get off this phone, goodbye.)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:03:48",
+      "type": "dialogue",
+      "text": "他们现在不会过来了。 (They won't come now.)",
+      "who": "安妮"
+    },
+    {
+      "t": "00:03:50",
+      "type": "dialogue",
+      "text": "如果我去了消费者事务部，他们就会来。 (If I get Consumer Affairs, they'll come.)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:03:52",
+      "type": "sound",
+      "text": "门铃声响起。"
+    },
+    {
+      "t": "00:03:54",
+      "type": "action",
+      "text": "哈克误以为是电话响，急忙抓起听筒。"
+    },
+    {
+      "t": "00:03:54",
+      "type": "dialogue",
+      "text": "你好？ (Hello?)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:03:56",
+      "type": "dialogue",
+      "text": "喂？喂？ (Hello? Hello?)",
+      "who": "哈克"
+    },
+    {
+      "t": "00:03:57",
+      "type": "dialogue",
+      "text": "亲爱的，那是门铃响。 (Darling, that was the front doorbell.)",
+      "who": "安妮"
+    }
+  ],
+  "roster": [
+    {
+      "label": "哈克",
+      "look": "中年男性，微卷深褐色短发，两鬓微白，身穿灰色针织开衫内搭浅色衬衫。"
+    },
+    {
+      "label": "安妮",
+      "look": "中年女性，留深色波波头短发，穿着红白棕色花纹长袖上衣与黑色长裤。"
+    }
+  ]
+}

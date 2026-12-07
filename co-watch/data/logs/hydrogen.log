@@ -1,0 +1,12 @@
+{"chunk": 0, "t0": 0, "dur": 120, "files": ["v_0.mp4"], "in": 31450, "out": 4627, "usd": 0, "status": "SUCCESS", "ok": true, "n": 31, "dropped": 0, "gaps": [[24.5, 47.0]], "secs": 54.3}
+{"chunk": 1, "t0": 120, "dur": 120, "files": ["v_120.mp4"], "in": 32058, "out": 4426, "usd": 0, "status": "SUCCESS", "ok": true, "n": 30, "dropped": 0, "gaps": [], "secs": 49.6}
+{"chunk": 2, "t0": 240, "dur": 120, "files": ["v_240.mp4"], "in": 36286, "out": 9768, "usd": 0, "status": "SUCCESS", "ok": false, "error": "JSONDecodeError: Extra data: line 84 column 1 (char 8602)", "secs": 87.1}
+{"chunk": 3, "t0": 360, "dur": 120, "files": ["v_360.mp4"], "in": 31410, "out": 5586, "usd": 0, "status": "SUCCESS", "ok": true, "n": 42, "dropped": 0, "gaps": [], "secs": 58.6}
+{"chunk": 4, "t0": 480, "dur": 120, "files": ["v_480.mp4"], "in": 31857, "out": 15221, "usd": 0, "status": "SUCCESS", "ok": true, "n": 76, "dropped": 0, "gaps": [], "secs": 68.2}
+{"chunk": 0, "t0": 5220, "dur": 120, "files": ["v_5220.mp4"], "in": 31546, "out": 5067, "usd": 0, "status": "SUCCESS", "ok": true, "n": 38, "dropped": 0, "gaps": [], "secs": 37.5}
+{"chunk": 1, "t0": 5340, "dur": 120, "files": ["v_5340.mp4"], "in": 36817, "out": 9830, "usd": 0, "status": "SUCCESS", "ok": true, "n": 31, "dropped": 0, "gaps": [], "secs": 68.3}
+{"chunk": 2, "t0": 5460, "dur": 120, "files": ["v_5460.mp4"], "in": 31931, "out": 4231, "usd": 0, "status": "SUCCESS", "ok": true, "n": 42, "dropped": 0, "gaps": [], "secs": 40.5}
+{"chunk": 3, "t0": 5580, "dur": 120, "files": ["v_5580.mp4"], "in": 31766, "out": 7412, "usd": 0, "status": "SUCCESS", "ok": true, "n": 39, "dropped": 0, "gaps": [], "secs": 54.9}
+{"chunk": 4, "t0": 5700, "dur": 120, "files": ["v_5700.mp4"], "in": 36076, "out": 8016, "usd": 0, "status": "SUCCESS", "ok": true, "n": 35, "dropped": 0, "gaps": [], "secs": 60.3}
+{"chunk": 5, "t0": 5820, "dur": 30, "files": ["v_5820.mp4"], "in": 25140, "out": 4362, "usd": 0, "status": "SUCCESS", "ok": false, "error": "JSONDecodeError: Extra data: line 2 column 1 (char 1483)", "secs": 27.0}
+HDONE

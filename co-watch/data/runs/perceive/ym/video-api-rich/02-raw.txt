@@ -1,0 +1,428 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "中远景，哈克坐在左侧书桌前将听筒放回，安妮背对着走向门边。"
+    },
+    {
+      "t": "1.0",
+      "type": "dialogue",
+      "text": "应该是弗兰克（It'll be Frank.），语调平静自然。",
+      "who": "哈克"
+    },
+    {
+      "t": "3.0",
+      "type": "shot",
+      "text": "切至哈克近景，他坐在桌前看向门的方向。"
+    },
+    {
+      "t": "4.5",
+      "type": "action",
+      "text": "哈克单手托着头侧面，身体微微斜靠在椅背上。",
+      "who": "哈克"
+    },
+    {
+      "t": "6.0",
+      "type": "shot",
+      "text": "切至门口中景，弗兰克开门走入，身后跟着安妮。"
+    },
+    {
+      "t": "7.0",
+      "type": "dialogue",
+      "text": "你知道马丁得了外交部吗？（Did you know Martin's got the Foreign Office.） / 真的吗？（Has he?）",
+      "who": "弗兰克 / 哈克"
+    },
+    {
+      "t": "9.5",
+      "type": "dialogue",
+      "text": "杰克得了卫生部弗雷德得了资源部（Jack's got Health and Fred's got Energy.），弗兰克一边说一边脱大衣。",
+      "who": "弗兰克"
+    },
+    {
+      "t": "11.0",
+      "type": "shot",
+      "text": "中景，三人同框。哈克在左侧面向弗兰克，安妮在中间，弗兰克在右侧脱下大衣。"
+    },
+    {
+      "t": "11.8",
+      "type": "dialogue",
+      "text": "有人得了大脑吗？（Has anyone got Brains?）",
+      "who": "安妮"
+    },
+    {
+      "t": "12.8",
+      "type": "dialogue",
+      "text": "你是说教育部吗？（Do you mean Education?）",
+      "who": "哈克"
+    },
+    {
+      "t": "14.2",
+      "type": "dialogue",
+      "text": "不是，我知道我什么意思（No, I know what I mean.）。",
+      "who": "安妮"
+    },
+    {
+      "t": "16.0",
+      "type": "dialogue",
+      "text": "还剩下什么了？我还有什么？（What's left? What have I got?） / 韵律？（Rhythm?）",
+      "who": "哈克 / 安妮"
+    },
+    {
+      "t": "18.5",
+      "type": "action",
+      "text": "安妮接过弗兰克的大衣，转身走向后景的门离开客厅。",
+      "who": "安妮"
+    },
+    {
+      "t": "20.5",
+      "type": "dialogue",
+      "text": "弗兰克，我一点消息都没有（Frank, I have heard absolutely nothing），哈克皱着眉头摊手强调。",
+      "who": "哈克"
+    },
+    {
+      "t": "24.0",
+      "type": "dialogue",
+      "text": "一点也不奇怪（not that it's surprising.），哈克边说边坐回单人扶手椅上。",
+      "who": "哈克"
+    },
+    {
+      "t": "25.0",
+      "type": "shot",
+      "text": "哈克中近景，他坐在扶手椅里，身子前倾，神色沮丧抱怨。"
+    },
+    {
+      "t": "26.5",
+      "type": "dialogue",
+      "text": "我的职业开始走下坡路（My whole career is going down the drain and up the spout），哈克语速加快，情绪激动。",
+      "who": "哈克"
+    },
+    {
+      "t": "28.5",
+      "type": "dialogue",
+      "text": "因为首相打不进我的电话（because the PM is unable to reach me on the electric telephone.），哈克单手挥舞指向一侧。",
+      "who": "哈克"
+    },
+    {
+      "t": "31.5",
+      "type": "sound",
+      "text": "急促清脆的电话铃声响起。"
+    },
+    {
+      "t": "32.0",
+      "type": "shot",
+      "text": "中远景全景，哈克坐在扶手椅上，弗兰克坐在茶几旁，安妮刚好从门口走进来。"
+    },
+    {
+      "t": "33.8",
+      "type": "dialogue",
+      "text": "你接吧亲爱的（You get it, darling.），哈克懒散地仰靠在椅背上挥了挥手。",
+      "who": "哈克"
+    },
+    {
+      "t": "35.5",
+      "type": "action",
+      "text": "安妮从容走向左侧书桌前去接电话。",
+      "who": "安妮"
+    },
+    {
+      "t": "38.5",
+      "type": "shot",
+      "text": "切至安妮特写，她拿起黑色电话听筒放到耳边。"
+    },
+    {
+      "t": "39.0",
+      "type": "shot",
+      "text": "切至BBC制作人特写，他坐在办公室桌前，戴领带穿西装，手持听筒。"
+    },
+    {
+      "t": "39.5",
+      "type": "dialogue",
+      "text": "你好（Hello.） / 你好，这是BBC（Hello, this is the BBC.）",
+      "who": "安妮 / BBC制作人"
+    },
+    {
+      "t": "41.0",
+      "type": "dialogue",
+      "text": "不知哈克先生是否愿意在今天下午接收我们PM节目的采访？（Would Mr. Hacker like to be interviewed on the PM program this afternoon?）",
+      "who": "BBC制作人"
+    },
+    {
+      "t": "44.5",
+      "type": "shot",
+      "text": "切回安妮特写，她疑惑地眨了眨眼。"
+    },
+    {
+      "t": "45.0",
+      "type": "dialogue",
+      "text": "PM？（PM?）",
+      "who": "安妮"
+    },
+    {
+      "t": "46.0",
+      "type": "shot",
+      "text": "中远景，哈克听到“PM”立刻从椅子上弹跳起来，弗兰克也随之站直注视。"
+    },
+    {
+      "t": "46.5",
+      "type": "dialogue",
+      "text": "PM？！（PM?!）哈克惊叫着冲向安妮。",
+      "who": "哈克"
+    },
+    {
+      "t": "47.5",
+      "type": "action",
+      "text": "哈克一把抢过安妮手中的电话听筒，安妮被挤到一旁。",
+      "who": "哈克"
+    },
+    {
+      "t": "49.0",
+      "type": "dialogue",
+      "text": "这是吉姆·哈克（Jim Hacker here...），哈克急切而恭敬地对着听筒说道。",
+      "who": "哈克"
+    },
+    {
+      "t": "50.0",
+      "type": "shot",
+      "text": "切至BBC制作人特写，他神情热情略带笑意。"
+    },
+    {
+      "t": "50.5",
+      "type": "dialogue",
+      "text": "你今天下午有空吗？（Are you available this afternoon?）",
+      "who": "BBC制作人"
+    },
+    {
+      "t": "52.5",
+      "type": "shot",
+      "text": "切回哈克三人中景，安妮和弗兰克在后方紧张注视着哈克。"
+    },
+    {
+      "t": "53.0",
+      "type": "dialogue",
+      "text": "是的，什么时间都可以，任何时间都行（Yes. Any time you like, any time you like.），哈克频频点头赔笑。",
+      "who": "哈克"
+    },
+    {
+      "t": "55.0",
+      "type": "shot",
+      "text": "切至BBC制作人特写。"
+    },
+    {
+      "t": "55.5",
+      "type": "dialogue",
+      "text": "我们可以采访你吗？（Could we interview you?）",
+      "who": "BBC制作人"
+    },
+    {
+      "t": "57.0",
+      "type": "shot",
+      "text": "切回哈克中景，哈克谄媚地微笑着。"
+    },
+    {
+      "t": "57.5",
+      "type": "dialogue",
+      "text": "我一直在等您的电话（I'd been hoping you'd call.），哈克轻声谄媚地笑了一声。",
+      "who": "哈克"
+    },
+    {
+      "t": "59.0",
+      "type": "shot",
+      "text": "切至BBC制作人特写。"
+    },
+    {
+      "t": "60.0",
+      "type": "dialogue",
+      "text": "你认为你会得到什么职位？（What job do you think you're likely to get?）",
+      "who": "BBC制作人"
+    },
+    {
+      "t": "62.8",
+      "type": "shot",
+      "text": "切回哈克特写，哈克脸上的笑容凝固，神情转为困惑。"
+    },
+    {
+      "t": "63.5",
+      "type": "dialogue",
+      "text": "请您再说一遍？（I beg your pardon?）",
+      "who": "哈克"
+    },
+    {
+      "t": "65.5",
+      "type": "shot",
+      "text": "切至BBC制作人特写，他神情认真地对着话筒重复询问。"
+    },
+    {
+      "t": "66.5",
+      "type": "dialogue",
+      "text": "你觉得你可能会得到哪个职位？（What job do you think you're likely to get?）",
+      "who": "BBC制作人"
+    },
+    {
+      "t": "69.0",
+      "type": "shot",
+      "text": "切回哈克特写，哈克略感尴尬和不解地歪头回应。"
+    },
+    {
+      "t": "69.5",
+      "type": "dialogue",
+      "text": "这很难由我说不是吗？应该是你告诉我（Hard for me to say, isn't it? That's for you to tell me.）。",
+      "who": "哈克"
+    },
+    {
+      "t": "72.0",
+      "type": "shot",
+      "text": "BBC制作人特写，制作人皱眉不解。"
+    },
+    {
+      "t": "72.3",
+      "type": "dialogue",
+      "text": "什么？这不是我决定的事啊（What? Well, it's not up to me to say.）。",
+      "who": "BBC制作人"
+    },
+    {
+      "t": "73.5",
+      "type": "shot",
+      "text": "切回哈克特写，哈克眉头紧锁，语气逐渐加重解释。"
+    },
+    {
+      "t": "74.0",
+      "type": "dialogue",
+      "text": "什么？应该是PM决定的。你是PM办公室的……（What? That's for the PM to say. You're the PM's office...）",
+      "who": "哈克"
+    },
+    {
+      "t": "79.0",
+      "type": "expression",
+      "text": "哈克突然愣住，眼睛微微睁大，嘴巴半张，猛地意识到误会。",
+      "who": "哈克"
+    },
+    {
+      "t": "80.5",
+      "type": "dialogue",
+      "text": "哦，我知道了，是BBC的PM办公室！（Oh, I see. The BBC PM office!），哈克尴尬地强颜欢笑。",
+      "who": "哈克"
+    },
+    {
+      "t": "83.5",
+      "type": "dialogue",
+      "text": "多傻，多傻的误会啊，是的……是的，再见（How silly, what a silly mistake, Yes... yes. Good bye.），哈克一边尬笑一边急忙挂断电话。",
+      "who": "哈克"
+    },
+    {
+      "t": "88.5",
+      "type": "shot",
+      "text": "切至安妮和弗兰克的中景。安妮端着茶盘，带着似笑非笑的表情看着哈克。"
+    },
+    {
+      "t": "89.8",
+      "type": "dialogue",
+      "text": "我试着告诉过你了（I did try and tell you.），安妮语气平静略带调侃。",
+      "who": "安妮"
+    },
+    {
+      "t": "91.8",
+      "type": "shot",
+      "text": "切至哈克中近景，他垂头丧气地把听筒扣回座机。"
+    },
+    {
+      "t": "92.5",
+      "type": "sound",
+      "text": "电话铃声再度刺耳地响了起来。"
+    },
+    {
+      "t": "93.8",
+      "type": "dialogue",
+      "text": "你去接这该死的东西（You answer the bloody thing.），哈克恼怒地转过身离开书桌。",
+      "who": "哈克"
+    },
+    {
+      "t": "95.5",
+      "type": "proximity",
+      "text": "哈克气冲冲地从安妮身旁走过穿向客厅后方，安妮顺势将茶盘塞给哈克，哈克接下端走。"
+    },
+    {
+      "t": "97.5",
+      "type": "shot",
+      "text": "安妮中近景，她从容拿起电话听筒接听。"
+    },
+    {
+      "t": "98.2",
+      "type": "dialogue",
+      "text": "你好……（Hello...）我是哈克夫人（Mrs. Hacker speaking.）",
+      "who": "安妮"
+    },
+    {
+      "t": "102.5",
+      "type": "expression",
+      "text": "安妮神情瞬间亮起，嘴角大大咧开，露出极度惊喜开心的笑容。",
+      "who": "安妮"
+    },
+    {
+      "t": "103.0",
+      "type": "dialogue",
+      "text": "哦，恭喜您，“首相”！我是安妮（Oh, congratulations, \"Prime Minister\". It's Annie here.），声音充满欢快和激昂。",
+      "who": "安妮"
+    },
+    {
+      "t": "105.8",
+      "type": "action",
+      "text": "背景中听到动静的哈克扔下东西疾步狂奔冲进画面。",
+      "who": "哈克"
+    },
+    {
+      "t": "107.0",
+      "type": "dialogue",
+      "text": "给我电话！（Give me that phone.），哈克大喊着扑过来抢电话。",
+      "who": "哈克"
+    },
+    {
+      "t": "108.5",
+      "type": "action",
+      "text": "哈克从安妮手中抢过电话听筒紧贴耳边，安妮满脸笑容依偎在哈克身旁看着他。",
+      "who": "哈克"
+    },
+    {
+      "t": "109.8",
+      "type": "dialogue",
+      "text": "你好……是的……首相（Hello... Yes... Prime Minister.），哈克声音轻颤，充满敬畏。",
+      "who": "哈克"
+    },
+    {
+      "t": "113.0",
+      "type": "dialogue",
+      "text": "是的，当然了……是的，我……好的（Yes, of course... Yes, I... Righto.），哈克连连点头。",
+      "who": "哈克"
+    },
+    {
+      "t": "116.0",
+      "type": "dialogue",
+      "text": "我会坐下一班火车的（I'll be on the next train.）。",
+      "who": "哈克"
+    },
+    {
+      "t": "118.0",
+      "type": "action",
+      "text": "哈克激动地挂上电话，猛地伸手搂住眼前的安妮，两人紧紧相拥。",
+      "who": "哈克"
+    }
+  ],
+  "roster": [
+    {
+      "label": "哈克",
+      "look": "中年白人男性，深棕色略显稀疏的头发，身穿棕色针织开衫与浅色衬衫、灰色西裤。"
+    },
+    {
+      "label": "安妮",
+      "look": "哈克的妻子，留深色短波波头发型，身材苗条，身穿白色高领打底衫、花卉图案长袖外衣和黑色长裤。"
+    },
+    {
+      "label": "弗兰克",
+      "look": "年轻男性幕僚，深棕色短发，穿灰色西装套装、浅色衬衫打领带，戴皮手套穿棕色大衣走入。"
+    },
+    {
+      "label": "BBC制作人",
+      "look": "中年白人男性，微秃深色卷发，身穿深蓝色西装搭配浅蓝色衬衫和领带，在办公桌前戴戒指接听电话。"
+    }
+  ]
+}

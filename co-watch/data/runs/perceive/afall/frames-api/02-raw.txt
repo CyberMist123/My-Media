@@ -1,0 +1,233 @@
+{
+  "entries": [
+    {
+      "t": "01:31:00",
+      "type": "shot",
+      "text": "桑德拉中近景，略仰角，手持微晃。背景为木质家具和台灯。"
+    },
+    {
+      "t": "01:31:01",
+      "type": "dialogue",
+      "text": "桑德拉：Writers don't stop because they have children, a house and market purchases.（作家们不会因为有孩子、房子和买菜就不写了。）语速平静但紧凑。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:31:05",
+      "type": "dialogue",
+      "text": "桑德拉：Stop complaining about your lack of time and stop blaming me for what you do or don't do.（别再抱怨你没时间，也别再把你做了或没做成的事怪在我头上。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:31:08",
+      "type": "shot",
+      "text": "切至萨穆埃尔侧逆光中景，身穿酒红毛衣，面向画面右侧。"
+    },
+    {
+      "t": "01:31:11",
+      "type": "dialogue",
+      "text": "萨穆埃尔：I live with you. I plan my life with you.（我和你生活在一起，我和你一起规划生活。）声音带有焦躁感。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:31:14",
+      "type": "shot",
+      "text": "切回桑德拉中近景，双手举起在胸前挥动展开。"
+    },
+    {
+      "t": "01:31:15",
+      "type": "dialogue",
+      "text": "萨穆埃尔（画外音持续）：If I imposed on you what you impose on me, none of us could write.（如果我把强加给我的东西强加给你，我们谁都写不了。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:31:18",
+      "type": "expression",
+      "text": "桑德拉嘴角略微扬起，露出半带嘲讽的苦笑。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:31:21",
+      "type": "dialogue",
+      "text": "桑德拉：Don't worry, I always find a way to write.（别担心，我总能找到办法写的。）语气轻描淡写。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:31:24",
+      "type": "dialogue",
+      "text": "萨穆埃尔（画外）：Excellent. Perfect. If you can adapt so well, adapt. That's all I'm asking.（太好了，完美。如果你这么能适应，那你适应啊，我就要求这个。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:31:29",
+      "type": "dialogue",
+      "text": "桑德拉：I adapt. I take Daniel to school.（我适应了，我送丹尼尔去上学。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:31:32",
+      "type": "dialogue",
+      "text": "萨穆埃尔（画外）：Once a week.（一周一次。）桑德拉打断：We have Monica on Tuesdays.（周二有莫妮卡。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:31:34",
+      "type": "expression",
+      "text": "桑德拉闭眼深吸气，眉头紧缩，下巴微颤。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:31:36",
+      "type": "shot",
+      "text": "切至萨穆埃尔侧脸特写，张嘴语速飞快，神情激动。"
+    },
+    {
+      "t": "01:31:36",
+      "type": "dialogue",
+      "text": "萨穆埃尔：Sandra, don't be dishonest... I gave up too much. Too much time, too many concessions. I want that time back. And you owe me. Be fair!（桑德拉，别不诚实……我放弃了太多。太多时间，太多妥协。我要把时间要回来。你欠我的，讲点道理！）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:31:45",
+      "type": "dialogue",
+      "text": "桑德拉（画外）：Sorry, but no. Are you crazy? I don't owe you anything.（抱歉，不可能。你疯了吗？我不欠你任何东西。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:31:50",
+      "type": "shot",
+      "text": "切至桑德拉，她原本侧身靠坐，直起身调整坐姿。"
+    },
+    {
+      "t": "01:31:50",
+      "type": "dialogue",
+      "text": "桑德拉：Seriously. The problem is your relationship with your work. And self-protection and comfort, because you're scared of putting yourself out there.（认真点。问题出在你和你自己工作的关系上。是出于自保和贪图舒适，因为你害怕把自己逼到那个绝境。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:31:56",
+      "type": "shot",
+      "text": "切至萨穆埃尔侧面，嘴角扯出讥笑，抬手比划。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:31:57",
+      "type": "dialogue",
+      "text": "桑德拉（画外持续）：It was your choice to come here and start this renovation. It's your own trap!（搬来这里、搞这个房屋翻新全是你自己的选择。这是你自己设下的陷阱！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:32:02",
+      "type": "shot",
+      "text": "切回桑德拉中景，伸出单手向前掌心向上摆动。"
+    },
+    {
+      "t": "01:32:03",
+      "type": "dialogue",
+      "text": "萨穆埃尔（画外抢话）：Okay, so... 桑德拉声音拔高：It's your own trap. No. I don't steal your time, you waste it yourself!（你自己设的陷阱。不，我没偷你的时间，是你自己在浪费你的时间！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:32:07",
+      "type": "dialogue",
+      "text": "萨穆埃尔（画外）：I want things to change now. I want time to write again.（我现在就要改变，我想重新拥有时间写作。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:32:10",
+      "type": "shot",
+      "text": "切至萨穆埃尔，他用右手快速抹了一把脸和额头。"
+    },
+    {
+      "t": "01:32:12",
+      "type": "dialogue",
+      "text": "桑德拉（画外）：Great. Go ahead. If you want my advice, pick up the one you dropped.（很好啊，去写啊。如果你要我的建议，把你扔掉的那部再捡起来。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:32:14",
+      "type": "shot",
+      "text": "切回桑德拉，身体前倾，抬右手指向前方。"
+    },
+    {
+      "t": "01:32:17",
+      "type": "dialogue",
+      "text": "萨穆埃尔（画外）：That's your advice? Pick up the book that you stole?（这就是你的建议？去续写那本被你偷走的书？）语气转冷且尖锐。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:32:22",
+      "type": "dialogue",
+      "text": "桑德拉：Now it's stolen. We talked. You gave it up.（现在成偷了？我们谈过，是你自己放弃的。）摇着头，眼神锐利。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:32:26",
+      "type": "dialogue",
+      "text": "萨穆埃尔（画外）：You took the best idea in the book. How am I supposed to just pick it up? Do you hear how cynical you are?（你拿走了那本书最好的点子，我怎么随便捡起来写？你听听你自己有多冷酷多讽刺？）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:32:30",
+      "type": "expression",
+      "text": "桑德拉紧闭双眼仰头，手指在半空虚捏后放下，深吸气。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:32:34",
+      "type": "shot",
+      "text": "切至萨穆埃尔快速走入画面俯视前方，随后停在近旁。"
+    },
+    {
+      "t": "01:32:34",
+      "type": "dialogue",
+      "text": "桑德拉（画外）：Publish your own version. Say I was inspired by you. I'll admit it. If something has to be written, someone has to write it.（出版你自己的版本啊。公开说我受了你的启发，我承认就是了。有些东西必须写出来，就得有人去写。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:32:41",
+      "type": "action",
+      "text": "萨穆埃尔情绪激动地说话，随后转头看向旁边背对镜头。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:32:42",
+      "type": "dialogue",
+      "text": "萨穆埃尔：You have a predatory view... Look at you. Even your false moralism...（你只有掠夺者的视角……看看你，连你的伪道德主义……）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "01:32:46",
+      "type": "shot",
+      "text": "切回桑德拉近景，神情凝重沉稳，直视前方。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:32:49",
+      "type": "dialogue",
+      "text": "桑德拉：Yes, this is another way for you to waste more time. You should feel flattered you inspired me. That's life, things circulate, you know?（是啊，这又是你浪费更多时间的借口。你应该为启发了我感到荣幸。生活就是这样，点子在流动，懂吗？）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:32:54",
+      "type": "action",
+      "text": "桑德拉双手摊开并在胸前平举比划。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "01:32:57",
+      "type": "dialogue",
+      "text": "萨穆埃尔（画外）：And... 桑德拉反问：And? 萨穆埃尔：And frankly, being inspired and stealing are two different things.（老实说，获得启发和偷窃是两码事。）",
+      "who": "萨穆埃尔"
+    }
+  ],
+  "roster": [
+    {
+      "label": "桑德拉",
+      "look": "金色短发，身穿浅紫粉色衬衫内搭白T恤"
+    },
+    {
+      "label": "萨穆埃尔",
+      "look": "灰色微鬈中发，穿酒红色针织毛衣"
+    }
+  ]
+}

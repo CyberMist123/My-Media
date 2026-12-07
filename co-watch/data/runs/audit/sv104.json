@@ -1,0 +1,67 @@
+{
+ "clip": "sv104",
+ "stats": {
+  "subs": {
+   "entries": 577,
+   "per_min": 20.2,
+   "non_dialogue_share": 0.0,
+   "types": {
+    "dialogue": 577
+   },
+   "secs_total": 0,
+   "secs_per_chunk": 0.0,
+   "in_tokens": 0,
+   "out_tokens": 0,
+   "usd": 0,
+   "failed_chunks": 0
+  },
+  "video-agy-rich-cine": {
+   "entries": 1560,
+   "per_min": 54.7,
+   "non_dialogue_share": 0.74,
+   "types": {
+    "shot": 502,
+    "dialogue": 403,
+    "expression": 190,
+    "action": 151,
+    "gaze": 132,
+    "proximity": 48,
+    "sound": 35,
+    "text": 32,
+    "scene": 31,
+    "music": 27,
+    "silence": 9
+   },
+   "secs_total": 1656.1,
+   "secs_per_chunk": 110.4,
+   "in_tokens": 442755,
+   "out_tokens": 158492,
+   "usd": 0,
+   "failed_chunks": 0
+  },
+  "video-api-rich-cine": {
+   "entries": 1160,
+   "per_min": 40.7,
+   "non_dialogue_share": 0.57,
+   "types": {
+    "dialogue": 502,
+    "shot": 435,
+    "action": 94,
+    "sound": 28,
+    "text": 28,
+    "expression": 28,
+    "music": 13,
+    "gaze": 11,
+    "scene": 10,
+    "proximity": 8,
+    "silence": 3
+   },
+   "secs_total": 630.8,
+   "secs_per_chunk": 42.1,
+   "in_tokens": 193575,
+   "out_tokens": 77599,
+   "usd": 0.4362,
+   "failed_chunks": 0
+  }
+ }
+}

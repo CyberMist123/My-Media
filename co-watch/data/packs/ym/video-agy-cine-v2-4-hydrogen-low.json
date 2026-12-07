@@ -1,0 +1,1801 @@
+{
+ "version": 2,
+ "clip": "ym",
+ "title": "是，大臣 S01E01《透明政府》",
+ "mode": "video",
+ "backend": "agy",
+ "model": "gemini-4-hydrogen-low",
+ "rich": false,
+ "cine": true,
+ "start": 0,
+ "end": 600,
+ "entries": [
+  {
+   "t": 0.0,
+   "end": 2.0,
+   "type": "scene",
+   "who": "",
+   "text": "[画面] 黑色画面渐亮，夜晚室外石砌建筑二层阳台远景，阳台上站着一排人，栏杆挂着彩旗。"
+  },
+  {
+   "t": 1.0,
+   "end": 6.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] 画外男声通过扩音器喊出名字（\"David Lloyd Evans...\"），随后另一画外男声（新闻播报腔）接话：\"And here at Birmingham East, the Returning Officer is just declaring the result.\"（在东伯明翰，选举主任正在宣布投票结果）。"
+  },
+  {
+   "t": 6.0,
+   "end": 14.0,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] P1（穿深色西装、打领带，站在阳台中央）对着麦克风宣读：\"James George Hacker: 21,793.\" 现场响起欢呼与掌声；随后 P1 宣读：\"Arthur William Gaunt: 19,321.\""
+  },
+  {
+   "t": 14.0,
+   "end": 18.5,
+   "type": "action",
+   "who": "P2, P3",
+   "text": "[画面] P2（穿浅灰格纹西装、围围巾、胸前别白色花结）转身与身旁的 P3（短发、穿浅色外套）拥抱并亲吻面颊，随后 P2 与左侧穿棕色西装的男士握手，P3 在旁微笑。"
+  },
+  {
+   "t": 14.0,
+   "end": 21.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] 画外男声播报：\"So Jim Hacker's back with an increased majority, and after many years as a Shadow Minister, seems almost certain to get a post in the new Government.\"（于是吉姆·哈克以扩大的多数票重返议会，在担任多年影子大臣后，几乎肯定将在新政府中获得一席之地）。"
+  },
+  {
+   "t": 18.5,
+   "end": 22.5,
+   "type": "shot",
+   "who": "P2",
+   "text": "[画面] 镜头切为近景，P2 面向前方，举起右手挥手，张嘴微笑；22 秒时画面定格并转为黑白漫画线条画。"
+  },
+  {
+   "t": 22.5,
+   "end": 46.5,
+   "type": "music",
+   "who": "",
+   "text": "[原声] 轻快、节奏感强的铜管乐队片头曲响起并持续至 46.5 秒。"
+  },
+  {
+   "t": 24.5,
+   "end": 46.5,
+   "type": "text",
+   "who": "",
+   "text": "[画面+文字] 依次出现多幅黑白漫画与英文字幕：片名 \"YES MINISTER\"、\"Written by ANTONY JAY and JONATHAN LYNN\"；大本钟与议会大厦前行走的男子漫画配 \"STARRING PAUL EDDINGTON\"；办公桌旁两位男子漫画配 \"WITH NIGEL HAWTHORNE JOHN NETTLETON\"；\"DEREK FOWLDS EDWARD JEWESBURY\"；\"AND DIANA HODDINOTT NEIL FITZWILLIAM\"；最后四人围看一份印有徽章与 \"OPEN GOVERNMENT\"（参考字幕译为“透明政府”）字样的文件，镜头推近文件封面。"
+  },
+  {
+   "t": 47.0,
+   "end": 51.0,
+   "type": "shot",
+   "who": "P2",
+   "text": "[画面] 切至室内白天场景，特写桌上一部黑色老式拨盘座机电话，镜头随后向后拉并摇向坐在桌旁的 P2（穿棕色开衫毛衣、浅色衬衫）；P2 右手放在桌上，随后抬手摸着嘴唇下方。"
+  },
+  {
+   "t": 51.0,
+   "end": 55.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] 室内中景，P3（短发、穿棕白格纹长袖上衣配白色高领内搭、深色长裤）端着托盘从背景走廊走入客厅，弯腰将托盘放到右侧茶几上。"
+  },
+  {
+   "t": 55.5,
+   "end": 57.5,
+   "type": "dialogue",
+   "who": "P2, P3",
+   "text": "[原声+画面] P2 转头看向 P3 方向说：\"I haven't had a call yet.\"（我到现在都没接到个电话）；P3 弯腰收拾茶几，头也不抬地回问：\"Who from?\"（谁的电话？）。"
+  },
+  {
+   "t": 58.0,
+   "end": 60.0,
+   "type": "dialogue",
+   "who": "P2, P3",
+   "text": "[原声+画面] P2 语速较快地说：\"Our new Prime Minister, of course, who do you think?\"（当然是我们的新首相，你以为是谁？）；P3 直起身看向 P2，反问：\"Well, what do you expect?\"（你等什么呢？）。"
+  },
+  {
+   "t": 60.5,
+   "end": 63.5,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] P3 一边继续弯腰整理茶几上的物品，一边说：\"The car's only just got back from the Palace. I saw it on the news.\"（车队刚从王宫回来，我在新闻上看到的）。"
+  },
+  {
+   "t": 64.0,
+   "end": 66.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 轻哼一声，右手托着脸颊说：\"Any moment now, then.\"（那随时都会打来了）。"
+  },
+  {
+   "t": 67.5,
+   "end": 69.0,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] P3 端起茶几上的茶杯走到 P2 书桌旁，把杯子放到桌上，问：\"So who was on the phone?\"（刚才是谁打过来？）。"
+  },
+  {
+   "t": 69.5,
+   "end": 71.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2 低头看着桌面，语气平淡地回答：\"Frank Wiesel. He's coming right over.\"（弗兰克·埃瑟尔，他马上就过来）。"
+  },
+  {
+   "t": 71.5,
+   "end": 73.5,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] P3 站直身体，双臂抱在胸前，语调略高地问：\"Why doesn't he just move in?\"（他干吗不直接搬过来住？）。"
+  },
+  {
+   "t": 73.5,
+   "end": 79.0,
+   "type": "dialogue",
+   "who": "P2, P3",
+   "text": "[原声+画面] 镜头切为 P2 近景，P2 转头看向 P3 说：\"Annie, sometimes I don't understand you. He's my political adviser. I depend on him more than anyone.\"（安妮，有时我真不懂你，他是我的政治顾问，我比任何人都依赖他）。（此处 P2 对 P3 称呼 \"Annie\"，确认 P3 名字为 Annie/安妮）。P3 在画外插话：\"Why don't you marry him?\"（你干吗不和他结婚？）。"
+  },
+  {
+   "t": 79.5,
+   "end": 82.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] 镜头切回双人中景，P2 转头朝向 P3，微笑并摇头说：\"Oh, darling, you do over-react to everything, so.\"（亲爱的，你对事情总是反应过于强烈）；现场背景出现短暂笑声。"
+  },
+  {
+   "t": 82.5,
+   "end": 84.5,
+   "type": "action",
+   "who": "P2",
+   "text": "[原声+画面] 桌上黑色电话突然响起铃声，P2 立刻向前探身，喊道：\"Here we are!\"（来了！）并伸手抓起话筒。"
+  },
+  {
+   "t": 84.5,
+   "end": 87.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 站起身把话筒贴在耳边，面带笑容地说：\"Jim Hacker... yes. Oh, it's you.\"（吉姆·哈克……是的。哦，是你啊）。P2 随即将身体微微转开。"
+  },
+  {
+   "t": 87.5,
+   "end": 91.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 继续对着电话说：\"Yes, it was a good party, wasn't it? Yes, I've got a bit of a headache, too...\"（是的，派对很棒，不是吗？是的，我也有点头疼……）；P3 站在右侧注视 P2，随后转身走向背景的窗边柜子。"
+  },
+  {
+   "t": 91.5,
+   "end": 96.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 对着电话说：\"Look, do you mind if I ring you back? I'm waiting for a rather important call. Yes. Bye-bye.\"（听着，你介意我等一下再打给你吗？我在等一个很重要的电话。是的，再见）。说完把话筒放回座机。"
+  },
+  {
+   "t": 98.0,
+   "end": 100.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 站在书柜旁，低声自言自语：\"Alderman Spottiswood.\"（斯伯特斯伍德参议员）；背景响起观众笑声。"
+  },
+  {
+   "t": 100.5,
+   "end": 106.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 端起桌上的茶杯和茶碟，走向客厅右侧的单人沙发并坐下，边走边说：\"I wish people wouldn't keep ringing me up to congratulate me. Don't they realise I'm waiting for the call?\"（我希望人们别老打电话过来祝贺我。他们不知道我在等那个电话吗？）。P3 在背景整理柜子后转身看向 P2。"
+  },
+  {
+   "t": 106.0,
+   "end": 108.5,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] P3 走向沙发方向，说：\"You sound as if you're about to enter the Ministry.\"（你听起来就像是你要作大臣一样）。"
+  },
+  {
+   "t": 108.5,
+   "end": 110.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 坐在沙发上抬头看向 P3，说：\"Yes, but which Ministry, that's the whole point.\"（是的，不过是哪个大臣，这才是关键）。"
+  },
+  {
+   "t": 110.0,
+   "end": 112.0,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 镜头切至客厅沙发旁，P3 站在三人沙发边拿起一个深色靠垫，转身看着 P2 方向，提高音量说：\"It was a joke!\"（这是个玩笑！）。"
+  },
+  {
+   "t": 112.5,
+   "end": 114.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] 镜头切回 P2 坐在单人沙发上的近景，P2 端着茶杯停顿片刻，说：\"Oh. I see.\"（哦，这样啊），随后低头喝茶。"
+  },
+  {
+   "t": 114.5,
+   "end": 117.5,
+   "type": "action",
+   "who": "P2, P3",
+   "text": "[画面] P3 弯腰在茶几旁收拾物品，P2 坐在沙发上继续喝茶；117 秒切回 P2 近景。"
+  },
+  {
+   "t": 117.5,
+   "end": 120.0,
+   "type": "dialogue",
+   "who": "P2, P3",
+   "text": "[原声+画面] P2 放下茶杯看着前方，问：\"You very tense?\"（你很紧张吗？）；119 秒镜头切至 P3 近景，P3 抬头看着 P2 方向，语速较快地回答：\"No, no, I'm not...\"（不，不，我不紧张……）。"
+  },
+  {
+   "t": 120.0,
+   "end": 125.5,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] P3（短发女士，穿棕白格纹长袖上衣、白色高领内搭，戴白色细项链）在近景中面向左下方说话，语速较快，语气略带起伏：“Tense? I'm just a politician's wife, I'm not allowed to have feelings. A happy, carefree politician's wife.”（“紧张吗？我只是个政治家的妻子，我不准有情绪。一个快乐的无忧无虑的政治家妻子。”）说完后低下头。"
+  },
+  {
+   "t": 125.5,
+   "end": 128.5,
+   "type": "shot",
+   "who": "P2, P3",
+   "text": "[画面] 切至客厅全景，光线柔和偏暖。P2（穿棕色开衫毛衣、浅色衬衫）坐在左侧扶手椅上，右手端着茶杯、左手托着茶碟；P3跪在右侧茶几旁的地板上，低头在茶几下方翻找。"
+  },
+  {
+   "t": 128.5,
+   "end": 131.0,
+   "type": "dialogue",
+   "who": "P2, P3",
+   "text": "[原声+画面] P2转头看向右侧的P3问：“What are you looking for?”（“你在找什么？”）P3边起身边回答：“A cigarette, I can't find any.”（“烟，我一根都找不到。”）P2回应：“Try the cigarette box.”（“看看烟盒。”）"
+  },
+  {
+   "t": 131.5,
+   "end": 132.5,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] P3跪立在茶几旁，双手拿起桌上的深色烟盒并打开。"
+  },
+  {
+   "t": 132.5,
+   "end": 137.5,
+   "type": "dialogue",
+   "who": "P3, P2",
+   "text": "[原声+画面] P3看着打开的烟盒说：“It's empty.”（“是空的。”）P2边喝茶边说：“Take a Librium.”（“吃片安定药。”）P3提高音量、语速加快回应：“I can't find the Librium, that's why I'm looking for a cigarette!”（“我找不到安定片，所以我才找烟！”）"
+  },
+  {
+   "t": 137.5,
+   "end": 139.5,
+   "type": "sound",
+   "who": "",
+   "text": "[原声] 画面外响起观众笑声，持续约两秒。"
+  },
+  {
+   "t": 139.5,
+   "end": 142.5,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] P3把烟盒放回茶几，起身走向右侧沙发并坐下，同时说：“Oh, Jim, I've had it. Would you pop out and get some?”（“哦，吉姆，我受够了。你能不能出去买点？”）"
+  },
+  {
+   "t": 140.0,
+   "end": 142.5,
+   "type": "text",
+   "who": "P2",
+   "text": "[原声] P3在对白中称呼P2为“Jim”，确认P2—Jim。"
+  },
+  {
+   "t": 143.0,
+   "end": 145.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[画面+原声] 切至P2中近景，P2双手端着茶杯和茶碟，看向右侧说：“Sorry, love, daren't leave the phone.”（“抱歉，亲爱的，我可不敢离开电话。”）"
+  },
+  {
+   "t": 146.0,
+   "end": 151.5,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[画面+原声] 切至P3中近景，P3坐在沙发上，身体前倾，手势配合说话，语速较快：“Look, if the PM wants you to be in the stupid cabinet, the PM will phone back if you're out. Or you can phone back.”（“听着，如果首相想让你进什么愚蠢内阁的话，你出去了首相也会再打来的。或者你可以给他打。”）"
+  },
+  {
+   "t": 152.0,
+   "end": 157.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[画面+原声] 切至P2中近景，P2端着茶杯说：“Darling, the whole point is that I ran the campaign against the PM for the leadership. If I'm out, well... who knows.”（“亲爱的，关键是我发起过反对首相竞选领袖的运动。如果我出去了，嗯……谁知道呢。”）"
+  },
+  {
+   "t": 157.5,
+   "end": 158.8,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[画面+原声] 切至P3中近景，P3说：“I could take a message.”（“我可以转话。”）"
+  },
+  {
+   "t": 159.0,
+   "end": 160.8,
+   "type": "sound",
+   "who": "P2",
+   "text": "[原声+画面] 切至P2，他正举起茶杯准备喝茶，此时电话铃声响起；P2转头看向左下方（书桌方向）。"
+  },
+  {
+   "t": 161.0,
+   "end": 164.0,
+   "type": "action",
+   "who": "P2",
+   "text": "[画面+原声] 切至全景，P2迅速放下茶杯起身，喊道：“There it is.”（“来了。”）快步走向前景左侧的书桌，拿起黑色老式电话听筒。"
+  },
+  {
+   "t": 164.0,
+   "end": 168.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2站在书架前接听电话：“Hello... yes, speaking...”（“你好……是的，请讲……”）停顿约一秒后语气转低：“Oh, it's you, Michael.”（“哦，是你啊，迈克尔。”）随后画外响起笑声。"
+  },
+  {
+   "t": 168.8,
+   "end": 174.8,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2继续对着听筒说话，声音渐高：“No, I haven't had a call, have you had a call? Bill's had a call? What's he got? Europe?”（“我还没接到电话呢，你接到了吗？比尔接到电话了？他得到什么差事了？欧洲？”）"
+  },
+  {
+   "t": 175.0,
+   "end": 177.5,
+   "type": "dialogue",
+   "who": "P2, P3",
+   "text": "[原声+画面] P2把听筒稍微拿离耳朵，转头看向右侧的P3说：“Bill's got Europe.”（“比尔得了欧洲。”）切至P3中近景，P3端着茶杯回应：“Lucky Europe.”（“幸运的欧洲。”）画外响起笑声。"
+  },
+  {
+   "t": 178.0,
+   "end": 182.5,
+   "type": "dialogue",
+   "who": "P3, P2",
+   "text": "[原声+画面] P3继续说：“I didn't know Bill could speak French.”（“我不知道比尔会说法语。”）切回P2，P2对着话筒说：“He can hardly speak English.”（“他连英语都说不好。”）画外响起笑声。"
+  },
+  {
+   "t": 182.5,
+   "end": 186.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2对着话筒说：“Yeah, I'll call you back if I hear anything. Right... Bye.”（“好，我一有消息就给你打过去。好的……再见。”）随后挂断电话。"
+  },
+  {
+   "t": 187.0,
+   "end": 190.5,
+   "type": "action",
+   "who": "P2",
+   "text": "[画面+原声] 切至全景，P2叹了口气，转身走回扶手椅旁，准备坐下。"
+  },
+  {
+   "t": 190.5,
+   "end": 192.5,
+   "type": "action",
+   "who": "P2",
+   "text": "[原声+画面] P2刚坐下，电话铃声再次响起。P2立刻弹起，举起左手挥动一下并喊道：“Fingers crossed.”（“祷告吧。”）快步冲回书桌拿起听筒。"
+  },
+  {
+   "t": 192.5,
+   "end": 197.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] 切至P2中近景，他先是笑着说：“Hello... Yes, speaking...”（“你好……是的，请讲……”）随后表情收住，把听筒拿离耳朵，转头对画外说：“It's the Gas Board.”（“是煤气局。”；参考字幕译为“气暖部”）画外响起笑声。"
+  },
+  {
+   "t": 199.5,
+   "end": 205.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2把听筒放回耳边，左手叉腰，提高音量说：“Good Lord man, that was weeks ago. Yeah, well, would you mind, I'm waiting for a rather important call.”（“上帝啊，老兄，那都是几周前的事了。嗯，你不介意的话，我在等一个很重要的电话。”）"
+  },
+  {
+   "t": 206.0,
+   "end": 213.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2语速加快、带着重音说：“Look, Mr. Franklin, there happened to be a general election yesterday... Oh, you voted for the other side, did you?”（“听着，弗兰克林先生，昨天碰巧有一次大选……哦，你投的是另一方，是吗？”）画外响起笑声。"
+  },
+  {
+   "t": 213.0,
+   "end": 220.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2继续对着听筒说：“How on earth did you manage to get to the polling booth on the right day? With two assistants, three returns for spare parts?”（“你到底是怎么设法在正确的日期找到投票点的？带着两个助手，来回跑了三次找备用零件？”）"
+  },
+  {
+   "t": 220.5,
+   "end": 228.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2低头弯腰对着话筒大声说：“Look, Mr. Franklin... Look, frankly, Franklin, I don't care if the whole central heating system collapses in ruins. I have got to get off this phone, goodbye!”（“听着，弗兰克林先生……听着，坦白说弗兰克林，我才不管整个中央供暖系统会不会彻底瘫痪。我必须挂电话了，再见！”）说完用力挂断电话。"
+  },
+  {
+   "t": 228.5,
+   "end": 230.0,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切至P3中近景，她坐在沙发上说：“They won't come now.”（“他们现在不会过来了。”）"
+  },
+  {
+   "t": 230.0,
+   "end": 233.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] 切至P2，他一边用手抹了一下头发，一边说：“If the PM gives me Consumer Affairs, they'll come.”（“如果首相让我管消费者事务部，他们就会来了。”）画外响起笑声。"
+  },
+  {
+   "t": 233.0,
+   "end": 236.5,
+   "type": "action",
+   "who": "P2, P3",
+   "text": "[原声+画面] 门铃声响起（两声“叮咚”）。切至全景，P2立刻转身抓起书桌上的电话听筒，连按压簧并喊：“Hello? Hello? Hello!”（“你好？喂？喂！”）与此同时，背景中的P3从沙发上站起身。"
+  },
+  {
+   "t": 236.5,
+   "end": 240.0,
+   "type": "dialogue",
+   "who": "P3, P2",
+   "text": "[原声+画面] P3站在客厅中央，抬起右手指着门外方向对P2说：“Darling, that was the front doorbell.”（“亲爱的，那是前门门铃响。”）P2拿着听筒转头看向P3，画外响起笑声。"
+  },
+  {
+   "t": 240.0,
+   "end": 242.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 室内中全景，P2坐在前景左侧桌旁手持电话听筒，P3站在背景右侧门边背对镜头。"
+  },
+  {
+   "t": 240.0,
+   "end": 240.8,
+   "type": "sound",
+   "who": "",
+   "text": "[原声] 观众笑声持续。"
+  },
+  {
+   "t": 241.0,
+   "end": 242.2,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2对着电话说：\"It'll be Frank.\"（应该是弗兰克）。"
+  },
+  {
+   "t": 241.8,
+   "end": 242.8,
+   "type": "action",
+   "who": "P2",
+   "text": "[画面] P2将电话听筒放回桌上的电话机座。"
+  },
+  {
+   "t": 242.8,
+   "end": 243.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切至P2的近景，坐在书架前的椅子上。"
+  },
+  {
+   "t": 243.5,
+   "end": 245.2,
+   "type": "action",
+   "who": "P2",
+   "text": "[画面] P2身体向后靠在椅背上，右手抬起扶住左侧额头，嘴角向下。"
+  },
+  {
+   "t": 245.2,
+   "end": 246.5,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切至门口中景，P4推门走进室内，P3跟在他身后。"
+  },
+  {
+   "t": 246.8,
+   "end": 249.2,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] P4边走边说：\"Did you know Martin's got the Foreign Office?\"（你知道马丁得了外交部吗？），语速较快。"
+  },
+  {
+   "t": 248.8,
+   "end": 249.4,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声] P3在后方问：\"Has he?\"（真的吗？）。"
+  },
+  {
+   "t": 249.4,
+   "end": 251.5,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4边脱下棕色长风衣边说：\"Jack's got Health and Fred's got Energy.\"（杰克得了卫生部，弗雷德得了资源部。）。"
+  },
+  {
+   "t": 250.0,
+   "end": 252.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 镜头拉远至三人同框中全景，P2站在左侧，P3在中间，P4在右侧。"
+  },
+  {
+   "t": 251.5,
+   "end": 252.8,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声] P3问：\"Has anyone got Brains?\"（有人得了大脑吗？）。"
+  },
+  {
+   "t": 252.8,
+   "end": 253.8,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] P4接话：\"Do you mean Education?\"（你是说教育部吗？）。"
+  },
+  {
+   "t": 253.8,
+   "end": 255.8,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] P3接过P4递来的棕色风衣，说：\"No, I know what I mean.\"（不，我知道我什么意思。）。"
+  },
+  {
+   "t": 255.8,
+   "end": 258.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2说：\"What's left? I mean, what have I got?\"（还剩下什么了？我是说，我还有什么？）。"
+  },
+  {
+   "t": 258.0,
+   "end": 258.8,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声] P3说：\"Rhythm?\"（韵律？）。"
+  },
+  {
+   "t": 258.8,
+   "end": 260.8,
+   "type": "sound",
+   "who": "",
+   "text": "[原声] 观众笑声响起并持续；P3拿着风衣向背景走去。"
+  },
+  {
+   "t": 260.8,
+   "end": 263.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2面向P4抬起双手摊开，说：\"Frank, I have heard absolutely nothing,\"（弗兰克，我一点消息都没有，）。"
+  },
+  {
+   "t": 261.0,
+   "end": 263.5,
+   "type": "text",
+   "who": "P4",
+   "text": "[原声] 对白中P2称呼P4为“Frank”（弗兰克），确认P4对应名字弗兰克。"
+  },
+  {
+   "t": 263.5,
+   "end": 265.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2转身坐向左侧单人沙发，说：\"not that it's surprising.\"（一点也不奇怪。）。"
+  },
+  {
+   "t": 264.0,
+   "end": 265.2,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切至P2坐下的近景。"
+  },
+  {
+   "t": 265.2,
+   "end": 271.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2说：\"My whole career is going down the drain and up the spout because the Prime Minister of England is totally unable to reach me on the electric telephone.\"（我的整个职业生涯都完蛋了，因为英国首相在电话上完全联系不到我。）。"
+  },
+  {
+   "t": 271.5,
+   "end": 273.5,
+   "type": "sound",
+   "who": "",
+   "text": "[原声] 电话铃声响起；镜头切至室内全景，P4坐在右侧沙发，P3从门边走近。"
+  },
+  {
+   "t": 273.5,
+   "end": 275.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2左手向上挥了挥，说：\"You get it, would you, darling?\"（你接吧，好吗，亲爱的？）。"
+  },
+  {
+   "t": 275.5,
+   "end": 278.2,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] P3走到左侧桌旁拿起电话听筒，期间电话铃声持续。"
+  },
+  {
+   "t": 278.2,
+   "end": 279.0,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声] P3对着听筒说：\"Hello?\"（你好？）。"
+  },
+  {
+   "t": 279.0,
+   "end": 284.5,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切至另一处室内办公室中近景，P5坐在桌前，背景墙上贴着多张纸质文件，P5左手拿着电话听筒。"
+  },
+  {
+   "t": 279.2,
+   "end": 284.8,
+   "type": "dialogue",
+   "who": "P5",
+   "text": "[原声] P5说：\"Hello, this is the BBC. We were wondering if Mr. Hacker would like to be interviewed on the PM programme this afternoon?\"（你好，这里是BBC。我们想问问哈克先生今天下午是否愿意接受《PM》节目的采访？）。"
+  },
+  {
+   "t": 284.8,
+   "end": 285.8,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切至P3持听筒的近景。"
+  },
+  {
+   "t": 285.0,
+   "end": 286.2,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声] P3提高音调问：\"PM?\"（PM？）。"
+  },
+  {
+   "t": 286.2,
+   "end": 288.8,
+   "type": "action",
+   "who": "P2",
+   "text": "[画面+原声] P2喊着\"PM!\"从沙发上起身快步走过来，从P3手中拿过电话听筒。"
+  },
+  {
+   "t": 288.8,
+   "end": 290.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2对着听筒说：\"Hello, yes, Jim Hacker here.\"（你好，是的，我是吉姆·哈克。）。"
+  },
+  {
+   "t": 288.8,
+   "end": 290.0,
+   "type": "text",
+   "who": "P2",
+   "text": "[原声] 对白中P2自称“Jim Hacker”（吉姆·哈克），确认P2对应名字吉姆·哈克。"
+  },
+  {
+   "t": 290.0,
+   "end": 292.5,
+   "type": "dialogue",
+   "who": "P5",
+   "text": "[原声+画面] 切至P5近景，P5问：\"Are you available this afternoon?\"（你今天下午有空吗？）。"
+  },
+  {
+   "t": 292.5,
+   "end": 294.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] 切回P2、P3、P4同框中景，P2急切地说：\"Yes, any time you like, any time!\"（是的，任何时间都可以，任何时间！）。"
+  },
+  {
+   "t": 294.5,
+   "end": 297.0,
+   "type": "dialogue",
+   "who": "P5",
+   "text": "[原声+画面] 切至P5近景，P5说：\"We were wondering if perhaps we could interview you?\"（我们想问是否可以采访您？）。"
+  },
+  {
+   "t": 297.0,
+   "end": 299.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] 切至P2、P3、P4中景，P2说：\"Oh yes, I'd been hoping you'd call.\"（哦，是的，我一直希望你们打来。）。"
+  },
+  {
+   "t": 299.0,
+   "end": 302.8,
+   "type": "dialogue",
+   "who": "P5",
+   "text": "[原声+画面] 切至P5近景，P5笑着说：\"Tell me, what job do you think you're likely to get?\"（告诉我，你认为你可能会得到什么职位？）。"
+  },
+  {
+   "t": 302.8,
+   "end": 303.8,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] 切至P2近景，P2微皱眉问：\"I beg your pardon?\"（请您再说一遍？）。"
+  },
+  {
+   "t": 303.8,
+   "end": 305.8,
+   "type": "sound",
+   "who": "",
+   "text": "[原声] 切至P5近景，观众笑声响起。"
+  },
+  {
+   "t": 305.8,
+   "end": 309.0,
+   "type": "dialogue",
+   "who": "P5",
+   "text": "[原声] P5重复问：\"Tell me, what job do you think you're likely to get?\"（告诉我，你觉得你可能会得到哪个职位？）。"
+  },
+  {
+   "t": 309.0,
+   "end": 312.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] 切至P2近景，P2说：\"Well, it's hard for me to say, isn't it? That's for you to tell me.\"（这很难由我来说，不是吗？这该由你告诉我。）。"
+  },
+  {
+   "t": 312.0,
+   "end": 313.0,
+   "type": "dialogue",
+   "who": "P5",
+   "text": "[原声+画面] 切至P5近景，P5疑惑地问：\"What?\"（什么？）。"
+  },
+  {
+   "t": 313.0,
+   "end": 319.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] 切至P2近景，P2说：\"What? I mean, well, it's not up to me to say, I mean, that's for the PM to say, I mean, you're the PM's office...\"（什么？我是说，这不是我能决定的，这该由首相决定，我是说，你是首相办公室……）。"
+  },
+  {
+   "t": 319.0,
+   "end": 320.0,
+   "type": "silence",
+   "who": "P2",
+   "text": "[原声+画面] P2停顿张嘴，未继续说话，约一秒。"
+  },
+  {
+   "t": 320.0,
+   "end": 323.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2说：\"Oh, I see, the... the BBC PM office.\"（哦，我知道了，是……BBC的PM办公室。）。"
+  },
+  {
+   "t": 323.5,
+   "end": 328.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2笑着低头，边笑边说：\"How silly, what a silly mistake, yes... yes. Goodbye.\"（多傻，多傻的误会啊，是的……是的。再见。），随后挂断电话。"
+  },
+  {
+   "t": 328.5,
+   "end": 330.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切至P3端着茶盘和P4站在一起的中景。"
+  },
+  {
+   "t": 330.0,
+   "end": 331.8,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声] P3说：\"Well, I did try and tell you.\"（我试着告诉过你了。）。"
+  },
+  {
+   "t": 331.8,
+   "end": 333.8,
+   "type": "sound",
+   "who": "",
+   "text": "[原声+画面] 切至P2近景，电话铃声再次响起，P2低头看了一眼电话。"
+  },
+  {
+   "t": 333.8,
+   "end": 336.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2转身走向客厅，对迎面走来的P3大声说：\"You answer the bloody thing!\"（你去接这该死的东西！）。"
+  },
+  {
+   "t": 337.5,
+   "end": 339.0,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] P3拿起电话听筒，说：\"Hello?\"（你好？）。"
+  },
+  {
+   "t": 339.0,
+   "end": 341.5,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声] P3说：\"Mrs. Hacker speaking.\"（我是哈克夫人。）。"
+  },
+  {
+   "t": 341.5,
+   "end": 345.5,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] P3露出笑容，提高音调说：\"Oh, congratulations, Prime Minister! It's Annie here.\"（哦，恭喜您，首相！我是安妮。）。"
+  },
+  {
+   "t": 341.5,
+   "end": 345.5,
+   "type": "text",
+   "who": "P3",
+   "text": "[原声] 对白中P3自称“Mrs. Hacker”（哈克夫人）和“Annie”（安妮），确认P3对应名字哈克夫人/安妮。"
+  },
+  {
+   "t": 345.5,
+   "end": 348.5,
+   "type": "action",
+   "who": "P2",
+   "text": "[画面+原声] P2从门外快步冲回，喊着\"Give me that phone!\"（把电话给我！），从P3手中夺过听筒。"
+  },
+  {
+   "t": 348.5,
+   "end": 352.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2对着听筒说：\"Hello... Yes... Prime Minister.\"（你好……是的……首相。）。"
+  },
+  {
+   "t": 352.0,
+   "end": 354.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2说：\"Yes, of course... Yes, I...\"（是的，当然……是的，我……）。"
+  },
+  {
+   "t": 354.5,
+   "end": 355.8,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2说：\"Righto.\"（好的。）。"
+  },
+  {
+   "t": 355.8,
+   "end": 358.2,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2说：\"I'll be on the next train.\"（我会坐下一班火车的。）。"
+  },
+  {
+   "t": 358.2,
+   "end": 360.0,
+   "type": "action",
+   "who": "P2",
+   "text": "[画面] P2挂断电话，转身面向P3。"
+  },
+  {
+   "t": 360.0,
+   "end": 361.5,
+   "type": "action",
+   "who": "P2, P3",
+   "text": "[画面] 室内近景，P3面朝右侧微笑看着P2；P2伸手抱住P3，将头贴在P3头部右侧并咧嘴笑，随后两人分开，镜头切出。"
+  },
+  {
+   "t": 362.0,
+   "end": 367.5,
+   "type": "scene",
+   "who": "P2, P4",
+   "text": "[画面] 火车站台全景切跟拍，P2穿灰白格纹大衣、拎棕色公文包与穿棕色风衣的P4及多名穿深色大衣的男士在站台上向前走，背后停着绿色列车，柱子上挂着白色数字“6”的牌子。"
+  },
+  {
+   "t": 364.0,
+   "end": 368.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声+字幕] 画外男声播报（平稳清晰）：“Top tip for the Department of Administrative Affairs is Jim Hacker.”（行政部的一把手是吉姆·哈克。）"
+  },
+  {
+   "t": 367.5,
+   "end": 370.5,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 室外夜晚街道远景，三辆黑色老爷车依次驶过，路边台阶和栏杆旁站着一排人群。"
+  },
+  {
+   "t": 368.0,
+   "end": 372.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声+字幕] 另一画外男声（带疑问语调）：“Kenneth, isn't he on the young side for a Cabinet post?”（肯尼思，他对于内阁职位来说难道不是很年轻吗？）"
+  },
+  {
+   "t": 371.0,
+   "end": 374.0,
+   "type": "action",
+   "who": "P2, P4",
+   "text": "[画面] 中近景，P2边走边低头看左手腕上的手表，P4紧跟在其身旁。"
+  },
+  {
+   "t": 372.5,
+   "end": 378.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声+字幕] 原画外男声回答：“Yes, well, he is in his late forties, but it's certainly a jump up for him.”（是啊，不过他已经快步入五十了，不过这对于他来说绝对是一个飞跃。）末尾带出一声轻笑。"
+  },
+  {
+   "t": 374.0,
+   "end": 378.5,
+   "type": "scene",
+   "who": "",
+   "text": "[画面] 室外街道，黑色门牌写有“10”的建筑前站着警察和人群，一辆黑色出租车（车牌KHM 642T）从右侧驶入并停在门前。"
+  },
+  {
+   "t": 378.5,
+   "end": 382.0,
+   "type": "action",
+   "who": "P2, P4",
+   "text": "[画面] P2和P4走近黑色出租车，P2弯腰进入车门，P4跟在后面。"
+  },
+  {
+   "t": 378.5,
+   "end": 383.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声+字幕] 原画外男声继续（语气略带调侃）：“On the other hand, this department's been a bit of a political graveyard recently.”（话又说回来，这个部门最近已经快成为政治坟墓了。）"
+  },
+  {
+   "t": 382.0,
+   "end": 385.5,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 仰拍黑色大门上方半圆形白框玻璃扇形窗与门牌号“10”，门打开。"
+  },
+  {
+   "t": 386.0,
+   "end": 388.0,
+   "type": "shot",
+   "who": "P2, P4",
+   "text": "[画面] 黑色轿车车头特写，车牌为“NMK 420L”，随后镜头上摇，P2和P4从“10”号门走出。"
+  },
+  {
+   "t": 387.5,
+   "end": 392.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声+字幕] 画外男声新闻播报腔：“A further group of Cabinet appointments has now been announced from Number Ten.”（10号宣布了一组新的内阁职位。）"
+  },
+  {
+   "t": 388.5,
+   "end": 396.0,
+   "type": "action",
+   "who": "P2, P4",
+   "text": "[画面] P2和P4穿过人群走向黑色轿车，P2先上车坐进后排，P4随后上车。"
+  },
+  {
+   "t": 392.0,
+   "end": 398.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声+字幕] 画外男声继续播报：“The post of Minister of Administrative Affairs goes to Jim Hacker, the former Shadow Minister for Agriculture.”（行政部大臣的职位给了吉姆·哈克，原影子内阁农业大臣。）（注：英文字幕将Agriculture误拼为Agricultura）"
+  },
+  {
+   "t": 396.0,
+   "end": 398.5,
+   "type": "action",
+   "who": "P2, P4",
+   "text": "[画面] 车内后排中景，P4坐在左侧戴黑手套向窗外挥手微笑，P2坐在右侧微笑看着前方。"
+  },
+  {
+   "t": 396.0,
+   "end": 398.5,
+   "type": "text",
+   "who": "P2",
+   "text": "[原声+画面] 结合此前播报内容“行政部大臣的职位给了吉姆·哈克”及车内画面，确认P2对应名字“吉姆·哈克（Jim Hacker）”。"
+  },
+  {
+   "t": 399.0,
+   "end": 404.5,
+   "type": "scene",
+   "who": "",
+   "text": "[画面] 伦敦街头阴天外景，背景有骑马雕像和红色双层巴士，黑色轿车（NMK 420L）从画面右侧驶入并停在路边。"
+  },
+  {
+   "t": 404.5,
+   "end": 408.5,
+   "type": "action",
+   "who": "P5, P6",
+   "text": "[画面] 穿深色条纹西装的P5走近轿车打开后车门，卷发穿灰条纹西装的P6站在P5右侧。"
+  },
+  {
+   "t": 406.5,
+   "end": 409.0,
+   "type": "dialogue",
+   "who": "P5, P2",
+   "text": "[原声+字幕] P5弯腰对车内说（礼貌平稳）：“Good afternoon, Minister.”（下午好，大臣。）车内P2回应：“Good afternoon.”（下午好。）"
+  },
+  {
+   "t": 409.0,
+   "end": 411.5,
+   "type": "dialogue",
+   "who": "P5",
+   "text": "[原声+字幕] P5自我介绍：“Bernard Wooley, Principal Private Secretary.”（伯纳·伍列，首席私人秘书。）确认P5对应名字“伯纳·伍列（Bernard Wooley）”。"
+  },
+  {
+   "t": 411.5,
+   "end": 414.5,
+   "type": "dialogue",
+   "who": "P5, P6, P2",
+   "text": "[原声+字幕] P5侧身指向P6介绍：“This is Mr. Lloyd Pritchard, Assistant Private Secretary.”（这是劳埃德·普雷查德先生，副私人秘书。）确认P6对应名字“劳埃德·普雷查德（Lloyd Pritchard）”。P2回应：“How do you do?”"
+  },
+  {
+   "t": 415.0,
+   "end": 417.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+字幕] P2指着身旁的P4说：“And this is my political adviser...”（这是我的政治顾问……）"
+  },
+  {
+   "t": 417.0,
+   "end": 419.0,
+   "type": "dialogue",
+   "who": "P5",
+   "text": "[原声+字幕] P5看着P4微笑说：“Oh yes, of course, Mr. Weasel.”（哦是的，当然了，威瑟尔先生。）"
+  },
+  {
+   "t": 419.0,
+   "end": 420.5,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+字幕] P4面无表情纠正：“Wiesel.”（埃瑟尔。）P5随后微笑点头，背景响起观众笑声。"
+  },
+  {
+   "t": 423.0,
+   "end": 430.0,
+   "type": "action",
+   "who": "P2, P4, P5, P6",
+   "text": "[画面] P5领着P2、P4、P6转身走向大楼正门，P5推开木门，众人依次进入大楼；门上白色牌子印有黑色字“DEPARTMENT OF ADMINISTRATIVE AFFAIRS”。"
+  },
+  {
+   "t": 430.0,
+   "end": 431.5,
+   "type": "text",
+   "who": "",
+   "text": "[画面] 门牌特写“DEPARTMENT OF ADMINISTRATIVE AFFAIRS”（字幕译为“行政部”）。"
+  },
+  {
+   "t": 431.5,
+   "end": 438.0,
+   "type": "dialogue",
+   "who": "P5",
+   "text": "[原声+字幕] 众人沿着铺有黑白花纹地毯的长走廊向前走，P5与P2并肩走在前排，P4和P6跟在后面。P5说：“I was the Minister's Principal Private Secretary, of course that was in the last government. However if you...”（我是上届大臣的首席私人秘书，当然那是在上届政府。不过如果你想……）"
+  },
+  {
+   "t": 438.0,
+   "end": 440.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+字幕] P2摆手打断并说：“I'm sure you'll be just the thing.”（我相信你会胜任的。）"
+  },
+  {
+   "t": 440.5,
+   "end": 442.5,
+   "type": "dialogue",
+   "who": "P5",
+   "text": "[原声+字幕] P5回应：“Thank you, Minister, how kind.”（非常感谢，大臣，您真是仁慈。）"
+  },
+  {
+   "t": 445.0,
+   "end": 448.5,
+   "type": "dialogue",
+   "who": "P2, P5",
+   "text": "[原声+字幕] 走廊继续前行，P2转头问P5：“Where are we all going to?”（我们这是要去哪？）P5回答：“Well, you're going to your office, Minister.”（现在是去你的办公室，大臣。）此时后方的P6伸手搭在P4肩膀上，将P4带向走廊左侧的一扇门。"
+  },
+  {
+   "t": 450.5,
+   "end": 452.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+字幕] P2发现P4不在身后，停步回头问P5：“What about Frank?”（弗兰克呢？）P5停步并用手按住P2胸前示意其继续往前走。"
+  },
+  {
+   "t": 453.0,
+   "end": 455.0,
+   "type": "dialogue",
+   "who": "P2, P5",
+   "text": "[原声+字幕] P2又问：“Where's Frank?”（弗兰克呢？）P5回答：“Oh, he's being taken care of, Minister.”（哦，他会被安排好的，大臣。）"
+  },
+  {
+   "t": 455.5,
+   "end": 458.5,
+   "type": "dialogue",
+   "who": "P6, P4",
+   "text": "[画面] 切换至一间摆有棕色皮沙发和茶几的房间，P6推开门带P4走进来，随后P6转身扶着门框。P6说：“Would you wait here?”（你可以在这里等着吗？）P4看着房间说：“But this is the Waiting Room.”（但这是等待室。）"
+  },
+  {
+   "t": 458.5,
+   "end": 461.5,
+   "type": "dialogue",
+   "who": "P6, P4",
+   "text": "[原声+字幕] P6微笑回答：“Precisely, sir.”（非常正确，先生。）P4反驳：“But I'm Jim Hacker's special adviser.”（但我是吉姆·哈克的特别顾问。）"
+  },
+  {
+   "t": 461.5,
+   "end": 463.5,
+   "type": "dialogue",
+   "who": "P6",
+   "text": "[原声+字幕] P6平静地说：“The Minister now has a whole department to advise him, sir.”（大臣现在有整个部门来做他顾问了，先生。）"
+  },
+  {
+   "t": 464.0,
+   "end": 465.5,
+   "type": "dialogue",
+   "who": "P4, P6",
+   "text": "[原声+字幕] P4急切地说：“Look, he needs me.”（听着，他需要我。）P6同时回应：“Oh, of course he does, sir.”（哦，当然了，先生。）"
+  },
+  {
+   "t": 465.5,
+   "end": 469.5,
+   "type": "dialogue",
+   "who": "P6, P4",
+   "text": "[原声+字幕] P6继续说：“But until the Minister sends for you, would you be so good as to wait?”（不过在大臣叫你之前，请在这里等着好吗？）说完退出房间关上门。P4快步走到门前，门已关上。"
+  },
+  {
+   "t": 471.0,
+   "end": 474.0,
+   "type": "dialogue",
+   "who": "P5",
+   "text": "[画面] 切换至一间宽敞的办公室，有落地窗、棕色皮扶手椅、书架和办公桌。P2已脱掉大衣，穿着深色西装拎着公文包走进来，P5跟在后面。P5问：“Uh, sherry, Minister?”（呃，来杯雪利酒吗，大臣？）"
+  },
+  {
+   "t": 474.0,
+   "end": 475.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+字幕] P2将公文包放在茶几上，回答：“Jim.”（吉姆。）"
+  },
+  {
+   "t": 475.5,
+   "end": 477.0,
+   "type": "dialogue",
+   "who": "P5",
+   "text": "[原声+字幕] P5站在门边微愣，回应：“Oh, gin.”（哦，金酒。）（注：中文字幕误译为“峨鸡尾酒”）"
+  },
+  {
+   "t": 477.0,
+   "end": 479.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+字幕] 镜头切近P2，他双手挥动并连声说：“No, no, Jim, Jim. Call me Jim.”（不，不，吉姆，吉姆。叫我吉姆好了。）背景响起观众笑声，画面结束。"
+  },
+  {
+   "t": 480.0,
+   "end": 484.3,
+   "type": "action",
+   "who": "P5",
+   "text": "[画面] 室内房间，P5站在深色木门前微笑，随后转身向右后方小桌走去，拿起酒瓶和酒杯倒酒，最后端着两个酒杯转身面向左侧。"
+  },
+  {
+   "t": 481.0,
+   "end": 484.3,
+   "type": "dialogue",
+   "who": "P5",
+   "text": "[原声] P5说：\"Well, I think if it's all the same to you, I would prefer to call you Minister, Minister.\"（嗯，我想如果对你来说都一样的话，我还是更愿意叫你大臣，大臣。）语气平稳。"
+  },
+  {
+   "t": 483.5,
+   "end": 484.8,
+   "type": "sound",
+   "who": "",
+   "text": "[原声] 画面外传出轻笑声。"
+  },
+  {
+   "t": 484.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切为P2中近景，P2站在书架前，画面偏左。"
+  },
+  {
+   "t": 485.0,
+   "end": 486.2,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2说：\"Minister, Minister?\"（大臣，大臣？）语调上扬。"
+  },
+  {
+   "t": 486.2,
+   "end": 487.3,
+   "type": "sound",
+   "who": "",
+   "text": "[原声] 画面外传出笑声。"
+  },
+  {
+   "t": 487.3,
+   "end": 489.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2说：\"Oh, quite, quite. I see what you mean.\"（哦，是的，是的，我明白你的意思了。）边说边点头。"
+  },
+  {
+   "t": 489.0,
+   "end": 491.6,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2说：\"Does that mean I have to call you Private Secretary, Private Secretary?\"（那是不是意味着我得叫你私人助理，私人助理？）"
+  },
+  {
+   "t": 491.5,
+   "end": 492.8,
+   "type": "sound",
+   "who": "",
+   "text": "[原声] 画面外传出笑声。"
+  },
+  {
+   "t": 491.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切为全景，P2站在画面左侧沙发旁，P5端着两杯酒从右后方走近P2。"
+  },
+  {
+   "t": 492.5,
+   "end": 493.8,
+   "type": "dialogue",
+   "who": "P5",
+   "text": "[原声] P5边走近边说：\"No, do call me Bernard.\"（不，请叫我伯纳。）"
+  },
+  {
+   "t": 493.0,
+   "end": 494.5,
+   "type": "text",
+   "who": "P5",
+   "text": "[原声] 对白中P5自称\"Bernard\"（伯纳），确认为P5。"
+  },
+  {
+   "t": 494.0,
+   "end": 494.8,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2说：\"Thank you, Bernard.\"（谢谢，伯纳。）"
+  },
+  {
+   "t": 494.5,
+   "end": 495.8,
+   "type": "action",
+   "who": "P2,P5",
+   "text": "[画面] P5将右手的一杯酒递给P2，P2接过酒杯。"
+  },
+  {
+   "t": 494.8,
+   "end": 496.2,
+   "type": "dialogue",
+   "who": "P5",
+   "text": "[原声] P5说：\"You're most welcome, Minister.\"（不客气，大臣。）"
+  },
+  {
+   "t": 496.2,
+   "end": 497.2,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2举杯说：\"Cheers, Bernard.\"（干杯，伯纳。）"
+  },
+  {
+   "t": 497.0,
+   "end": 498.0,
+   "type": "dialogue",
+   "who": "P5",
+   "text": "[原声] P5举杯说：\"Your health, Minister.\"（祝您健康，大臣。）"
+  },
+  {
+   "t": 497.5,
+   "end": 499.8,
+   "type": "action",
+   "who": "P2,P5",
+   "text": "[画面] P2与P5同时仰头喝了一口酒。"
+  },
+  {
+   "t": 499.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切为P2近景，P2嘴唇抿动。"
+  },
+  {
+   "t": 500.5,
+   "end": 501.8,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2说：\"Well, what now?\"（那么，接下来呢？）"
+  },
+  {
+   "t": 502.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切为全景，P2在左，P5在中间。"
+  },
+  {
+   "t": 502.5,
+   "end": 504.5,
+   "type": "action",
+   "who": "P7",
+   "text": "[画面] 右后方木门被推开，一名穿深色条纹西装、浅蓝衬衫、左臂夹着一叠文件的男士（P7）走进房间。"
+  },
+  {
+   "t": 504.0,
+   "end": 509.0,
+   "type": "dialogue",
+   "who": "P5",
+   "text": "[原声] P5转身面向门口又转向P2说：\"Ah, Minister, allow me to present Sir Humphrey Appleby, Permanent Under-Secretary of State and Head of the DAA.\"（啊，大臣，请允许我介绍汉弗莱·阿普尔比爵士，常务次长兼行政事务部负责人。）"
+  },
+  {
+   "t": 504.5,
+   "end": 507.5,
+   "type": "text",
+   "who": "P7",
+   "text": "[原声] 对白中P5将新进来的男士介绍为\"Sir Humphrey Appleby\"，确认为P7。"
+  },
+  {
+   "t": 508.5,
+   "end": 511.5,
+   "type": "action",
+   "who": "P2,P7",
+   "text": "[画面] P7走到房间中央，P2伸出右手与P7握手。"
+  },
+  {
+   "t": 509.0,
+   "end": 510.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2说：\"Hello, Sir Humphrey.\"（你好，汉弗莱爵士。）"
+  },
+  {
+   "t": 510.0,
+   "end": 511.5,
+   "type": "dialogue",
+   "who": "P7",
+   "text": "[原声] P7说：\"Hello, and welcome.\"（你好，欢迎。）"
+  },
+  {
+   "t": 511.5,
+   "end": 512.2,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2说：\"Thank you.\"（谢谢。）"
+  },
+  {
+   "t": 512.2,
+   "end": 513.5,
+   "type": "dialogue",
+   "who": "P5",
+   "text": "[原声] P5站在两人后方说：\"I believe you know each other.\"（我想你们彼此认识。）"
+  },
+  {
+   "t": 514.5,
+   "end": 519.0,
+   "type": "dialogue",
+   "who": "P7",
+   "text": "[原声] P7说：\"Yes, we did cross swords when the Minister gave me a grilling over the estimates in the Public Accounts Committee last year.\"（是的，去年大臣在公共账目委员会就预算问题对我进行质询时，我们的确交锋过。）"
+  },
+  {
+   "t": 519.0,
+   "end": 520.2,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2说：\"I wouldn't say that.\"（我可不会这么说。）"
+  },
+  {
+   "t": 520.2,
+   "end": 522.5,
+   "type": "dialogue",
+   "who": "P7",
+   "text": "[原声] P7说：\"Oh, you came up with all the questions I hope nobody would ask.\"（哦，你提出了所有我希望没人会问的问题。）"
+  },
+  {
+   "t": 522.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切为P2近景。"
+  },
+  {
+   "t": 522.8,
+   "end": 524.8,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2说：\"Well, opposition's about asking awkward questions.\"（嗯，反对派就是要问棘手的问题。）"
+  },
+  {
+   "t": 524.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切为P7近景。"
+  },
+  {
+   "t": 524.8,
+   "end": 526.8,
+   "type": "dialogue",
+   "who": "P7",
+   "text": "[原声] P7说：\"And Government is about not answering them.\"（而政府就是要不回答它们。）"
+  },
+  {
+   "t": 526.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切回P2近景。"
+  },
+  {
+   "t": 526.8,
+   "end": 529.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2笑着说：\"Well, you answered all mine anyway.\"（不过，你还是回答了我所有的问题。）"
+  },
+  {
+   "t": 529.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切回P7近景。"
+  },
+  {
+   "t": 529.0,
+   "end": 530.5,
+   "type": "dialogue",
+   "who": "P7",
+   "text": "[原声] P7微笑着说：\"I'm glad you thought so, Minister.\"（我很高兴您这么想，大臣。）"
+  },
+  {
+   "t": 530.2,
+   "end": 532.0,
+   "type": "sound",
+   "who": "",
+   "text": "[原声] 画面外传出笑声。"
+  },
+  {
+   "t": 530.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切为全景，P2在左，P7在中间，P5在右。"
+  },
+  {
+   "t": 531.5,
+   "end": 533.2,
+   "type": "action",
+   "who": "P7,P5",
+   "text": "[画面] P7转身面向P5，伸手从P5手中接过酒杯。"
+  },
+  {
+   "t": 533.0,
+   "end": 534.2,
+   "type": "dialogue",
+   "who": "P7",
+   "text": "[原声] P7转身面向P2举杯说：\"Good luck.\"（祝你好运。）"
+  },
+  {
+   "t": 534.0,
+   "end": 535.0,
+   "type": "sound",
+   "who": "",
+   "text": "[原声] 画面外传出轻笑声。"
+  },
+  {
+   "t": 535.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切为P2近景。"
+  },
+  {
+   "t": 535.2,
+   "end": 536.8,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2说：\"Ah, who else is in this Department?\"（啊，这个部门里还有谁？）"
+  },
+  {
+   "t": 537.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切为三人中景，P2在左（端杯喝了一口），P7在中间，P5在右。"
+  },
+  {
+   "t": 537.2,
+   "end": 548.5,
+   "type": "dialogue",
+   "who": "P7",
+   "text": "[原声] P7说：\"Well briefly, sir, I am the Permanent Under-Secretary of State known as the Permanent Secretary. Wolley here is your Principal Private Secretary, I too have a Principal Private Secretary, and he is the Principal Private Secretary to the Permanent Secretary.\"（简而言之，先生，我是常务次长，也就是常任秘书。这里的伍列是你的首席私人秘书，我也有一位首席私人秘书，他是常任秘书的首席私人秘书。）"
+  },
+  {
+   "t": 541.5,
+   "end": 543.5,
+   "type": "text",
+   "who": "P5",
+   "text": "[原声] 对白中P7指着P5称其为\"Wolley\"（伍列），确认为P5。"
+  },
+  {
+   "t": 548.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切为P2近景，P2抿嘴聆听。"
+  },
+  {
+   "t": 548.8,
+   "end": 551.5,
+   "type": "dialogue",
+   "who": "P7",
+   "text": "[原声+画面] P7画外音：\"Directly responsible to me are 10 Deputy Secretaries...\"（直接对我负责的有10位副常任秘书……）"
+  },
+  {
+   "t": 551.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切为P7近景。"
+  },
+  {
+   "t": 551.5,
+   "end": 566.0,
+   "type": "dialogue",
+   "who": "P7",
+   "text": "[原声] P7继续说：\"87 Under-Secretaries, and 219 Assistant Secretaries. Directly responsible to the Principal Private Secretaries are plain Private Secretaries, and the Prime Minister will be appointing two Parliamentary Under-Secretaries, and you will be appointing your own Parliamentary Private Secretary.\"（87位副秘书长，以及219位秘书助理。直接对首席私人秘书负责的是普通私人秘书，首相将会任命两位国会副大臣，而您将任命您自己的国会私人秘书。）"
+  },
+  {
+   "t": 566.0,
+   "end": 567.5,
+   "type": "sound",
+   "who": "",
+   "text": "[原声] 画面外传出笑声。"
+  },
+  {
+   "t": 567.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切为三人中景，P2在左，P7在中间，P5在右。"
+  },
+  {
+   "t": 567.5,
+   "end": 568.8,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2说：\"Can they all type?\"（他们都会打字吗？）"
+  },
+  {
+   "t": 568.8,
+   "end": 570.2,
+   "type": "sound",
+   "who": "",
+   "text": "[原声] 画面外传出笑声，P5也笑起来。"
+  },
+  {
+   "t": 570.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切为P7近景。"
+  },
+  {
+   "t": 570.2,
+   "end": 575.5,
+   "type": "dialogue",
+   "who": "P7",
+   "text": "[原声] P7微笑着说：\"None of us can type, Minister. Mrs. McKay types. She's the secretary.\"（我们没一个会打字，大臣。麦肯夫人打字。她是秘书。）其间画面外有轻笑声。"
+  },
+  {
+   "t": 576.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切为P2近景。"
+  },
+  {
+   "t": 576.2,
+   "end": 578.2,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2说：\"Pity, we could have opened an agency.\"（真可惜，我们本可以开个代理处的。）"
+  },
+  {
+   "t": 578.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切为三人中景。"
+  },
+  {
+   "t": 578.2,
+   "end": 580.8,
+   "type": "dialogue",
+   "who": "P7,P5",
+   "text": "[原声] P7举杯说：\"Very droll, sir.\"（非常幽默，先生。）P5紧接着说：\"Yes, very, very amusing, sir.\"（是的，非常非常有趣，先生。）"
+  },
+  {
+   "t": 580.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切为P2近景。"
+  },
+  {
+   "t": 580.8,
+   "end": 582.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2说：\"Yeah, I suppose they all say that, do they?\"（是啊，我想他们都这么说，对吧？）"
+  },
+  {
+   "t": 582.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切为P7近景。"
+  },
+  {
+   "t": 582.5,
+   "end": 586.0,
+   "type": "dialogue",
+   "who": "P7",
+   "text": "[原声] P7说：\"Certainly not, Minister. Not quite all.\"（当然不是，大臣。并不全是。）"
+  },
+  {
+   "t": 586.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切为全景，P2在左，P7在中间，P5在右。"
+  },
+  {
+   "t": 586.5,
+   "end": 588.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2说：\"Right, now then, to business.\"（好，现在，言归正传。）"
+  },
+  {
+   "t": 587.0,
+   "end": 594.5,
+   "type": "action",
+   "who": "P2,P5,P7",
+   "text": "[画面] P2拿起小圆桌上的棕色公文包走向右侧办公桌，将公文包放在桌上并打开；P5与P7跟在后面走向办公桌。"
+  },
+  {
+   "t": 589.0,
+   "end": 594.8,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2边走边说：\"Now you'll have to forgive me if I'm a bit blunt, but that's the sort of chap I am.\"（如果我说话有点直，请你们原谅，我就是这种人。）"
+  },
+  {
+   "t": 594.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切为P2坐在办公桌后的中景。"
+  },
+  {
+   "t": 594.8,
+   "end": 597.8,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2坐下后说：\"Frankly, this depart...\"（坦白说，这个部……）停顿后低头看了一下椅子，又说：\"Don't care for this chair very much.\"（不太喜欢这把椅子。）"
+  },
+  {
+   "t": 597.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切为全景，P7和P5站在办公桌前，P2坐在桌后。"
+  },
+  {
+   "t": 598.0,
+   "end": 600.0,
+   "type": "dialogue",
+   "who": "P5",
+   "text": "[原声] P5说：\"Oh, we can change it, Minister.\"（哦，我们可以换一把，大臣。）"
+  }
+ ],
+ "chunks": [
+  {
+   "chunk": 0,
+   "t0": 0,
+   "dur": 120,
+   "files": [
+    "v_0.mp4"
+   ],
+   "in": 31450,
+   "out": 4627,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 31,
+   "dropped": 0,
+   "gaps": [
+    [
+     24.5,
+     47.0
+    ]
+   ],
+   "secs": 54.3
+  },
+  {
+   "chunk": 1,
+   "t0": 120,
+   "dur": 120,
+   "files": [
+    "v_120.mp4"
+   ],
+   "in": 32058,
+   "out": 4426,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 30,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 49.6
+  },
+  {
+   "chunk": 2,
+   "t0": 240,
+   "dur": 120,
+   "files": [
+    "v_240.mp4"
+   ],
+   "in": 36286,
+   "out": 9768,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "secs": 87.1,
+   "n": 61,
+   "dropped": 0,
+   "reparsed": true
+  },
+  {
+   "chunk": 3,
+   "t0": 360,
+   "dur": 120,
+   "files": [
+    "v_360.mp4"
+   ],
+   "in": 31410,
+   "out": 5586,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 42,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 58.6
+  },
+  {
+   "chunk": 4,
+   "t0": 480,
+   "dur": 120,
+   "files": [
+    "v_480.mp4"
+   ],
+   "in": 31857,
+   "out": 15221,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 76,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 68.2
+  }
+ ],
+ "roster": [
+  {
+   "label": "P2",
+   "look": "中年男士，室内穿深色西装打深色领带，头发两侧微白"
+  },
+  {
+   "label": "P5",
+   "look": "穿深色条纹三件套西装、白衬衫、斜条纹领带的男士"
+  },
+  {
+   "label": "P7",
+   "look": "穿深色条纹西装、浅蓝色衬衫、深蓝斜纹领带、左臂夹着一叠文件的男士"
+  }
+ ],
+ "complete": true
+}

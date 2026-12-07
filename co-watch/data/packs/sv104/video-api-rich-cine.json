@@ -1,0 +1,8379 @@
+{
+ "version": 1,
+ "clip": "sv104",
+ "title": "硅谷 S01E04《诚信义务》（Fiduciary Duties）",
+ "mode": "video",
+ "backend": "api",
+ "model": "gemini-3.8-flash",
+ "rich": true,
+ "cine": true,
+ "start": 0,
+ "end": 1710,
+ "entries": [
+  {
+   "t": 0.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "片头黑屏，随后出现 HBO 静态噪点标识动画，静止并渐入片头主题。"
+  },
+  {
+   "t": 1.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "HBO 经典的电视静电沙沙声响起，随后变为管弦单音蜂鸣。"
+  },
+  {
+   "t": 2.2,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "画面中心出现文字「HBO ENTERTAINMENT」。"
+  },
+  {
+   "t": 6.5,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "转入室内日景，采光充足的高层办公室，大落地窗外有树木和建筑，室内装潢现代化且陈设吉他与收藏品。"
+  },
+  {
+   "t": 6.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "特写偏中景，微俯角。罗恩·拉弗兰梅单手托腮靠在黑色皮质办公椅上，面前放着一台打开的苹果笔记本电脑，背景为落地窗。镜头静止。"
+  },
+  {
+   "t": 7.0,
+   "end": null,
+   "type": "music",
+   "who": "",
+   "text": "轻快有弹性的电贝斯与鼓点节奏律动音乐开始在背景播放。"
+  },
+  {
+   "t": 7.2,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "罗恩·拉弗兰梅右手握鼠标点击，左手捂着嘴托着下巴，双眼直勾勾盯着电脑屏幕。"
+  },
+  {
+   "t": 8.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至中远景，正面走廊机位。珍妮身穿紫红色连衣裙走在前面，理查德穿连帽衫跟在后方，两人正穿过走廊走入办公室门框。"
+  },
+  {
+   "t": 9.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "珍妮走在前面，金发披肩，踩着高跟鞋步伐轻盈；理查德略微缩着肩跟在侧后方走入办公室。"
+  },
+  {
+   "t": 10.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至办公室全景，过肩构图（珍妮的背影在右侧边缘虚焦）。办公桌后的罗恩·拉弗兰梅正把双腿搭在桌上，看到两人进来立即把脚从桌上放下来。"
+  },
+  {
+   "t": 11.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "Richie!（理奇！）"
+  },
+  {
+   "t": 11.8,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "罗恩·拉弗兰梅站起身，从办公桌后走出来迎上前，右手拍了一下自己的左手手腕手表示意时间。"
+  },
+  {
+   "t": 13.6,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "Right on time.（好准时。）"
+  },
+  {
+   "t": 14.1,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至理查德的中景正反打镜头，理查德正对镜头，背景是办公室的灰色墙面与壁画。他微微缩着脖子，眼神带着一丝疑惑打量。"
+  },
+  {
+   "t": 14.4,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Hey. You're the lawyer?（嘿。您是我要找的律师吗？）"
+  },
+  {
+   "t": 15.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至双人中景，侧面全景。罗恩走上前，伸出右手与理查德握手，并热情地用左手拍了拍理查德的肩膀和手臂，随后甚至搂了一下理查德进行半拥抱。"
+  },
+  {
+   "t": 16.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "Ron LaFlamme. Great to meet you.（罗恩·拉弗兰梅。很高兴认识你。）"
+  },
+  {
+   "t": 16.8,
+   "end": null,
+   "type": "proximity",
+   "who": "",
+   "text": "罗恩紧贴理查德，双手揽住理查德的肩背碰撞了一下；理查德身体有些僵硬地被拉近，双手悬在半空不知如何回应。"
+  },
+  {
+   "t": 18.2,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "理查德发出一声短促尴尬的吸气哼笑声。"
+  },
+  {
+   "t": 19.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "All right, homeboy. Pop a squat.（好了伙计，随便坐。）"
+  },
+  {
+   "t": 19.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至罗恩侧面半身跟镜头，罗恩一边转身走向办公桌，一边右手指向对面的椅子。"
+  },
+  {
+   "t": 20.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "Start autographing by the flags.（在贴着标签的地方签字吧。）"
+  },
+  {
+   "t": 22.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "Lot of paper to get through.（要签的文件可不少。）"
+  },
+  {
+   "t": 23.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "罗恩走到大转椅前转身一屁股坐下，双腿顺势往前滑，整个人慵懒地瘫倒在皮椅里。"
+  },
+  {
+   "t": 24.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "过肩正打镜头，从理查德的肩后看向摊坐在皮椅上的罗恩。罗恩把右手肘支在扶手上，手背托着嘴唇，眼睛直勾勾看着理查德，嘴角带着笑意。"
+  },
+  {
+   "t": 26.5,
+   "end": null,
+   "type": "expression",
+   "who": "",
+   "text": "罗恩微眯起眼睛，挑着眉毛注视对方，表情戏谑而放松。"
+  },
+  {
+   "t": 27.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至理查德坐下的全景，侧面中景。桌上整齐堆着厚厚几摞贴满便签纸的文件，旁边有一个透明展柜装着巨大的剑齿虎头骨标本。理查德拉开椅子坐下。"
+  },
+  {
+   "t": 29.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回双人正反打，罗恩过肩特写。罗恩仍陷在椅子里，托着下巴看着理查德。"
+  },
+  {
+   "t": 30.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "So...（所以…）"
+  },
+  {
+   "t": 31.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "What do you think?（你觉得怎么样？）"
+  },
+  {
+   "t": 32.6,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至理查德的中景特写正打镜头，他刚坐稳，双手正要伸向那一堆文件，眼神游移，一脸茫然。"
+  },
+  {
+   "t": 33.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "About?（关于？）"
+  },
+  {
+   "t": 34.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回罗恩特写，罗恩嘴角勾起微笑，挑了下眉毛。"
+  },
+  {
+   "t": 34.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "Jeannie.（珍妮。）"
+  },
+  {
+   "t": 35.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至稍侧面的中景，理查德转头看了一眼门外方向，然后又转回头面向桌子。"
+  },
+  {
+   "t": 36.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "She's pretty hot, right?（她很性感，对吧？）"
+  },
+  {
+   "t": 37.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至理查德中景正打镜头，理查德手里摆弄着一支签字笔，眼神下垂不敢直视，有些局促地回答。"
+  },
+  {
+   "t": 38.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Oh, yeah. No, she's... she's very pretty.（噢，是啊。不，她……她非常漂亮。）"
+  },
+  {
+   "t": 39.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至罗恩的过肩中景。罗恩满脸得意地笑，伸出右拳递过桌面悬在空中。"
+  },
+  {
+   "t": 40.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "Yeah, she is.（是啊，她确实是。）"
+  },
+  {
+   "t": 41.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至理查德的正面中景，罗恩伸出的拳头出现在左下角前景。理查德看着那只拳头愣了一下，才反应过来。"
+  },
+  {
+   "t": 42.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Oh, we're doing that. OK.（噢，我们还要碰拳啊。好吧。）"
+  },
+  {
+   "t": 42.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德单人特写，理查德伸出拳头轻轻与罗恩碰了一下，碰完后又局促地干笑了一声收回手。"
+  },
+  {
+   "t": 44.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至罗恩过肩镜头，罗恩靠在椅背上哈哈笑出声，然后坐直身子。"
+  },
+  {
+   "t": 46.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "So yo, Peter tells me you're popping your cherry with this.（彼得告诉我，你是第一次接触这些。）"
+  },
+  {
+   "t": 47.2,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "罗恩直起身，双手撑在桌面上，把理查德面前的一大叠文件朝两侧摊开摊平。"
+  },
+  {
+   "t": 47.9,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "So let me just walk you through it.（那我给你说明下。）"
+  },
+  {
+   "t": 48.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至从罗恩肩后看理查德的中景。理查德手里拿着笔，两眼看着面前摊开的文件。"
+  },
+  {
+   "t": 49.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "That stuff you're signing gives you（你现在签的这份文件）"
+  },
+  {
+   "t": 50.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至罗恩正打中景。罗恩十指在桌前夸张地舞动比划，表情生动。"
+  },
+  {
+   "t": 50.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "the convertible note for funding（是注资兑现票据）"
+  },
+  {
+   "t": 52.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "and establishes you and Peter Gregory（表明你和彼得·格里高利）"
+  },
+  {
+   "t": 54.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "as the board members of Pied Piper,（同为“魔笛手”公司的董事会成员，）"
+  },
+  {
+   "t": 56.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "罗恩右手食指向天花板虚点了一下，然后向后仰躺靠进大皮椅里，双手张开枕在椅背上。"
+  },
+  {
+   "t": 56.9,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "incorporated in the state of Delaware.（公司注册地为特拉华州。）"
+  },
+  {
+   "t": 58.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至理查德正打近景。理查德正用笔在便签旁签名，翻开一页，停下来抬头看向罗恩。"
+  },
+  {
+   "t": 59.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "OK. Uh, why Delaware?（好吧。呃，为什么是特拉华州？）"
+  },
+  {
+   "t": 60.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至罗恩正打过肩中景。罗恩整个人斜靠在皮椅中，右手肘支着靠背，托着后颈，面带无奈的笑意。"
+  },
+  {
+   "t": 61.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "Rich, Rich.（理奇，理奇。）"
+  },
+  {
+   "t": 62.8,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "罗恩双手抬起，大拇指指向自己胸口，随后右手食指指向理查德。"
+  },
+  {
+   "t": 63.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "Lawyer, not lawyer.（我是律师，而你不是。）"
+  },
+  {
+   "t": 64.8,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "罗恩双手在胸前展开向前一推做安抚手势，神态从容自如。"
+  },
+  {
+   "t": 65.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "I got you.（听我的。）"
+  },
+  {
+   "t": 66.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德特写镜头。理查德嘴唇微张，眨了眨眼，欲言又止地点了点头，目光继续低下去看合同。"
+  },
+  {
+   "t": 67.1,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至罗恩过肩中景。罗恩从原本倚靠的姿势突然端正坐好。"
+  },
+  {
+   "t": 67.4,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "So,（所以，）"
+  },
+  {
+   "t": 68.8,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "罗恩双手猛地撑在桌子前沿，身子向前探过去，眼神变得兴奋热情。"
+  },
+  {
+   "t": 69.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "Peter Gregory, big fan of you.（彼得·格里高利可是你的铁杆粉丝。）"
+  },
+  {
+   "t": 71.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至侧面全景微拉镜头。罗恩直接从椅子上站起身绕过办公桌，理查德在右前景低头翻文件。"
+  },
+  {
+   "t": 72.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "He invited you to his toga party, right?（他邀请你参加他的古罗马长袍派对了吧，对吧？）"
+  },
+  {
+   "t": 73.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "That's a big deal.（这次盛况空前。）"
+  },
+  {
+   "t": 74.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "Flo Rida's playing.（佛罗·里达会去表演。）"
+  },
+  {
+   "t": 75.2,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "罗恩走去窗台边，右手做了个嘻哈打碟和挥舞的动作，身形扭动了一下。"
+  },
+  {
+   "t": 75.9,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "You dig Flo Rida?（你喜欢佛罗·里达吗？）"
+  },
+  {
+   "t": 76.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至理查德正打近景。理查德手里不停签着文件，头也不抬地敷衍回应。"
+  },
+  {
+   "t": 77.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Should be fun. Yeah, I went to a lot Silicon Valley...（应该挺好玩。是啊，我去过挺多硅谷……）"
+  },
+  {
+   "t": 78.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至罗恩中景。罗恩手里抱起一把黑色带金边的电吉他，正喜滋滋地走回办公桌旁，出声打断理查德。"
+  },
+  {
+   "t": 79.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "See this guitar?（看这把吉他。）"
+  },
+  {
+   "t": 80.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至罗恩抱吉他站在桌边、理查德坐在桌对面的过肩中景。理查德停下笔，抬头顺着吉他看去。"
+  },
+  {
+   "t": 80.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "Sergey and Larry from Google signed it.（有谷歌创始人谢尔盖和拉里的签名。）"
+  },
+  {
+   "t": 82.8,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "罗恩用手指点着吉他琴身上的银色马克笔笔迹展示给理查德看。"
+  },
+  {
+   "t": 83.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "Both of them. Right there.（两人都签了。在这儿。）"
+  },
+  {
+   "t": 84.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至理查德正面近景。理查德眼珠向下瞥了一下，敷衍地哼了一声，继续翻过一页纸签字。"
+  },
+  {
+   "t": 85.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "理查德喉咙里发出一声敷衍的「Uh-huh.」翻纸声沙沙作响。"
+  },
+  {
+   "t": 86.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回罗恩抱琴中景。罗恩单手托着琴颈，右手随手扫了一下琴弦，发出清脆的电吉他无失真空弦音。"
+  },
+  {
+   "t": 87.1,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "吉他空弦扫弦的一声拨弦乐音。"
+  },
+  {
+   "t": 88.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "So, Pied Piper.（所以，“魔笛手”。）"
+  },
+  {
+   "t": 90.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至罗恩侧面带理查德过肩镜头。罗恩把吉他横放在大腿上，低头轻轻拨弄琴弦调音。"
+  },
+  {
+   "t": 91.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "You're one of Peter's compression plays, huh?（彼得也给你们这压缩算法投资了啊？）"
+  },
+  {
+   "t": 92.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至理查德正打近景。理查德签字的手骤然停住，手中的纸页悬在半空，抬起头盯着罗恩，眉头拧紧。"
+  },
+  {
+   "t": 93.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Uh, one of? How many does he have?（呃，“也给”？他投资了多少个？）"
+  },
+  {
+   "t": 95.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至罗恩单人中景仰角。罗恩懒散地仰靠在皮椅上，手在吉他琴颈上弹奏。"
+  },
+  {
+   "t": 96.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "Not too many. Like six or eight.（也不多。六个还是八个吧。）"
+  },
+  {
+   "t": 97.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德近景特写。理查德嘴巴微张，眉毛耸起，眼神露出震惊与焦虑，干笑了一声。"
+  },
+  {
+   "t": 98.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "OK, why... why are there so many?（好吧，为……为什么会有这么多？）"
+  },
+  {
+   "t": 100.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至罗恩中景。罗恩将手里的吉他平放在办公桌上，身子重新往前倾靠向理查德，双手悬在桌面上比划。"
+  },
+  {
+   "t": 100.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "You know how sea turtles have like a shit-ton of babies（你知道海龟一次要生一屁股小海龟吗？）"
+  },
+  {
+   "t": 102.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "because most of them die on their way down to the water?（因为绝大部分在爬向海水的路上就死光了？）"
+  },
+  {
+   "t": 103.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至理查德近景。理查德手里捏着笔悬在半空，呆呆地听着，眼神发直。"
+  },
+  {
+   "t": 105.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至罗恩正打中景。罗恩双手在胸前摊开做海龟在沙滩爬行的手势划动。"
+  },
+  {
+   "t": 106.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "Peter just wants to make sure that his money makes it to the ocean.（彼得只是想确保自己的钱能成功爬进海里。）"
+  },
+  {
+   "t": 108.8,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "罗恩伸手按了按桌上的吉他，重新靠回椅背，嘴角露出温和的微笑，语气变得安抚。"
+  },
+  {
+   "t": 109.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "But it seems like you got your shit together.（但你好像应对得还不错。）"
+  },
+  {
+   "t": 111.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "A lot of these guys come in here（很多到这来的人）"
+  },
+  {
+   "t": 112.8,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "罗恩双臂往两侧一摊，两腿翘起，整个人摊平在转椅上，脚搭在吉他边缘旁。"
+  },
+  {
+   "t": 113.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "and they can do all the engineering stuff,（工程上他们无所不能，）"
+  },
+  {
+   "t": 114.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德特写镜头。理查德左手握成拳头顶在嘴唇上咬着指节，目光闪烁不安，僵硬地盯着桌子，右手抓着的笔在纸上无法下笔。"
+  },
+  {
+   "t": 115.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "now they get all hung up on technicalities.（可他们一心扑在技术细节上。）"
+  },
+  {
+   "t": 116.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至罗恩侧面仰角中景。罗恩一边摇头一边比划双手。"
+  },
+  {
+   "t": 117.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "They can't just tell you what their vision for the company is.（他们连公司愿景是什么都讲不清楚。）"
+  },
+  {
+   "t": 119.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "Those guys are so fucked.（那些家伙真是完蛋了。）"
+  },
+  {
+   "t": 120.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "近景过肩镜头。前景右侧是理查德的肩背，焦点在后景的罗恩·拉弗兰梅。罗恩靠坐在黑色皮椅上，怀抱一把带签名的吉他，神色轻松。"
+  },
+  {
+   "t": 120.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "Those guys are so fucked.（那些家伙真没用。）"
+  },
+  {
+   "t": 122.1,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "反打镜头，理查德正面中景。他坐在桌前正翻看整理厚厚的一叠文件，低着头。"
+  },
+  {
+   "t": 122.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "It's like you need both halves of the brain, right?（就好比大脑的左右半球，缺一不可，对吧？）"
+  },
+  {
+   "t": 123.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回罗恩·拉弗兰梅的近景。他一只手在吉他琴体上比划，另一只手伸向前方掌心向上打着手势。"
+  },
+  {
+   "t": 124.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "The Jobs and the Wozniak. The Ying and the Yang.（比如乔布斯和沃兹尼亚克，硬和阳。）"
+  },
+  {
+   "t": 127.9,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德。他把几页纸合上，稍微抬眼看向对面的罗恩。"
+  },
+  {
+   "t": 128.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Oh, I think it's \"Yin\".（应该是读作\"阴\"。）"
+  },
+  {
+   "t": 130.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到罗恩·拉弗兰梅。他微微歪头，眼睛微眯，带着疑问表情看着理查德。"
+  },
+  {
+   "t": 131.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "\"Yin\"?（\"阴\"？）"
+  },
+  {
+   "t": 132.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "Like \"Yin and Yan\"?（像\"阴\"和\"烟\"？）"
+  },
+  {
+   "t": 134.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德。理查德双手交叠在桌前，微笑着摇头。"
+  },
+  {
+   "t": 135.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "No. Like Yin and Yang.（不，是阴和阳。）"
+  },
+  {
+   "t": 137.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到罗恩·拉弗兰梅。他仰头笑了一下，露出整齐的牙齿，摇着头坚持自己的说法。"
+  },
+  {
+   "t": 137.9,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "No. It's Ying and Yang, they're opposites.（不，就是\"硬和阳\"，是反义词。）"
+  },
+  {
+   "t": 140.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到理查德。他眨了眨眼，嘴唇微抿，没有继续争辩。"
+  },
+  {
+   "t": 141.1,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回罗恩·拉弗兰梅。罗恩身体前倾靠在桌沿边，直视理查德，表情转为好奇。"
+  },
+  {
+   "t": 141.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "So, Pied Piper, drop it on me. What is it?（来说说看，'魔笛手'到底是什么？）"
+  },
+  {
+   "t": 143.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德。他低下头避开对视，手里捏着签字笔，神态略显紧张。"
+  },
+  {
+   "t": 144.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Um, well, we started off as a music app.（一开始是个音乐应用。）"
+  },
+  {
+   "t": 147.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到罗恩·拉弗兰梅。罗恩咧嘴笑了笑，摇了摇头。"
+  },
+  {
+   "t": 147.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "Yuck.（真土。）"
+  },
+  {
+   "t": 148.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德。理查德点头承认，随手拿笔在纸上画了一下。"
+  },
+  {
+   "t": 148.4,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Yeah, gross, yeah.（是挺糟糕。）"
+  },
+  {
+   "t": 151.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "But, uh, we've, uh, we've pivoted since then.（但我们之后就做了调整。）"
+  },
+  {
+   "t": 153.7,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到罗恩·拉弗兰梅。罗恩挑眉注视对方。"
+  },
+  {
+   "t": 154.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "罗恩·拉弗兰梅",
+   "text": "Uh-oh. To what?（调整成什么？）"
+  },
+  {
+   "t": 156.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德。理查德语速变快，神色投入，目光在桌上和罗恩之间游移。"
+  },
+  {
+   "t": 156.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Well, our Weissman scores are consistently high across all media, audio, video, meta-data.（所有的媒体，音频，视频和元数据，我们的压缩评分都很高。）"
+  },
+  {
+   "t": 161.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Actually, that's not true. We've had some trouble encoding 3D video.（其实也不是，3D视频编码方面还需要改进。）"
+  },
+  {
+   "t": 164.6,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "I think it's because the pixels change value differently than conventional...（我认为应该是像素值变化与传统模式不同……）"
+  },
+  {
+   "t": 168.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "全景镜头。明亮宽敞的顶层转角办公室，几面落地大窗透进阳光，周围摆放着多把电吉他和现代艺术雕塑。理查德坐在办公桌外侧，罗恩从皮椅上站起身走向身后。"
+  },
+  {
+   "t": 168.5,
+   "end": null,
+   "type": "music",
+   "who": "",
+   "text": "一段轻快滑稽的电子拨弦伴奏音乐响起。"
+  },
+  {
+   "t": 170.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到理查德中景。理查德手里捏着笔，目光困惑地随着罗恩的动作向右移动。"
+  },
+  {
+   "t": 171.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到罗恩·拉弗兰梅。他低头摆弄着怀里的吉他，背景里理查德坐在办公桌对面虚焦处看着他。"
+  },
+  {
+   "t": 175.8,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "转入片头 3D 动画，展现硅谷高科技园区全景沙盘，各大科技公司建筑与标志不断涌现升级。"
+  },
+  {
+   "t": 176.0,
+   "end": null,
+   "type": "music",
+   "who": "",
+   "text": "主题片头曲电子摇滚音乐高潮骤起。"
+  },
+  {
+   "t": 181.5,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "画面中央立起红色的巨大三维立体文字：SILICON VALLEY。"
+  },
+  {
+   "t": 185.5,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "切入室内。Hooli 大楼内部的开放式研发大厅，日光灯通明，白板上密密麻麻写着算法和流程图。"
+  },
+  {
+   "t": 185.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景。两名穿着运动休闲服的工程师站在写满公式的白板前激烈争论。左侧穿深红T恤的工程师指着白板，右侧穿蓝灰拼接短袖运动服的工程师手拿白板笔。"
+  },
+  {
+   "t": 186.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "蓝灰运动短袖工程师",
+   "text": "Just look at the flow diagram, dude.（好好看看这个流程图，哥们。）"
+  },
+  {
+   "t": 188.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "深红T恤工程师",
+   "text": "No, the filter bank is part of the prediction loop.（不，滤波器组是预测环的一部分。）"
+  },
+  {
+   "t": 190.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "蓝灰运动短袖工程师",
+   "text": "What are you talking about, this is lossless compression.（你在说什么，这可是无损压缩。）"
+  },
+  {
+   "t": 192.4,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "大全景。整个两层挑高的办公大厅映入眼帘，墙上挂着巨大的 'n nucleus' 蓝色标志。多名工程师坐在各自工位前。大头坐在前景通道中央的转椅上，手里捧着一大杯饮料在吸。"
+  },
+  {
+   "t": 194.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "深红T恤工程师",
+   "text": "Oh, hey, Big Head, you were there.（大头，那时候你也在场。）"
+  },
+  {
+   "t": 196.4,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到大头的中景。他双脚伸直坐在转椅上，手里端着插着吸管的大纸杯，顺着声音转头看去。"
+  },
+  {
+   "t": 196.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "深红T恤工程师",
+   "text": "Why did Richard use a DCT filter bank?（理查德为什么用离散式弦转换滤波器？）"
+  },
+  {
+   "t": 197.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到白板前的两名工程师。深红T恤工程师双手叉腰，转头面向大头提问。"
+  },
+  {
+   "t": 199.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回大头。大头双脚微蹬地面，坐在带轮滑椅上慢慢向后滑动，嘴巴凑在吸管边吸着饮料。"
+  },
+  {
+   "t": 200.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "Oh, um...（哦，嗯……）"
+  },
+  {
+   "t": 203.6,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到白板前。两名工程师紧盯着大头，前景有一名红胡子戴眼镜员工侧头倾听。"
+  },
+  {
+   "t": 204.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "Not really sure. Richard tried to explain some of this stuff（我也不大确定，理查德解释过……）"
+  },
+  {
+   "t": 206.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到大头特写。他靠在转椅上，端着杯子，眨了眨眼睛，神情茫然又老实。"
+  },
+  {
+   "t": 206.7,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "but a lot of it I didn't really understand, so I'd kinda just nod and smile, you know?（但大部分我都没听明白，所以只能点头微笑，你懂的？）"
+  },
+  {
+   "t": 209.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到蓝灰短袖工程师中景。他指着身旁另一块画满复杂网状矩阵图的移动白板。"
+  },
+  {
+   "t": 210.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "蓝灰运动短袖工程师",
+   "text": "Can you at least help us figure out this insane DFT spider web he's using?（那你至少帮我们想想，这奇葩的离散傅立叶转换蜘蛛网是什么意思？）"
+  },
+  {
+   "t": 212.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回大头。大头坐在椅子上，嘴里咬着吸管吸了一口，眼神平静迟钝地看着对方。"
+  },
+  {
+   "t": 214.2,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "吸管见底吸出空洞的呼哧声。"
+  },
+  {
+   "t": 217.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回白板前的两名工程师。深红T恤工程师摊开双手，神情充满不可置信。"
+  },
+  {
+   "t": 218.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "深红T恤工程师",
+   "text": "Dude, do you understand any of this?（哥们，这些东西你懂哪个？）"
+  },
+  {
+   "t": 220.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回大头。大头深吸了一口吸管，低头看着饮料杯，摇了摇头。"
+  },
+  {
+   "t": 224.5,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "切到室外日景。艾利希的孵化器平房外景，屋前草坪略显杂乱，路边停着两辆箱型车，右下角立着两个一黑一蓝的分类垃圾桶。"
+  },
+  {
+   "t": 226.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到室内厨房。杨建的特写镜头。他戴黑框眼镜，穿灰绿条纹连帽衫，正面看着前方神情认真呆滞。"
+  },
+  {
+   "t": 226.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "杨建",
+   "text": "I eat the fish.（我吃了鱼。）"
+  },
+  {
+   "t": 227.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "全景过廊镜头。客厅中景里，迪尼希和吉尔弗伊尔正坐在矮桌旁玩双陆棋，加文·贝森的助手拿着咖啡穿过走廊。厨房窗口里可以看到站立的艾利希与对面的杨建。"
+  },
+  {
+   "t": 228.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "艾利希",
+   "text": "I understand you eat the fish.（我知道你吃了鱼。）"
+  },
+  {
+   "t": 230.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切入厨房双人中景偏侧。艾利希一头卷发满脸胡茬，穿厚棕色开襟毛衣，一只手摸着胡子对杨建讲话。"
+  },
+  {
+   "t": 230.4,
+   "end": null,
+   "type": "dialogue",
+   "who": "艾利希",
+   "text": "But when you clean the fish,（但你清理完鱼之后，）"
+  },
+  {
+   "t": 231.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "厨房内全景。艾利希边说边指着身旁水槽边的砧板和残渣，情绪开始激动。杨建手里拿着一片薄饼或零食听着。"
+  },
+  {
+   "t": 232.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "艾利希",
+   "text": "you can't leave the fish head and guts and shit in the sink.（不能把鱼头、内脏什么的留在水槽里。）"
+  },
+  {
+   "t": 234.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "俯拍水槽特写镜头。白色塑料砧板上沾满血迹与黏稠肉泥内脏，水槽旁放着一个盛着被剥开血肉的鱼骨残骸的大白盘子，旁边还有洗洁精瓶子和脏抹布。"
+  },
+  {
+   "t": 235.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回厨房近景。艾利希面向左侧的杨建，皱眉挥手训诫。"
+  },
+  {
+   "t": 235.6,
+   "end": null,
+   "type": "dialogue",
+   "who": "艾利希",
+   "text": "Because the whole house smells like a bait station.（会让整间房子闻起来像毒饵站。）"
+  },
+  {
+   "t": 237.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到杨建特写。杨建眼睛微张，面无表情地注视艾利希，没有应答。"
+  },
+  {
+   "t": 237.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "艾利希",
+   "text": "So you gotta put it in the trash,（你得把这些丢进垃圾桶，）"
+  },
+  {
+   "t": 238.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回艾利希近景。他指着窗外大声强调动作要领。"
+  },
+  {
+   "t": 239.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "艾利希",
+   "text": "and then take the trash out.（然后把垃圾拿到屋外去。）"
+  },
+  {
+   "t": 240.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "厨房内中景，机位微仰。左侧杨建背对偏侧身，右侧艾利希正面站立，两人同框，顶光与厨房柔和自然光。"
+  },
+  {
+   "t": 240.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "艾利希",
+   "text": "trash out.（……把垃圾拿到屋外去。）"
+  },
+  {
+   "t": 241.0,
+   "end": null,
+   "type": "action",
+   "who": "艾利希",
+   "text": "艾利希右手大拇指往身后一指，身体微微向前倾。"
+  },
+  {
+   "t": 241.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "艾利希",
+   "text": "Do you understand?（你明白吗？）"
+  },
+  {
+   "t": 242.1,
+   "end": null,
+   "type": "expression",
+   "who": "艾利希",
+   "text": "艾利希眉头微皱，嘴唇紧绷，眼神逼视着杨建。"
+  },
+  {
+   "t": 243.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "正打切到杨建的特写，正面机位，光线明亮，背景为冰箱。"
+  },
+  {
+   "t": 243.5,
+   "end": null,
+   "type": "expression",
+   "who": "杨建",
+   "text": "杨建黑框眼镜下的双眼直愣愣看着艾利希，面无表情，嘴唇微张。"
+  },
+  {
+   "t": 243.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "杨建",
+   "text": "Yes, I eat the fish.（是的，我吃了鱼。）"
+  },
+  {
+   "t": 245.6,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "反打切回艾利希的中景，构图同前。"
+  },
+  {
+   "t": 245.8,
+   "end": null,
+   "type": "action",
+   "who": "艾利希",
+   "text": "艾利希右手在胸前捏紧成拳头，猛地张大嘴巴怒吼。"
+  },
+  {
+   "t": 246.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "艾利希",
+   "text": "Mother fuck!（操你妈！）"
+  },
+  {
+   "t": 247.2,
+   "end": null,
+   "type": "action",
+   "who": "杨建",
+   "text": "杨建转身快步走出画面，艾利希双手插腰气愤地转开头。"
+  },
+  {
+   "t": 248.3,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到客厅，理查德的中近景，机位微侧，背景是通往厨房的门洞，自然光线较暗。"
+  },
+  {
+   "t": 248.6,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Do you know how awkward it is（你们知道有多尴尬吗……）"
+  },
+  {
+   "t": 249.5,
+   "end": null,
+   "type": "action",
+   "who": "理查德",
+   "text": "理查德手里拿着一个黄绿色小球，一边在胸前倒手一边往前走。"
+  },
+  {
+   "t": 250.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "to not be able to describe your own company?（……无法描述自己的公司？）"
+  },
+  {
+   "t": 251.6,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "全景镜头，客厅全貌。理查德从左侧走入前景，丹尼什坐在茶几后方椅子上，吉尔弗约尔坐在右侧沙发上，两人正在下西洋双陆棋。"
+  },
+  {
+   "t": 252.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Like, I built Pied Piper and you can see it,（比如，我创建了魔笛手，你们也能看到它，）"
+  },
+  {
+   "t": 253.0,
+   "end": null,
+   "type": "action",
+   "who": "理查德",
+   "text": "理查德在客厅中央来回踱步，右手上下抛动小绿球。"
+  },
+  {
+   "t": 254.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "but I can't really describe to you what it is,（但我没法真正跟你们讲清楚它是什么，）"
+  },
+  {
+   "t": 256.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "you know, even though I kind of know where I'm going.（即使我大概知道自己在往哪走。）"
+  },
+  {
+   "t": 257.4,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到丹尼什的过肩中景，前景是吉尔弗约尔背影，丹尼什坐在椅子上，身后百叶窗透入侧逆光。"
+  },
+  {
+   "t": 258.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "丹尼什",
+   "text": "You do realize we quit working on our apps to work for you, right?（你知道我们辞掉了自己应用的工作来为你干活，对吧？）"
+  },
+  {
+   "t": 259.5,
+   "end": null,
+   "type": "gaze",
+   "who": "丹尼什",
+   "text": "丹尼什先看着手中的棋子，随后抬眼看向理查德。"
+  },
+  {
+   "t": 261.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "丹尼什",
+   "text": "Shouldn't you more than, \"kind of know where you're going?\"（你不应该比“大概知道自己在往哪走”更清楚一点吗？）"
+  },
+  {
+   "t": 264.6,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德的单人中景，背景门框处贴着红色标志。"
+  },
+  {
+   "t": 265.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "丹尼什",
+   "text": "Because that's basically what the CEO does.（因为那基本上就是首席执行官该做的事。）"
+  },
+  {
+   "t": 266.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "I do.（我知道。）"
+  },
+  {
+   "t": 267.5,
+   "end": null,
+   "type": "expression",
+   "who": "理查德",
+   "text": "理查德眼神快速游移，嘴唇微微抿起，有些心虚地眨眼。"
+  },
+  {
+   "t": 268.6,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "反打切到丹尼什的中景。"
+  },
+  {
+   "t": 269.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Sort of.（勉强算吧。）"
+  },
+  {
+   "t": 269.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到吉尔弗约尔的中近景，他坐在彩色条纹沙发上，低头看着茶几上的棋盘，长发垂在两侧，戴着眼镜。"
+  },
+  {
+   "t": 270.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Okay, it's like trying to tell someone how to get somewhere,（好吧，这就像试图告诉别人怎么去某个地方，）"
+  },
+  {
+   "t": 272.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "even though you don't really know the exact address. Right?（即使你并不真正知道确切的地址。对吧？）"
+  },
+  {
+   "t": 272.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到理查德的正面中景，他在客厅来回走动，双手配合手势摊开又收拢。"
+  },
+  {
+   "t": 274.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Like, how do you do that? Because you can't just say,（比如，你怎么做？因为你不能直接说：）"
+  },
+  {
+   "t": 276.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "\"Go to 415 Elm Street,\" because you don't even know what that is. Right?（“去榆树街415号”，因为你甚至不知道那是什么。对吧？）"
+  },
+  {
+   "t": 277.5,
+   "end": null,
+   "type": "action",
+   "who": "理查德",
+   "text": "理查德伸出左手食指指向前方比划，手势显得仓促。"
+  },
+  {
+   "t": 279.4,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "So you have to say, you know, \"Go straight down that big road（所以你只能说，“沿着那条大路一直走，）"
+  },
+  {
+   "t": 280.2,
+   "end": null,
+   "type": "action",
+   "who": "理查德",
+   "text": "理查德用球敲了敲自己的额头侧面，随后又向侧面挥手。"
+  },
+  {
+   "t": 281.6,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "and take a right at the weird thing.\"（然后在那个怪东西那里右拐。”）"
+  },
+  {
+   "t": 282.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到丹尼什的过肩特写，丹尼什神情困惑地微微仰头看着理查德。"
+  },
+  {
+   "t": 283.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "But, you can't describe what the weird thing is, because...（但是，你又没法描述那个怪东西是什么，因为……）"
+  },
+  {
+   "t": 284.6,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德中景。理查德双手食指指着自己的太阳穴。"
+  },
+  {
+   "t": 285.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "you just know it as the weird thing, you know, in your head. You always have.（……你脑子里只知道它是个怪东西。你一直都知道。）"
+  },
+  {
+   "t": 287.2,
+   "end": null,
+   "type": "action",
+   "who": "理查德",
+   "text": "理查德两只手朝上比划，手舞足蹈，眼睛瞪大。"
+  },
+  {
+   "t": 288.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到吉尔弗约尔的特写，他面色冰冷平淡，慢慢抬起头。"
+  },
+  {
+   "t": 288.7,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉尔弗约尔",
+   "text": "Is that weird thing in your head an aneurysm?（你脑子里那个怪东西是脑动脉瘤吗？）"
+  },
+  {
+   "t": 290.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回远景，三人同框。理查德站在左侧，丹尼什坐在中间，吉尔弗约尔坐在右侧。"
+  },
+  {
+   "t": 291.4,
+   "end": null,
+   "type": "dialogue",
+   "who": "丹尼什",
+   "text": "Richard, I'm just going to recap for a second.（理查德，我来快速总结一下。）"
+  },
+  {
+   "t": 293.6,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "换角度全景，从另一侧看客厅，理查德在中央，抛起小绿球又接住。"
+  },
+  {
+   "t": 294.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "丹尼什",
+   "text": "Um, you turned down ten million dollars（额，你拒绝了一千万美元，）"
+  },
+  {
+   "t": 295.8,
+   "end": null,
+   "type": "action",
+   "who": "理查德",
+   "text": "理查德将球抛到空中，接住后慢慢走到沙发旁坐下。"
+  },
+  {
+   "t": 296.4,
+   "end": null,
+   "type": "dialogue",
+   "who": "丹尼什",
+   "text": "to be able to develop something that you,（来开发一个连你自己，）"
+  },
+  {
+   "t": 297.7,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到吉尔弗约尔的近景，他手里把玩着一个黄色小物品。"
+  },
+  {
+   "t": 298.4,
+   "end": null,
+   "type": "dialogue",
+   "who": "丹尼什",
+   "text": "as the head of the company,（作为公司负责人，）"
+  },
+  {
+   "t": 299.6,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到三人同框中景，理查德坐在左侧单人扶手椅上，丹尼什坐在正中椅子上，吉尔弗约尔在右侧沙发上。"
+  },
+  {
+   "t": 300.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "丹尼什",
+   "text": "can't even describe to another human being?（都无法向另一个人类描述的东西？）"
+  },
+  {
+   "t": 302.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "丹尼什",
+   "text": "I say this only to motivate you.（我说这话纯粹是为了激励你。）"
+  },
+  {
+   "t": 304.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到理查德正面特写。理查德呆坐在椅子上，眼球向下转动，嘴唇紧闭，面容憔悴僵硬。"
+  },
+  {
+   "t": 305.5,
+   "end": null,
+   "type": "music",
+   "who": "",
+   "text": "轻快律动的电子鼓点与吉他贝斯配乐悄然响起。"
+  },
+  {
+   "t": 306.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "场景切换。Hooli公司明亮现代的走廊全景，镜头朝向走廊深处，左侧办公室门旁挂着牌子。"
+  },
+  {
+   "t": 307.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "门牌上写着：GARY IRVING / HUMAN RESOURCES / hooli"
+  },
+  {
+   "t": 307.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "加里·欧文",
+   "text": "Okay, so I have been instructed to remove you（好的，我收到指令把你……）"
+  },
+  {
+   "t": 308.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "镜头缓慢沿走廊向办公室内部推近，透过透明玻璃门可以看到里面的办公桌。"
+  },
+  {
+   "t": 310.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "加里·欧文",
+   "text": "from the list of employees assigned to the Nucleus project.（……从纽核力项目的分配员工名单中除名。）"
+  },
+  {
+   "t": 310.8,
+   "end": null,
+   "type": "proximity",
+   "who": "",
+   "text": "加里·欧文坐在办公桌后操作电脑，大头坐在办公桌前方的白色办公椅上，背对走廊，两人隔桌相向。"
+  },
+  {
+   "t": 313.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到大头的正面中景。大头穿着条纹拉链卫衣，坐在桌前，神情木讷呆滞，直视前方。"
+  },
+  {
+   "t": 314.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "加里·欧文",
+   "text": "You will no longer receive any Nucleus related communications,（你将不再收到任何与纽核力相关的通知、）"
+  },
+  {
+   "t": 314.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到加里·欧文的侧面中近景，他穿白色浅色衬衫，面前摆着写有“GARY IRVING”的名字牌和一个Hooli水杯。他正一边点击鼠标一边看屏幕。"
+  },
+  {
+   "t": 316.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "加里·欧文",
+   "text": "uh, file reports, or attend any Nucleus meetings.（呃，文件报告，或参加任何纽核力会议。）"
+  },
+  {
+   "t": 321.0,
+   "end": null,
+   "type": "action",
+   "who": "加里·欧文",
+   "text": "加里·欧文停下手中的鼠标操作，转头看向大头。"
+  },
+  {
+   "t": 321.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "加里·欧文",
+   "text": "Any questions?（有什么问题吗？）"
+  },
+  {
+   "t": 322.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回大头的正面中近景。背景是贴着激励标语的文件柜。"
+  },
+  {
+   "t": 323.6,
+   "end": null,
+   "type": "expression",
+   "who": "大头",
+   "text": "大头呆滞地眨了眨眼，嘴唇微抿，表情没有明显起伏。"
+  },
+  {
+   "t": 324.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "Uh, no. That's, that's pretty clear.（呃，没有。挺……挺清楚的。）"
+  },
+  {
+   "t": 326.6,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "反打切到加里·欧文的近景，他脸上露出职业化的微笑，双手在桌上整理文件夹。"
+  },
+  {
+   "t": 327.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "加里·欧文",
+   "text": "Great.（很好。）"
+  },
+  {
+   "t": 328.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回大头中近景。"
+  },
+  {
+   "t": 329.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "Am I being reassigned to something else?（我是被重新分配到别的项目了吗？）"
+  },
+  {
+   "t": 330.7,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到加里·欧文，他的视线重新移回电脑屏幕，右手握着鼠标点击。"
+  },
+  {
+   "t": 331.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "加里·欧文",
+   "text": "Not that I'm aware of, at this time. No.（据我目前所知没有。不。）"
+  },
+  {
+   "t": 333.0,
+   "end": null,
+   "type": "expression",
+   "who": "加里·欧文",
+   "text": "加里·欧文一边摇头一边盯着屏幕，语气平静平淡。"
+  },
+  {
+   "t": 335.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回大头正面中景。"
+  },
+  {
+   "t": 335.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "Wait, so then am I being fired?（等等，那我是被解雇了吗？）"
+  },
+  {
+   "t": 337.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "Because I have a three year contract and my stock options...（因为我签了三年合同，我的期权……）"
+  },
+  {
+   "t": 337.8,
+   "end": null,
+   "type": "action",
+   "who": "大头",
+   "text": "大头抬起右手在空中虚晃了一下，语气显得有些担忧和疑惑。"
+  },
+  {
+   "t": 339.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到加里·欧文正面侧仰中景。加里·欧文听到后立刻举起双手手掌向前做制止状，打断大头。"
+  },
+  {
+   "t": 340.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "加里·欧文",
+   "text": "Whoa, whoa, whoa, nobody's being fired. Okay?（哇哦，哇哦，没人被解雇。好吗？）"
+  },
+  {
+   "t": 342.7,
+   "end": null,
+   "type": "dialogue",
+   "who": "加里·欧文",
+   "text": "Look, a contract is a contract,（听着，合同就是合同，）"
+  },
+  {
+   "t": 345.1,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回大头，大头呆呆地看着对方听着。"
+  },
+  {
+   "t": 345.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "加里·欧文",
+   "text": "you know. You've got a contract,（你知道的。你有一份合同，）"
+  },
+  {
+   "t": 346.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回加里·欧文，加里双手在身前比画手势，显得非常认真。"
+  },
+  {
+   "t": 347.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "加里·欧文",
+   "text": "and, and I've got a contract, and we all have contracts.（然后，我有一份合同，我们所有人都有合同。）"
+  },
+  {
+   "t": 350.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "加里·欧文",
+   "text": "And, and, and here at Hooli, contracts are honored.（而且，在Hooli，合同是受到尊重的。）"
+  },
+  {
+   "t": 353.8,
+   "end": null,
+   "type": "action",
+   "who": "加里·欧文",
+   "text": "加里·欧文双手伸出手指朝下轻轻点着桌面强调。"
+  },
+  {
+   "t": 354.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "特写大头正面。大头双眼微微睁大，眉毛微蹙，神情略显茫然困惑。"
+  },
+  {
+   "t": 355.6,
+   "end": null,
+   "type": "dialogue",
+   "who": "加里·欧文",
+   "text": "Um, yours and mine.（额……你的，我的。）"
+  },
+  {
+   "t": 357.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回加里·欧文近景。背景墙上挂着密密麻麻的小人头像拼接画。"
+  },
+  {
+   "t": 358.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "加里·欧文",
+   "text": "Everybody's. So...（大家的。所以……）"
+  },
+  {
+   "t": 360.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，固定机位，加里·欧文正坐于办公桌后，背后墙上贴着密密麻麻人群合照的海报，室内日光明亮。"
+  },
+  {
+   "t": 360.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "加里·欧文",
+   "text": "have I made that perfectly clear?（我说清楚了吗？）语气平稳职业，收尾微微上扬确认。"
+  },
+  {
+   "t": 362.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "正反打切到大头单人中景，大头坐于办公桌对侧，背后为灰色铁皮文件柜，柜上贴着励志标语贴纸。"
+  },
+  {
+   "t": 363.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "Yeah, no. That's clear.（是的，清楚了。）语调迟缓，眼皮耷拉。"
+  },
+  {
+   "t": 364.0,
+   "end": null,
+   "type": "expression",
+   "who": "大头",
+   "text": "大头眼睛眨动较慢，眼神呆滞停留在前方桌面上。"
+  },
+  {
+   "t": 365.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "But, when I come into work tomorrow, what do I... do?（但我明天来上班的时候，应该做什么呢？）中间略有断顿，露出迷茫。"
+  },
+  {
+   "t": 370.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至加里·欧文的侧侧景，过电脑屏幕拍加里·欧文，桌上立着名牌「GARY IRVING」和Hooli保温杯，侧光打在脸庞与白衬衫上。"
+  },
+  {
+   "t": 371.2,
+   "end": null,
+   "type": "action",
+   "who": "加里·欧文",
+   "text": "加里·欧文双手合十指尖轻点，目光从显示屏移到大头方向，表情未起波澜。"
+  },
+  {
+   "t": 372.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "加里·欧文",
+   "text": "That is unclear.（这一点暂时还不清楚。）一字一顿，毫无情绪起伏。"
+  },
+  {
+   "t": 374.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "加里·欧文",
+   "text": "At this time.（目前来说。）补上一句，神色肃穆。"
+  },
+  {
+   "t": 376.1,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回大头单人特写，大头身形一动不动，眼睛略微睁大，面容完全僵化。"
+  },
+  {
+   "t": 377.4,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "大头与加里·欧文之间短暂停留静止，室内安静无声。"
+  },
+  {
+   "t": 377.8,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "场景切换至夜晚室外派对现场，灯火辉煌，充满紫、蓝、红彩色霓虹光与罗马柱布景。"
+  },
+  {
+   "t": 378.0,
+   "end": null,
+   "type": "music",
+   "who": "",
+   "text": "激昂跳跃的派对电子舞曲音乐响起，夹杂嘈杂的人声喧闹与重低音节拍。"
+  },
+  {
+   "t": 378.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "远景仰拍，夜晚泳池露台派对全景，罗马拱门帷幔与发光装饰高耸，宾客皆作罗马长袍打扮。"
+  },
+  {
+   "t": 380.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景平移，派对室内大厅，矗立数座古希腊罗马风格雕像与金光神女立柱，DJ在后方打碟，光影斑驳。"
+  },
+  {
+   "t": 383.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，穿过人群与罗马雕像的遮挡，移至走廊通道。"
+  },
+  {
+   "t": 384.6,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中全景，吉尔弗约尔、丹尼什、艾利希与理查德四人排成一列迎面走来。吉尔弗约尔穿黑色皮质无袖罗马战袍，其余三人披白色简易托加长袍。"
+  },
+  {
+   "t": 385.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Shoulda worn more than my underwear and a bed sheet.（不该只穿内裤裹着床单就来的。）声音带颤，两手护在身前。"
+  },
+  {
+   "t": 386.5,
+   "end": null,
+   "type": "action",
+   "who": "理查德",
+   "text": "理查德双手紧紧揪住裹在腰胯和胸口的白床单布料，肩膀瑟缩。"
+  },
+  {
+   "t": 387.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "丹尼什",
+   "text": "- Underwear?（还穿内裤？）丹尼什转头看理查德，语气嘲讽。\n- Pussy.（真娘炮。）吉尔弗约尔面无表情向前平视吐字。"
+  },
+  {
+   "t": 389.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "艾利希",
+   "text": "Yeah. I'm with him.（对，我同意。）艾利希头戴橄榄金枝桂冠，挺着肚子。"
+  },
+  {
+   "t": 390.5,
+   "end": null,
+   "type": "action",
+   "who": "艾利希",
+   "text": "艾利希边走边向上拉了拉自己棕金相间的短袍，动作大开大合。"
+  },
+  {
+   "t": 391.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "艾利希",
+   "text": "This is the type of evening that requires free-balling.（这种派对就该让蛋蛋放风。）语气极其笃定郑重。"
+  },
+  {
+   "t": 395.0,
+   "end": null,
+   "type": "action",
+   "who": "丹尼什",
+   "text": "吉尔弗约尔和艾利希走入右侧人群散开，丹尼什停步转头看身旁的短裙女宾客。"
+  },
+  {
+   "t": 396.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "丹尼什",
+   "text": "I'm gonna take my underwear off too.（我也要把内裤脱掉。）小声嘟囔，随即转身快步折返。"
+  },
+  {
+   "t": 398.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，莫妮卡身穿白色古希腊短裙礼服，头戴金色树叶发冠，手持两杯香槟，穿过白色雕像旁快步走来。"
+  },
+  {
+   "t": 399.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "莫妮卡",
+   "text": "Richard! Hey, you made it!（理查德！嘿，你来了！）语调欢快热情，面带露齿笑颜。"
+  },
+  {
+   "t": 400.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "过肩反打理查德，理查德拘束地双手抓着胸前床单结，勉强扯起嘴角回应笑了一下。"
+  },
+  {
+   "t": 402.0,
+   "end": null,
+   "type": "proximity",
+   "who": "",
+   "text": "莫妮卡走近至理查德面前半米以内，将一杯香槟朝前递向他。"
+  },
+  {
+   "t": 402.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "莫妮卡",
+   "text": "So, Peter met with LaFlamme today and signed the paperwork,（彼得今天见了拉弗兰梅，签了文件，）语速轻快。"
+  },
+  {
+   "t": 404.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "侧向两人中景，莫妮卡在右侧手拿香槟，理查德在左侧光着一边肩膀缩着身子，身后立着一尊白色男性大理石雕像。"
+  },
+  {
+   "t": 405.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "莫妮卡",
+   "text": "which means Pied Piper is officially launched.（也就是说'魔笛手'正式启动了。）眼睛含笑直视理查德。"
+  },
+  {
+   "t": 409.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至过莫妮卡肩膀看理查德的中近景，背光泛着彩色冷光。"
+  },
+  {
+   "t": 409.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Uh, why didn't you tell me about all the other compression plays Peter was seeding?（呃，为什么你没告诉我彼得还投资了其他压缩软件？）语速变急，神情紧张。"
+  },
+  {
+   "t": 412.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "反打切莫妮卡近景，莫妮卡眉心微微蹙了一下又立刻松开，双目圆睁。"
+  },
+  {
+   "t": 413.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "莫妮卡",
+   "text": "What? No...（什么？没有啊……）迅速否认，略微眨眼。"
+  },
+  {
+   "t": 415.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "莫妮卡",
+   "text": "Because it's nothing you need to worry about.（因为你不用操心这些。）语气转柔，带着安抚的微笑。"
+  },
+  {
+   "t": 417.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "反打切回理查德特写，理查德眉头微拧，嘴唇抿紧，低头两手不停摆弄胸前系着的床单褶皱。"
+  },
+  {
+   "t": 417.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "莫妮卡",
+   "text": "Because none of those other companies have your vision.（那些公司的眼界都比不上你。）画外莫妮卡声音沉稳。"
+  },
+  {
+   "t": 419.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "My... my vision?（我……我的眼界/愿景？）理查德抬起眼皮，结结巴巴反问，眼神飘忽。"
+  },
+  {
+   "t": 420.9,
+   "end": null,
+   "type": "dialogue",
+   "who": "莫妮卡",
+   "text": "Exactly.（没错。）莫妮卡轻声附和。"
+  },
+  {
+   "t": 421.6,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至双人中景，莫妮卡左手握酒杯，右手微微摊开做手势解释。"
+  },
+  {
+   "t": 422.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "莫妮卡",
+   "text": "Speaking of which, Peter really wants you to come in on Friday to chat about big picture stuff.（说到这个，彼得非常希望你周五能来讨论一下发展走向。）"
+  },
+  {
+   "t": 425.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德过肩镜头，理查德眼珠左右转动，吞咽了一下唾沫。"
+  },
+  {
+   "t": 426.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "莫妮卡",
+   "text": "You know, lay out your vision in broad strokes.（大致陈述一下你的愿景。）莫妮卡在画面右侧边缘比画手势。"
+  },
+  {
+   "t": 427.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Broad strokes... for the vision of the...（大致走向……愿景……）理查德低头结巴重复，手指在空气中无所适从地动了动。"
+  },
+  {
+   "t": 430.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Well, uh, Pied Piper is compression and we all know that.（我们都知道'魔笛手'是一款压缩软件。）理查德语速加快，视线飘忽不定。"
+  },
+  {
+   "t": 432.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切莫妮卡近景，莫妮卡微仰着头注视他，脸上挂着端庄礼貌的微笑，目光专注。"
+  },
+  {
+   "t": 433.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "So we don't need to talk about that... but I could because I'm the CEO.（这点不用多说……但我应该多说，因为我是首席执行官。）理查德语无伦次的声音从画外传来。"
+  },
+  {
+   "t": 436.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切理查德单人景，背景树影婆娑绿光闪耀。理查德伸出右手食指与拇指凭空比画。"
+  },
+  {
+   "t": 437.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Pied Piper takes the data... and...（'魔笛手'将数据……）声音渐渐变小，手指捏在一处停顿。"
+  },
+  {
+   "t": 440.5,
+   "end": null,
+   "type": "action",
+   "who": "理查德",
+   "text": "理查德右手食指与拇指紧紧捏在一起，在空中用力压低比画出极小的缝隙。"
+  },
+  {
+   "t": 441.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "smaller. To smaller.（缩小。变小。）理查德视线紧盯着自己的指尖，表情僵硬。"
+  },
+  {
+   "t": 442.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切莫妮卡特写，莫妮卡嘴角的笑容瞬间完全消失，眉毛挑起，下巴微扬，眼神发直看着理查德伸到面前的手指。"
+  },
+  {
+   "t": 443.6,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德特写，理查德闭眼深吸一口气，随后又睁开眼强撑。"
+  },
+  {
+   "t": 444.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "And, also, there's more.（当然还有其他的功能。）语调空洞无力。"
+  },
+  {
+   "t": 446.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "It compresses the data overall...（它能将所有数据综合压缩……）说到一半音量越来越弱。"
+  },
+  {
+   "t": 447.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切侧面特写莫妮卡，莫妮卡视线从理查德脸上移开，朝右侧后方张望，随即浮现出救星般的社交微笑。"
+  },
+  {
+   "t": 449.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "莫妮卡",
+   "text": "Yeah, I... Excuse me. See you Friday. Hi Tom.（抱歉失陪一下。周五见。嗨，汤姆。）飞快说完，侧身从理查德身旁穿过。"
+  },
+  {
+   "t": 450.2,
+   "end": null,
+   "type": "action",
+   "who": "莫妮卡",
+   "text": "莫妮卡头也不回地端着酒杯穿入后方人群，理查德独自僵立在原地。"
+  },
+  {
+   "t": 451.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景单人，理查德呆立数秒，眼神放空，随后低头拉了拉挂在肩上的床单结。"
+  },
+  {
+   "t": 452.0,
+   "end": null,
+   "type": "action",
+   "who": "理查德",
+   "text": "理查德迈步离开，迎面走过几名嬉笑交谈的古希腊装扮男女宾客。"
+  },
+  {
+   "t": 454.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "理查德被一名拿着盾牌的派对宾客从侧面碰了一下，理查德发出沉重的叹息声「Ah...」。"
+  },
+  {
+   "t": 455.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "大厅中景，人群穿梭，镜头穿过罗马大理石半身像与端酒宾客寻找目标。"
+  },
+  {
+   "t": 458.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "近景特写，理查德手里举着高脚红酒杯，一饮而尽大口吞咽，喉结剧烈上下滑动。"
+  },
+  {
+   "t": 459.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "丹尼什",
+   "text": "Richard, pace yourself, buddy.（理查德，悠着点，伙计。）丹尼什手持酒壶与酒杯入镜劝阻。"
+  },
+  {
+   "t": 461.5,
+   "end": null,
+   "type": "expression",
+   "who": "理查德",
+   "text": "理查德吞下红酒后五官拧在一起，酸涩得咂了咂嘴，脸色涨红。"
+  },
+  {
+   "t": 462.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "You know, I wish this was Roman times. You know?（我真希望现在还是罗马时代。对吧？）理查德喘息着提高嗓门说话。"
+  },
+  {
+   "t": 465.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，吉尔弗约尔端着酒杯站在左侧品酒，丹尼什立于中间，理查德在右侧。"
+  },
+  {
+   "t": 466.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Life was simpler back then.（那个时候生活简单多了。）理查德摆手嘟囔。"
+  },
+  {
+   "t": 468.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "丹尼什",
+   "text": "Simpler for you. I would have been a slave.（对你来说更简单。我就只能当奴隶了。）丹尼什转头反唇相讥。"
+  },
+  {
+   "t": 471.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉尔弗约尔",
+   "text": "There's still time.（现在也为时不晚。）吉尔弗约尔举杯抿了一口酒，面不改色冷冷补刀。"
+  },
+  {
+   "t": 472.5,
+   "end": null,
+   "type": "action",
+   "who": "理查德",
+   "text": "理查德无视两人对话，又给自己倒酒灌了一口。"
+  },
+  {
+   "t": 473.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "全景切入，两名身穿希腊白色褶皱长裙、身材高挑的红发与金发年轻女性笑吟吟地走至理查德三人面前。"
+  },
+  {
+   "t": 474.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "红发女子",
+   "text": "Cool costume. Where'd you get it?（这身打扮不错。哪里弄的？）红发女子满脸带笑，上下打量理查德身上的床单。"
+  },
+  {
+   "t": 476.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中近景，吉尔弗约尔和丹尼什同时侧过头，目光齐刷刷投向红发女子，表情带着几分意外与注视。"
+  },
+  {
+   "t": 478.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Uh... my bed.（呃……我床上。）理查德愣了半拍，茫然迟钝地回答。"
+  },
+  {
+   "t": 480.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，略带俯视，室内暖色与紫红、蓝光交错的派对环境。前景左侧为红发女子的侧后背，中景是吉尔弗约尔、丹尼什与理查德，理查德正开口说话。"
+  },
+  {
+   "t": 480.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Uh, my bed.（呃，我床上。）——声音略小，带点拘谨。"
+  },
+  {
+   "t": 481.0,
+   "end": null,
+   "type": "expression",
+   "who": "红发女子",
+   "text": "红发女子眉毛挑起，仰头开朗大笑，露齿而笑。"
+  },
+  {
+   "t": 481.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "红发女子",
+   "text": "You're funny!（你真逗！）——语调高亢欢快。"
+  },
+  {
+   "t": 481.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至过肩近景，前景左侧是红发女子的后脑勺与发带，焦点在理查德脸上。"
+  },
+  {
+   "t": 482.2,
+   "end": null,
+   "type": "expression",
+   "who": "理查德",
+   "text": "理查德嘴巴微张，眉心微蹙，眨巴着眼睛看对方，神情透着错愕与尴尬。"
+  },
+  {
+   "t": 483.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至特写，红发女子侧前脸，背景虚焦，灯光闪烁。"
+  },
+  {
+   "t": 483.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "红发女子",
+   "text": "I'm Brooke and this is my friend Anastasia.（我叫布鲁克，这是我朋友阿纳斯塔西娅。）——语速轻快，笑容甜美。"
+  },
+  {
+   "t": 484.8,
+   "end": null,
+   "type": "action",
+   "who": "红发女子",
+   "text": "红发女子侧身示意身后走上前的埃及艳后装扮女子。"
+  },
+  {
+   "t": 485.3,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至特写，埃及艳后装扮女子登场，佩戴金色蛇形额饰与宽项圈，眼线深黑浓重，露出大幅灿烂笑容。"
+  },
+  {
+   "t": 486.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃及艳后装扮女子",
+   "text": "Hi.（嗨。）——简短轻柔。"
+  },
+  {
+   "t": 486.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回四人中景。红发女子与埃及艳后装扮女子在左，吉尔弗约尔、丹尼什、理查德在右。"
+  },
+  {
+   "t": 487.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "丹尼什",
+   "text": "Hi. What's up, guys?（嗨。你们好吗？）——语气稍带调侃，身子微微往前探。"
+  },
+  {
+   "t": 488.5,
+   "end": null,
+   "type": "gaze",
+   "who": "丹尼什",
+   "text": "丹尼什直视两位女子，嘴角含着一抹得意的浅笑。"
+  },
+  {
+   "t": 490.4,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至中近景，两位盛装女子并排站立在左，面带专业灿烂笑容，右侧为理查德侧影。"
+  },
+  {
+   "t": 491.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至理查德单人过肩近景。"
+  },
+  {
+   "t": 491.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "So-so-so, how do you know Peter Gregory?（所以，你们是怎么认识彼得·格里高利的？）——有些结巴，手握高脚杯小幅比划。"
+  },
+  {
+   "t": 494.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回两位女子的双人中近景，背后是古希腊大理石雕像与派对宾客。"
+  },
+  {
+   "t": 494.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "红发女子",
+   "text": "Oh, through work.（噢，因为工作的关系。）——语气自然轻松。"
+  },
+  {
+   "t": 496.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃及艳后装扮女子",
+   "text": "We're actresses.（我们是演员。）——声音干脆，面带自信笑容。"
+  },
+  {
+   "t": 497.4,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至全景，五人围立交谈。吉尔弗约尔端着酒杯面无表情，丹尼什身体前倾，理查德微微弓背。"
+  },
+  {
+   "t": 498.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉尔弗约尔",
+   "text": "Cool.（真酷。）——声音低沉平淡。"
+  },
+  {
+   "t": 499.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Uh, what type of actressing work?（呃，哪一种演员工作呢？）——语速略迟疑。"
+  },
+  {
+   "t": 501.4,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至红发女子过肩特写。"
+  },
+  {
+   "t": 501.7,
+   "end": null,
+   "type": "dialogue",
+   "who": "红发女子",
+   "text": "Oh, we're working right now.（噢，我们现在就在工作。）"
+  },
+  {
+   "t": 502.8,
+   "end": null,
+   "type": "shot",
+   "who": "丹尼什",
+   "text": "切至丹尼什正脸近景，他原本带着挑逗意味的笑容迅速僵住，眉头微微抬起。"
+  },
+  {
+   "t": 503.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "红发女子",
+   "text": "Our startup sources actors to parties to liven things up...（我们初创公司为派对提供演员以活跃气氛……）——画外音，语气依然甜美专业。"
+  },
+  {
+   "t": 505.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回红发女子特写，手势自然搭在胸前托加袍边缘。"
+  },
+  {
+   "t": 506.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "红发女子",
+   "text": "...and get into conversations with guests and be interested in them.（……主动跟来宾搭讪，并对他们表现出兴趣。）"
+  },
+  {
+   "t": 509.8,
+   "end": null,
+   "type": "shot",
+   "who": "丹尼什",
+   "text": "切至丹尼什面部近景，丹尼什眼珠左右微转，下巴微缩，视线落空，神情呆滞。"
+  },
+  {
+   "t": 511.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回红发女子近景，她笑意盈盈地看着对方。"
+  },
+  {
+   "t": 511.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "丹尼什",
+   "text": "Oh.（噢。）——画外丹尼什木然应声。"
+  },
+  {
+   "t": 512.4,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至吉尔弗约尔侧面近景。他缓缓将酒杯举至唇边，目光冷漠地扫过。"
+  },
+  {
+   "t": 512.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉尔弗约尔",
+   "text": "Neat.（真不赖。）——语调毫无波澜。"
+  },
+  {
+   "t": 514.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至理查德近景，他嘴唇微抿，神色尴尬。"
+  },
+  {
+   "t": 514.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "So, uh, who else is paid to be here?（那，呃，这里还有谁是被雇来的？）"
+  },
+  {
+   "t": 516.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至丹尼什中景，红发女子背影在前景。"
+  },
+  {
+   "t": 516.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "红发女子",
+   "text": "Pretty much anyone that's over a seven is with us...（长相七分以上的基本都是我们的人……）"
+  },
+  {
+   "t": 517.1,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至两位女子中近景，红发女子笑得很灿烂。"
+  },
+  {
+   "t": 518.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至理查德近景，他咽了下口水，下颌微紧。"
+  },
+  {
+   "t": 518.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "红发女子",
+   "text": "...and anyone that's under a three is a guest.（……三分以下的都是来宾。）——画外音。"
+  },
+  {
+   "t": 521.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回五人中景，丹尼什与吉尔弗约尔对视一眼，丹尼什表情僵硬。"
+  },
+  {
+   "t": 521.6,
+   "end": null,
+   "type": "dialogue",
+   "who": "红发女子",
+   "text": "It's a really fun job. Plus...（这工作很有意思。而且……）"
+  },
+  {
+   "t": 522.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "远景，派对全景，人群涌动，红发女子侧身向后举手招手。"
+  },
+  {
+   "t": 524.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至红发女子近景，她侧过脸抬高手臂打招呼，右侧背景露出理查德和丹尼什尴尬的侧脸。"
+  },
+  {
+   "t": 524.4,
+   "end": null,
+   "type": "dialogue",
+   "who": "红发女子",
+   "text": "...um, I get to work with my boyfriend.（……呃，我能跟我男朋友一块儿工作。）"
+  },
+  {
+   "t": 525.7,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至人群中景，一名身材高大、英俊帅气的罗马角斗士装扮年轻男子微笑着挥手回应，他身旁站着一名矮小微胖、裹红色头巾的女子。"
+  },
+  {
+   "t": 528.2,
+   "end": null,
+   "type": "shot",
+   "who": "理查德",
+   "text": "切回理查德特写，理查德默默把酒杯送到嘴边闷喝一口红酒，目光游移避开视线。"
+  },
+  {
+   "t": 529.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "音响里突然传来麦克风尖锐的呼喊声和重低音鼓点，全场音乐轰然转入嘻哈节拍。"
+  },
+  {
+   "t": 529.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "舞台主持人",
+   "text": "Yo, yo, party people, y'all ready to get crazy?（哟，哟，派对的朋友们，你们准备好狂欢了吗？）——高昂激动的饶舌声。"
+  },
+  {
+   "t": 530.4,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至远景舞台，台上有两尊巨大的希腊罗马金色女子雕像，背景深蓝布幔，一名穿黑色燕尾西装戴墨镜的光头黑人男子在舞台中央手握麦克风跳跃走动。"
+  },
+  {
+   "t": 531.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回三人中景。吉尔弗约尔、丹尼什和理查德停下交谈，齐刷刷转头望向舞台方向。"
+  },
+  {
+   "t": 532.4,
+   "end": null,
+   "type": "dialogue",
+   "who": "丹尼什",
+   "text": "Is that Flo Rida?（那是佛罗·里达吗？）——语气充满疑惑。"
+  },
+  {
+   "t": 533.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉尔弗约尔",
+   "text": "No idea.（不清楚。）——吉尔弗约尔面无表情看着前方答道。"
+  },
+  {
+   "t": 534.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至舞台近景，光头墨镜黑人歌手（佛罗·里达）激情挥臂说唱。"
+  },
+  {
+   "t": 535.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "佛罗·里达",
+   "text": "Y'all ready to take this party to a whole 'nother level?（你们准备好把这派对带入全新高潮了吗？）"
+  },
+  {
+   "t": 537.4,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至人群中景，台下观众随着鼓点疯狂举手欢呼跳跃，理查德三人立于躁动人群中显得格格不入。"
+  },
+  {
+   "t": 538.6,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至舞台中景特写，佛罗·里达戴着粗金链子和墨镜，边跳步边高唱。"
+  },
+  {
+   "t": 539.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "佛罗·里达",
+   "text": "It's time to meet the original OG Gangster, cash money mobster.（现在是时候跟最元老级的流氓头子、吸金大亨见面了。）"
+  },
+  {
+   "t": 543.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "佛罗·里达",
+   "text": "Y'all put your hands together for my brother!（大家拍起手来，热烈欢迎我的哥们儿！）"
+  },
+  {
+   "t": 543.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至三人背面侧景，台下众人欢呼鼓掌，理查德侧头看着丹尼什。"
+  },
+  {
+   "t": 545.1,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回佛罗·里达特写，他用力用手指着舞台侧方。"
+  },
+  {
+   "t": 545.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "佛罗·里达",
+   "text": "The illest, the chillest, Emperor of Rome, big Pete Gregory!（最屌爆、最炫酷的罗马大帝，大皮特·格里高利！）"
+  },
+  {
+   "t": 550.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至舞台正中仰拍中景。聚光灯打在红色金边的高背宝座上，彼得·格里高利头戴金桂冠、身披金色胸甲与紫色长袍，手执麦克风端坐台上，面无表情，眼神茫然。"
+  },
+  {
+   "t": 553.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至全场大仰角远景，四名赤膊罗马士兵服饰的壮汉抬着载有彼得·格里高利宝座的轿子缓缓走上舞台前部，台下宾客举手鼓噪欢呼。"
+  },
+  {
+   "t": 557.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至吉尔弗约尔和丹尼什中景，两人神情古怪地仰头看着舞台。"
+  },
+  {
+   "t": 558.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉尔弗约尔",
+   "text": "He's the illest and the chillest?（他最屌爆最炫酷吗？）——语带极度困惑与怀疑。"
+  },
+  {
+   "t": 560.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至舞台远景，宝座缓缓被放下，台下欢呼声此起彼伏，强节奏音乐持续放着。"
+  },
+  {
+   "t": 562.5,
+   "end": null,
+   "type": "action",
+   "who": "彼得·格里高利",
+   "text": "彼得·格里高利极其迟缓、笨拙地从宝座上直起腰，在两名罗马士兵的搀扶下缓缓走下台阶。"
+  },
+  {
+   "t": 565.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "佛罗·里达",
+   "text": "Big Pete Gregory!（大皮特·格里高利！）——佛罗·里达大声喊道并迎上去。"
+  },
+  {
+   "t": 568.6,
+   "end": null,
+   "type": "action",
+   "who": "彼得·格里高利",
+   "text": "彼得·格里高利慢吞吞地走上前，僵硬地伸出手与佛罗·里达握了一下手，随后接过麦克风站定舞台正中。"
+  },
+  {
+   "t": 571.8,
+   "end": null,
+   "type": "music",
+   "who": "",
+   "text": "强烈的嘻哈伴奏和鼓点戛然而止，全场瞬间陷入安静。"
+  },
+  {
+   "t": 572.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至彼得·格里高利正面中特写，金发短整齐，头戴桂冠，面庞松弛呆滞，目光直视台下。"
+  },
+  {
+   "t": 574.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "彼得·格里高利",
+   "text": "Thank you, Florida.（谢谢，佛罗里达。）——语调平缓单调，没有起伏，将人名念成了州名「Florida」。"
+  },
+  {
+   "t": 577.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至舞台远景，彼得·格里高利孤立中央，佛罗·里达双手交叠站在其身后侧。"
+  },
+  {
+   "t": 577.6,
+   "end": null,
+   "type": "dialogue",
+   "who": "彼得·格里高利",
+   "text": "Welcome to the Peter Gregory Foundation's...（欢迎来到彼得·格里高利基金会的……）"
+  },
+  {
+   "t": 580.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "彼得·格里高利",
+   "text": "...Fourth Annual Orgy of Caring.（……第四届年度关怀狂欢派对。）"
+  },
+  {
+   "t": 583.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回彼得·格里高利正面近景，背景是雕像与蓝色幕布。"
+  },
+  {
+   "t": 584.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "彼得·格里高利",
+   "text": "The first three were fine.（前三次都还过得去。）——声音略作停顿，语气平淡。"
+  },
+  {
+   "t": 587.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至舞台全景大远景，台下一名宾客零星发出一声口哨与掌声，随后全场迅速沉寂。"
+  },
+  {
+   "t": 588.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "彼得·格里高利",
+   "text": "I hope that you enjoy the party.（我希望你们玩得开心。）"
+  },
+  {
+   "t": 591.8,
+   "end": null,
+   "type": "shot",
+   "who": "彼得·格里高利",
+   "text": "切回彼得·格里高利正面近景，他呼吸微顿，眼神微移。"
+  },
+  {
+   "t": 592.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "彼得·格里高利",
+   "text": "There is a second bar in back...（在后面还有第二个吧台……）"
+  },
+  {
+   "t": 596.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "彼得·格里高利",
+   "text": "...where the line is much shorter.（……那里排队的人少得多。）"
+  },
+  {
+   "t": 599.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "彼得·格里高利",
+   "text": "Thank you.（谢谢。）"
+  },
+  {
+   "t": 600.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，舞台上彼得·格里高利穿金色胸甲戴桂冠，手持话筒，神情僵硬。"
+  },
+  {
+   "t": 600.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "彼得·格里高利",
+   "text": "Thank you. I'm finished.（谢谢，我说完了。）"
+  },
+  {
+   "t": 601.5,
+   "end": null,
+   "type": "action",
+   "who": "彼得·格里高利",
+   "text": "彼得·格里高利转身下台，佛罗·里达上台准备接麦。"
+  },
+  {
+   "t": 603.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到台下三人中景：吉尔弗约尔、丹尼什、理查德手拿酒杯，光线为派对霓虹暗光。"
+  },
+  {
+   "t": 603.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "That was very abrupt.（结束得也太生硬了吧。）"
+  },
+  {
+   "t": 605.5,
+   "end": null,
+   "type": "music",
+   "who": "",
+   "text": "佛罗·里达的说唱伴奏响起，鼓点强劲，舞台灯光闪烁。"
+  },
+  {
+   "t": 606.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "全景，佛罗·里达在台上与伴舞女郎一同开始说唱表演，观众涌动欢呼。"
+  },
+  {
+   "t": 613.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回台下三人中景，丹尼什面带微笑，理查德抿了一口酒。"
+  },
+  {
+   "t": 613.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉尔弗约尔",
+   "text": "So this is a rap concert?（所以这是个说唱音乐会？）"
+  },
+  {
+   "t": 614.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "丹尼什",
+   "text": "Yep.（没错。）"
+  },
+  {
+   "t": 616.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切舞台全景，人群中艾利希混入伴舞群中起舞。"
+  },
+  {
+   "t": 620.5,
+   "end": null,
+   "type": "shot",
+   "who": "丹尼什",
+   "text": "三人中景，丹尼什突然抬手指向舞台前方，眼睛瞪大。"
+  },
+  {
+   "t": 620.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "丹尼什",
+   "text": "Holy shit, look at Erlich!（我靠，快看埃利希！）"
+  },
+  {
+   "t": 621.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "舞台特写，艾利希身着白色托加长袍在伴舞女郎身边摆动双臂狂欢舞动。"
+  },
+  {
+   "t": 623.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切理查德近景，他微仰头看着舞台方向，神情混杂惊讶与困惑。"
+  },
+  {
+   "t": 623.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "How the fuck did he get up there?（他特么是怎么跑上去的？）"
+  },
+  {
+   "t": 625.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "艾利希在台上和红发女郎亲密互动跳舞的中景。"
+  },
+  {
+   "t": 627.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切理查德侧面特写，他略显激动地挥手向吉尔弗约尔和丹尼什倾诉。"
+  },
+  {
+   "t": 628.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Man. See, that's what I wish I had.（看看人家，那才是我想要的。）"
+  },
+  {
+   "t": 630.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "It's like, I don't have any...（我觉得自己没……）"
+  },
+  {
+   "t": 631.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉尔弗约尔",
+   "text": "Game.（没戏。）"
+  },
+  {
+   "t": 632.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Game, yes! That's it.（没戏，就是这个！）"
+  },
+  {
+   "t": 634.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "You know, I always knew I was missing something and then someone explained to me the concept of game...（我总觉得自己缺点什么，后来有人跟我解释了‘有戏’的概念……）"
+  },
+  {
+   "t": 639.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "I remember very distinctly thinking, 'That's what I don't have. Game.'（我当时真切地意识到：‘我就是没有戏。’）"
+  },
+  {
+   "t": 644.0,
+   "end": null,
+   "type": "action",
+   "who": "理查德",
+   "text": "理查德说完仰头将杯中红酒一饮而尽。"
+  },
+  {
+   "t": 646.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "一名穿希腊装的女子从旁边穿过，撞到理查德的手臂，酒洒了一身。"
+  },
+  {
+   "t": 647.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Sorry.（不好意思。）"
+  },
+  {
+   "t": 649.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "舞台上艾利希双手举起大笑跳舞的中景切回理查德继续猛灌杯底。"
+  },
+  {
+   "t": 654.5,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "画面瞬间切至清晨卧室内，派对音乐戛然而止，转为单调刺耳的手机震动铃声。"
+  },
+  {
+   "t": 655.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "俯拍特写，床单上的iPhone震动响铃，屏幕显示‘Unknown Caller’（未知来电）。"
+  },
+  {
+   "t": 657.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "俯拍高架床铺，理查德裹在毯子里熟睡，被铃声惊扰后皱眉翻身。"
+  },
+  {
+   "t": 700.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "远景，理查德的高架床及杂乱的房间全貌，阳光从窗外照入。"
+  },
+  {
+   "t": 703.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "俯拍近景，理查德半裸上身裹着托加床单，伸手抓起床上的手机接听。"
+  },
+  {
+   "t": 707.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Hello?（喂？）"
+  },
+  {
+   "t": 707.5,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "切至明亮宽敞的现代办公室，办公桌后坐着一位戴围巾的男子正打座机电话。"
+  },
+  {
+   "t": 708.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "What's up, Richie Rich? Great seeing you last night, buddy.（你好吗，土豪理奇？真高兴昨晚见到你了，兄弟。）"
+  },
+  {
+   "t": 711.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "Just wanted you to know I had my associate draft up everything like we talked about and it is all good.（就是通知你我让同事按我们谈的起草好文件了，一切顺利。）"
+  },
+  {
+   "t": 716.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "戴围巾男子的半身特写，他一边说话一边惬意地靠在皮椅上滑动桌上笔电。"
+  },
+  {
+   "t": 716.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "Just emailed you the board consent which appoints your new board member. So just print it, sign it, get it to Gregory to sign and it is donezo.（刚发了任命新董事的决议，打印签字找格里高利签完就搞定了。）"
+  },
+  {
+   "t": 720.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "近景微仰拍。艾利希在右，身穿黑色高领衫，理查德半身裹着白色托加袍在左侧上铺。室内自然侧光，略偏暖。"
+  },
+  {
+   "t": 721.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "艾利希",
+   "text": "以毒攻毒 / Little hair of the dog."
+  },
+  {
+   "t": 721.5,
+   "end": null,
+   "type": "expression",
+   "who": "艾利希",
+   "text": "艾利希嘴角咧开笑，眉毛挑起，下巴微扬，带着轻笑。"
+  },
+  {
+   "t": 722.0,
+   "end": null,
+   "type": "action",
+   "who": "艾利希",
+   "text": "艾利希低头从口袋里掏手机。"
+  },
+  {
+   "t": 722.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至理查德单人近景，略仰拍。理查德侧躺在双层床上铺，被子搭在腰间，上身单肩缠白布，头发凌乱。"
+  },
+  {
+   "t": 723.2,
+   "end": null,
+   "type": "expression",
+   "who": "理查德",
+   "text": "理查德眼皮耷拉，眉头紧蹙，嘴唇微张，神态困顿无力。"
+  },
+  {
+   "t": 723.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "昨晚到底发生了什么  你干了什么 / What exactly happened last night, from your side?"
+  },
+  {
+   "t": 724.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德侧卧近景，他睡眼惺忪，眉头紧锁露出困惑神色。"
+  },
+  {
+   "t": 724.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Uh, new board member, what?（呃，什么新董事会成员？）"
+  },
+  {
+   "t": 726.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回艾利希单人近景，平视微仰。艾利希双手握着黑色手机准备操作。"
+  },
+  {
+   "t": 727.0,
+   "end": null,
+   "type": "shot",
+   "who": "戴围巾男子",
+   "text": "切回办公室，戴围巾男子急忙起身拿包。"
+  },
+  {
+   "t": 727.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "艾利希",
+   "text": "是我们一起做的  理查德  最棒的是 / We happened, Richard. And the best part is,"
+  },
+  {
+   "t": 727.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "It's in the PDF, you'll see. All right, homey, I gotta go. My enema guy is here.（都在PDF里你自己看。好了兄弟我得挂了，给我灌肠的师傅到了。）"
+  },
+  {
+   "t": 727.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切理查德单人特写。理查德视线向下看艾利希，眉头深锁。"
+  },
+  {
+   "t": 728.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "艾利希",
+   "text": "我们想什么时候重温都可以 / we can relive it whenever we want to."
+  },
+  {
+   "t": 730.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切中景双人镜头。理查德在上铺斜卧，艾利希在床边站立，艾利希将手机横屏举向上铺递给理查德看。"
+  },
+  {
+   "t": 731.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "Gary! Namaste!（加里！合十礼！）"
+  },
+  {
+   "t": 731.2,
+   "end": null,
+   "type": "proximity",
+   "who": "艾利希",
+   "text": "艾利希身体凑近床沿，将手机举到理查德眼前约几十公分处。"
+  },
+  {
+   "t": 733.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德近景，他挂掉电话，坐起身点开手机查看邮件。"
+  },
+  {
+   "t": 733.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "特写。理查德的手捏着黑色手机边缘，屏幕中播放昨晚派对的自拍视频，画面色彩饱和、光线斑驳晃动。"
+  },
+  {
+   "t": 734.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "艾利希",
+   "text": "我们就像大脑的左右半球 / We're two halves of the same brain!"
+  },
+  {
+   "t": 736.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "你是我的另一半 / Whoa! You complete me!"
+  },
+  {
+   "t": 737.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Pied Piper Incorporated amended board of directors: Richard Hendricks, Peter Gregory...（魔笛手公司变更董事会成员：理查德·亨德里克斯、彼得·格里高利……）"
+  },
+  {
+   "t": 739.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "艾利希",
+   "text": "这话你永远不许提  听懂了吗 / Don't ever say that again! Do you understand me?"
+  },
+  {
+   "t": 740.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "过肩特写，理查德手机屏幕显示董事决议文档，文字清晰写着Erlich Bachman。"
+  },
+  {
+   "t": 740.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切中景。理查德在上铺探身伸手捏着手机一端，艾利希在下首举着另一端，两人同看手机屏幕。"
+  },
+  {
+   "t": 741.5,
+   "end": null,
+   "type": "expression",
+   "who": "理查德",
+   "text": "理查德眼睛圆睁，嘴唇微张，表情错愕；艾利希在旁满脸堆笑看着屏幕。"
+  },
+  {
+   "t": 742.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "艾利希",
+   "text": "否则我打死你 / I will beat the shit out of you."
+  },
+  {
+   "t": 742.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Erlich Bachman?（埃利希·巴赫曼？）"
+  },
+  {
+   "t": 743.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切手机屏幕特写。视频中佛罗·里达戴着墨镜被周围女宾环绕，镜头猛晃靠近他。"
+  },
+  {
+   "t": 744.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "佛罗·里达",
+   "text": "别拿那玩意拍我 / Yo, yo, get that camera out my face."
+  },
+  {
+   "t": 744.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Oh, my God.（我的天啊。）"
+  },
+  {
+   "t": 745.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "艾利希",
+   "text": "-别这样  -别拿那玩意拍我 / - Come on, Mr... OK, OK. - Get the camera out my face!"
+  },
+  {
+   "t": 746.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回双人近景。理查德在上铺俯看艾利希手中的手机，艾利希指尖在屏幕上滑动快速快进。"
+  },
+  {
+   "t": 747.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "房门被推开，大头端着餐盘探头走进来。"
+  },
+  {
+   "t": 747.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "艾利希",
+   "text": "看这段 / Look at this part."
+  },
+  {
+   "t": 748.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "Is Sleeping Beauty awake? Yes, she is.（睡美人醒了吗？看来醒了。）"
+  },
+  {
+   "t": 748.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至手机录像全屏画面。广角鱼眼镜头晃动，理查德与艾利希头上都戴着金色桂冠，挤在镜头前，后方是派对人群与白色雕像。"
+  },
+  {
+   "t": 749.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "我邀请这位胖... 美男 / I'm asking this fat, beautiful man"
+  },
+  {
+   "t": 751.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "全景，大头端着托盘走向理查德的高架床。"
+  },
+  {
+   "t": 751.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "由上帝和佛罗·里嘚儿 / in front of God and the Flo Rider"
+  },
+  {
+   "t": 753.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "Oh, boy. Here, I brought you something for your stomach.（我给你带了暖胃的东西。）"
+  },
+  {
+   "t": 754.0,
+   "end": null,
+   "type": "action",
+   "who": "理查德",
+   "text": "视频中的理查德镜头仰角拍向身后高处的一座健美男性裸体雕像。"
+  },
+  {
+   "t": 754.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "还有这满身可卡因的诡异雕塑见证 / and this white, weird cocaine statue"
+  },
+  {
+   "t": 757.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "Be forewarned, the orange juice has vodka in it.（先提醒你，橙汁里加了伏特加。）"
+  },
+  {
+   "t": 758.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "我邀请你加入'魔笛手'董事会 / to be on the Pied Piper board of directors."
+  },
+  {
+   "t": 761.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "艾利希",
+   "text": "好 / Yes!"
+  },
+  {
+   "t": 762.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "艾利希",
+   "text": "-绝对没问题  -他答应了 / - A thousand times, yes! - He's doin' it!"
+  },
+  {
+   "t": 765.0,
+   "end": null,
+   "type": "action",
+   "who": "理查德",
+   "text": "录像里两人大笑着在镜头前握手相拥。"
+  },
+  {
+   "t": 765.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "-来握个手  -说定了 / - Shake on it. - It's a deal."
+  },
+  {
+   "t": 767.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回现实房间中景。理查德单手死死捂住自己的脸，身体后仰，艾利希收回手机放低。"
+  },
+  {
+   "t": 768.2,
+   "end": null,
+   "type": "expression",
+   "who": "理查德",
+   "text": "理查德一手蒙着额头与眼睛，痛苦地咬牙皱眉，嘴巴咧开吸气。"
+  },
+  {
+   "t": 768.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切艾利希近景单人。艾利希面带得意微笑注视上铺的理查德。"
+  },
+  {
+   "t": 769.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "艾利希",
+   "text": "还有  咱以后拍'魔笛手'纪录片时 / Plus, we have this for the Pied Piper documentary"
+  },
+  {
+   "t": 771.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "艾利希",
+   "text": "得把这段加进去 / that we're eventually gonna make."
+  },
+  {
+   "t": 772.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回双人中景。理查德手扶额头，视线游移不定，艾利希站在旁边继续说话。"
+  },
+  {
+   "t": 773.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "艾利希",
+   "text": "咱是在创造历史  合伙人 / We're making history together, partner."
+  },
+  {
+   "t": 776.0,
+   "end": null,
+   "type": "silence",
+   "who": "",
+   "text": "屋里短暂安静，理查德放下遮脸的手，上下打量艾利希的穿着。"
+  },
+  {
+   "t": 777.8,
+   "end": null,
+   "type": "action",
+   "who": "理查德",
+   "text": "理查德用食指向下指了指艾利希的胸口。"
+  },
+  {
+   "t": 779.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "你在学乔布斯的穿衣风格吗 / Are you dressed like Steve Jobs?"
+  },
+  {
+   "t": 780.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切艾利希低头看自己胸前的黑色高领毛衣，短暂停留。"
+  },
+  {
+   "t": 781.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切全景。理查德趴在上铺床沿注视艾利希，艾利希站在床边整理黑色高领衫与牛仔裤。"
+  },
+  {
+   "t": 781.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "艾利希",
+   "text": "有吗 / Oh, am I?"
+  },
+  {
+   "t": 782.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "艾利希",
+   "text": "看来我和史蒂夫 审美眼光很接近啊 / Well, I suppose Steve and I always have shared a similar aesthetic."
+  },
+  {
+   "t": 786.5,
+   "end": null,
+   "type": "music",
+   "who": "",
+   "text": "轻快的节奏贝斯吉他旋律切入。"
+  },
+  {
+   "t": 787.8,
+   "end": null,
+   "type": "action",
+   "who": "艾利希",
+   "text": "艾利希转身走向房门离开，理查德在上铺探身看着他走出房间。"
+  },
+  {
+   "t": 789.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "外景远景仰拍。晴天，Hooli 大楼外景，红色砖墙与绿色斜柱上的“hooli”大标志，广场上有几组走动和坐着交谈的员工。"
+  },
+  {
+   "t": 791.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切广场一角中景。大头穿着红灰拼色长袖T恤和深灰工装裤，正把吃完的蓝色餐盘放回垃圾箱上方的托盘架。"
+  },
+  {
+   "t": 795.0,
+   "end": null,
+   "type": "action",
+   "who": "大头",
+   "text": "大头转身准备离开，走了两步忽然低头看到地面上有东西滚过来停在脚边。"
+  },
+  {
+   "t": 798.2,
+   "end": null,
+   "type": "gaze",
+   "who": "大头",
+   "text": "大头低头盯着脚边的彩色小玩具球，停下脚步。"
+  },
+  {
+   "t": 800.5,
+   "end": null,
+   "type": "action",
+   "who": "大头",
+   "text": "大头弯腰捡起地上的彩色小球。"
+  },
+  {
+   "t": 802.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切垂直俯拍（俯视航拍视角）。红棕色地砖上，大头站在中间，仰起头环顾上方寻找投掷来源。"
+  },
+  {
+   "t": 803.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "上方传来男人的叫喊声：“Hey!”"
+  },
+  {
+   "t": 804.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切极低角度仰拍。红砖楼房顶边沿探出一个穿卡其色连帽衫的年轻人身形。"
+  },
+  {
+   "t": 805.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "穿连帽衫男子",
+   "text": "帮个忙呗 / Little help?"
+  },
+  {
+   "t": 806.8,
+   "end": null,
+   "type": "shot",
+   "who": "大头",
+   "text": "切中景平视。大头手里掂着球，仰着脖子向上回应。"
+  },
+  {
+   "t": 807.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "好吧 / Oh. OK."
+  },
+  {
+   "t": 808.5,
+   "end": null,
+   "type": "shot",
+   "who": "大头",
+   "text": "切大楼全景远景。大头在底层右侧小小的身影奋力向上投掷小球，球只飞了一层楼高就掉落下来。"
+  },
+  {
+   "t": 812.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "小球在远处地面弹跳的哒哒声。"
+  },
+  {
+   "t": 813.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切过肩中景。两个女员工坐在户外野餐桌前看笔记本电脑，大头在后方低头走过玻璃门前寻找落球。"
+  },
+  {
+   "t": 815.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切中景。大头在垃圾桶旁停住，再次弯腰捡起小球，然后转身拉开玻璃门走入大楼内部。"
+  },
+  {
+   "t": 820.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切天台门角。前景坐着一个穿卡其色连帽衫男子的后肩，背景红砖墙处的铁门被推开，大头探头走出来。"
+  },
+  {
+   "t": 824.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切天台全景。天台布置着遮阳棚、烧烤炉、几张折叠椅和办公转椅，四个年轻男子悠闲散坐，周围散落着空啤酒瓶和笔记本电脑。"
+  },
+  {
+   "t": 826.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回天台门前中景。大头手里攥着彩色球走向前，穿连帽衫男子从一侧迎上前来。"
+  },
+  {
+   "t": 827.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "给你 / Here you go."
+  },
+  {
+   "t": 828.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "穿连帽衫男子",
+   "text": "谢了  伙计 / Thanks, man."
+  },
+  {
+   "t": 829.0,
+   "end": null,
+   "type": "shot",
+   "who": "大头",
+   "text": "切两人近景过肩。大头把球递到对方手中，右手按了按自己右肩关节处。"
+  },
+  {
+   "t": 829.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "抱歉没扔上来  关节有炎症 / Sorry about the throw. Bursitis."
+  },
+  {
+   "t": 832.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切天台全景。大头和穿连帽衫男子站在左侧，右侧另外三名男子坐在椅子上，神态闲散。"
+  },
+  {
+   "t": 833.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "你们在这儿开会吗 / Uh, so, you guys having a meeting up here?"
+  },
+  {
+   "t": 836.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "坐着的三个男子同时轻笑出声。"
+  },
+  {
+   "t": 838.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切穿连帽衫男子单人近景。他低头搓着球，脸上露出灿烂而含蓄的笑容。"
+  },
+  {
+   "t": 839.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "穿连帽衫男子",
+   "text": "不  不是 / No. Not exactly."
+  },
+  {
+   "t": 840.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景双人镜头。穿连帽衫男子在右侧，大头在左侧背向侧立。背景为白色柱子与栏杆外的树梢与天空。自然日光。"
+  },
+  {
+   "t": 840.1,
+   "end": null,
+   "type": "expression",
+   "who": "穿连帽衫男子",
+   "text": "穿连帽衫男子嘴角带笑，眼睛半眯着看着大头，手中摆弄着魔方。"
+  },
+  {
+   "t": 841.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至中景。黑发中分微胖男子陷坐在办公椅上，右侧前景留有大头的红色衣袖边缘，背景为红砖墙与烧烤架。"
+  },
+  {
+   "t": 841.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "黑发中分微胖男子",
+   "text": "We're all currently... unassigned.（我们现在都没工作可做。）语气松弛，略带迟疑停顿。"
+  },
+  {
+   "t": 841.8,
+   "end": null,
+   "type": "action",
+   "who": "黑发中分微胖男子",
+   "text": "黑发中分微胖男子左手搭在腿上，右手握着一罐蓝色易拉罐饮料，斜靠在椅背上微晃。"
+  },
+  {
+   "t": 843.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至中景。戴浅色夹克男子靠坐办公椅，双腿岔开，左手把一罐深色饮料送到嘴边仰头饮用。"
+  },
+  {
+   "t": 845.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回黑发中分微胖男子的中景单人镜头。"
+  },
+  {
+   "t": 845.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "黑发中分微胖男子",
+   "text": "How about you?（你呢？）语气随和微扬。"
+  },
+  {
+   "t": 845.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至大头与穿连帽衫男子的双人中景，背景为红砖墙。"
+  },
+  {
+   "t": 846.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "Yeah. Unassigned.（我也是，没工作。）语调平淡平缓。"
+  },
+  {
+   "t": 846.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至远景俯视全景。楼顶露台，大头和穿连帽衫男子站立在左侧，三名男子坐在办公椅和折叠椅上围成半圈，中间散落着几把空办公椅与背包。"
+  },
+  {
+   "t": 847.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "坐在折叠椅上的男子轻微笑了笑，发出含混的「Yeah」附和声。"
+  },
+  {
+   "t": 848.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回大头与穿连帽衫男子的中景。"
+  },
+  {
+   "t": 848.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "穿连帽衫男子",
+   "text": "That's cool.（也没啥。）嘴角微动，轻声说道。"
+  },
+  {
+   "t": 849.8,
+   "end": null,
+   "type": "gaze",
+   "who": "大头",
+   "text": "大头视线低垂后又看向穿连帽衫男子，穿连帽衫男子低头看手中的魔方。"
+  },
+  {
+   "t": 850.8,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "切至日间室外。平视远景，拍一栋单层平房住宅（孵化器别墅），屋前停着喷涂有「Pied Piper」彩绘的黄色面包车与一辆蓝色旅行车，草坪上落着枯叶。"
+  },
+  {
+   "t": 851.8,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "切至室内厨房。暖黄墙面，室内日光充足。"
+  },
+  {
+   "t": 851.9,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "厨房内中景。左侧丹尼斯穿红白条纹翻领衫靠在吧台灶台前，中间吉尔弗约尔穿格子衬衫低头喝瓶装啤酒，右侧前景有理查德的侧影和透明滤水壶边缘。"
+  },
+  {
+   "t": 852.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "丹尼斯",
+   "text": "How could you put Erlich on the board?（你怎么能让埃利希进董事会？）语气急促质问，音量提高。"
+  },
+  {
+   "t": 853.6,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "正反打切至理查德单人中景。理查德穿蓝色长袖衬衫，左侧留有丹尼斯的黑色头发后脑勺。理查德正单手提着白色把手的滤水壶往玻璃杯里倒水。"
+  },
+  {
+   "t": 853.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "丹尼斯",
+   "text": "What were you thinking?（你想什么呢？）语调急促继续追问。"
+  },
+  {
+   "t": 854.2,
+   "end": null,
+   "type": "expression",
+   "who": "理查德",
+   "text": "理查德眼睑下垂看着杯子，眉心收紧，嘴唇微张，表情带着困顿与焦躁。"
+  },
+  {
+   "t": 855.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回丹尼斯与吉尔弗约尔双人中景。理查德端着水壶在右侧画框边缘倾倒。"
+  },
+  {
+   "t": 855.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉尔弗约尔",
+   "text": "You don't put someone inside the company on the board.（你不能让同公司的人进董事会。）语调严肃平静，声音平稳。"
+  },
+  {
+   "t": 857.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉尔弗约尔",
+   "text": "Then he and Peter Gregory can vote you out.（这样他和彼得就能投票把你赶出去。）目光紧紧盯着右侧的理查德。"
+  },
+  {
+   "t": 859.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至理查德中景。他把倒好水的玻璃杯放在台面上，收回水壶。"
+  },
+  {
+   "t": 860.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "丹尼斯",
+   "text": "Yeah. You gotta find an outsider you trust. Like your Mom.（要找个你能信任的外人，比如你妈。）丹尼斯在画外接话，语速加快。"
+  },
+  {
+   "t": 862.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至吉尔弗约尔和丹尼斯中景。吉尔弗约尔手里转动啤酒瓶，丹尼斯双臂撑在灶台前侧身看着理查德。"
+  },
+  {
+   "t": 863.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉尔弗约尔",
+   "text": "I'd put Erlich on the board before my mom.（我宁可要埃利希也不要我妈。）面无表情，声调低沉平板。"
+  },
+  {
+   "t": 866.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉尔弗约尔",
+   "text": "Backstabbing bitch.（背后捅刀子的贱人。）吉尔弗约尔咬字很轻，眼睛直视前方。"
+  },
+  {
+   "t": 867.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德中景。理查德右手端起水杯，侧头面向丹尼斯与吉尔弗约尔方向。"
+  },
+  {
+   "t": 868.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Guys, I was drunk, OK?（我喝多了好吗？）声音扬起，带着急躁与自辩语气。"
+  },
+  {
+   "t": 870.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回丹尼斯与吉尔弗约尔中景。"
+  },
+  {
+   "t": 870.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "丹尼斯",
+   "text": "You know, I half-jokingly said to Gilfoyle last night:（我昨晚还和吉尔弗约尔半开玩笑地说：）丹尼斯双手微抬比划手势。"
+  },
+  {
+   "t": 871.5,
+   "end": null,
+   "type": "action",
+   "who": "吉尔弗约尔",
+   "text": "吉尔弗约尔仰头将啤酒瓶口含在嘴里咽下一口酒。"
+  },
+  {
+   "t": 873.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "丹尼斯",
+   "text": "\"It looks like Richard is going to suck Erlich's dick.\"（\"理查德好像要给埃利希吹箫哎。\"）丹尼斯表情认真地模仿台词。"
+  },
+  {
+   "t": 875.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "丹尼斯",
+   "text": "But that would be reasonable compared to this.（跟现在一比也不算什么了。）丹尼斯摇了摇头，嘴角一撇。"
+  },
+  {
+   "t": 875.6,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德中景。理查德把水杯举到唇边喝了一大口水，喉结上下滚动。"
+  },
+  {
+   "t": 877.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至过道门框中远景。贾里德身穿绿色抓绒马甲、格子衬衫，手插在裤兜，静静站在门边柱子旁看着厨房方向。"
+  },
+  {
+   "t": 878.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "Richard, um, could I speak to you?（理查德，能说句话吗？）语调轻柔克制，带着试探。"
+  },
+  {
+   "t": 878.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "过肩反打。镜头穿过贾里德的肩膀虚影，拍摄厨房内三人：丹尼斯靠灶台，吉尔弗约尔拿酒瓶，理查德靠在吧台杯子旁，三人动作停顿齐齐转头看向贾里德。"
+  },
+  {
+   "t": 880.0,
+   "end": null,
+   "type": "shot",
+   "who": "贾里德",
+   "text": "切至贾里德单人中近景。贾里德站在木门框边，表情拘谨，嘴唇紧闭微微蹙眉。"
+  },
+  {
+   "t": 880.8,
+   "end": null,
+   "type": "shot",
+   "who": "理查德",
+   "text": "切回理查德中景。理查德放低水杯，长长吐出一口气，耸了耸肩。"
+  },
+  {
+   "t": 881.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "OK. Yeah.（好吧。）声音微弱无奈，喉咙发出叹息。"
+  },
+  {
+   "t": 883.5,
+   "end": null,
+   "type": "action",
+   "who": "理查德",
+   "text": "理查德放下玻璃水杯，转身走出厨房吧台区域，往过道走去。"
+  },
+  {
+   "t": 884.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至客厅与过道过道景。贾里德站在门旁侧身等待，理查德背对镜头从厨房走出来，两人在门前错身走过客厅。"
+  },
+  {
+   "t": 886.0,
+   "end": null,
+   "type": "proximity",
+   "who": "",
+   "text": "理查德快步走在前面进入客厅，贾里德从后方两步开外跟上，两人朝客厅壁炉方向走去。"
+  },
+  {
+   "t": 888.0,
+   "end": null,
+   "type": "action",
+   "who": "贾里德",
+   "text": "贾里德左手习惯性地按了按自己的皮带扣，跟随理查德转向客厅中央。"
+  },
+  {
+   "t": 888.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回厨房双人中景。丹尼斯和吉尔弗约尔注视着两人离去的背影。"
+  },
+  {
+   "t": 889.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "丹尼斯",
+   "text": "He's the least cool guy I've ever met.（他是我见过最没劲的人。）声音压低，语气笃定。"
+  },
+  {
+   "t": 891.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至客厅全景。右侧为石头砌成的大壁炉，阳光斜照在木地板和茶几上。理查德在左侧红色沙发扶手上坐下，手搭在膝盖上；贾里德站立在右侧面对他。"
+  },
+  {
+   "t": 892.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "I heard about what's been happening.（我听说了昨晚的事。）双手在身前轻微摊开，神态认真。"
+  },
+  {
+   "t": 894.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "I have to say, I'm a little disappointed.（坦白说我有点失望。）略微停顿，语速平稳放慢。"
+  },
+  {
+   "t": 897.8,
+   "end": null,
+   "type": "expression",
+   "who": "理查德",
+   "text": "理查德低头看着地板，随后抬头快速瞥了一眼贾里德，眼神回避。"
+  },
+  {
+   "t": 898.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Yeah, I don't... I don't know what I was thinking.（我也不知道我当时在想什么。）语气沮丧自责，语速磕绊。"
+  },
+  {
+   "t": 900.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至过肩镜头，从理查德后脑勺侧面拍贾里德特写。贾里德站在石壁炉前，侧光打在脸庞右侧。"
+  },
+  {
+   "t": 900.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "Yes. I mean, um,（是啊，我是说，）表情迟疑，嘴唇轻抿。"
+  },
+  {
+   "t": 902.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "is there a reason I wasn't invited to the party?（为什么没请我去派对呢？）语速稍慢，眉头紧拧成困惑的神情。"
+  },
+  {
+   "t": 905.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "正打切至理查德单人中近景。右侧前景微露贾里德的格子衬衫袖子。"
+  },
+  {
+   "t": 906.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "Is there some sense that I'm not part of the gang?（难道我不是团队一员吗？）贾里德画外音发问，带着委屈的鼻音。"
+  },
+  {
+   "t": 907.5,
+   "end": null,
+   "type": "expression",
+   "who": "理查德",
+   "text": "理查德愣住，眼神从局促转为错愕，嘴巴微微半张。"
+  },
+  {
+   "t": 908.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "What? Uh, Jared.（什么，贾里德？）有些结巴，措手不及。"
+  },
+  {
+   "t": 909.5,
+   "end": null,
+   "type": "action",
+   "who": "理查德",
+   "text": "理查德抬起右手食指挠了挠眼眶和额角，目光转向一旁。"
+  },
+  {
+   "t": 910.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回贾里德单人近景。贾里德站在壁炉旁紧盯着理查德，下颌微微收紧。"
+  },
+  {
+   "t": 911.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Of course not. It was just an oversight.（当然是，我只是不小心忘了。）理查德在画外快速补充解释。"
+  },
+  {
+   "t": 914.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德中近景。理查德坐在沙发扶手上，右手抬起摸了摸自己的脖颈侧面。"
+  },
+  {
+   "t": 915.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "I mean, we weren't even sure if we were gonna go.（我们自己还在犹豫去不去。）急于掩饰般地辩解，眨眼加快。"
+  },
+  {
+   "t": 917.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回贾里德近景。"
+  },
+  {
+   "t": 918.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "Uh-huh. And what was it like there?（那边什么样？）语气平静中带着探究，下巴微微一抬。"
+  },
+  {
+   "t": 920.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "Were there gelatin shots?（有低酒精饮料吗？）眼神透出几分期待与认真。"
+  },
+  {
+   "t": 922.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至中景双人镜头。理查德坐在沙发边手里捏着水杯，贾里德在右侧站着垂手看他。"
+  },
+  {
+   "t": 923.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "No. No, uh, it was stupid and loud.（没有，很蠢也很吵。）连连摇头否认。"
+  },
+  {
+   "t": 927.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Uh, honestly, you're better off.（说实话，幸亏你没去。）理查德撇了一下嘴角轻笑一声。"
+  },
+  {
+   "t": 928.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回贾里德近景。"
+  },
+  {
+   "t": 929.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "I suppose. I had a fine night.（也许吧，我昨晚过得挺好。）自言自语般地点头。"
+  },
+  {
+   "t": 931.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "I... I had some palak paneer（吃了菠菜芝士）略微回想，口音细碎清晰。"
+  },
+  {
+   "t": 933.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "and I watched a documentary about Liberia.（看了部讲利比亚的纪录片。）一本正经地陈述日常生活细节。"
+  },
+  {
+   "t": 936.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至理查德中近景。理查德端起水杯将剩余的水喝尽。"
+  },
+  {
+   "t": 937.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "But then I woke up to this, um, unexpected development.（结果醒来就听说了这个意外进展。）贾里德画外音语气一转，转为严肃。"
+  },
+  {
+   "t": 939.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回贾里德近景。贾里德目光沉重地低垂看着坐在下方的理查德。"
+  },
+  {
+   "t": 940.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "Do you...do you really want Erlich on the board?（你真想让埃利希进董事会吗？）连问两次，语气深切关切。"
+  },
+  {
+   "t": 943.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "Because I'll support you...（我是支持你的——）往前倾身，两手摊开表达顺从。"
+  },
+  {
+   "t": 944.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至理查德中近景。理查德立刻打断贾里德的话。"
+  },
+  {
+   "t": 944.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "- No. I don't. At all.（不想，一点也不。）抢话否定，声音坚定干脆。"
+  },
+  {
+   "t": 946.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回贾里德近景。贾里德专注倾听，眉头依然微蹙。"
+  },
+  {
+   "t": 947.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "I was just drunk.（我就是喝多了。）理查德在画外痛苦地解释。"
+  },
+  {
+   "t": 948.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德中景。他用右手握拳抵在嘴唇上，神情烦躁。"
+  },
+  {
+   "t": 950.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "I don't know how to get out of it.（我不知道该怎么解决。）声音压低，充满无助。"
+  },
+  {
+   "t": 952.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "I mean, what am I going to say to Peter Gregory?（我怎么跟彼得·格里高利说啊？）两手抬起在胸前焦急地比划。"
+  },
+  {
+   "t": 954.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回贾里德近景。贾里德神态恢复冷静，下巴略扬，眼神直视理查德。"
+  },
+  {
+   "t": 954.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "Well, if you don't sign the documents,（你不在文件上面签字，）语气条理分明，沉着平缓。"
+  },
+  {
+   "t": 956.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "and you don't give them to Peter Gregory,（也不拿给彼得·格里高利看，）继续分条列出逻辑。"
+  },
+  {
+   "t": 958.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "then it won't happen. Simple as that.（不就没问题了，多简单。）双眉微微一扬，唇角抿平。"
+  },
+  {
+   "t": 960.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，镜头对准理查德，他坐在室内沙发扶手边缘，背景有窗户，右侧前景虚化露出贾里德的身侧。"
+  },
+  {
+   "t": 960.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Really? I... Wow. OK.（真的？我……哇，好吧。）"
+  },
+  {
+   "t": 960.8,
+   "end": null,
+   "type": "expression",
+   "who": "理查德",
+   "text": "理查德眉毛扬起，嘴唇微张，随后低下头叹出一口气，神情放松下来。"
+  },
+  {
+   "t": 965.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "That is a relief, Jared. Thanks.（松了口气，贾里德。谢谢。）"
+  },
+  {
+   "t": 966.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "反打中景，贾里德站在石砌壁炉旁，左侧前景是理查德的后脑勺。"
+  },
+  {
+   "t": 967.0,
+   "end": null,
+   "type": "gaze",
+   "who": "贾里德",
+   "text": "贾里德低头注视理查德，神情平静温和。"
+  },
+  {
+   "t": 969.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德单人正打中景。"
+  },
+  {
+   "t": 969.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "I'm... I'm glad you're around.（幸亏有你在。）"
+  },
+  {
+   "t": 972.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回贾里德中景。"
+  },
+  {
+   "t": 972.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "Well, keep that in mind for future parties.（再有派对时别忘了我就好。）"
+  },
+  {
+   "t": 975.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "全景，大厅内部，理查德坐在左侧沙发，贾里德立于右侧壁炉旁，阳光从正中门洞射入。"
+  },
+  {
+   "t": 977.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Honestly, sometimes we forget you're here.（说实话，有时我们会忘了你的存在。）"
+  },
+  {
+   "t": 979.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切近景，理查德仰头看向贾里德。"
+  },
+  {
+   "t": 980.2,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "画外传来埃利希的大声呼喊。"
+  },
+  {
+   "t": 980.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "You guys, company photo time out back. Let's go!（大伙儿，去后院拍公司合照了。快来！）"
+  },
+  {
+   "t": 981.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，理查德与贾里德转身朝门外看去。"
+  },
+  {
+   "t": 983.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "室外泳池边全景过肩镜头。前景是埃利希身穿棕色灯芯绒西装的背影，中景吉尔弗约尔与迪尼希正沿泳池走来。"
+  },
+  {
+   "t": 983.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "Uh, Gilfoyle, OK, off to the center a little bit. Like your personality. No, no, no, no.（吉尔弗约尔，往中间挪一点点。就像你的个性。不不不。）"
+  },
+  {
+   "t": 986.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "反打中景，埃利希立在三脚架相机旁，一边调整闪光灯一边用手指示意。"
+  },
+  {
+   "t": 988.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "Dinesh, leave it unbuttoned. We want you to look like shit. Makes for a better \"before\" photo.（迪尼希，扣子解开。我们要你看起来邋遢点。这样'成名前'的照片效果更好。）"
+  },
+  {
+   "t": 992.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "迪尼希",
+   "text": "But you're wearing a jacket.（但你穿了西装外套。）"
+  },
+  {
+   "t": 994.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "Yeah, because I'm the genius marketer. I'm not a code freak like you guys.（对，因为我是天才营销大师。我可不像你们是代码怪胎。）"
+  },
+  {
+   "t": 996.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "后门推开，贾里德和理查德先后快步走出来。"
+  },
+  {
+   "t": 998.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "Besides, I'm wearing sandals so I am iconoclasting a little bit.（而且我穿了凉鞋，所以还是有点反传统的。）"
+  },
+  {
+   "t": 1002.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "埃利希操作相机的近景特写。"
+  },
+  {
+   "t": 1002.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "Oh, good. Jared. Ugh. What the fuck is with that vest?（哦太好了，贾里德。呃，你穿的那是什么鬼马甲？）"
+  },
+  {
+   "t": 1003.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "贾里德和理查德走入院中，贾里德有些局促地停下脚步。"
+  },
+  {
+   "t": 1005.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "全景，众人聚集在泳池边。埃利希伸手引导贾里德站位。"
+  },
+  {
+   "t": 1006.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "Right over here. As if you're sort of a late addition that may not stick around for the entire duration of the company.（站这边。搞得好像你是后期补充进来的，可能在公司待不长一样。）"
+  },
+  {
+   "t": 1011.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "And then, Richard. There you go. The man of the hour.（然后理查德，来，今晚的风云人物。）"
+  },
+  {
+   "t": 1013.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "跟摇镜头，理查德走到迪尼希旁边站好。"
+  },
+  {
+   "t": 1014.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，埃利希走到吉尔弗约尔身旁并肩站立面向镜头。"
+  },
+  {
+   "t": 1014.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "OK. We'll take a few like this, and then... just Richard and I.（好，我们先这样拍几张，然后……就理查德和我单独拍。）"
+  },
+  {
+   "t": 1019.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至理查德近景，他侧脸看向埃利希，眼神犹豫。"
+  },
+  {
+   "t": 1020.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "Because at the end of the day, people only want to see a picture of the board members.（因为到头来，人们只想看董事会成员的照片。）"
+  },
+  {
+   "t": 1022.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "埃利希近景，满脸自信地望着镜头方向。"
+  },
+  {
+   "t": 1025.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德近景，他眨了眨眼，神情尴尬局促。"
+  },
+  {
+   "t": 1026.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "It... Actually, it's, um... you're not gonna be a board member.（这个……其实……呃……你不会成为董事会成员的。）"
+  },
+  {
+   "t": 1031.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "模拟相机电子取景器画面，五人并排站立在泳池前，底部显示参数数值。"
+  },
+  {
+   "t": 1032.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "What?（什么？）"
+  },
+  {
+   "t": 1034.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "相机快门咔嚓一声，伴随强烈的闪光灯白光亮起。"
+  },
+  {
+   "t": 1035.5,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "场景切换至Hooli大楼屋顶露台，晴朗白昼，五人围坐在各色办公椅上。"
+  },
+  {
+   "t": 1036.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "全景，黑发中分微胖男子靠坐正中，大头背对镜头偏左，其余几人散坐在周围。"
+  },
+  {
+   "t": 1036.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "黑发中分微胖男子",
+   "text": "I'm in year three of a five year deal and, Matt, you got what, like three years left?（我的五年合同刚到第三年。马特，你还剩什么，三年左右？）"
+  },
+  {
+   "t": 1040.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，穿连帽衫男子歪靠在椅子上摆弄手中的魔方。"
+  },
+  {
+   "t": 1040.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "穿连帽衫男子",
+   "text": "Yeah.（对。）"
+  },
+  {
+   "t": 1041.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，大头转过身，微蹙着眉听着。"
+  },
+  {
+   "t": 1041.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "We all got acquired by Hooli, when we didn't work out, none of us got reassigned.（我们都是被Hooli收购的，当我们没派上用场时，谁也没被重新分配。）"
+  },
+  {
+   "t": 1043.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，黑发中分微胖男子手里握着一罐易拉罐饮料，边说边摊手。"
+  },
+  {
+   "t": 1044.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "穿浅色夹克男子靠坐着喝啤酒，旁边坐着腿翘在椅上的蓝笔记本电脑男子。"
+  },
+  {
+   "t": 1046.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "黑发中分微胖男子",
+   "text": "Because Gavin believes in this Japanese form of management where not being assigned is the most shameful outcome.（因为盖文笃信日式管理模式，在那里没活干就是最丢脸的结局。）"
+  },
+  {
+   "t": 1052.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "穿浅色夹克男子喝了一口啤酒，与旁人发出轻微笑声。"
+  },
+  {
+   "t": 1055.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "近景，穿连帽衫男子嘴角微挑笑了一下，继续玩魔方。"
+  },
+  {
+   "t": 1056.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "近景，大头双手搭在椅臂上，眼神游离发愣。"
+  },
+  {
+   "t": 1056.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "Yeah, it does feel uncomfortable.（嗯，确实感觉挺别扭的。）"
+  },
+  {
+   "t": 1058.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "过大头肩膀拍穿连帽衫男子的中景。"
+  },
+  {
+   "t": 1058.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "穿连帽衫男子",
+   "text": "Nah. Give it a week or two, you'll get, like, numb to it.（哪有。过上一两周，你就会彻底麻木了。）"
+  },
+  {
+   "t": 1060.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回大头特写。"
+  },
+  {
+   "t": 1061.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "Well, why are you guys still coming in?（那你们为什么还天天来上班？）"
+  },
+  {
+   "t": 1062.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至黑发中分微胖男子中景。"
+  },
+  {
+   "t": 1062.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "黑发中分微胖男子",
+   "text": "Rest and vest.（歇着等期权兑现。）"
+  },
+  {
+   "t": 1064.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "大头若有所思地眨眼点头，手在空中虚比划。"
+  },
+  {
+   "t": 1064.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "Oh... Because in order to fully vest your options, you've gotta wait until your contracts are up. I get it.（噢……因为为了期权全额兑现，你们得一直熬到合同结束。我懂了。）"
+  },
+  {
+   "t": 1071.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "穿连帽衫男子侧头看着大头嗤笑了一声。"
+  },
+  {
+   "t": 1072.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "穿连帽衫男子",
+   "text": "You catch on slow. You'll fit right in here.（你开窍真慢。你很适合呆这儿。）"
+  },
+  {
+   "t": 1074.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "全景远景，五人围坐在屋顶边缘平台。"
+  },
+  {
+   "t": 1074.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "黑发中分微胖男子",
+   "text": "Lunch? Arby's on El Camino? I'll drive.（午饭？去埃尔卡米诺路的阿贝店？我开车。）"
+  },
+  {
+   "t": 1075.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "黑发中分微胖男子站起身准备离开。"
+  },
+  {
+   "t": 1077.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "穿连帽衫男子也慢吞吞站起来收起魔方。"
+  },
+  {
+   "t": 1078.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "穿连帽衫男子",
+   "text": "No, let's walk. It'll take longer.（别，走着去吧。走着花的时间长。）"
+  },
+  {
+   "t": 1079.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至大头单人特写，他呆呆望着两人站起的身影。"
+  },
+  {
+   "t": 1080.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，大头坐在红色砖墙前的轮椅上，戴浅色夹克男子从前景走过。"
+  },
+  {
+   "t": 1080.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "戴浅色夹克男子",
+   "text": "Gotta do something to fill the day, right?（总得找点事做  对吧）"
+  },
+  {
+   "t": 1081.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到后院泳池旁。隔着厨房窗户的木格架和碗碟架向外看，埃利希与理查德相对而立争吵。"
+  },
+  {
+   "t": 1082.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "I was drunk! You took advantage of me!（我当时喝醉了  你借机利用我）"
+  },
+  {
+   "t": 1082.5,
+   "end": null,
+   "type": "action",
+   "who": "理查德",
+   "text": "理查德双手摊开，神情激动地对着埃利希大声喊叫。"
+  },
+  {
+   "t": 1083.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "室内中景。吉尔弗约尔、迪尼希和贾里德站在洗碗槽窗前，透过碗碟架往外看。"
+  },
+  {
+   "t": 1084.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉尔弗约尔",
+   "text": "Man, they are really going at it.（他俩真是火力全开啊）"
+  },
+  {
+   "t": 1085.5,
+   "end": null,
+   "type": "gaze",
+   "who": "迪尼希",
+   "text": "迪尼希扒着沥水架下沿，眼睛睁大紧盯着窗外后院。"
+  },
+  {
+   "t": 1086.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "贾里德的近景侧拍，穿着墨绿色马甲，转头望向旁边的迪尼希和吉尔弗约尔。"
+  },
+  {
+   "t": 1087.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "So, um... last night, what was the girl situation?（这个  昨晚上的姑娘们如何）"
+  },
+  {
+   "t": 1090.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "特写，迪尼希趴在碗架缝隙间，扭头对着镜头方向快速说了一句，眼神不耐烦。"
+  },
+  {
+   "t": 1091.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "迪尼希发出轻微的嘘声，让贾里德闭嘴别打扰看热闹。"
+  },
+  {
+   "t": 1091.8,
+   "end": null,
+   "type": "shot",
+   "who": "埃利希",
+   "text": "切回窗内视角看后院，埃利希面对理查德抬手比划。"
+  },
+  {
+   "t": 1092.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "And after all I've given up for this company.（我为你这公司做了那么大的牺牲）"
+  },
+  {
+   "t": 1093.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Oh, what have you given up?（你倒说说你牺牲什么了）"
+  },
+  {
+   "t": 1095.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到后院泳池边过肩中景。埃利希在左侧侧身，理查德在右侧正对镜头，身后是蓝色泳池。"
+  },
+  {
+   "t": 1095.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "I owned ten percent of Dinesh's app,（迪尼希的软件我占一成股份）"
+  },
+  {
+   "t": 1096.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "ten percent of Gilfoyle's app.（吉尔弗约尔的软件也一样）"
+  },
+  {
+   "t": 1098.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "Multiple potential streams of income.（这都是潜在的收入来源）"
+  },
+  {
+   "t": 1100.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "Not to mention that a hundred percent of the team that you have, were all guys that I recruited for this house.（更别提你公司里所有的员工  全都是我招进这间房子里的）"
+  },
+  {
+   "t": 1102.0,
+   "end": null,
+   "type": "expression",
+   "who": "理查德",
+   "text": "理查德双手叉腰，抿着嘴唇，翻了一下白眼，眼神向下瞥。"
+  },
+  {
+   "t": 1106.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "That must be worth something to me.（我没功劳也有苦劳吧）"
+  },
+  {
+   "t": 1107.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "It is! Ten percent of Pied Piper!（你有回报啊  就是魔笛手的一成股份）"
+  },
+  {
+   "t": 1108.0,
+   "end": null,
+   "type": "action",
+   "who": "理查德",
+   "text": "理查德双手在身侧摊开，向前迈了半步反驳。"
+  },
+  {
+   "t": 1110.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "For which I forewent, yes, that's a real word, one million dollars.（我为此放弃了  对  就是如此  整整一百万美元）"
+  },
+  {
+   "t": 1114.0,
+   "end": null,
+   "type": "expression",
+   "who": "理查德",
+   "text": "理查德双臂交叉抱胸，嘴角微微上挑，露出一丝冷笑。"
+  },
+  {
+   "t": 1116.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "I supported you, Richard. I bet on you.（我一直在支持你  理查德  我相信你）"
+  },
+  {
+   "t": 1118.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "And now you're just gonna give me a seat on the board, only to retract that offer?!（而你的回报却是许诺我进入董事会之后  现在又反悔了）"
+  },
+  {
+   "t": 1121.5,
+   "end": null,
+   "type": "shot",
+   "who": "理查德",
+   "text": "特写理查德，过埃利希肩膀。理查德双手举起抱头又甩开。"
+  },
+  {
+   "t": 1122.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "I can't even remember doing that!（我根本就不记得那么说过）"
+  },
+  {
+   "t": 1124.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "Oh, really? Well, do you remember this particular dick-bag I got on video?（是吗  那你记得  我录下来的这个混蛋说过的话吗）"
+  },
+  {
+   "t": 1126.0,
+   "end": null,
+   "type": "action",
+   "who": "埃利希",
+   "text": "埃利希伸手从棕色灯芯绒西装口袋里掏出一部黑色智能手机。"
+  },
+  {
+   "t": 1128.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "Because you did.（你就是说过）"
+  },
+  {
+   "t": 1130.0,
+   "end": null,
+   "type": "action",
+   "who": "埃利希",
+   "text": "埃利希把手机屏幕递到理查德眼前滑动操作。"
+  },
+  {
+   "t": 1131.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Put it away.（没完了你）"
+  },
+  {
+   "t": 1133.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "It's right here.（马上就找到了）"
+  },
+  {
+   "t": 1135.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Goddammit. I've seen the video.（该死  视频我看过了）"
+  },
+  {
+   "t": 1137.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "It's the wrong album, just give me a sec...（我进错文件夹了  你等一下）"
+  },
+  {
+   "t": 1139.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "You know what? Fuck it!（可恶  去你妈的）"
+  },
+  {
+   "t": 1140.0,
+   "end": null,
+   "type": "action",
+   "who": "埃利希",
+   "text": "埃利希收起手机，恼怒地挥手。"
+  },
+  {
+   "t": 1140.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "You offering me a position on this board and reneging it is a perfect example of you having no vision, no balls and no game.（你说过让我进董事会  现在又出尔反尔  这充分证明了你既没眼界  也没种  更没戏）"
+  },
+  {
+   "t": 1144.0,
+   "end": null,
+   "type": "action",
+   "who": "埃利希",
+   "text": "埃利希指着理查德的脸和耳朵，步步紧逼。"
+  },
+  {
+   "t": 1148.0,
+   "end": null,
+   "type": "shot",
+   "who": "吉尔弗约尔",
+   "text": "切回室内，吉尔弗约尔的近景侧脸。"
+  },
+  {
+   "t": 1148.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "吉尔弗约尔",
+   "text": "Maybe he did blow him.（也许他确实给他吹箫了）"
+  },
+  {
+   "t": 1150.5,
+   "end": null,
+   "type": "shot",
+   "who": "贾里德",
+   "text": "切到贾里德的近景。贾里德正理了理自己的领口。"
+  },
+  {
+   "t": 1151.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "Well, love and hate... it's all passion.（好一出爱恨情仇  太有张力了）"
+  },
+  {
+   "t": 1153.5,
+   "end": null,
+   "type": "shot",
+   "who": "埃利希",
+   "text": "切回后院泳池边，埃利希背对镜头，面对理查德。"
+  },
+  {
+   "t": 1154.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "And if that's the kind of company you wanna run, well, then, fine.（如果你要开的就是这种破公司  那随你便）"
+  },
+  {
+   "t": 1156.0,
+   "end": null,
+   "type": "action",
+   "who": "埃利希",
+   "text": "埃利希猛地脱下棕色西装外套甩在一旁。"
+  },
+  {
+   "t": 1156.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "God help you. 'Cause I sure as hell ain't.（自求多福吧  我才不会帮你）"
+  },
+  {
+   "t": 1159.0,
+   "end": null,
+   "type": "action",
+   "who": "埃利希",
+   "text": "埃利希双手抓住黑色高领套头衫下摆，试图将衣服从头上扯下来，但衣服卡在头上拉不下来。"
+  },
+  {
+   "t": 1160.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Uh, what are you doing?（你干什么呢）"
+  },
+  {
+   "t": 1161.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "You give your loyalty to somebody...（你对我表了忠心  却又）"
+  },
+  {
+   "t": 1162.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "Let me help you.（我帮你脱）"
+  },
+  {
+   "t": 1163.0,
+   "end": null,
+   "type": "action",
+   "who": "理查德",
+   "text": "理查德上前想要帮埃利希扯下套头衫。"
+  },
+  {
+   "t": 1163.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "Don't touch!（手拿开）"
+  },
+  {
+   "t": 1164.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "I can do it myself.（我自己脱的下来）"
+  },
+  {
+   "t": 1166.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "All right.（好吧）"
+  },
+  {
+   "t": 1167.0,
+   "end": null,
+   "type": "action",
+   "who": "埃利希",
+   "text": "理查德退后，埃利希整张脸被黑色毛衣蒙住，双手在空中胡乱拉扯挣扎，露出半截光着的肚子。"
+  },
+  {
+   "t": 1170.5,
+   "end": null,
+   "type": "action",
+   "who": "埃利希",
+   "text": "埃利希猛力一拉，衣服反倒套回了头上重新穿了回去，头发蓬乱地露出来。"
+  },
+  {
+   "t": 1171.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "I just put it back on. Goddammit!（老子不脱了  该死）"
+  },
+  {
+   "t": 1174.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "全景空镜头。屋外全景，白天日光，平房前停着黄色面包车和蓝色小车。"
+  },
+  {
+   "t": 1174.5,
+   "end": null,
+   "type": "music",
+   "who": "",
+   "text": "过场吉他扫弦伴奏响起。"
+  },
+  {
+   "t": 1176.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "室内客厅中景。贾里德与理查德并排坐在餐桌前各自对着笔记本电脑打字。理查德换穿了浅绿色毛衣内搭格子衬衫，贾里德穿浅蓝色衬衫。"
+  },
+  {
+   "t": 1176.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "OK. Read that back to me.（麻烦你再念一遍）"
+  },
+  {
+   "t": 1178.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "\"Pied Piper's mission is to bring its unique compression algorithm to a variety...\"（'魔笛手'的使命就是  以其独一无二的压缩算法  应对各种）"
+  },
+  {
+   "t": 1180.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "移镜头，埃利希换上黑开衫和彩色印花T恤，领着一名金发年轻男子（尤根）从客厅走廊走进来。"
+  },
+  {
+   "t": 1181.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "One thing you should know about living in this house is I do not tolerate substance abuse.（想住在我这  有件事你得清楚  那就是我绝对禁止嗑药过量）"
+  },
+  {
+   "t": 1184.0,
+   "end": null,
+   "type": "gaze",
+   "who": "",
+   "text": "理查德和贾里德停下打字，转过头看着走进来的埃利希和新租客。"
+  },
+  {
+   "t": 1184.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "There's no drinking and lying in this house.（也不准酗酒和背叛兄弟）"
+  },
+  {
+   "t": 1187.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "I should have made that more clear to some of the current residents.（我本该把这一点  跟现在住在这里的某些人说得更清楚些）"
+  },
+  {
+   "t": 1190.5,
+   "end": null,
+   "type": "shot",
+   "who": "理查德",
+   "text": "特写理查德。理查德低头用手托着下巴，眼神疲惫。"
+  },
+  {
+   "t": 1191.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "Like this one. Don't mind him.（比如这位  不用管他）"
+  },
+  {
+   "t": 1192.5,
+   "end": null,
+   "type": "shot",
+   "who": "埃利希",
+   "text": "切回埃利希和尤根站在桌旁。埃利希抬手指向桌前的理查德。"
+  },
+  {
+   "t": 1193.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "He'll be gone soon when his company cakes its pants.（等他的公司一败涂地后  他很快就会搬走了）"
+  },
+  {
+   "t": 1195.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到理查德和贾里德的近景。理查德单手撑着脸颊，满脸无奈；贾里德神情严肃看着埃利希。"
+  },
+  {
+   "t": 1196.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "Hopefully, Jurgen, you'll be able to bring a more positive element to the house.（尤根  希望你能给这家里带来些正能量）"
+  },
+  {
+   "t": 1198.0,
+   "end": null,
+   "type": "shot",
+   "who": "埃利希",
+   "text": "特写埃利希侧脸，神态自信，转头向后指示方向。"
+  },
+  {
+   "t": 1199.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "Let me show you the room I'm offering.（让我带你看看房间）"
+  },
+  {
+   "t": 1200.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，机位微仰。埃利希身穿黑色开衫站在前景左侧说话，戴浅色夹克男子站在右后方倾听。温暖的室内顶光。"
+  },
+  {
+   "t": 1200.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "埃利希：「Let me show you the room I'm offering.」（让我带你看看房间）语气自信热切，向后方指引。"
+  },
+  {
+   "t": 1201.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "埃利希：「Some of his stuff is still in there, but, as I mentioned, it will soon be gone.」（他的一些员工还住在这儿，但如我所说，他们很快就会搬走）边走边侧头向后说。"
+  },
+  {
+   "t": 1203.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "埃利希与戴浅色夹克男子从背景穿过走廊走向房间，镜头随之稍向下拉低。"
+  },
+  {
+   "t": 1204.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至中近景，侧面角度。理查德坐在前景餐桌前低头看文件，埃利希从其身后背景踱步走过。"
+  },
+  {
+   "t": 1205.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "埃利希在背景中：「Once his company cakes its pants.」（等他的公司一败涂地之后）加重并拖长语调。"
+  },
+  {
+   "t": 1206.0,
+   "end": null,
+   "type": "expression",
+   "who": "",
+   "text": "理查德眼皮耷拉着，咬住下唇，视线微垂，面部紧绷停顿了几秒。"
+  },
+  {
+   "t": 1208.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至理查德与贾里德的过肩正打镜头。贾里德面朝理查德坐着，前景右侧微带理查德的肩膀。"
+  },
+  {
+   "t": 1209.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "贾里德：「It's OK. Just take a breath.」（没关系，深呼吸一下）语气轻柔，双手微微抬起做安抚手势。"
+  },
+  {
+   "t": 1210.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "理查德右手抬起揉捏鼻梁与太阳穴，神情疲倦。"
+  },
+  {
+   "t": 1211.6,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "反打理查德的侧面中近景，左侧前景微带贾里德的侧影。"
+  },
+  {
+   "t": 1211.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "理查德：「It's fine. I'm fine. Uh, we just... let's get through this. OK, so, read this back to me.」（没关系，我很好。我们...先把这个做完吧。再给我念一遍）语速飞快，眼神游移后落向手边的纸张。"
+  },
+  {
+   "t": 1215.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "贾里德画外音：「OK. 'Pied Piper's mission...'」（好的。'魔笛手'的使命...）"
+  },
+  {
+   "t": 1216.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至长焦景深镜头，贾里德与理查德坐于左侧桌前，背景走廊门前大头突然推门探头出现。"
+  },
+  {
+   "t": 1217.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "大头：「Hey, guys.」（伙计们）声音随意轻快。"
+  },
+  {
+   "t": 1217.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "理查德和贾里德同时停下手中动作，回头看向门厅方向的大头。"
+  },
+  {
+   "t": 1217.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至理查德的中景过肩反打，大头在前景右侧，理查德微仰起头看着他。"
+  },
+  {
+   "t": 1218.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "大头：「Hope you don't mind, the front door was just open.」（希望你们不要介意，前门没关）边说边慢悠悠走进屋内。"
+  },
+  {
+   "t": 1220.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "理查德：「Hi, Big Head. What's up?」（大头，怎么了？）眉毛微微抬起，嘴角扯出一丝客套笑容。"
+  },
+  {
+   "t": 1222.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "大头：「Honestly? Nothing. I've just been sitting around all day.」（没怎么。我只是闲了一天）语气平淡散漫。"
+  },
+  {
+   "t": 1223.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至更宽景别的长焦镜头，展现大头走入公共工作区，桌上堆满显示器、笔记本电脑与杂物。"
+  },
+  {
+   "t": 1225.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "大头双手插兜，从走廊慢慢绕过桌子走到理查德身后拉开一把空椅子坐下。"
+  },
+  {
+   "t": 1226.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "大头：「Not working. It's weird, you know?」（没有事情做，感觉很奇怪）"
+  },
+  {
+   "t": 1228.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "大头坐下后，顺手从桌上拿起一个透明球形迷宫玩具，双手开始摆弄翻转。"
+  },
+  {
+   "t": 1231.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "塑料迷宫内小钢珠滚动的清脆喀哒声持续作响。"
+  },
+  {
+   "t": 1232.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至三人横排的中景侧面视角。贾里德在左侧敲笔记本键盘，理查德坐中间低头，大头在右侧低头专心把玩球体。"
+  },
+  {
+   "t": 1233.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "理查德深深叹了口气，身体向后靠在椅背上，抬头望天花板。"
+  },
+  {
+   "t": 1234.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "大头转动着球体随口问：「So, what's up with you guys?」（你们怎么样了？）目光没有离开玩具。"
+  },
+  {
+   "t": 1236.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至稍微拉近的中近景。贾里德抬起头看向大头，手指停在键盘上方。"
+  },
+  {
+   "t": 1236.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "理查德：「We're just sort of... we're getting ready for this big Peter Gregory meeting.」（我们只是在...我们在准备和彼得·格里高利的重要会议）语调有些犹豫且支吾。"
+  },
+  {
+   "t": 1239.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "贾里德把食指贴在下唇上，眼睛在大头和理查德之间来回打量。"
+  },
+  {
+   "t": 1240.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "理查德：「And we have... we have a lot of work to do, so...」（我们...我们还有好多事情要做，所以...）侧头看向大头，语气带有逐客意味。"
+  },
+  {
+   "t": 1243.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至大头单人正面中近景。大头两手捧着透明迷宫球，睫毛垂着盯住球芯。"
+  },
+  {
+   "t": 1244.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "大头：「Cool. Very cool.」（很好，太好了）语调毫无起伏，机械地转动球体。"
+  },
+  {
+   "t": 1246.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回贾里德与理查德的过肩镜头。理查德侧过脸盯着大头，眼神带着戒备与无奈。"
+  },
+  {
+   "t": 1249.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回大头正面中景。他边转球边缓缓开口。"
+  },
+  {
+   "t": 1249.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "大头：「You know, Richard, the irony is that if you had taken the ten million, you'd be kicking back with a ton of money right now and I'd still be working.」（你知道吗，理查德，讽刺的是，如果你接受了那一千万，你现在就能带着大把的钱逍遥自在，而我在工作）"
+  },
+  {
+   "t": 1252.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德侧面。理查德单手托住下巴，目光低垂盯着桌面，嘴角抿直不发一语。"
+  },
+  {
+   "t": 1256.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至大头半身近景，理查德虚化作为前景边缘。"
+  },
+  {
+   "t": 1256.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "大头：「But you didn't, obviously. And now I've got nothing to do, I'm rolling in it, and you're working your ass off.」（但你没有。所以现在是我无所事事，坐享收入，而你却忙得四脚朝天）语气平静甚至带着点单纯的困惑。"
+  },
+  {
+   "t": 1259.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至理查德与后方贾里德的焦平。理查德用双手捂住侧脸，整个人陷入沉默僵持状态。"
+  },
+  {
+   "t": 1303.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回大头与理查德同框侧拍。大头依然在专心拨弄迷宫球。"
+  },
+  {
+   "t": 1304.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "大头短促笑了一声：「Life's funny, isn't it?」（生活就是这么有意思）"
+  },
+  {
+   "t": 1306.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至贾里德单人近景。贾里德低头看着文件，神情尴尬地抿着嘴角，目光微抬看向大头方向。"
+  },
+  {
+   "t": 1308.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "大头画外音：「You guys want to walk to Arby's, maybe grab a bite, play a little hacky sack?」（你们想去阿贝家，吃点东西，踢会儿毽子吗？）"
+  },
+  {
+   "t": 1309.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "理查德双手搓了一把脸，猛地从大头手里把那个塑料迷宫球夺走，重重按在桌子另一侧。"
+  },
+  {
+   "t": 1311.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "迷宫球磕在木质桌面上发出「咚」的一声闷响。"
+  },
+  {
+   "t": 1312.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至全景侧面。理查德将球按在桌边，大头双手悬空，愣了一瞬后缓缓收回。"
+  },
+  {
+   "t": 1316.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "大头：「Yeah. I should probably get back to work, anyway.」（好吧，我该回去工作了）吸了一口气起身。"
+  },
+  {
+   "t": 1318.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "大头：「I mean, not work, exactly, I don't... I don't work. But, you know, just get back to Hooli.」（确切说也不算工作，我并没有事情做。我只是该回'互利'了）双手摊开比划着往外退步。"
+  },
+  {
+   "t": 1320.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "贾里德和理查德转头目送大头向门口走去。"
+  },
+  {
+   "t": 1320.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景固定镜头，平视角度。理查德从米白色扶手椅上猛地站起身，迅速朝画面左侧走去出画；贾里德坐在后方双人沙发上，双手交叠放在腿上看着理查德。"
+  },
+  {
+   "t": 1320.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "马上就回来（I'll be back in a sec.）（走得急促，声音发虚）"
+  },
+  {
+   "t": 1321.2,
+   "end": null,
+   "type": "gaze",
+   "who": "贾里德",
+   "text": "贾里德目光随着理查德向左侧门口移动，眼睛一直盯着理查德离去的方向。"
+  },
+  {
+   "t": 1323.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "左侧传来洗手间门把手转动以及关门的“咔哒”轻响。"
+  },
+  {
+   "t": 1324.8,
+   "end": null,
+   "type": "music",
+   "who": "",
+   "text": "一阵低沉而轻缓的悬疑感弦乐背景音开始轻轻响起。"
+  },
+  {
+   "t": 1326.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "大头",
+   "text": "大头在画外走廊边走边嘟囔：「Sit around all day and get paid a bunch of money to do nothing. Weird.」（整天坐在那儿无所事事却有大笔收入，感觉真奇怪）"
+  },
+  {
+   "t": 1326.0,
+   "end": null,
+   "type": "action",
+   "who": "贾里德",
+   "text": "贾里德两手手指扣紧，不停地在大腿上微微揉搓，视线从门口收回，低头看向茶几上的杂物。"
+  },
+  {
+   "t": 1327.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至理查德特写。理查德眼神冷峻，牙齿紧咬，深吸一口气低头继续看手里的文档。"
+  },
+  {
+   "t": 1328.5,
+   "end": null,
+   "type": "gaze",
+   "who": "贾里德",
+   "text": "贾里德再次转头看向左侧理查德进去的门，眉毛微微向上拧起。"
+  },
+  {
+   "t": 1330.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至户外空镜全景，阳光明媚。一栋现代玻璃幕墙与灰色金属百叶窗的商业办公楼外观，前景有棕榈树与灌木绿植。明亮白昼光。"
+  },
+  {
+   "t": 1331.0,
+   "end": null,
+   "type": "music",
+   "who": "",
+   "text": "伴随切镜响起轻快有节奏的电子合成器过渡配乐。"
+  },
+  {
+   "t": 1331.2,
+   "end": null,
+   "type": "action",
+   "who": "贾里德",
+   "text": "贾里德双手在裤腿上抹了一下，深吸一口气，从沙发上站起身。"
+  },
+  {
+   "t": 1333.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至现代办公室全景。彼得·格里高利坐在书架与砖墙前的大办公桌后，助手正弯腰在桌边递给他文件或低语交谈。窗户引入柔和侧光。"
+  },
+  {
+   "t": 1334.5,
+   "end": null,
+   "type": "action",
+   "who": "贾里德",
+   "text": "贾里德双手插进裤兜，迈步走向左侧洗手间方向，走出画框。"
+  },
+  {
+   "t": 1334.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至走廊候客区中景。理查德换了一身亮蓝色长袖卫衣搭灰色衬衫，坐在左侧带铆钉扶手的高背靠背椅上；贾里德身穿细格纹浅色衬衫坐在右侧双人沙发上，茶几上放着陶瓷花瓶与杂志。背景墙上挂着两幅现代几何抽象画。"
+  },
+  {
+   "t": 1335.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "贾里德：「You ready?」（准备好了吗？）语气关切。"
+  },
+  {
+   "t": 1336.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "贾里德：「You know what you're going to say? You want to run it by me?」（知道自己要说什么吗？要先跟我练一下吗？）双手轻微摊开。"
+  },
+  {
+   "t": 1336.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到走廊内侧中景。贾里德站在洗手间门前，门上贴有男女通用卫生间标识牌。微俯视角度，浅灰色墙壁与冷白色走廊灯光。"
+  },
+  {
+   "t": 1337.0,
+   "end": null,
+   "type": "action",
+   "who": "贾里德",
+   "text": "贾里德屈起右手食指在门板上轻轻叩了两下，发出清脆的敲门声。"
+  },
+  {
+   "t": 1338.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至理查德正面的近景过肩镜头。贾里德的右肩在前景虚化。"
+  },
+  {
+   "t": 1338.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "理查德：「No, no. I got this. Fuck Erlich.」（不用，我能搞定。去他的埃利希）眼神坚定，语气前所未有地笃定和硬气。"
+  },
+  {
+   "t": 1338.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "理查德，我是贾里德，你还好吗（Richard, it's Jared. Are you OK?）（语气关切而轻柔，身体微向前倾凑近门板）"
+  },
+  {
+   "t": 1340.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "理查德：「You know, I turned down ten million dollars to build this thing.」（我拒绝了一千万美元就为了创建这个公司）双眼睁大，身体微向前倾。"
+  },
+  {
+   "t": 1342.2,
+   "end": null,
+   "type": "action",
+   "who": "贾里德",
+   "text": "门内没有回应。贾里德伸出右手搭在门把手上，轻轻往下一压推开门。"
+  },
+  {
+   "t": 1343.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "理查德：「You want vision, I will show you fucking vision.」（你想要眼界，我就给你看看什么是眼界）重重吐出脏字，下颌用力。"
+  },
+  {
+   "t": 1344.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到洗手间内景，中景固定镜头，对着门口侧面的烘手机和垃圾桶。门从外侧被推开，贾里德从门缝探出头往里看。"
+  },
+  {
+   "t": 1346.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "反打贾里德的正面中近景。理查德的后脑勺在左侧前景。"
+  },
+  {
+   "t": 1347.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "贾里德嘴角扬起微笑：「I like this new angry side to you.」（我喜欢你愤怒的这一面）眼神流露出欣赏与欣慰。"
+  },
+  {
+   "t": 1347.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到洗手间全景，侧角机位。右侧洗手台前，理查德脱掉了长裤，仅穿着格子平角内裤、蓝色卫衣和白色短袜，正弯着腰在水槽前用力搓洗裤子，水龙头大开着流出水声。"
+  },
+  {
+   "t": 1349.8,
+   "end": null,
+   "type": "action",
+   "who": "贾里德",
+   "text": "贾里德推门走进洗手间，站在门边停下脚步，双手垂在身体两侧，呆呆地看着理查德。"
+  },
+  {
+   "t": 1350.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "贾里德：「Being around angry people relaxes me, because I know where I stand.」（呆在愤怒的人旁边会让我觉得放松，因为我知道自己站在哪一边）语速平静缓慢。"
+  },
+  {
+   "t": 1351.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "老兄……（Hey buddy...）（声音放低，显得错愕）"
+  },
+  {
+   "t": 1352.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "这是……怎么了（what's... what's going on here?）（手指微微向前摊开比划）"
+  },
+  {
+   "t": 1353.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德过肩正面镜头。"
+  },
+  {
+   "t": 1354.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "理查德忽然神情一滞，抬起手指摸自己的门牙，舌头在口内顶动。"
+  },
+  {
+   "t": 1354.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回侧面中景，过贾里德肩膀拍洗手台前的理查德。大镜子映出理查德泛红、布满汗水的侧脸。"
+  },
+  {
+   "t": 1355.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "我觉得牙齿里卡了东西（I thought I had something in my teeth,）（语速极快，声音有些发颤）"
+  },
+  {
+   "t": 1356.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "理查德含糊不清地说：「Oh, shoot. I think I got something stuck in my teeth.」（该死，我觉得好像有东西卡在我牙里了）"
+  },
+  {
+   "t": 1357.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至候客室两人全景双人镜头。理查德从椅子上迅速站起身。"
+  },
+  {
+   "t": 1357.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "但当我检查时，我像这样盯着镜子（but when I looked over, right? I looked in the mirror like this,）（模仿着把脸贴近镜子，用手比着牙齿）"
+  },
+  {
+   "t": 1358.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "理查德：「I'm just gonna go to the bathroom, check it out. I'll be back in a sec.」（我得去洗手间看一下，马上就回来）边说边快步向右侧走道走去。"
+  },
+  {
+   "t": 1359.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "贾里德双手交叠在膝前，微仰头目送理查德离开。"
+  },
+  {
+   "t": 1360.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "呃，我的裤子碰到了洗手台（uh, my pants they hit the countertop,）（双手指向自己的腰腹和大腿位置）"
+  },
+  {
+   "t": 1362.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "洗手台上肯定会有水渍，对不对（and it must have some water on there, right?）"
+  },
+  {
+   "t": 1364.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "我的裤子上就会湿一块（so I got a spot on my pants,）"
+  },
+  {
+   "t": 1366.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "看起来就像我尿裤子了一样（kinda looked like I pissed myself like a big baby.）（苦笑了一下，嘴唇快速抽搐）"
+  },
+  {
+   "t": 1367.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "所以我就脱下了我的裤子（So what I did was, I just took off all my pants）"
+  },
+  {
+   "t": 1369.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "把它放进水里让它全部浸湿（and I put it in the water just to make it all completely wet.）（两手把湿漉漉的裤子从水槽里拎起又按下去）"
+  },
+  {
+   "t": 1371.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "我想这样就没人会注意到了（You know, that way I figured no one would really notice.）"
+  },
+  {
+   "t": 1373.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回贾里德单人中景，靠在垃圾桶旁边，双手交叠放在身前，神情严肃而静止。"
+  },
+  {
+   "t": 1374.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "至少不会那么糟。一切都在掌握之中（So, you know, it wouldn't be as bad. I've got it under control.）（画外音，伴随水声）"
+  },
+  {
+   "t": 1375.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到理查德中近景正面镜头。理查德满脸大汗，头发凌乱贴在额头上，眼神涣散飘移。"
+  },
+  {
+   "t": 1375.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "我能搞定的，没事（I've sorted it out. We're good.）"
+  },
+  {
+   "t": 1377.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回贾里德中景。贾里德站在洗手间门口，冷静地看着理查德。"
+  },
+  {
+   "t": 1377.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "好的。所以你觉得这样看起来并不那么糟（Yes. So you felt this wouldn't look as bad.）（语调非常平稳，尽量安抚）"
+  },
+  {
+   "t": 1380.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回过贾里德肩部看理查德。理查德弯着腰扶在台面上连连点头。"
+  },
+  {
+   "t": 1381.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "我明白（Understood.）"
+  },
+  {
+   "t": 1382.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "没错（Yeah.）"
+  },
+  {
+   "t": 1383.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到贾里德近景，微仰视角度。贾里德抿了抿嘴，眼神非常专注。"
+  },
+  {
+   "t": 1383.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "但是，理查德？（But, Richard?）"
+  },
+  {
+   "t": 1386.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "穿成这样（Consider that maybe this）"
+  },
+  {
+   "t": 1388.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "是不是不太适合参加会议呢（might not be the best choice for the meeting?）（双手微微向两侧一摊）"
+  },
+  {
+   "t": 1390.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到过肩看理查德侧脸。理查德低下头看着水池里泡透的裤子，嘴巴微张，呼吸急促。"
+  },
+  {
+   "t": 1391.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "是啊。我操……（Yeah. Holy...）（声音颤抖）"
+  },
+  {
+   "t": 1393.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回贾里德面部近景。贾里德静静注视着理查德，一动不动。"
+  },
+  {
+   "t": 1394.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "我他妈这是在干什么（What the fuck am I doing?）（画外音，理查德声音带着崩溃）"
+  },
+  {
+   "t": 1395.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到理查德正对镜子的正面中景，镜中倒映着他的身影。他转过身面对贾里德，双手抓着卫衣下摆。"
+  },
+  {
+   "t": 1396.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "我不能穿成这样去开会（I can't go like this to the meeting.）"
+  },
+  {
+   "t": 1398.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到过理查德肩膀看贾里德的正反打镜头。"
+  },
+  {
+   "t": 1398.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "贾里德，我根本没眼界（Jared. I have no vision.）（声音带哭腔，眼眶泛红）"
+  },
+  {
+   "t": 1400.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "不，你有（Yes, you do.）（语气坚定，双眼直视理查德）"
+  },
+  {
+   "t": 1402.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "我相信你……（I believe in you...）"
+  },
+  {
+   "t": 1403.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到理查德正面近景。理查德打断对方，双眼瞪大，脸色发青。"
+  },
+  {
+   "t": 1403.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "不，我真的一点眼界都没有（No, no, I literally have no vision.）（语速极快）"
+  },
+  {
+   "t": 1405.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "我现在真是眼冒金星，什么都看不到（All I see is stars and swirls. I cannot see right now.）（抬头仰望天花板，眼珠无焦点地晃动）"
+  },
+  {
+   "t": 1408.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到两人同框全景。理查德突然膝盖一软，整个人向地面瘫倒下去；贾里德急忙上前伸手扶他。"
+  },
+  {
+   "t": 1409.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "好吧，先把裤子穿上（OK, let's get your pants on.）"
+  },
+  {
+   "t": 1411.8,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "门外传来急促的敲门声（笃笃笃）。"
+  },
+  {
+   "t": 1412.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "莫妮卡",
+   "text": "贾里德？理查德？你们在里面吗？（Jared? Richard? Are you in there?）（画外莫妮卡的声音，隔着门传来）"
+  },
+  {
+   "t": 1413.0,
+   "end": null,
+   "type": "action",
+   "who": "贾里德",
+   "text": "理查德已经完全跪倒在灰色地毯上，双手抱头蜷缩成一团；贾里德扶着他的背，惊慌地转头看向门口。"
+  },
+  {
+   "t": 1414.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "俯拍特写镜头。理查德整个人面朝下趴在灰色长毛地毯上，手肘垫着头，背部因剧烈喘息而起伏。"
+  },
+  {
+   "t": 1415.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到门缝近景。贾里德将洗手间的门拉开一条窄缝，探出小半张脸，神色强装镇定。"
+  },
+  {
+   "t": 1416.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到莫妮卡特写正打镜头。莫妮卡站在门外走廊，深色卷发，身穿深蓝色上衣，脸上带着职业微笑看着贾里德。"
+  },
+  {
+   "t": 1417.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "莫妮卡",
+   "text": "海上天气不太好（Hey, there's some weather over the ocean）"
+  },
+  {
+   "t": 1419.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "莫妮卡",
+   "text": "所以彼得想赶快开始，你们准备好了吗？（so Peter would love to get started. Are you guys ready?）"
+  },
+  {
+   "t": 1420.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回贾里德的门缝特写。贾里德努力挤出一个极其僵硬的笑容，嘴角抽动。"
+  },
+  {
+   "t": 1421.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "是的，没事，马上就来（Yep. All good. Be there in a jiffy.）（声音拔高，尽量表现轻松）"
+  },
+  {
+   "t": 1423.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到莫妮卡门缝视角的近景。"
+  },
+  {
+   "t": 1423.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "莫妮卡",
+   "text": "好的（OK.）（微笑着点头，转身离开）"
+  },
+  {
+   "t": 1424.8,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "贾里德迅速合上门板，发出“咚”的关门声。"
+  },
+  {
+   "t": 1426.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到地面俯拍中景。前景是理查德趴在地毯上，屁股撅着，露出短裤和细白的小腿；背景中贾里德关上门转过身快步走来。"
+  },
+  {
+   "t": 1426.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "贾里德，我趴在洗手间的地毯上……（Jared, I'm on a carpet in a bathroom.）（声音闷在地毯里，无力而虚弱）"
+  },
+  {
+   "t": 1429.0,
+   "end": null,
+   "type": "action",
+   "who": "贾里德",
+   "text": "贾里德走到理查德身旁蹲下，右手温柔地搭在理查德后背上轻轻抚摸。"
+  },
+  {
+   "t": 1429.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "好吧，我知道当一个人恐慌发作的时候（Yeah, OK. Um, I know this isn't the best thing to say）"
+  },
+  {
+   "t": 1432.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到理查德埋在手臂里的面部特写。他侧贴在地毯上，眼睛半睁半闭，额角都是冷汗。"
+  },
+  {
+   "t": 1433.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "说这个不太合适（to someone having a panic attack,）（画外贾里德温和但急切的声音）"
+  },
+  {
+   "t": 1434.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到贾里德蹲着的俯拍近景。贾里德低头看着理查德，双手焦急地互搓手背。"
+  },
+  {
+   "t": 1435.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "但是我们需要抓紧时间了（but we need to hurry here.）"
+  },
+  {
+   "t": 1436.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到会议室门外的走廊全景。画面下方特写两人脚部：贾里德穿深色皮鞋西裤，理查德穿深蓝色运动鞋，双腿套着湿漉漉紧贴在腿上的卡其色长裤，裤脚湿成深暗色且皱缩成团。"
+  },
+  {
+   "t": 1437.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "还好吗？（Doing OK?）"
+  },
+  {
+   "t": 1438.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "好多了（Yes, much better.）（理查德迈着沉重僵硬的步子，声音有气无力）"
+  },
+  {
+   "t": 1438.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "镜头向上摇，拍两人并排推开木质大门走进会议室的背影。理查德的裤子从大腿到裤脚完全湿透变黑，紧紧裹在腿上。"
+  },
+  {
+   "t": 1440.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，理查德和贾里德并排从走廊向镜头方向走来，二人微缩着肩，镜头手持微晃向后退。"
+  },
+  {
+   "t": 1440.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "理查德：Nope. Worse.（没有，更糟了。）语速很快，声音压低带叹气。"
+  },
+  {
+   "t": 1441.1,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到候客休息区中景。埃利希坐在白色扶手沙发上，听到动静立刻两手扶膝猛地站起身。"
+  },
+  {
+   "t": 1442.1,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德单人正侧中近景。理查德低头迈步走近，嘴角紧抿，脸色发紧。"
+  },
+  {
+   "t": 1443.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到埃利希正面上半身近景，理查德的蓝色肩膀位于左侧前景背对镜头。"
+  },
+  {
+   "t": 1443.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "埃利希：Richard, you're gonna listen to me if you know what's good for you.（理查德，如果你要为自己负责，那就听我说完。）语气强硬严肃，语速沉缓。"
+  },
+  {
+   "t": 1443.8,
+   "end": null,
+   "type": "gaze",
+   "who": "",
+   "text": "埃利希双眼紧盯理查德，眉头微蹙，头部微微前后点动以示郑重。"
+  },
+  {
+   "t": 1445.7,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "理查德：Erlich...（埃利希……）声音无力，试图打断。"
+  },
+  {
+   "t": 1446.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "埃利希：I may have been wrong about being a board member and I may be wrong about being the Steve Jobs in our relationship.（也许成为董事会成员，还有成为我们之间的史蒂夫·乔布斯，都是我想错了。）神色极其坦诚。"
+  },
+  {
+   "t": 1451.6,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "反打切到理查德中近景。埃利希的棕色肩膀在右侧前景。理查德微喘着气，嘴唇微张。"
+  },
+  {
+   "t": 1452.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "埃利希（画外）：But I do know this, you are the Steve Wozniak.（但我很确定，你就是史蒂夫·沃兹尼亚克。）"
+  },
+  {
+   "t": 1454.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回埃利希单人近景。埃利希转头扫视了一下旁边通道，随即转回直视理查德。"
+  },
+  {
+   "t": 1455.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "埃利希：And no Woz should go into a meeting like that alone.（而沃兹不应该单独参加这样的会议。）"
+  },
+  {
+   "t": 1457.9,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德近景。理查德摇了摇头，张口想要反驳。"
+  },
+  {
+   "t": 1458.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "理查德：No. Actually...（不，事实上……）"
+  },
+  {
+   "t": 1459.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回埃利希近景。埃利希打断他继续说。"
+  },
+  {
+   "t": 1459.7,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "埃利希：So if you'll just let me come in, then I won't speak.（所以让我陪你进去，我不说话。）"
+  },
+  {
+   "t": 1463.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "埃利希：And I just think you should have somebody in there who will actually have your back.（我只是认为需要有个真心支持你的人，陪你一起去开会。）埃利希眼神恳切，下巴微扬。"
+  },
+  {
+   "t": 1466.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德近景。理查德眼神发愣，眨巴了几下眼睛，嘴唇动了动。"
+  },
+  {
+   "t": 1468.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "全景三人镜头。理查德站在左侧，贾里德站在中间后方双手交叠在身前，埃利希背对微侧站在右侧。"
+  },
+  {
+   "t": 1469.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "理查德：OK. No, I... Erlich, I want you to be in there.（好的，我……埃利希，我希望你陪我开会。）"
+  },
+  {
+   "t": 1471.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到埃利希正面中近景。埃利希愣住，眉毛猛地上挑。"
+  },
+  {
+   "t": 1472.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "埃利希：OK... Wait, what?（好的……等等，什么？）语气充满意外。"
+  },
+  {
+   "t": 1473.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回三人全景。理查德身体前倾，神情焦躁痛苦。"
+  },
+  {
+   "t": 1473.4,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "理查德：Yes, and I need you to do all the talking. Because I feel like if I do I'm gonna puke all over Peter Gregory.（是的，我还需要你来讲解。因为我觉得如果我来讲，我会吐在彼得·格里高利身上。）"
+  },
+  {
+   "t": 1477.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到埃利希近景。埃利希眨着眼，嘴角渐渐浮现出一抹难以置信又欣喜的笑容。"
+  },
+  {
+   "t": 1477.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "埃利希：Oh, OK. Wow. That was easier than I... All the talking?（好，好的。哇。比我想的容易……全部都由我讲？）"
+  },
+  {
+   "t": 1482.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到办公室玻璃门方向全景。莫妮卡推开深色格纹玻璃门走出来，手扶在门框上。左下角桌上放着写有“RAVIGA CAPITAL MANAGEMENT”的立牌。"
+  },
+  {
+   "t": 1483.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "莫妮卡：Oh, Erlich, you're here too?（埃利希，你也来啦？）莫妮卡神情略微诧异，随即露出微笑。"
+  },
+  {
+   "t": 1484.2,
+   "end": null,
+   "type": "proximity",
+   "who": "",
+   "text": "三人齐刷刷转头看向莫妮卡。理查德两手提了提裤子，下身卡其裤湿透深色一块清晰可见。"
+  },
+  {
+   "t": 1485.7,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "莫妮卡：OK. Come on in, guys.（好了，进来吧伙计们。）莫妮卡向门内招了招手，转身往办公室里面走。"
+  },
+  {
+   "t": 1487.2,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "贾里德抬起两手捂在自己鼻口和下巴处，神色尴尬局促。"
+  },
+  {
+   "t": 1487.6,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "贾里德：Um, I'm going to stay here, I think. Because I look absurd.（我想我还是留在这吧，因为我看起来怪怪的。）声音沉闷。"
+  },
+  {
+   "t": 1490.1,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到理查德侧面中近景。理查德回头看了眼贾里德露出的半截小腿和脚踝，随即转回头。"
+  },
+  {
+   "t": 1491.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "理查德：Yeah. Yeah, OK.（是的，好吧。）快速点头。"
+  },
+  {
+   "t": 1492.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到三人中景。理查德和埃利希转身朝办公室门口走去，留贾里德一人留在原地。"
+  },
+  {
+   "t": 1494.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "理查德：So what are you going to say?（所以你打算怎么说？）语速急促压低。"
+  },
+  {
+   "t": 1495.4,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "埃利希：Fuck, I don't know.（操，我不知道。）语气满不在乎地往前跨步。"
+  },
+  {
+   "t": 1497.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "两人走出画外，镜头留下贾里德一人的全身全景。背景是紧闭的木门和红砖墙。"
+  },
+  {
+   "t": 1499.2,
+   "end": null,
+   "type": "expression",
+   "who": "",
+   "text": "贾里德双手紧握成拳贴在裤缝两侧，面无表情，身体笔直地僵立在空旷的候客区正中央。"
+  },
+  {
+   "t": 1541.8,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "贾里德低头看了一眼自己缩水吊在小腿肚上方的裤脚，双手用力往下拉了拉裤子，然后重新把手握拳贴在身侧。"
+  },
+  {
+   "t": 1543.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到彼得·格里高利办公室内部过肩镜头。埃利希蓬松卷发的后脑勺位于右侧近景模糊遮挡，彼得·格里高利坐在书架前的办公桌后，身穿米白色西装，目光斜向下略显呆滞放空。"
+  },
+  {
+   "t": 1544.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "埃利希：Today's user wants access to all of their files from all their devices instantly.（现在的用户需要能即时访问他们所有设备里的所有文件。）声音洪亮自信，布道般口吻。"
+  },
+  {
+   "t": 1548.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到侧面中景，埃利希坐在右侧扶手椅，理查德坐在他左手侧。埃利希双手做着手势侃侃而谈，理查德低头拘谨地搓着手。"
+  },
+  {
+   "t": 1549.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "埃利希：That's why cloud-based is the Holy Grail.（所以云功能才会这么火爆。）"
+  },
+  {
+   "t": 1551.9,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到埃利希右侧侧面近景，背后是开阔的大落地窗。"
+  },
+  {
+   "t": 1552.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "埃利希：Now Dropbox is winning, but when it comes to audio and video files, they might as well be called Dripbox.（'碉堡盒'已经先声夺人了，但在声音和视频文件方面，它瞬间就变成了'弱爆盒'。）埃利希边说边得意挑眉。"
+  },
+  {
+   "t": 1557.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到彼得·格里高利中近景。彼得神情近乎麻木，嘴角极细微地抽动了一下，从喉咙里发出一声若有若无的轻微哼声。"
+  },
+  {
+   "t": 1558.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "彼得·格里高利发出极低的一声沉闷鼻音：“Huh.”"
+  },
+  {
+   "t": 1559.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到理查德侧面中近景。理查德侧头不安地看着埃利希，喉结动了动。"
+  },
+  {
+   "t": 1560.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，过肩反打镜头，彼得·格里高利坐在书桌后微仰视，画面右前景是理查德的暗色肩头虚影，彼得身后的书架堆满杂乱书籍与奖状"
+  },
+  {
+   "t": 1560.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "彼得·格里高利",
+   "text": "彼得·格里高利：“...is going to be our third board member?”（将会成为第三位董事会成员？），语速平缓生硬"
+  },
+  {
+   "t": 1560.8,
+   "end": null,
+   "type": "expression",
+   "who": "彼得·格里高利",
+   "text": "彼得·格里高利面部表情刻板无波澜，双眼略微睁大直勾勾平视前方"
+  },
+  {
+   "t": 1560.9,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回埃利希单人中近景。埃利希情绪愈发高昂，目光炯炯。"
+  },
+  {
+   "t": 1561.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "埃利希：Using our platform, Pied Piper users would be able to compress all their files to the point where they truly can access them instantly.（使用我们的平台，'魔笛手'的用户可以将他们的所有文件压缩至可以瞬间获取的大小。）"
+  },
+  {
+   "t": 1561.7,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，切换至埃利希的单人过肩反打，埃利希坐在理查德身侧，背景是暗红砖墙与窗户"
+  },
+  {
+   "t": 1562.2,
+   "end": null,
+   "type": "expression",
+   "who": "埃利希",
+   "text": "埃利希略微扬起下巴，双眼直视对面的彼得，嘴角平整保持肃穆"
+  },
+  {
+   "t": 1562.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，切至理查德正向单人镜头，背景为室外庭院与落地窗，理查德垂头看着桌面"
+  },
+  {
+   "t": 1563.5,
+   "end": null,
+   "type": "expression",
+   "who": "理查德",
+   "text": "理查德眼皮低垂，嘴唇微微抿起，面容紧绷，呼吸略显急促"
+  },
+  {
+   "t": 1564.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "理查德：“Uh...”（呃……），声音干涩低微"
+  },
+  {
+   "t": 1565.6,
+   "end": null,
+   "type": "gaze",
+   "who": "理查德",
+   "text": "理查德迅速抬起视线直视彼得，随后再度眨眼避开并再次定住"
+  },
+  {
+   "t": 1566.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "理查德：“Yes. Yes.”（是的。对。）语调短促肯定，随后语速加快"
+  },
+  {
+   "t": 1566.6,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到莫妮卡单人中景。莫妮卡抱臂倚在书架旁，神情认真平静地注视着埃利希。"
+  },
+  {
+   "t": 1567.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "理查德：“Uh, Erlich helped me with all this stuff. He's very talented.”（呃，这些事都是埃利希帮我的。他很有才。）"
+  },
+  {
+   "t": 1568.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德单人特写。理查德低头看着桌面，眼睛左右瞟，神态极度紧绷。"
+  },
+  {
+   "t": 1570.3,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回埃利希近景。埃利希双手张开比划。"
+  },
+  {
+   "t": 1570.4,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回埃利希单人近景，埃利希微微垂了下眼皮，喉结轻微滑动，随后嘴角浮现一丝若有若无的自得微笑"
+  },
+  {
+   "t": 1570.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "埃利希：We control the pipe, they just use it. That's the vision in Richard Hendricks' head.（我们控制渠道，他们放心使用。这就是理查德·亨德里克斯脑中的公司愿景。）"
+  },
+  {
+   "t": 1571.6,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德近景，他双手紧扣在身前，表情恳切而紧张"
+  },
+  {
+   "t": 1571.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "理查德：“I need him as a partner.”（我需要他成为我的合伙人。）声音坚定但带着喘息"
+  },
+  {
+   "t": 1573.2,
+   "end": null,
+   "type": "expression",
+   "who": "理查德",
+   "text": "理查德说完后抿紧嘴唇，下巴收缩，眼睛一眨不眨地盯着彼得等待反应"
+  },
+  {
+   "t": 1573.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回埃利希，埃利希视线微微向上移，下唇轻微动了一下，保持静止"
+  },
+  {
+   "t": 1575.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回彼得·格里高利的中景过肩镜头，彼得靠在人体工学椅背上，桌上摊着厚图纸与图纸筒"
+  },
+  {
+   "t": 1576.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "彼得·格里高利",
+   "text": "彼得·格里高利：“Fine.”（好吧。）语调平淡毫无起伏，短促干脆"
+  },
+  {
+   "t": 1576.2,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "埃利希说完后，双手抱胸，下巴扬起，自信地向后靠进椅背。"
+  },
+  {
+   "t": 1577.0,
+   "end": null,
+   "type": "action",
+   "who": "彼得·格里高利",
+   "text": "彼得·格里高利伸出右手探向桌上的鼠标和键盘，身子略微坐直，目光转移到桌面的电脑屏幕上"
+  },
+  {
+   "t": 1578.3,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "双人中景，理查德与埃利希同框并排坐在会议桌一侧，前景是彼得椅子顶部的轮廓"
+  },
+  {
+   "t": 1578.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到彼得·格里高利正视中景。彼得静静坐在堆满书籍杂物的办公桌后，一动不动注视着埃利希，室内陷入一片安静。"
+  },
+  {
+   "t": 1579.0,
+   "end": null,
+   "type": "proximity",
+   "who": "",
+   "text": "理查德双手交叠在胸前桌边，转头看向埃利希；埃利希也侧头与他对视，两人相距不足半米"
+  },
+  {
+   "t": 1579.5,
+   "end": null,
+   "type": "silence",
+   "who": "",
+   "text": "房间内静默约 2 秒钟，只有微弱的环境底噪。"
+  },
+  {
+   "t": 1580.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "近景，埃利希侧脸看向理查德，嘴角露出一抹欣慰而骄傲的微笑"
+  },
+  {
+   "t": 1581.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到桌子对面的理查德和埃利希中景。理查德紧张地举起右手食指指了指自己，挤出一个拘谨微弱的假笑。"
+  },
+  {
+   "t": 1582.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回彼得·格里高利，彼得单手操作鼠标，眼睛看着屏幕，完全不看对面二人"
+  },
+  {
+   "t": 1583.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到莫妮卡近景。莫妮卡视线从理查德移向彼得·格里高利，抿了抿嘴唇，等待彼得的反应。"
+  },
+  {
+   "t": 1584.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "彼得·格里高利",
+   "text": "彼得·格里高利：“It's OK for you to leave now.”（你们现在可以走了。）头也没抬，声调单调机械"
+  },
+  {
+   "t": 1586.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回彼得·格里高利近景。彼得眼神冷淡，面部几乎无表情。"
+  },
+  {
+   "t": 1586.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德与埃利希双人中景"
+  },
+  {
+   "t": 1586.8,
+   "end": null,
+   "type": "action",
+   "who": "理查德",
+   "text": "理查德双手微摊一下，随即迅速双手撑桌站起身；埃利希也立即双手撑桌从椅子上站起"
+  },
+  {
+   "t": 1587.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "理查德：“All right, OK.”（好的，行。）快速且手忙脚乱地回应"
+  },
+  {
+   "t": 1587.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "彼得·格里高利：Sure.（有趣/好吧。）语调极其平淡拖长。"
+  },
+  {
+   "t": 1588.5,
+   "end": null,
+   "type": "action",
+   "who": "埃利希",
+   "text": "埃利希站起后整理了一下上衣下摆，理查德则快步向画面左侧的走廊出口退去"
+  },
+  {
+   "t": 1588.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回理查德和埃利希二人中景。理查德微张着嘴，眼神带着期待与忐忑。"
+  },
+  {
+   "t": 1589.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "彼得·格里高利（画外）：Sounds fine.（听起来不错。）"
+  },
+  {
+   "t": 1590.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "全景，理查德和埃利希背对镜头走出办公室，穿过落地玻璃隔间走向砖墙门廊"
+  },
+  {
+   "t": 1591.3,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回彼得·格里高利正面近景。彼得侧了侧头，语调毫无波澜地开口。"
+  },
+  {
+   "t": 1591.5,
+   "end": null,
+   "type": "proximity",
+   "who": "",
+   "text": "理查德与埃利希并肩前行，走到红砖墙拐角处一扇门边，理查德目光被墙上的画框吸引，停下脚步"
+  },
+  {
+   "t": 1592.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "彼得·格里高利：Oh, I received an email from Ron LaFlamme saying that this gentleman is going to be our third board member?（哦，我收到了一封罗恩·拉弗兰梅发来的邮件，上面说这位先生将会成为第三位董事会成员？）彼得在提到“gentleman”时目光向埃利希的方向瞥去。"
+  },
+  {
+   "t": 1593.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "特写，砖墙上挂着的一幅木质相框照片，画面里是四名年轻男子与老式显像管电脑的合影，理查德的手指从画面右下角伸入，指向照片右二的年轻人"
+  },
+  {
+   "t": 1593.7,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "理查德：“Wait, is that you and Gavin Belson?”（等等，这是你和盖文·贝尔森吗？）语气充满惊讶与好奇"
+  },
+  {
+   "t": 1595.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "特写推进镜头，相片局部放大，照片中年轻的彼得·格里高利（深发、西装）与年轻的盖文·贝尔森（黑色印花短袖）并肩而立"
+  },
+  {
+   "t": 1597.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回彼得·格里高利单人中景，他依然坐在办公桌后，双手放在桌上"
+  },
+  {
+   "t": 1597.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "彼得·格里高利",
+   "text": "彼得·格里高利：“Yes. It's an old photograph.”（是的。那是张老照片。）语气平静缓慢，视线投向门口方向"
+  },
+  {
+   "t": 1600.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中远景，门廊处，理查德侧过身回头看向办公室内的彼得，埃利希站在他身后半步远"
+  },
+  {
+   "t": 1601.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "理查德：“Were you guys friends?”（你们以前是朋友吗？）声音略微提高带探询口吻"
+  },
+  {
+   "t": 1602.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回彼得·格里高利单人中景，他目光直视前方，脸上面无表情"
+  },
+  {
+   "t": 1603.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "彼得·格里高利",
+   "text": "彼得·格里高利：“I thought so.”（我曾经那么认为。）语气低沉下来，略有微顿"
+  },
+  {
+   "t": 1605.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "彼得·格里高利",
+   "text": "彼得·格里高利：“Good-bye.”（再见。）语调再次变得生硬冰冷并结束对话"
+  },
+  {
+   "t": 1606.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "门廊中景，理查德听完微微愣了一下，随后转身与埃利希一同快步走出大门"
+  },
+  {
+   "t": 1608.2,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "玻璃推门开启与闭合的轻微轴承滑动与吸附声"
+  },
+  {
+   "t": 1609.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "全景，外景前台区域，埃利希推开黑色金属边框的玻璃大门走出来，理查德紧随其后穿过门"
+  },
+  {
+   "t": 1610.5,
+   "end": null,
+   "type": "action",
+   "who": "贾里德",
+   "text": "贾里德从画面深处的一排木门前迎面快步走来，步伐轻快，双手微摆，裤管偏短露出皮鞋上方脚踝"
+  },
+  {
+   "t": 1611.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "贾里德：“How'd it go?”（会议怎么样？）神态关切，语速欢快"
+  },
+  {
+   "t": 1612.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，过肩反打，埃利希背对镜头，理查德走在他身旁，面对走来的贾里德与埃利希"
+  },
+  {
+   "t": 1612.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "理查德：“That was amazing. I mean, that was like everything in my head but, like, clear.”（棒极了！我是说，跟我脑子里想的一模一样，但表达得更清晰。）眉飞色舞，双手在空中摊开挥动"
+  },
+  {
+   "t": 1615.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至埃利希的正面特写，背景是红砖墙与气窗，埃利希下巴微扬，带着骄傲自得的笑容"
+  },
+  {
+   "t": 1615.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "理查德（画外）：“Did you just make that up on the spot?”（你是临场发挥的吗？）"
+  },
+  {
+   "t": 1616.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至理查德特写，理查德紧闭双唇深吸一口气，随后又急切地看向埃利希"
+  },
+  {
+   "t": 1617.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回埃利希正面特写"
+  },
+  {
+   "t": 1618.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "埃利希：“Yeah. We should probably write some of it down.”（是啊。我们也许应该记下来一部分。）语气从容自信，嘴角带笑"
+  },
+  {
+   "t": 1620.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，理查德与埃利希面对面站在玻璃办公室外，贾里德站在画面左边缘入镜"
+  },
+  {
+   "t": 1621.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "理查德：“Yeah. Well, look, I gotta be honest, I mean, I can't tell you how much this means.”（是啊。听着，我实话实说，我无法形容这有多重要。）理查德连连点头，双手在身前激动比划"
+  },
+  {
+   "t": 1626.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "理查德",
+   "text": "理查德：“I mean, you really saved my ass even after I was such a dick to you.”（我是说，尽管我对你犯了混，你还是帮了我大忙。）"
+  },
+  {
+   "t": 1627.5,
+   "end": null,
+   "type": "action",
+   "who": "理查德",
+   "text": "理查德一边说话一边将右手按在自己的胃部/腹部，脸色略显泛白，嘴唇有些发颤"
+  },
+  {
+   "t": 1629.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，三人同框构图，贾里德站在埃利希与理查德中间稍靠后的位置"
+  },
+  {
+   "t": 1629.5,
+   "end": null,
+   "type": "action",
+   "who": "贾里德",
+   "text": "贾里德满脸灿烂笑容，双手向前平摊张开，身体微弓，显得异常兴奋欣慰"
+  },
+  {
+   "t": 1629.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "贾里德",
+   "text": "贾里德：“You're making up!”（你们和好了！）语气充满欢快与欣喜"
+  },
+  {
+   "t": 1630.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "埃利希：“What else could I do, Richard?”（我还能怎样呢，理查德？）埃利希侧头温和地看向理查德"
+  },
+  {
+   "t": 1631.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至埃利希正向特写镜头"
+  },
+  {
+   "t": 1632.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "埃利希：“You're my Wozniak.”（你是我的沃兹尼亚克。）埃利希眼神深情坚定"
+  },
+  {
+   "t": 1633.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至理查德特写镜头，理查德眼中露出动容与感激的神情，嘴唇微张"
+  },
+  {
+   "t": 1634.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "理查德腹腔深处传出一声沉闷响亮的咕噜作响回声"
+  },
+  {
+   "t": 1634.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回埃利希正面特写镜头，埃利希满含深情地注视理查德"
+  },
+  {
+   "t": 1635.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "埃利希：“And I will always be...”（而我会永远当你的……）语调充满抒情意味，尾音还未落下"
+  },
+  {
+   "t": 1636.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "大量的浅灰色呕吐物与混合液体猛烈喷射进画面，径直浇覆在埃利希的下巴、络腮胡以及胸前的深褐色亨利衫上"
+  },
+  {
+   "t": 1636.2,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "液体猛烈喷射并溅射在衣物和皮肤上的粘稠撞击声（呕吐声）"
+  },
+  {
+   "t": 1636.3,
+   "end": null,
+   "type": "expression",
+   "who": "埃利希",
+   "text": "埃利希双眼瞬间圆睁，张大嘴巴僵住，满脸震惊与呆滞"
+  },
+  {
+   "t": 1637.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至贾里德特写镜头，贾里德原本咧开的笑容瞬间凝固收缩，整张脸扭曲成极度恶心与嫌恶的苦相，眼睛死死闭上又咧嘴后缩"
+  },
+  {
+   "t": 1638.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至理查德特写镜头，理查德右手紧紧捂住嘴巴，惊恐万分地看着埃利希，胸口剧烈起伏呼出粗重的一口气"
+  },
+  {
+   "t": 1639.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "理查德手捂嘴巴发出的惊喘叹息声：“Huuuh...”"
+  },
+  {
+   "t": 1639.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回埃利希特写镜头，埃利希身上、胡须上挂满了粘稠呕吐物，胸前湿成一片斑驳污渍，他双手僵硬地张开在身侧微微颤抖"
+  },
+  {
+   "t": 1640.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "埃利希",
+   "text": "埃利希：“Motherfu...”（妈了个……）从牙缝中挤出愤怒颤抖的半截咒骂"
+  },
+  {
+   "t": 1640.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "画面瞬间跳切全黑，进入片尾演职员滚屏名单"
+  },
+  {
+   "t": 1641.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "黑底黄字：DIRECTED BY MAGGIE CAREY"
+  },
+  {
+   "t": 1641.0,
+   "end": null,
+   "type": "music",
+   "who": "",
+   "text": "强劲有力的嘻哈节奏配乐骤然爆发炸响，快节奏鼓点与低音贝斯充斥耳膜"
+  },
+  {
+   "t": 1643.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "黑底黄字：WRITTEN BY RON WEINER"
+  },
+  {
+   "t": 1645.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "黑底黄字：CREATED BY MIKE JUDGE & JOHN ALTSCHULER & DAVE KRINSKY"
+  },
+  {
+   "t": 1648.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "黑底黄字：EXECUTIVE PRODUCER MIKE JUDGE"
+  },
+  {
+   "t": 1651.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "黑底黄字：EXECUTIVE PRODUCER ALEC BERG"
+  },
+  {
+   "t": 1654.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "黑底黄字：EXECUTIVE PRODUCERS JOHN ALTSCHULER & DAVE KRINSKY"
+  },
+  {
+   "t": 1657.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "黑底黄字：EXECUTIVE PRODUCER MICHAEL ROTENBERG"
+  },
+  {
+   "t": 1660.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "黑底黄字：EXECUTIVE PRODUCER TOM LASSALLY"
+  },
+  {
+   "t": 1663.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "黑底黄字：CONSULTING PRODUCER DAN O'KEEFE"
+  },
+  {
+   "t": 1666.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "黑底黄字：CONSULTING PRODUCER CLAY TARVER"
+  },
+  {
+   "t": 1669.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "黑底黄字：PRODUCED BY JIM KLEVERWEIS"
+  },
+  {
+   "t": 1672.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "黑底黄字：THOMAS MIDDLEDITCH"
+  },
+  {
+   "t": 1674.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "黑底黄字：T.J. MILLER"
+  },
+  {
+   "t": 1676.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "黑底黄字：JOSH BRENER"
+  },
+  {
+   "t": 1678.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "黑底黄字：MARTIN STARR"
+  },
+  {
+   "t": 1680.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "片尾滚动演职员名单画面，黑底，黄色与黄绿色居中无衬线英文字体，自下往上均匀匀速滚动。"
+  },
+  {
+   "t": 1680.0,
+   "end": null,
+   "type": "music",
+   "who": "",
+   "text": "片尾伴奏音乐持续播放，带有明显的摇滚/嘻哈节奏乐器节拍与低音贝斯线。"
+  },
+  {
+   "t": 1680.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "MUSIC BY JEFF CARDONI / MUSIC SUPERVISORS JASON ALEXANDER & RUDY CHUNG"
+  },
+  {
+   "t": 1681.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "STAFF WRITERS MATTEO BORGHESE & ROB TURBOVSKY AND JESSICA GAO"
+  },
+  {
+   "t": 1682.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "STORY EDITOR CARSON MELL"
+  },
+  {
+   "t": 1683.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "TECHNICAL CONSULTANTS VINITH MISRA ANDREW NASH TSACHY WEISSMAN"
+  },
+  {
+   "t": 1684.5,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "CONSULTANTS PATRICK S. CHUNG J.P. CUTTER ANDY ELLWOOD JAMIE KANTROWITZ DOUGLAS MCPHERSON SAM TELLER DAVID TISCH DAVE YOUNG"
+  },
+  {
+   "t": 1685.5,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "两列并排名单：左侧为摄制组职衔（A CAMERA OPERATOR 等），右侧为对应人名（ROBERT STENGER 等）"
+  },
+  {
+   "t": 1687.5,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "两列并排名单：录音组、服装组、化妆组等演职员信息向上滚动"
+  },
+  {
+   "t": 1692.0,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "两列并排名单：机械组、绿化、交通协调等演职员名单继续匀速向上滚动"
+  },
+  {
+   "t": 1696.5,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "两列并排名单：后期制作主管、剪辑助理、声音剪辑等名单向上滚动"
+  },
+  {
+   "t": 1699.5,
+   "end": null,
+   "type": "text",
+   "who": "",
+   "text": "画面滚动至最后：包含法律版权声明、加州电影委员会标志及 DOLBY DIGITAL 标志，随后向上移出画面。"
+  },
+  {
+   "t": 1700.4,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至黑屏，正中出现制片公司动态厂标：带有绿色、灰白色弧形条纹的正方形图标，右侧为绿色与白色文字「judgmental films」。"
+  },
+  {
+   "t": 1701.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "音乐声逐渐减弱淡出。"
+  },
+  {
+   "t": 1701.4,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至浅灰色羊皮纸底色画面，正中为简笔线描的光头/平头人脸插画，下方印有打字机字体的英文小写文字「alec berg.」。"
+  },
+  {
+   "t": 1701.7,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "传出一声短促低沉的男声发音嘟囔（或人声拟音打嗝/嘟囔声）。"
+  },
+  {
+   "t": 1702.6,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至黑底画面，正中出现带齿轮图案的「ALTSCHULER KRINSKY WORKS」红棕色、白色与浅灰色的制片公司厂标。"
+  },
+  {
+   "t": 1703.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "伴随厂标出现机械齿轮咔哒咬合转动声与重音音效。"
+  },
+  {
+   "t": 1704.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至黑底画面，正中浮现三维立体的「3 ARTS ENTERTAINMENT」紫色与黄色金属光泽字样厂标，光影在字面上掠过。"
+  },
+  {
+   "t": 1706.1,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至电视雪花噪波背景，正中出现白色发光噪点文字「THIS HAS BEEN A PRESENTATION OF HOME BOX OFFICE」。"
+  },
+  {
+   "t": 1706.3,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "经典的 HBO 标志性白噪音嗡鸣电子音效与一声清脆的“呼”声和弦音响起。"
+  },
+  {
+   "t": 1708.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至全黑画面。"
+  },
+  {
+   "t": 1708.5,
+   "end": null,
+   "type": "silence",
+   "who": "",
+   "text": "声音完全停止，全黑屏静音持续至 30 秒结束。"
+  }
+ ],
+ "chunks": [
+  {
+   "chunk": 0,
+   "t0": 0,
+   "dur": 120,
+   "files": [
+    "v_0.mp4"
+   ],
+   "in": 13386,
+   "out": 7260,
+   "usd": 0.03726,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 111,
+   "secs": 50.8
+  },
+  {
+   "chunk": 1,
+   "t0": 120,
+   "dur": 120,
+   "files": [
+    "v_120.mp4"
+   ],
+   "in": 13363,
+   "out": 5389,
+   "usd": 0.03023,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 77,
+   "secs": 39.1
+  },
+  {
+   "chunk": 2,
+   "t0": 240,
+   "dur": 120,
+   "files": [
+    "v_240.mp4"
+   ],
+   "in": 13825,
+   "out": 5443,
+   "usd": 0.03078,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 100,
+   "secs": 38.3
+  },
+  {
+   "chunk": 3,
+   "t0": 360,
+   "dur": 120,
+   "files": [
+    "v_360.mp4"
+   ],
+   "in": 13477,
+   "out": 5820,
+   "usd": 0.03193,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 78,
+   "secs": 62.8
+  },
+  {
+   "chunk": 4,
+   "t0": 480,
+   "dur": 120,
+   "files": [
+    "v_480.mp4"
+   ],
+   "in": 13390,
+   "out": 6152,
+   "usd": 0.03311,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 85,
+   "secs": 39.0
+  },
+  {
+   "chunk": 5,
+   "t0": 600,
+   "dur": 120,
+   "files": [
+    "v_600.mp4"
+   ],
+   "in": 14000,
+   "out": 3636,
+   "usd": 0.02414,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 54,
+   "secs": 46.0
+  },
+  {
+   "chunk": 6,
+   "t0": 720,
+   "dur": 120,
+   "files": [
+    "v_720.mp4"
+   ],
+   "in": 13253,
+   "out": 4989,
+   "usd": 0.02865,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 78,
+   "secs": 37.6
+  },
+  {
+   "chunk": 7,
+   "t0": 840,
+   "dur": 120,
+   "files": [
+    "v_840.mp4"
+   ],
+   "in": 13521,
+   "out": 6698,
+   "usd": 0.03526,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 93,
+   "secs": 49.4
+  },
+  {
+   "chunk": 8,
+   "t0": 960,
+   "dur": 120,
+   "files": [
+    "v_960.mp4"
+   ],
+   "in": 13722,
+   "out": 4782,
+   "usd": 0.02822,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 71,
+   "secs": 52.2
+  },
+  {
+   "chunk": 9,
+   "t0": 1080,
+   "dur": 120,
+   "files": [
+    "v_1080.mp4"
+   ],
+   "in": 13943,
+   "out": 5496,
+   "usd": 0.03107,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 79,
+   "secs": 36.6
+  },
+  {
+   "chunk": 10,
+   "t0": 1200,
+   "dur": 120,
+   "files": [
+    "v_1200.mp4"
+   ],
+   "in": 13696,
+   "out": 5329,
+   "usd": 0.03026,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 72,
+   "secs": 36.2
+  },
+  {
+   "chunk": 11,
+   "t0": 1320,
+   "dur": 120,
+   "files": [
+    "v_1320.mp4"
+   ],
+   "in": 13403,
+   "out": 5590,
+   "usd": 0.03101,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 81,
+   "secs": 40.9
+  },
+  {
+   "chunk": 12,
+   "t0": 1440,
+   "dur": 120,
+   "files": [
+    "v_1440.mp4"
+   ],
+   "in": 13404,
+   "out": 4044,
+   "usd": 0.02522,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 67,
+   "secs": 49.0
+  },
+  {
+   "chunk": 13,
+   "t0": 1560,
+   "dur": 120,
+   "files": [
+    "v_1560.mp4"
+   ],
+   "in": 12998,
+   "out": 6051,
+   "usd": 0.03244,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 91,
+   "secs": 40.3
+  },
+  {
+   "chunk": 14,
+   "t0": 1680,
+   "dur": 30,
+   "files": [
+    "v_1680.mp4"
+   ],
+   "in": 4194,
+   "out": 920,
+   "usd": 0.0066,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 23,
+   "secs": 12.6
+  }
+ ],
+ "roster": [
+  {
+   "label": "理查德",
+   "look": "卷发瘦削程序员，穿亮蓝色套头卫衣内搭细格子衬衫，下身穿格子平角短裤及浸满水的卡其裤"
+  },
+  {
+   "label": "埃利希",
+   "look": "留卷曲蓬松中长发与浓密络腮胡的微胖男子，穿深褐色短排扣亨利衫和工装裤"
+  },
+  {
+   "label": "彼得·格里高利",
+   "look": "留偏分深发的中年男子，神情古怪刻板，身穿米白色西装外套内搭白衬衫"
+  },
+  {
+   "label": "贾里德",
+   "look": "高瘦白人男子，留整齐偏分深发，穿浅色细格纹长袖衬衫配缩水紧绷的九分灰色长裤与皮鞋"
+  }
+ ]
+}

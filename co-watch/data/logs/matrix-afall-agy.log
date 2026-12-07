@@ -1,0 +1,12 @@
+{"chunk": 0, "t0": 5220, "dur": 120, "files": ["v_5220.mp4"], "in": 30103, "out": 8586, "usd": 0, "status": "SUCCESS", "ok": true, "n": 45, "secs": 77.0}
+{"chunk": 1, "t0": 5340, "dur": 120, "files": ["v_5340.mp4"], "in": 30417, "out": 11385, "usd": 0, "status": "SUCCESS", "ok": true, "n": 52, "secs": 98.2}
+{"chunk": 2, "t0": 5460, "dur": 120, "files": ["v_5460.mp4"], "in": 48846, "out": 10875, "usd": 0, "status": "SUCCESS", "ok": true, "n": 53, "secs": 101.0}
+{"chunk": 3, "t0": 5580, "dur": 120, "files": ["v_5580.mp4"], "in": 48665, "out": 10947, "usd": 0, "status": "SUCCESS", "ok": true, "n": 61, "secs": 93.0}
+{"chunk": 4, "t0": 5700, "dur": 120, "files": ["v_5700.mp4"], "in": 30440, "out": 10616, "usd": 0, "status": "SUCCESS", "ok": true, "n": 48, "secs": 103.6}
+{"chunk": 5, "t0": 5820, "dur": 30, "files": ["v_5820.mp4"], "in": 20196, "out": 4317, "usd": 0, "status": "SUCCESS", "ok": true, "n": 24, "secs": 51.2}
+{"chunk": 0, "t0": 5220, "dur": 120, "files": ["f_5220_01.jpg", "f_5220_02.jpg", "f_5220_03.jpg", "f_5220_04.jpg", "f_5220_05.jpg", "f_5220_06.jpg", "f_5220_07.jpg"], "in": 25854, "out": 14133, "usd": 0, "status": "SUCCESS", "ok": true, "n": 74, "secs": 98.6}
+{"chunk": 1, "t0": 5340, "dur": 120, "files": ["f_5340_01.jpg", "f_5340_02.jpg", "f_5340_03.jpg", "f_5340_04.jpg", "f_5340_05.jpg", "f_5340_06.jpg", "f_5340_07.jpg"], "in": 26237, "out": 10456, "usd": 0, "status": "SUCCESS", "ok": true, "n": 92, "secs": 83.2}
+{"chunk": 2, "t0": 5460, "dur": 120, "files": ["f_5460_01.jpg", "f_5460_02.jpg", "f_5460_03.jpg", "f_5460_04.jpg", "f_5460_05.jpg", "f_5460_06.jpg", "f_5460_07.jpg"], "in": 26437, "out": 11432, "usd": 0, "status": "SUCCESS", "ok": true, "n": 120, "secs": 90.7}
+{"chunk": 3, "t0": 5580, "dur": 120, "files": ["f_5580_01.jpg", "f_5580_02.jpg", "f_5580_03.jpg", "f_5580_04.jpg", "f_5580_05.jpg", "f_5580_06.jpg", "f_5580_07.jpg"], "in": 26271, "out": 10200, "usd": 0, "status": "SUCCESS", "ok": true, "n": 93, "secs": 80.4}
+{"chunk": 4, "t0": 5700, "dur": 120, "files": ["f_5700_01.jpg", "f_5700_02.jpg", "f_5700_03.jpg", "f_5700_04.jpg", "f_5700_05.jpg", "f_5700_06.jpg", "f_5700_07.jpg"], "in": 11473, "out": 11744, "usd": 0, "status": "SUCCESS", "ok": true, "n": 95, "secs": 89.2}
+{"chunk": 5, "t0": 5820, "dur": 30, "files": ["f_5820_01.jpg", "f_5820_02.jpg"], "in": 19256, "out": 6539, "usd": 0, "status": "SUCCESS", "ok": true, "n": 34, "secs": 54.7}

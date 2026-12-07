@@ -1,0 +1,5 @@
+{"chunk": 0, "t0": 0, "dur": 120, "files": ["v_0.mp4"], "in": 48571, "out": 7910, "usd": 0, "status": "SUCCESS", "ok": true, "n": 82, "secs": 109.3}
+{"chunk": 1, "t0": 120, "dur": 120, "files": ["v_120.mp4"], "in": 31049, "out": 9210, "usd": 0, "status": "SUCCESS", "ok": true, "n": 129, "secs": 98.3}
+{"chunk": 2, "t0": 240, "dur": 120, "files": ["v_240.mp4"], "in": 48583, "out": 10758, "usd": 0, "status": "SUCCESS", "ok": true, "n": 170, "secs": 147.4}
+{"chunk": 3, "t0": 360, "dur": 120, "files": ["v_360.mp4"], "in": 17093, "out": 10500, "usd": 0, "status": "SUCCESS", "ok": true, "n": 143, "secs": 134.0}
+{"chunk": 4, "t0": 480, "dur": 120, "files": ["v_480.mp4"], "in": 36076, "out": 8952, "usd": 0, "status": "SUCCESS", "ok": true, "n": 148, "secs": 109.9}

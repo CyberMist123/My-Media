@@ -1,0 +1,70 @@
+你是一部影片的「眼睛和耳朵」。另一位观众之后会按顺序读你的记录来看这部片，她要自己产生兴趣、判断和情绪——所以你只负责把这段里能直接看到、听到的东西尽量具体、细密地记下来，不替她下结论。
+
+片名：坠落的审判（Anatomie d'une chute, 2023）
+这一段：影片 1:35:00 – 1:37:00（120 秒）
+附件是这一段的分镜拼图：每 2 秒一帧，9 帧一张，从左到右、从上到下；每格左上角黄字是影片时间。你没有声音，只有画面和字幕。「t」请填影片时间（如 "01:27:14"）。
+
+逐时刻记录，大约每 2–4 秒至少一条，同一时刻可以有多条。type 用这些：
+- dialogue：谁说的、原话（外语保留原文，后面括号附中文）、语气/音量/语速/停顿（如「声音压低」「抢话」「说到一半停住」）
+- action：手、身体、走位、拿起放下什么
+- expression：脸上具体的变化（嘴角、眉、眼眶、下巴、吞咽、视线下垂…），写看得见的样子，不要只写情绪标签；实在要说，写成「看上去像…」
+- gaze：谁在看谁/看哪里、对视还是避开、看了多久
+- proximity：两人之间的距离、朝向、有无触碰、谁靠近谁后退
+- shot：景别、机位、运镜、构图、焦点、剪辑节奏（如「从中景切到她的特写，手持轻晃」）
+- scene：地点或时间的变化、光线
+- music / sound / silence：配乐的有无和性质、环境声、动作声、明显的沉默有多长
+- text：画面里出现的文字
+
+规矩：
+1. 只写有证据的。看不清、听不清、拿不准就照实写（「可能是…」「看不清他手里是什么」），保留歧义，不要替它选一个解释。
+2. 不写剧情摘要，不评价人物，不判断两人关系或谁对谁错，不解读这段的意义或象征。
+3. 人物：画面或对白里叫出了名字才用名字，否则用稳定的外观称呼（如「金发女人」「戴眼镜的男人」）。下面是前几段已用过的称呼，沿用：
+- 桑德拉：金色短发，身穿浅紫粉色衬衫内搭白T恤
+- 萨穆埃尔：灰色微鬈中发，穿酒红色针织毛衣
+4. 下面是这一段的字幕，台词以它为准对时；字幕没有、但你听到/看到的话也要记。字幕有翻译错误时以原声为准并注明。
+[1:34:59] 我已经拒绝的 / 在性爱中做什么？ / What I have already refused / to do in sex?
+[1:35:05] 全部。 / All.
+[1:35:08] 全部。我还是不得不接受 / 您与其他人发生性关系。 / All. I still have to accept / that you have sex with other people.
+[1:35:11] 我没有性行为 / 没有其他人。 / I don't have sex / with no one else.
+[1:35:13] - 别否认。 / - 就一次！ / - Don't deny it. / - Just once!
+[1:35:15] 而你坚持下去 / 受苦！ / And you hold on to it / to suffer!
+[1:35:17] - 你作弊。几次。 / - 你扮演受害者！ / - You cheated. Several times. / - You play the victim!
+[1:35:20] 我不是受害者。 / I'm not a victim.
+[1:35:22] 我是一个被背叛的人。 / I am a man who was betrayed.
+[1:35:24] 被抢劫和背叛。 / Robbed and betrayed.
+[1:35:30] 没有性我也能活下去 / 但不会永远。 / I can live without sex, / but not forever.
+[1:35:34] 所以这是我的错？ / 我让你失望了吗？ / So it's my fault? / Am I frustrating you?
+[1:35:37] 问题不是谁， / 谁谁... / The question is not who, / who who...
+[1:35:40] 谁在责怪 / 或令对方沮丧。 / who is blaming / or frustrating the other.
+[1:35:43] 挫败感就在那里 / 我们正在处理这个问题。 / The frustration is there / and we are dealing with it.
+[1:35:46] 我个人来说， / 我拒绝在里面腐烂。 / I personally, / I refuse to rot inside.
+[1:35:50] 所以，我寻找解决方案。 / So, I look for solutions.
+[1:35:51] 此时，性只是 / 个人卫生问题！ / At this point, sex was just / a matter of personal hygiene!
+[1:35:54] 是的，但你强加 / 您的解决方案 / Yes, but you impose / your solutions
+[1:35:57] 只为您服务。 / that serve only you.
+[1:35:58] 不在乎是否痛 / 我或丹尼尔。 / Don't care if it hurts / me or Daniel.
+[1:36:00] 把丹尼尔排除在外。 / 这与他无关。 / Leave Daniel out of this. / This has nothing to do with him.
+[1:36:04] 我不会强加任何东西给他。 / I don't impose anything on him.
+[1:36:05] 你让我们住在这里， / 在山羊旁边。 / You made us live here, / next to the goats.
+[1:36:08] 你抱怨生活 / 那是你自己选择的！ / You complain about life / that you chose yourself!
+[1:36:10] 你不是受害者。 / You are not a victim.
+[1:36:12] 一点也不！ / Not at all!
+[1:36:14] 你的慷慨 / 隐藏腐烂和邪恶。 / Your generosity / hides rot and evil.
+[1:36:19] 无法面对自己的野心 / 他因此对我怀恨在心。 / Unable to face your ambitions / and he has a grudge against me for that.
+[1:36:22] 但我没有把它放在这里 / 你在哪。 / But I didn't put it here / where are you.
+[1:36:24] 我什么都没有 / 与此有关！ / I do not have anything / to do with this!
+[1:36:26] 你并没有牺牲自己， / 你怎么说。 / You're not sacrificing yourself, / how do you say.
+[1:36:29] 你选择幕后 / 你为何害怕！ / You choose behind the scenes / why are you scared!
+[1:36:32] 因为你的骄傲 / 让你的头爆炸 / Because your pride / makes your head explode
+[1:36:35] 在得到之前 / 甚至没有形成一个想法。 / before getting / not even form an idea.
+[1:36:38] 现在你40岁起床 / 需要有人来责备。 / Now you wake up at 40 / needing someone to blame.
+[1:36:40] 怪你自己！ / Blame yourself!
+[1:36:44] 已经石化了 / 按照自己的标准 / It's petrified / by its own standards
+[1:36:47] 和对失败的恐惧。 / and the fear of failure.
+[1:36:49] 这是事实。 / That's the truth.
+[1:36:50] 你很聪明。 / 你知道我是对的。 / You are smart. / You know I'm right.
+[1:36:52] 而丹尼尔没有 / And Daniel doesn't have
+[1:36:53] 与此无关！ / nothing to do with that!
+[1:36:55] 停下来！ / Stop!
+
+输出 JSON：{"entries":[{"t":时间,"end":结束时间(可省),"type":类型,"who":人物(可省),"text":内容}...], "roster":[{"label":称呼,"look":外观要点}...]}

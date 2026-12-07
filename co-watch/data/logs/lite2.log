@@ -1,0 +1,12 @@
+{"chunk": 0, "t0": 0, "dur": 120, "files": ["v_0.mp4"], "in": 13498, "audio_in": 3000, "out": 3378, "usd": 0.02279, "backend": "vertex-ai", "ok": true, "n": 47, "dropped": 0, "gaps": [], "secs": 45.9}
+{"chunk": 1, "t0": 120, "dur": 120, "files": ["v_120.mp4"], "in": 14033, "audio_in": 3000, "out": 5513, "usd": 0.0312, "backend": "vertex-ai", "ok": true, "n": 83, "dropped": 0, "gaps": [], "secs": 36.4}
+{"chunk": 2, "t0": 240, "dur": 120, "files": ["v_240.mp4"], "in": 13473, "audio_in": 3000, "out": 3127, "usd": 0.02183, "backend": "vertex-ai", "ok": true, "n": 75, "dropped": 0, "gaps": [], "secs": 29.1}
+{"chunk": 3, "t0": 360, "dur": 120, "files": ["v_360.mp4"], "in": 13526, "audio_in": 3000, "out": 2478, "usd": 0.01944, "backend": "vertex-ai", "ok": true, "n": 54, "dropped": 0, "gaps": [], "secs": 37.7}
+{"chunk": 4, "t0": 480, "dur": 120, "files": ["v_480.mp4"], "in": 13917, "audio_in": 3000, "out": 2942, "usd": 0.02147, "backend": "vertex-ai", "ok": true, "n": 67, "dropped": 0, "gaps": [], "secs": 42.8}
+{"chunk": 0, "t0": 5220, "dur": 120, "files": ["v_5220.mp4"], "in": 13605, "audio_in": 3000, "out": 3290, "usd": 0.02254, "backend": "vertex-ai", "ok": true, "n": 59, "dropped": 0, "gaps": [], "secs": 42.6}
+{"chunk": 1, "t0": 5340, "dur": 120, "files": ["v_5340.mp4"], "in": 13667, "audio_in": 3000, "out": 3988, "usd": 0.02521, "backend": "vertex-ai", "ok": true, "n": 48, "dropped": 0, "gaps": [], "secs": 33.3}
+{"chunk": 2, "t0": 5460, "dur": 120, "files": ["v_5460.mp4"], "in": 14055, "audio_in": 3000, "out": 3297, "usd": 0.02291, "backend": "vertex-ai", "ok": true, "n": 49, "dropped": 0, "gaps": [], "secs": 45.2}
+{"chunk": 3, "t0": 5580, "dur": 120, "files": ["v_5580.mp4"], "in": 13790, "audio_in": 3000, "out": 3386, "usd": 0.02304, "backend": "vertex-ai", "ok": true, "n": 63, "dropped": 0, "gaps": [], "secs": 32.4}
+{"chunk": 4, "t0": 5700, "dur": 120, "files": ["v_5700.mp4"], "in": 13900, "audio_in": 3000, "out": 3240, "usd": 0.02257, "backend": "vertex-ai", "ok": true, "n": 24, "dropped": 18, "gaps": [[5783.3, 5820]], "secs": 25.6}
+{"chunk": 5, "t0": 5820, "dur": 30, "files": ["v_5820.mp4"], "in": 4299, "audio_in": 750, "out": 1051, "usd": 0.00717, "backend": "vertex-ai", "ok": true, "n": 17, "dropped": 0, "gaps": [], "secs": 16.9}
+DONE

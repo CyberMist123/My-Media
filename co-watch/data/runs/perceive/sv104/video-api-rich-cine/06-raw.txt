@@ -1,0 +1,463 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "近景微仰拍。艾利希在右，身穿黑色高领衫，理查德半身裹着白色托加袍在左侧上铺。室内自然侧光，略偏暖。"
+    },
+    {
+      "t": "1.0",
+      "type": "dialogue",
+      "text": "以毒攻毒 / Little hair of the dog.",
+      "who": "艾利希"
+    },
+    {
+      "t": "1.5",
+      "type": "expression",
+      "text": "艾利希嘴角咧开笑，眉毛挑起，下巴微扬，带着轻笑。",
+      "who": "艾利希"
+    },
+    {
+      "t": "2.0",
+      "type": "action",
+      "text": "艾利希低头从口袋里掏手机。",
+      "who": "艾利希"
+    },
+    {
+      "t": "2.8",
+      "type": "shot",
+      "text": "切至理查德单人近景，略仰拍。理查德侧躺在双层床上铺，被子搭在腰间，上身单肩缠白布，头发凌乱。"
+    },
+    {
+      "t": "3.2",
+      "type": "expression",
+      "text": "理查德眼皮耷拉，眉头紧蹙，嘴唇微张，神态困顿无力。",
+      "who": "理查德"
+    },
+    {
+      "t": "3.5",
+      "type": "dialogue",
+      "text": "昨晚到底发生了什么  你干了什么 / What exactly happened last night, from your side?",
+      "who": "理查德"
+    },
+    {
+      "t": "6.5",
+      "type": "shot",
+      "text": "切回艾利希单人近景，平视微仰。艾利希双手握着黑色手机准备操作。"
+    },
+    {
+      "t": "7.0",
+      "type": "dialogue",
+      "text": "是我们一起做的  理查德  最棒的是 / We happened, Richard. And the best part is,",
+      "who": "艾利希"
+    },
+    {
+      "t": "7.8",
+      "type": "shot",
+      "text": "切理查德单人特写。理查德视线向下看艾利希，眉头深锁。"
+    },
+    {
+      "t": "8.8",
+      "type": "dialogue",
+      "text": "我们想什么时候重温都可以 / we can relive it whenever we want to.",
+      "who": "艾利希"
+    },
+    {
+      "t": "10.5",
+      "type": "shot",
+      "text": "切中景双人镜头。理查德在上铺斜卧，艾利希在床边站立，艾利希将手机横屏举向上铺递给理查德看。"
+    },
+    {
+      "t": "11.2",
+      "type": "proximity",
+      "text": "艾利希身体凑近床沿，将手机举到理查德眼前约几十公分处。",
+      "who": "艾利希"
+    },
+    {
+      "t": "13.2",
+      "type": "shot",
+      "text": "特写。理查德的手捏着黑色手机边缘，屏幕中播放昨晚派对的自拍视频，画面色彩饱和、光线斑驳晃动。"
+    },
+    {
+      "t": "14.2",
+      "type": "dialogue",
+      "text": "我们就像大脑的左右半球 / We're two halves of the same brain!",
+      "who": "艾利希"
+    },
+    {
+      "t": "16.8",
+      "type": "dialogue",
+      "text": "你是我的另一半 / Whoa! You complete me!",
+      "who": "理查德"
+    },
+    {
+      "t": "19.0",
+      "type": "dialogue",
+      "text": "这话你永远不许提  听懂了吗 / Don't ever say that again! Do you understand me?",
+      "who": "艾利希"
+    },
+    {
+      "t": "20.8",
+      "type": "shot",
+      "text": "切中景。理查德在上铺探身伸手捏着手机一端，艾利希在下首举着另一端，两人同看手机屏幕。"
+    },
+    {
+      "t": "21.5",
+      "type": "expression",
+      "text": "理查德眼睛圆睁，嘴唇微张，表情错愕；艾利希在旁满脸堆笑看着屏幕。",
+      "who": "理查德"
+    },
+    {
+      "t": "22.2",
+      "type": "dialogue",
+      "text": "否则我打死你 / I will beat the shit out of you.",
+      "who": "艾利希"
+    },
+    {
+      "t": "23.5",
+      "type": "shot",
+      "text": "切手机屏幕特写。视频中佛罗·里达戴着墨镜被周围女宾环绕，镜头猛晃靠近他。"
+    },
+    {
+      "t": "24.0",
+      "type": "dialogue",
+      "text": "别拿那玩意拍我 / Yo, yo, get that camera out my face.",
+      "who": "佛罗·里达"
+    },
+    {
+      "t": "25.2",
+      "type": "dialogue",
+      "text": "-别这样  -别拿那玩意拍我 / - Come on, Mr... OK, OK. - Get the camera out my face!",
+      "who": "艾利希"
+    },
+    {
+      "t": "26.5",
+      "type": "shot",
+      "text": "切回双人近景。理查德在上铺俯看艾利希手中的手机，艾利希指尖在屏幕上滑动快速快进。"
+    },
+    {
+      "t": "27.8",
+      "type": "dialogue",
+      "text": "看这段 / Look at this part.",
+      "who": "艾利希"
+    },
+    {
+      "t": "28.5",
+      "type": "shot",
+      "text": "切至手机录像全屏画面。广角鱼眼镜头晃动，理查德与艾利希头上都戴着金色桂冠，挤在镜头前，后方是派对人群与白色雕像。"
+    },
+    {
+      "t": "29.0",
+      "type": "dialogue",
+      "text": "我邀请这位胖... 美男 / I'm asking this fat, beautiful man",
+      "who": "理查德"
+    },
+    {
+      "t": "31.8",
+      "type": "dialogue",
+      "text": "由上帝和佛罗·里嘚儿 / in front of God and the Flo Rider",
+      "who": "理查德"
+    },
+    {
+      "t": "34.0",
+      "type": "action",
+      "text": "视频中的理查德镜头仰角拍向身后高处的一座健美男性裸体雕像。",
+      "who": "理查德"
+    },
+    {
+      "t": "34.5",
+      "type": "dialogue",
+      "text": "还有这满身可卡因的诡异雕塑见证 / and this white, weird cocaine statue",
+      "who": "理查德"
+    },
+    {
+      "t": "38.2",
+      "type": "dialogue",
+      "text": "我邀请你加入'魔笛手'董事会 / to be on the Pied Piper board of directors.",
+      "who": "理查德"
+    },
+    {
+      "t": "41.0",
+      "type": "dialogue",
+      "text": "好 / Yes!",
+      "who": "艾利希"
+    },
+    {
+      "t": "42.1",
+      "type": "dialogue",
+      "text": "-绝对没问题  -他答应了 / - A thousand times, yes! - He's doin' it!",
+      "who": "艾利希"
+    },
+    {
+      "t": "45.0",
+      "type": "action",
+      "text": "录像里两人大笑着在镜头前握手相拥。",
+      "who": "理查德"
+    },
+    {
+      "t": "45.5",
+      "type": "dialogue",
+      "text": "-来握个手  -说定了 / - Shake on it. - It's a deal.",
+      "who": "理查德"
+    },
+    {
+      "t": "47.5",
+      "type": "shot",
+      "text": "切回现实房间中景。理查德单手死死捂住自己的脸，身体后仰，艾利希收回手机放低。"
+    },
+    {
+      "t": "48.2",
+      "type": "expression",
+      "text": "理查德一手蒙着额头与眼睛，痛苦地咬牙皱眉，嘴巴咧开吸气。",
+      "who": "理查德"
+    },
+    {
+      "t": "48.8",
+      "type": "shot",
+      "text": "切艾利希近景单人。艾利希面带得意微笑注视上铺的理查德。"
+    },
+    {
+      "t": "49.2",
+      "type": "dialogue",
+      "text": "还有  咱以后拍'魔笛手'纪录片时 / Plus, we have this for the Pied Piper documentary",
+      "who": "艾利希"
+    },
+    {
+      "t": "51.8",
+      "type": "dialogue",
+      "text": "得把这段加进去 / that we're eventually gonna make.",
+      "who": "艾利希"
+    },
+    {
+      "t": "52.8",
+      "type": "shot",
+      "text": "切回双人中景。理查德手扶额头，视线游移不定，艾利希站在旁边继续说话。"
+    },
+    {
+      "t": "53.5",
+      "type": "dialogue",
+      "text": "咱是在创造历史  合伙人 / We're making history together, partner.",
+      "who": "艾利希"
+    },
+    {
+      "t": "56.0",
+      "type": "silence",
+      "text": "屋里短暂安静，理查德放下遮脸的手，上下打量艾利希的穿着。"
+    },
+    {
+      "t": "57.8",
+      "type": "action",
+      "text": "理查德用食指向下指了指艾利希的胸口。",
+      "who": "理查德"
+    },
+    {
+      "t": "59.0",
+      "type": "dialogue",
+      "text": "你在学乔布斯的穿衣风格吗 / Are you dressed like Steve Jobs?",
+      "who": "理查德"
+    },
+    {
+      "t": "60.8",
+      "type": "shot",
+      "text": "切艾利希低头看自己胸前的黑色高领毛衣，短暂停留。"
+    },
+    {
+      "t": "61.5",
+      "type": "shot",
+      "text": "切全景。理查德趴在上铺床沿注视艾利希，艾利希站在床边整理黑色高领衫与牛仔裤。"
+    },
+    {
+      "t": "61.8",
+      "type": "dialogue",
+      "text": "有吗 / Oh, am I?",
+      "who": "艾利希"
+    },
+    {
+      "t": "62.8",
+      "type": "dialogue",
+      "text": "看来我和史蒂夫 审美眼光很接近啊 / Well, I suppose Steve and I always have shared a similar aesthetic.",
+      "who": "艾利希"
+    },
+    {
+      "t": "66.5",
+      "type": "music",
+      "text": "轻快的节奏贝斯吉他旋律切入。"
+    },
+    {
+      "t": "67.8",
+      "type": "action",
+      "text": "艾利希转身走向房门离开，理查德在上铺探身看着他走出房间。",
+      "who": "艾利希"
+    },
+    {
+      "t": "69.5",
+      "type": "shot",
+      "text": "外景远景仰拍。晴天，Hooli 大楼外景，红色砖墙与绿色斜柱上的“hooli”大标志，广场上有几组走动和坐着交谈的员工。"
+    },
+    {
+      "t": "71.5",
+      "type": "shot",
+      "text": "切广场一角中景。大头穿着红灰拼色长袖T恤和深灰工装裤，正把吃完的蓝色餐盘放回垃圾箱上方的托盘架。"
+    },
+    {
+      "t": "75.0",
+      "type": "action",
+      "text": "大头转身准备离开，走了两步忽然低头看到地面上有东西滚过来停在脚边。",
+      "who": "大头"
+    },
+    {
+      "t": "78.2",
+      "type": "gaze",
+      "text": "大头低头盯着脚边的彩色小玩具球，停下脚步。",
+      "who": "大头"
+    },
+    {
+      "t": "80.5",
+      "type": "action",
+      "text": "大头弯腰捡起地上的彩色小球。",
+      "who": "大头"
+    },
+    {
+      "t": "82.2",
+      "type": "shot",
+      "text": "切垂直俯拍（俯视航拍视角）。红棕色地砖上，大头站在中间，仰起头环顾上方寻找投掷来源。"
+    },
+    {
+      "t": "83.5",
+      "type": "sound",
+      "text": "上方传来男人的叫喊声：“Hey!”"
+    },
+    {
+      "t": "84.5",
+      "type": "shot",
+      "text": "切极低角度仰拍。红砖楼房顶边沿探出一个穿卡其色连帽衫的年轻人身形。"
+    },
+    {
+      "t": "85.8",
+      "type": "dialogue",
+      "text": "帮个忙呗 / Little help?",
+      "who": "穿连帽衫男子"
+    },
+    {
+      "t": "86.8",
+      "type": "shot",
+      "text": "切中景平视。大头手里掂着球，仰着脖子向上回应。",
+      "who": "大头"
+    },
+    {
+      "t": "87.0",
+      "type": "dialogue",
+      "text": "好吧 / Oh. OK.",
+      "who": "大头"
+    },
+    {
+      "t": "88.5",
+      "type": "shot",
+      "text": "切大楼全景远景。大头在底层右侧小小的身影奋力向上投掷小球，球只飞了一层楼高就掉落下来。",
+      "who": "大头"
+    },
+    {
+      "t": "92.0",
+      "type": "sound",
+      "text": "小球在远处地面弹跳的哒哒声。"
+    },
+    {
+      "t": "93.5",
+      "type": "shot",
+      "text": "切过肩中景。两个女员工坐在户外野餐桌前看笔记本电脑，大头在后方低头走过玻璃门前寻找落球。"
+    },
+    {
+      "t": "95.5",
+      "type": "shot",
+      "text": "切中景。大头在垃圾桶旁停住，再次弯腰捡起小球，然后转身拉开玻璃门走入大楼内部。"
+    },
+    {
+      "t": "100.8",
+      "type": "shot",
+      "text": "切天台门角。前景坐着一个穿卡其色连帽衫男子的后肩，背景红砖墙处的铁门被推开，大头探头走出来。"
+    },
+    {
+      "t": "104.5",
+      "type": "shot",
+      "text": "切天台全景。天台布置着遮阳棚、烧烤炉、几张折叠椅和办公转椅，四个年轻男子悠闲散坐，周围散落着空啤酒瓶和笔记本电脑。"
+    },
+    {
+      "t": "106.8",
+      "type": "shot",
+      "text": "切回天台门前中景。大头手里攥着彩色球走向前，穿连帽衫男子从一侧迎上前来。"
+    },
+    {
+      "t": "107.5",
+      "type": "dialogue",
+      "text": "给你 / Here you go.",
+      "who": "大头"
+    },
+    {
+      "t": "108.5",
+      "type": "dialogue",
+      "text": "谢了  伙计 / Thanks, man.",
+      "who": "穿连帽衫男子"
+    },
+    {
+      "t": "109.0",
+      "type": "shot",
+      "text": "切两人近景过肩。大头把球递到对方手中，右手按了按自己右肩关节处。",
+      "who": "大头"
+    },
+    {
+      "t": "109.8",
+      "type": "dialogue",
+      "text": "抱歉没扔上来  关节有炎症 / Sorry about the throw. Bursitis.",
+      "who": "大头"
+    },
+    {
+      "t": "112.5",
+      "type": "shot",
+      "text": "切天台全景。大头和穿连帽衫男子站在左侧，右侧另外三名男子坐在椅子上，神态闲散。"
+    },
+    {
+      "t": "113.2",
+      "type": "dialogue",
+      "text": "你们在这儿开会吗 / Uh, so, you guys having a meeting up here?",
+      "who": "大头"
+    },
+    {
+      "t": "116.5",
+      "type": "sound",
+      "text": "坐着的三个男子同时轻笑出声。"
+    },
+    {
+      "t": "118.2",
+      "type": "shot",
+      "text": "切穿连帽衫男子单人近景。他低头搓着球，脸上露出灿烂而含蓄的笑容。"
+    },
+    {
+      "t": "119.0",
+      "type": "dialogue",
+      "text": "不  不是 / No. Not exactly.",
+      "who": "穿连帽衫男子"
+    }
+  ],
+  "roster": [
+    {
+      "label": "理查德",
+      "look": "卷发瘦削程序员，身上裹白色床单改装的托加袍"
+    },
+    {
+      "label": "艾利希",
+      "look": "微胖络腮胡，身穿黑色高领套头毛衣"
+    },
+    {
+      "label": "大头",
+      "look": "留棕色微卷及颈短发，穿红灰拼色插肩长袖T恤和工装裤，戴Hooli胸卡"
+    },
+    {
+      "label": "穿连帽衫男子",
+      "look": "红发或浅金短发年轻男子，穿卡其棕色连帽卫衣、军绿色长裤"
+    },
+    {
+      "label": "佛罗·里达",
+      "look": "光头健硕黑人说唱歌手，戴黑超墨镜，身穿黑色燕尾西装"
+    }
+  ]
+}

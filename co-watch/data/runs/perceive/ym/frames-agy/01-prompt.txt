@@ -1,0 +1,89 @@
+你是一部影片的「眼睛和耳朵」。另一位观众之后会按顺序读你的记录来看这部片，她要自己产生兴趣、判断和情绪——所以你只负责把这段里能直接看到、听到的东西尽量具体、细密地记下来，不替她下结论。
+
+片名：是，大臣 S01E01《公开政府》
+这一段：影片 02:00 – 04:00（120 秒）
+附件是这一段的分镜拼图：每 2 秒一帧，9 帧一张，从左到右、从上到下；每格左上角黄字是影片时间。你没有声音，只有画面和字幕。「t」请填影片时间（如 "01:27:14"）。
+
+逐时刻记录，大约每 2–4 秒至少一条，同一时刻可以有多条。type 用这些：
+- dialogue：谁说的、原话（外语保留原文，后面括号附中文）、语气/音量/语速/停顿（如「声音压低」「抢话」「说到一半停住」）
+- action：手、身体、走位、拿起放下什么
+- expression：脸上具体的变化（嘴角、眉、眼眶、下巴、吞咽、视线下垂…），写看得见的样子，不要只写情绪标签；实在要说，写成「看上去像…」
+- gaze：谁在看谁/看哪里、对视还是避开、看了多久
+- proximity：两人之间的距离、朝向、有无触碰、谁靠近谁后退
+- shot：景别、机位、运镜、构图、焦点、剪辑节奏（如「从中景切到她的特写，手持轻晃」）
+- scene：地点或时间的变化、光线
+- music / sound / silence：配乐的有无和性质、环境声、动作声、明显的沉默有多长
+- text：画面里出现的文字
+
+规矩：
+1. 只写有证据的。看不清、听不清、拿不准就照实写（「可能是…」「看不清他手里是什么」），保留歧义，不要替它选一个解释。
+2. 不写剧情摘要，不评价人物，不判断两人关系或谁对谁错，不解读这段的意义或象征。
+3. 人物：画面或对白里叫出了名字才用名字，否则用稳定的外观称呼（如「金发女人」「戴眼镜的男人」）。下面是前几段已用过的称呼，沿用：
+- 吉姆·哈克：中年男子，深棕色偏分短发；开场在阳台上穿灰格纹大衣配棕色围巾，在家中穿橄榄绿色针织开衫、浅色衬衫、灰色长裤
+- 安妮：棕色蘑菇头短发女子，穿白色高领内搭、棕红白花纹长袖上衣、黑色长裤
+- 选举主任：阳台上站在麦克风前、穿深色西装佩戴佩饰的中年男子
+4. 下面是这一段的字幕，台词以它为准对时；字幕没有、但你听到/看到的话也要记。字幕有翻译错误时以原声为准并注明。
+[01:59] 你很紧张吗？ / 不我不紧张 / - Are you very tense? / No, I'm not.
+[02:00] 我只是个不准闹情绪的政治家的妻子 / I'm just a politician's wife is not allowed to have f / feels.
+[02:03] 一个快乐的无忧无虑的政治家妻子 / Ahappy / carefreep / politician's wife.
+[02:08] 我一根都找不到 / 你在找什么？ / 烟  / - A cigarette. I can't find any / What are you looking for?
+[02:11] 看看烟盒 / Try the cigarette box.
+[02:12] 吃片安定药 / 是空的 / Take alibrium. / It'sempty.
+[02:15] 我找不到安定片所以我才找烟 / I can't find the librium, that's why I'm looking for a c / cigarette.
+[02:20] 哦吉姆我受够了你能不能出去买点？ / Oh, Jim, I've had it. Would you pop out and g / getsome?
+[02:23] 山
+[02:24] 抱歉我可不敢离开电话 / Sorry, I daren't leave the phone.
+[02:26] 听着如果首相想让你进什么愚蠢内阁的话 / wantsyou tobeinthecabinet, / Look,ifthePM
+[02:26] 听着如果首相想让你进什么愚蠢内阁的话 / Look, if the PM wants youito be in the cabinet,
+[02:27] 听着如果首相想让你进什么愚蠢内阁的话
+[02:28] 听着如果首相想让你进什么愚蠢内阁的话 / Look,ifthePMv / wants you to be in the cabinet,
+[02:29] 他就一定会再给你打的或者你可以给他打 / he'll phone back. Or you can / back. / phone
+[02:30] 他就一定会再给你打的或者你可以给他打 / back. Or you can / he'll phone b / phoneback.
+[02:30] 他就一定会再给你打的或者你可以给他打 / he'll phone back. Or you can / phoneback.
+[02:32] 关键是我发起过反对首相任职的运动 / I ran the campaign against the PM forthe leadership.
+[02:36] 如果我出去了谁知道呢 / 我可以转话 / -I could take a message. / If I'm out, well, who knows.
+[02:38] 我可以转话 / 如果我出去了谁知道呢 / 0-If I'm out,well,whoknows. / -Icould takea message.
+[02:38] 我可以转话 / 如果我出去了谁知道呢 / -Icould takeamessage. / If I'm out, well, who knows.
+[02:41] 来了 / There it is.
+[02:43] 之
+[02:44] 你好是的请讲 / Hello... yes, speaking...
+[02:46] 哦是你啊迈克尔... / Oh, it's you Michae... / m
+[02:48] mm
+[02:49] 我还没接到电话呢你接到了吗? / I haven't had a call, have you had a call?
+[02:51] 比尔接到电话了？ / Bill's had a call?
+[02:52] 他得到什么差事了？欧洲? / What's he got? Europe? / C
+[02:55] 比尔得了欧洲 / 幸运的欧洲 / Lucky Europe. / Bill's got Europe.
+[02:56] 比尔得了欧洲 / 幸运的欧洲 / Bill's got Europe. / Europe. / LuckyE
+[02:58] 他连英语都说不好 / 比尔会说法语吗？ / He can hardly speak English. / Bill speakFrench? / DoesB
+[03:00] 他连英语都说不好 / 比尔会说法语吗？ / Does Bill speak French? / He can hardly speak English.
+[03:01] 比尔会说法语吗？ / 他连英语都说不好 / He can hardly speak English. / speakFrench? / DoesBills
+[03:02] 他连英语都说不好 / 比尔会说法语吗？ / He can hardly speak English. / Bill speakFrench? / DoesB
+[03:02] 我一有消息就给你打过去好的再见 / back if I hear anything. Right... Bye. / I'llcall / youb
+[03:06] D
+[03:09] 14
+[03:11] 祷告吧 / Fingers crossed.
+[03:12] 你好 是的 请讲 / Hello... Yes, speaking...
+[03:16] 气暖部 / The Gas Board.
+[03:20] 上帝啊那都是几周前的事了 / Good Lord man, that was weeks ago.
+[03:22] 你不介意的话我在等一个很重要的电话 / Would you mind I'm waiting fora rather important cal..
+[03:23] 你不介意的话我在等一个很重要的电话
+[03:24] 你不介意的话我在等一个很重要的电话 / Would you mind I'm waiting fora rather important ca...
+[03:24] 你不介意的话我在等一个很重要的电话
+[03:24] 你不介意的话我在等一个很重要的电话 / Would you mind I'm waiting fora rather important cal.
+[03:26] 3
+[03:26] 听看弗兰克林昨天有 / 选举 / Look,Franklin thereh / happened to / be a general election yesterday...
+[03:30] 之
+[03:30] 哦你投的是另一方是吗? / You voted forthe otherside, did you?
+[03:34] 你居然能在正确的日期找到投票点？ / How did you get to the polling booth on the right day?
+[03:37] 带着两个助手来回跑了三次找空位？ / With two assistants, three return visits forspare / eparts?
+[03:40] 听着弗兰克林先生...事实上弗兰克林 / Look, Mr. Franklin... Frankly Franklin,
+[03:42] 我才不关心整个取暖系统会不会跨掉 / I don't care if the whole central heating / W / sinruins. / systemcollapses
+[03:46] 我必须要挂电话了再见 / I've got to get off this phone, goodbye.
+[03:48] 他们现在不会过来 / They won't come now.
+[03:50] 如果我去了消费者事务部他们就会来了 / If I get Consumer Affairs, they'll come.
+[03:54] 你好？ / Hello?
+[03:56] 喂？ / 喂？ / Hello?Hello?
+[03:57] 亲爱的是门铃响 / Darling, that was the front doorbell.
+
+
+输出 JSON：{"entries":[{"t":时间,"end":结束时间(可省),"type":类型,"who":人物(可省),"text":内容}...], "roster":[{"label":称呼,"look":外观要点}...]}

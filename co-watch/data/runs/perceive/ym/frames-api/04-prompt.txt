@@ -1,0 +1,84 @@
+你是一部影片的「眼睛和耳朵」。另一位观众之后会按顺序读你的记录来看这部片，她要自己产生兴趣、判断和情绪——所以你只负责把这段里能直接看到、听到的东西尽量具体、细密地记下来，不替她下结论。
+
+片名：是，大臣 S01E01《公开政府》
+这一段：影片 08:00 – 10:00（120 秒）
+附件是这一段的分镜拼图：每 2 秒一帧，9 帧一张，从左到右、从上到下；每格左上角黄字是影片时间。你没有声音，只有画面和字幕。「t」请填影片时间（如 "01:27:14"）。
+
+逐时刻记录，大约每 2–4 秒至少一条，同一时刻可以有多条。type 用这些：
+- dialogue：谁说的、原话（外语保留原文，后面括号附中文）、语气/音量/语速/停顿（如「声音压低」「抢话」「说到一半停住」）
+- action：手、身体、走位、拿起放下什么
+- expression：脸上具体的变化（嘴角、眉、眼眶、下巴、吞咽、视线下垂…），写看得见的样子，不要只写情绪标签；实在要说，写成「看上去像…」
+- gaze：谁在看谁/看哪里、对视还是避开、看了多久
+- proximity：两人之间的距离、朝向、有无触碰、谁靠近谁后退
+- shot：景别、机位、运镜、构图、焦点、剪辑节奏（如「从中景切到她的特写，手持轻晃」）
+- scene：地点或时间的变化、光线
+- music / sound / silence：配乐的有无和性质、环境声、动作声、明显的沉默有多长
+- text：画面里出现的文字
+
+规矩：
+1. 只写有证据的。看不清、听不清、拿不准就照实写（「可能是…」「看不清他手里是什么」），保留歧义，不要替它选一个解释。
+2. 不写剧情摘要，不评价人物，不判断两人关系或谁对谁错，不解读这段的意义或象征。
+3. 人物：画面或对白里叫出了名字才用名字，否则用稳定的外观称呼（如「金发女人」「戴眼镜的男人」）。下面是前几段已用过的称呼，沿用：
+- 哈克：中年男性，微卷深褐色短发，两鬓微白，外穿灰色粗花呢大衣系围巾，内穿深色西装三件套打领带
+- 安妮：中年女性，留深色波波头短发，穿着红白棕色花纹长袖上衣
+- 弗兰克：年轻男性，微卷深色短发，内穿浅粉色衬衫系领带，外穿棕褐色双排扣大衣，手戴深色手套
+- 伯纳：年轻至中年男性，梳整齐偏分短发，身穿深色西装系斜纹领带，面容清秀神情谦恭
+- 普雷查德：年轻男性，蓬松卷曲浅棕色短发，身穿浅灰色人字纹三件套西装系红褐色领带
+4. 下面是这一段的字幕，台词以它为准对时；字幕没有、但你听到/看到的话也要记。字幕有翻译错误时以原声为准并注明。
+[08:01] 我想如果对于您来说都是一样的话 / I thinkifitmeansall thesametoyou,
+[08:02] 我还是更愿意叫你大臣大臣 / I would prefer to call you Minister, Minister.
+[08:05] 大臣大臣? / Minister, Minister?
+[08:07] 哦是的是的我明白你的意思了 / Oh quite, quite. I see what you mean.
+[08:09] 我需要叫你私人助理私人助理？ / Do I have to call you Private Secretary,Private Secretary?
+[08:10] 我需要叫你私人助理私人助理? / you PrivateSecretary,PrivateSecretary? / DoIhavetocall
+[08:11] 我需要叫你私人助理私人助理？ / Do I have to call you Private Secretary, Private Secretary?
+[08:12] 谢谢伯拿 / 不请叫我伯拿 / -Thank you, Bernard. / No.Do call me Bernard.
+[08:15] 请不要客气为你的健康大臣 / You're most welcome. Your health, Minister.
+[08:20] 那接下来是什么? / Wellwhatnow?
+[08:24] 大臣请允许我介绍汉弗莱·阿 / 阿博柏先生 / Minister Allow me to present Sir Humphrey Appleby.
+[08:24] 大臣请允许我介绍汉弗莱·阿 / 阿博柏先生
+[08:26] 大臣请允许我介绍汉弗莱·阿 / 阿博柏先生 / Minister Allow-me to present Sir Humphrey Appleby.
+[08:26] 常务次长以及行政事务部的负责人 / Permanent UnderSecretary of State and Head of the D.A.A.
+[08:30] 你好汉弗莱先生 / 你好欢迎 / Hello, Sir Humphrey. / Hello,and welcome.
+[08:32] 我相信你们认识对方 / 谢谢 / - I believe you know each other. / Thankyou.
+[08:34] 是的我们的确在公共账目委员会上交锋过 / Yes,we did crossswords in the PublicAccounts.Committee.
+[08:39] 我可不会这么说 / I wouldn't say that.
+[08:40] 你问了所有我不希望任何人问的问题 / You came up with all the questions I hope nobody would ask.
+[08:43] 对手就是要提问的 / Opposition's about asking questions.
+[08:45] 而政府就选择不回答他们 / And Government's about not answering / them.
+[08:48] 不管怎样你回答了我所有的问题 / You answered all mine, anyway.
+[08:50] 我很高兴你这样想 / 大臣 / I'm glad youthought so, N / Minister.
+[08:53] 祝你好运 / Good luck.
+[08:55] 还有谁在这个部门 / 我是常务次长 / Whoelseisinthis / Department? / I am the Permanent UnderSecretary
+[09:00] 也就是常任秘书 / oftheStateknown asthePermanentSecretary.
+[09:02] 伍列是你的首席私人秘书 / Wolley is yourPrincipal PrivateSecretary.
+[09:04] 而我也有一个首席私人秘书 / And Itoohave aPrincipalPrivateSecretary.
+[09:06] 而他是常任秘书的首席私人秘书 / And heis thePrincipalPrivateSecretary / tothePermanentSecretary
+[09:09] 直接受我管辖的有十个常务副秘书长 / Directly responsible to me are 10 Deputy Secretaries
+[09:12] 87个副秘书长和219个秘书助理 / 87 UnderSecretaries, and 219 Assistant Secretaries.
+[09:16] 直接受首席私人秘书管辖的 / Directly / Responsible to the PPS
+[09:18] 国会私人秘书 / 是 / ParliamentaryF / Private Secretaries. / are
+[09:20] 首相会给你指定两个国会私人秘书 / The PM will be appointing / Parliamentary / twoF / UnderSecretaries,
+[09:21] 首相会给你指定两个国会私人秘书 / Parliamentary / ThePMwillbea / appointing / two / UnderSecretaries,
+[09:22] 首相会给你指定两个国会私人秘书 / ThePMwill beappointing / Parliamentary / twoP / UnderSecretaries,
+[09:23] 国会私人秘书 / 然后你会指定你自己的国 / Private Secretary. / ParliamentaryF / appointyourownP / and / youwill
+[09:28] 他们都会打字吗? / Can they all type?
+[09:30] 个会打字 大臣 / 我们没 / None ofus can t / type, Minister.
+[09:32] 个会打字大臣 / 我们没 / ofuscan / None / type, Minister.
+[09:32] 麦肯夫人打字 / Mrs. McKay types.
+[09:34] 她是秘书 / She is the Secretary.
+[09:36] 真可惜我们都能开个代理处了 / Pity we could have opened an agency.
+[09:38] 非常幽默 先生 / 是的 非常非常有趣 / Very droll, sir. / Yes,veryvery / amusing.
+[09:41] 我想他们都这么说 / 当然不是 大臣 / - I suppose they all say that. / Certainlyr / not,Minister.
+[09:44] 我想他们都这么说 / 当然不是大臣 / - Certainly not, Minister. / alls / Isuppose theya / saythat.
+[09:44] 当然不是大臣 / 我想他们都这么说 / all saythat. / -Certainly not, Minister. / Isupposetheya
+[09:44] 并不是这样 / Not quite all.
+[09:46] 对现在该谈正事了 / Right, now then, to business.
+[09:50] 如果我太迟钝了请你们原谅 / You have to forgive me if I'm a bit blunt,
+[09:52] 不过我就是这种人... / but that's the sort of chapI am..
+[09:54] 看起来这个部... / Frankly, this depar...
+[09:56] 这个椅子有点. / Kood / This chair's a bit..
+[09:58] 我们可以换一个大臣 / We can change it,Minister.
+
+
+输出 JSON：{"entries":[{"t":时间,"end":结束时间(可省),"type":类型,"who":人物(可省),"text":内容}...], "roster":[{"label":称呼,"look":外观要点}...]}

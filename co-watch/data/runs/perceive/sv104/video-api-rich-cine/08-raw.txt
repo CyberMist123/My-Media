@@ -1,0 +1,429 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "中景，镜头对准理查德，他坐在室内沙发扶手边缘，背景有窗户，右侧前景虚化露出贾里德的身侧。"
+    },
+    {
+      "t": "0.1",
+      "type": "dialogue",
+      "text": "Really? I... Wow. OK.（真的？我……哇，好吧。）",
+      "who": "理查德"
+    },
+    {
+      "t": "0.8",
+      "type": "expression",
+      "text": "理查德眉毛扬起，嘴唇微张，随后低下头叹出一口气，神情放松下来。",
+      "who": "理查德"
+    },
+    {
+      "t": "5.0",
+      "type": "dialogue",
+      "text": "That is a relief, Jared. Thanks.（松了口气，贾里德。谢谢。）",
+      "who": "理查德"
+    },
+    {
+      "t": "6.8",
+      "type": "shot",
+      "text": "反打中景，贾里德站在石砌壁炉旁，左侧前景是理查德的后脑勺。"
+    },
+    {
+      "t": "7.0",
+      "type": "gaze",
+      "text": "贾里德低头注视理查德，神情平静温和。",
+      "who": "贾里德"
+    },
+    {
+      "t": "9.0",
+      "type": "shot",
+      "text": "切回理查德单人正打中景。"
+    },
+    {
+      "t": "9.5",
+      "type": "dialogue",
+      "text": "I'm... I'm glad you're around.（幸亏有你在。）",
+      "who": "理查德"
+    },
+    {
+      "t": "12.0",
+      "type": "shot",
+      "text": "切回贾里德中景。"
+    },
+    {
+      "t": "12.5",
+      "type": "dialogue",
+      "text": "Well, keep that in mind for future parties.（再有派对时别忘了我就好。）",
+      "who": "贾里德"
+    },
+    {
+      "t": "15.8",
+      "type": "shot",
+      "text": "全景，大厅内部，理查德坐在左侧沙发，贾里德立于右侧壁炉旁，阳光从正中门洞射入。"
+    },
+    {
+      "t": "17.0",
+      "type": "dialogue",
+      "text": "Honestly, sometimes we forget you're here.（说实话，有时我们会忘了你的存在。）",
+      "who": "理查德"
+    },
+    {
+      "t": "19.5",
+      "type": "shot",
+      "text": "切近景，理查德仰头看向贾里德。"
+    },
+    {
+      "t": "20.2",
+      "type": "sound",
+      "text": "画外传来埃利希的大声呼喊。"
+    },
+    {
+      "t": "20.5",
+      "type": "dialogue",
+      "text": "You guys, company photo time out back. Let's go!（大伙儿，去后院拍公司合照了。快来！）",
+      "who": "埃利希"
+    },
+    {
+      "t": "21.5",
+      "type": "shot",
+      "text": "中景，理查德与贾里德转身朝门外看去。"
+    },
+    {
+      "t": "23.0",
+      "type": "shot",
+      "text": "室外泳池边全景过肩镜头。前景是埃利希身穿棕色灯芯绒西装的背影，中景吉尔弗约尔与迪尼希正沿泳池走来。"
+    },
+    {
+      "t": "23.5",
+      "type": "dialogue",
+      "text": "Uh, Gilfoyle, OK, off to the center a little bit. Like your personality. No, no, no, no.（吉尔弗约尔，往中间挪一点点。就像你的个性。不不不。）",
+      "who": "埃利希"
+    },
+    {
+      "t": "26.8",
+      "type": "shot",
+      "text": "反打中景，埃利希立在三脚架相机旁，一边调整闪光灯一边用手指示意。"
+    },
+    {
+      "t": "28.0",
+      "type": "dialogue",
+      "text": "Dinesh, leave it unbuttoned. We want you to look like shit. Makes for a better \"before\" photo.（迪尼希，扣子解开。我们要你看起来邋遢点。这样'成名前'的照片效果更好。）",
+      "who": "埃利希"
+    },
+    {
+      "t": "32.0",
+      "type": "dialogue",
+      "text": "But you're wearing a jacket.（但你穿了西装外套。）",
+      "who": "迪尼希"
+    },
+    {
+      "t": "34.0",
+      "type": "dialogue",
+      "text": "Yeah, because I'm the genius marketer. I'm not a code freak like you guys.（对，因为我是天才营销大师。我可不像你们是代码怪胎。）",
+      "who": "埃利希"
+    },
+    {
+      "t": "36.0",
+      "type": "shot",
+      "text": "后门推开，贾里德和理查德先后快步走出来。"
+    },
+    {
+      "t": "38.0",
+      "type": "dialogue",
+      "text": "Besides, I'm wearing sandals so I am iconoclasting a little bit.（而且我穿了凉鞋，所以还是有点反传统的。）",
+      "who": "埃利希"
+    },
+    {
+      "t": "42.0",
+      "type": "shot",
+      "text": "埃利希操作相机的近景特写。"
+    },
+    {
+      "t": "42.5",
+      "type": "dialogue",
+      "text": "Oh, good. Jared. Ugh. What the fuck is with that vest?（哦太好了，贾里德。呃，你穿的那是什么鬼马甲？）",
+      "who": "埃利希"
+    },
+    {
+      "t": "43.0",
+      "type": "shot",
+      "text": "贾里德和理查德走入院中，贾里德有些局促地停下脚步。"
+    },
+    {
+      "t": "45.0",
+      "type": "shot",
+      "text": "全景，众人聚集在泳池边。埃利希伸手引导贾里德站位。"
+    },
+    {
+      "t": "46.0",
+      "type": "dialogue",
+      "text": "Right over here. As if you're sort of a late addition that may not stick around for the entire duration of the company.（站这边。搞得好像你是后期补充进来的，可能在公司待不长一样。）",
+      "who": "埃利希"
+    },
+    {
+      "t": "51.5",
+      "type": "dialogue",
+      "text": "And then, Richard. There you go. The man of the hour.（然后理查德，来，今晚的风云人物。）",
+      "who": "埃利希"
+    },
+    {
+      "t": "53.0",
+      "type": "shot",
+      "text": "跟摇镜头，理查德走到迪尼希旁边站好。"
+    },
+    {
+      "t": "54.0",
+      "type": "shot",
+      "text": "中景，埃利希走到吉尔弗约尔身旁并肩站立面向镜头。"
+    },
+    {
+      "t": "54.5",
+      "type": "dialogue",
+      "text": "OK. We'll take a few like this, and then... just Richard and I.（好，我们先这样拍几张，然后……就理查德和我单独拍。）",
+      "who": "埃利希"
+    },
+    {
+      "t": "59.8",
+      "type": "shot",
+      "text": "切至理查德近景，他侧脸看向埃利希，眼神犹豫。"
+    },
+    {
+      "t": "60.0",
+      "type": "dialogue",
+      "text": "Because at the end of the day, people only want to see a picture of the board members.（因为到头来，人们只想看董事会成员的照片。）",
+      "who": "埃利希"
+    },
+    {
+      "t": "62.0",
+      "type": "shot",
+      "text": "埃利希近景，满脸自信地望着镜头方向。"
+    },
+    {
+      "t": "65.5",
+      "type": "shot",
+      "text": "切回理查德近景，他眨了眨眼，神情尴尬局促。"
+    },
+    {
+      "t": "66.0",
+      "type": "dialogue",
+      "text": "It... Actually, it's, um... you're not gonna be a board member.（这个……其实……呃……你不会成为董事会成员的。）",
+      "who": "理查德"
+    },
+    {
+      "t": "71.5",
+      "type": "shot",
+      "text": "模拟相机电子取景器画面，五人并排站立在泳池前，底部显示参数数值。"
+    },
+    {
+      "t": "72.0",
+      "type": "dialogue",
+      "text": "What?（什么？）",
+      "who": "埃利希"
+    },
+    {
+      "t": "74.5",
+      "type": "sound",
+      "text": "相机快门咔嚓一声，伴随强烈的闪光灯白光亮起。"
+    },
+    {
+      "t": "75.5",
+      "type": "scene",
+      "text": "场景切换至Hooli大楼屋顶露台，晴朗白昼，五人围坐在各色办公椅上。"
+    },
+    {
+      "t": "76.0",
+      "type": "shot",
+      "text": "全景，黑发中分微胖男子靠坐正中，大头背对镜头偏左，其余几人散坐在周围。"
+    },
+    {
+      "t": "76.5",
+      "type": "dialogue",
+      "text": "I'm in year three of a five year deal and, Matt, you got what, like three years left?（我的五年合同刚到第三年。马特，你还剩什么，三年左右？）",
+      "who": "黑发中分微胖男子"
+    },
+    {
+      "t": "80.0",
+      "type": "shot",
+      "text": "中景，穿连帽衫男子歪靠在椅子上摆弄手中的魔方。"
+    },
+    {
+      "t": "80.5",
+      "type": "dialogue",
+      "text": "Yeah.（对。）",
+      "who": "穿连帽衫男子"
+    },
+    {
+      "t": "81.0",
+      "type": "shot",
+      "text": "中景，大头转过身，微蹙着眉听着。"
+    },
+    {
+      "t": "81.5",
+      "type": "dialogue",
+      "text": "We all got acquired by Hooli, when we didn't work out, none of us got reassigned.（我们都是被Hooli收购的，当我们没派上用场时，谁也没被重新分配。）",
+      "who": "大头"
+    },
+    {
+      "t": "83.0",
+      "type": "shot",
+      "text": "中景，黑发中分微胖男子手里握着一罐易拉罐饮料，边说边摊手。"
+    },
+    {
+      "t": "84.5",
+      "type": "shot",
+      "text": "穿浅色夹克男子靠坐着喝啤酒，旁边坐着腿翘在椅上的蓝笔记本电脑男子。"
+    },
+    {
+      "t": "86.0",
+      "type": "dialogue",
+      "text": "Because Gavin believes in this Japanese form of management where not being assigned is the most shameful outcome.（因为盖文笃信日式管理模式，在那里没活干就是最丢脸的结局。）",
+      "who": "黑发中分微胖男子"
+    },
+    {
+      "t": "92.5",
+      "type": "shot",
+      "text": "穿浅色夹克男子喝了一口啤酒，与旁人发出轻微笑声。"
+    },
+    {
+      "t": "95.0",
+      "type": "shot",
+      "text": "近景，穿连帽衫男子嘴角微挑笑了一下，继续玩魔方。"
+    },
+    {
+      "t": "96.0",
+      "type": "shot",
+      "text": "近景，大头双手搭在椅臂上，眼神游离发愣。"
+    },
+    {
+      "t": "96.5",
+      "type": "dialogue",
+      "text": "Yeah, it does feel uncomfortable.（嗯，确实感觉挺别扭的。）",
+      "who": "大头"
+    },
+    {
+      "t": "98.0",
+      "type": "shot",
+      "text": "过大头肩膀拍穿连帽衫男子的中景。"
+    },
+    {
+      "t": "98.5",
+      "type": "dialogue",
+      "text": "Nah. Give it a week or two, you'll get, like, numb to it.（哪有。过上一两周，你就会彻底麻木了。）",
+      "who": "穿连帽衫男子"
+    },
+    {
+      "t": "100.5",
+      "type": "shot",
+      "text": "切回大头特写。"
+    },
+    {
+      "t": "101.0",
+      "type": "dialogue",
+      "text": "Well, why are you guys still coming in?（那你们为什么还天天来上班？）",
+      "who": "大头"
+    },
+    {
+      "t": "102.0",
+      "type": "shot",
+      "text": "切至黑发中分微胖男子中景。"
+    },
+    {
+      "t": "102.5",
+      "type": "dialogue",
+      "text": "Rest and vest.（歇着等期权兑现。）",
+      "who": "黑发中分微胖男子"
+    },
+    {
+      "t": "104.0",
+      "type": "shot",
+      "text": "大头若有所思地眨眼点头，手在空中虚比划。"
+    },
+    {
+      "t": "104.5",
+      "type": "dialogue",
+      "text": "Oh... Because in order to fully vest your options, you've gotta wait until your contracts are up. I get it.（噢……因为为了期权全额兑现，你们得一直熬到合同结束。我懂了。）",
+      "who": "大头"
+    },
+    {
+      "t": "111.5",
+      "type": "shot",
+      "text": "穿连帽衫男子侧头看着大头嗤笑了一声。"
+    },
+    {
+      "t": "112.0",
+      "type": "dialogue",
+      "text": "You catch on slow. You'll fit right in here.（你开窍真慢。你很适合呆这儿。）",
+      "who": "穿连帽衫男子"
+    },
+    {
+      "t": "114.0",
+      "type": "shot",
+      "text": "全景远景，五人围坐在屋顶边缘平台。"
+    },
+    {
+      "t": "114.5",
+      "type": "dialogue",
+      "text": "Lunch? Arby's on El Camino? I'll drive.（午饭？去埃尔卡米诺路的阿贝店？我开车。）",
+      "who": "黑发中分微胖男子"
+    },
+    {
+      "t": "115.5",
+      "type": "action",
+      "text": "黑发中分微胖男子站起身准备离开。"
+    },
+    {
+      "t": "117.0",
+      "type": "shot",
+      "text": "穿连帽衫男子也慢吞吞站起来收起魔方。"
+    },
+    {
+      "t": "118.0",
+      "type": "dialogue",
+      "text": "No, let's walk. It'll take longer.（别，走着去吧。走着花的时间长。）",
+      "who": "穿连帽衫男子"
+    },
+    {
+      "t": "119.5",
+      "type": "shot",
+      "text": "切至大头单人特写，他呆呆望着两人站起的身影。"
+    }
+  ],
+  "roster": [
+    {
+      "label": "理查德",
+      "look": "卷发瘦削程序员，身穿深蓝色长袖衬衫、卡其色长裤"
+    },
+    {
+      "label": "贾里德",
+      "look": "高瘦白人男子，留整齐偏分深发，穿墨绿色抓绒马甲与蓝绿细格纹衬衫"
+    },
+    {
+      "label": "埃利希",
+      "look": "卷曲长发配落腮胡，身穿棕色灯芯绒西装外套、黑色高领内搭、蓝色牛仔裤"
+    },
+    {
+      "label": "吉尔弗约尔",
+      "look": "留及肩棕发、戴黑框眼镜与络腮胡，身穿黑灰格子长袖衬衫"
+    },
+    {
+      "label": "迪尼希",
+      "look": "南亚裔面孔程序员，黑色短发，身穿红粉白条纹翻领针织衫"
+    },
+    {
+      "label": "大头",
+      "look": "留棕色微卷及颈短发，穿红灰拼色插肩长袖T恤和工装裤，戴Hooli胸卡"
+    },
+    {
+      "label": "穿连帽衫男子",
+      "look": "浅棕短发年轻男子，穿卡其棕色连帽卫衣，手里摆弄三阶魔方"
+    },
+    {
+      "label": "黑发中分微胖男子",
+      "look": "黑色中分厚刘海发型，穿米灰色拉链外套、牛仔裤，靠坐在轮式办公椅上"
+    },
+    {
+      "label": "戴浅色夹克男子",
+      "look": "短棕发男子，穿浅卡其色连帽夹克与深色长裤，坐办公椅喝饮料"
+    }
+  ]
+}

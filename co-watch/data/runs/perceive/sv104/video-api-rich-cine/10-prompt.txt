@@ -1,0 +1,84 @@
+你是一部影片的「眼睛和耳朵」。另一位观众之后会按顺序读你的记录来看这部片，她要自己产生兴趣、判断和情绪——所以你只负责把这段里能直接看到、听到的东西尽量具体、细密地记下来，不替她下结论。
+
+片名：硅谷 S01E04《诚信义务》（Fiduciary Duties）
+这一段：影片 20:00 – 22:00（120 秒）
+附件是这一段的低清视频（含原声）。视频内 0 秒 = 影片 20:00。「t」请填视频内的秒数（数字，如 "37.5"），我会换算。
+
+逐时刻记录，大约每 2–4 秒至少一条，同一时刻可以有多条。type 用这些：
+- dialogue：谁说的、原话（外语保留原文，后面括号附中文）、语气/音量/语速/停顿（如「声音压低」「抢话」「说到一半停住」）
+- action：手、身体、走位、拿起放下什么
+- expression：脸上具体的变化（嘴角、眉、眼眶、下巴、吞咽、视线下垂…），写看得见的样子，不要只写情绪标签；实在要说，写成「看上去像…」
+- gaze：谁在看谁/看哪里、对视还是避开、看了多久
+- proximity：两人之间的距离、朝向、有无触碰、谁靠近谁后退
+- shot：景别、机位、运镜、构图、焦点、剪辑节奏（如「从中景切到她的特写，手持轻晃」）
+- scene：地点或时间的变化、光线
+- music / sound / silence：配乐的有无和性质、环境声、动作声、明显的沉默有多长
+- text：画面里出现的文字
+
+规矩：
+1. 只写有证据的。看不清、听不清、拿不准就照实写（「可能是…」「看不清他手里是什么」），保留歧义，不要替它选一个解释。
+2. 不写剧情摘要，不评价人物，不判断两人关系或谁对谁错，不解读这段的意义或象征。
+3. 人物：画面或对白里叫出了名字才用名字，否则用稳定的外观称呼（如「金发女人」「戴眼镜的男人」）。下面是前几段已用过的称呼，沿用：
+- 理查德：卷发瘦削程序员，身穿深蓝色长袖衬衫/浅绿色针织毛衣搭格子衬衫、卡其色长裤
+- 贾里德：高瘦白人男子，留整齐偏分深发，穿墨绿色抓绒马甲/浅蓝色衬衫
+- 埃利希：卷曲长发配落腮胡，身穿棕色灯芯绒西装外套、黑色高领内搭，后换为黑色针织开衫与彩色印花T恤
+- 吉尔弗约尔：留及肩棕发、戴黑框眼镜与络腮胡，身穿黑灰格子长袖衬衫
+- 迪尼希：南亚裔面孔程序员，黑色短发，身穿红粉白条纹翻领针织衫
+- 大头：留棕色微卷及颈短发，穿红灰拼色插肩长袖T恤和工装裤，戴Hooli胸卡
+- 戴浅色夹克男子：短棕发男子，穿浅卡其色连帽夹克与深色长裤
+- 尤根：金发年轻男子，身穿黑白横条纹T恤和浅灰色拉链夹克
+4. 下面是这一段的字幕，台词以它为准对时；字幕没有、但你听到/看到的话也要记。字幕有翻译错误时以原声为准并注明。
+[20:00] 让我带你看看房间 / Let me show you the room I'm offering.
+[20:02] 他的一些员工还住在这儿 / Some of his stuff is still in there,
+[20:03] 但如我所说  他们很快就会搬走 / but, as I mentioned, it will soon be gone.
+[20:06] 等他的公司一败涂地之后 / Once his company cakes its pants.
+[20:10] 没关系  深呼吸一下 / It's OK. Just take a breath.
+[20:12] 没关系  我很好  我们... / It's fine. I'm fine. Uh, we just...
+[20:14] 先把这个做完吧  再给我念一遍 / Let's get through this. OK, so, read this back to me.
+[20:16] -'魔笛手'的使命...  -伙计们 / - "Pied Piper's mission..." - Hey, guys.
+[20:18] 希望你们不要介意  前门没关 / Hope you don't mind, the front door was just open.
+[20:21] 大头  怎么了 / Hi, Big Head. What's up?
+[20:22] 没怎么  我只是闲了一天 / Honestly? Nothing. I've just been sitting around all day.
+[20:26] 没有事情做  感觉很奇怪 / Not working. It's weird, you know?
+[20:34] 你们怎么样了 / So, what's up with you guys?
+[20:36] 我们只是在... / We're just sort of...
+[20:38] 我们在准备和彼得·格里高利的重要会议 / We're getting ready for this big Peter Gregory meeting.
+[20:40] 我们...我们还有好多事情要做 / And we have... we have a lot of work to do, so...
+[20:44] 很好  太好了 / Cool. Very cool.
+[20:49] 你知道吗  理查德  讽刺的是 / You know, Richard, the irony
+[20:51] 如果你接受了那一千万 / is that if you had taken the ten million,
+[20:53] 你现在就能带着大把的钱逍遥自在 / you'd be kicking back with a ton of money right now
+[20:55] 而我在工作 / and I'd still be working.
+[20:56] 但你没有  所以现在是我无所事事 / But you didn't, obviously. And now I've got nothing to do,
+[21:00] 坐享收入  而你却忙的四脚朝天 / I'm rolling in it, and you're working your ass off.
+[21:05] 生活就是这么有意思 / Life's funny isn't it?
+[21:08] 你们想去阿贝家 / You guys want to walk to Arby's,
+[21:10] 吃点东西  踢会儿毽子吗 / maybe grab a bite, play a little hacky sack?
+[21:16] 好吧  我该回去工作了 / Yeah. I should probably get back to work, anyway.
+[21:19] 确切说也不算工作 / I mean, not work, exactly, I don't...
+[21:21] 我并没有事情做  我只是该回'互利'了 / I don't work. But, you know, just get back to Hooli.
+[21:26] 整天坐在那儿无所事事却有大笔收入 / Sit around all day and get paid a bunch of money to do nothing.
+[21:30] 感觉真奇怪 / Weird.
+[21:34] 准备好了吗 / You ready?
+[21:36] 知道自己要说什么吗  要先跟我练一下吗 / You know what you're going to say? You want to run it by me?
+[21:38] 不用  我能搞定  去他的埃利希 / No, no. I got this. Fuck Erlich.
+[21:41] 我拒绝了一千万美元就为了创建这个公司 / You know, I turned down ten million dollars to build this thing.
+[21:44] 你想要眼界  我就给你看看什么是眼界 / You want vision, I will show you fucking vision.
+[21:47] 我喜欢你愤怒的这一面 / I like this new angry side to you.
+[21:51] 呆在愤怒的人旁边会让我觉得放松 / Being around angry people relaxes me,
+[21:52] 因为我知道自己站在哪一边 / because I know where I stand.
+[21:56] 该死  我觉得好像有东西卡在我牙里了 / Oh, shoot. I think I got something stuck in my teeth.
+[21:58] 我得去洗手间看一下 / I'm just gonna go to the bathroom, check it out.
+[21:59] 马上就回来 / I'll be back in a sec.
+
+5. 密度要求（重要）：台词只是一部分。每个 10 秒窗口里，只要画面上有人脸，至少写一条 expression 和一条 gaze；
+   两人同框时写 proximity（距离、朝向、谁动了）；每次切镜写 shot；说话者以外的人在听时的反应（脸、手、身体）也要写；
+   配乐进出、环境声、超过 2 秒的停顿写 music/sound/silence。宁可多写具体细节，不要合并成概括句。
+6. 镜头语言（按镜头写，不按秒写）：每次切镜时写一条 shot，把这个镜头看得见的拍法写全——
+   景别与机位（俯仰、正侧、过肩）；构图（人在画面哪一侧、前景遮挡、门框窗框这类框中框、留白、两人同框还是被剪成各自的单人镜头）；
+   光（光源方向、明暗对比、谁的脸在暗处、色温冷暖、光线有没有变化）；焦点（谁实谁虚、焦点有没有转移）；
+   运镜（推拉摇移、手持晃动、固定不动）；剪辑（正反打的快慢、长时间不切、跳切）。镜头里没变的就别重复写。
+   声音设计并入 music/sound/silence：配乐何时进何时出、环境声的变化、静默多长。
+   只写看得见听得见的样子，不写它「象征」「暗示」「营造了什么氛围」——那是观众自己的事。
+
+输出 JSON：{"entries":[{"t":时间,"end":结束时间(可省),"type":类型,"who":人物(可省),"text":内容}...], "roster":[{"label":称呼,"look":外观要点}...]}

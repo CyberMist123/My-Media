@@ -1,0 +1,333 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "中景，舞台上彼得·格里高利穿金色胸甲戴桂冠，手持话筒，神情僵硬。"
+    },
+    {
+      "t": "0.1",
+      "type": "dialogue",
+      "text": "Thank you. I'm finished.（谢谢，我说完了。）",
+      "who": "彼得·格里高利"
+    },
+    {
+      "t": "1.5",
+      "type": "action",
+      "text": "彼得·格里高利转身下台，佛罗·里达上台准备接麦。",
+      "who": "彼得·格里高利"
+    },
+    {
+      "t": "3.0",
+      "type": "shot",
+      "text": "切到台下三人中景：吉尔弗约尔、丹尼什、理查德手拿酒杯，光线为派对霓虹暗光。"
+    },
+    {
+      "t": "3.2",
+      "type": "dialogue",
+      "text": "That was very abrupt.（结束得也太生硬了吧。）",
+      "who": "理查德"
+    },
+    {
+      "t": "5.5",
+      "type": "music",
+      "text": "佛罗·里达的说唱伴奏响起，鼓点强劲，舞台灯光闪烁。"
+    },
+    {
+      "t": "6.0",
+      "type": "shot",
+      "text": "全景，佛罗·里达在台上与伴舞女郎一同开始说唱表演，观众涌动欢呼。"
+    },
+    {
+      "t": "13.0",
+      "type": "shot",
+      "text": "切回台下三人中景，丹尼什面带微笑，理查德抿了一口酒。"
+    },
+    {
+      "t": "13.2",
+      "type": "dialogue",
+      "text": "So this is a rap concert?（所以这是个说唱音乐会？）",
+      "who": "吉尔弗约尔"
+    },
+    {
+      "t": "14.5",
+      "type": "dialogue",
+      "text": "Yep.（没错。）",
+      "who": "丹尼什"
+    },
+    {
+      "t": "16.0",
+      "type": "shot",
+      "text": "切舞台全景，人群中艾利希混入伴舞群中起舞。"
+    },
+    {
+      "t": "20.5",
+      "type": "shot",
+      "text": "三人中景，丹尼什突然抬手指向舞台前方，眼睛瞪大。",
+      "who": "丹尼什"
+    },
+    {
+      "t": "20.8",
+      "type": "dialogue",
+      "text": "Holy shit, look at Erlich!（我靠，快看埃利希！）",
+      "who": "丹尼什"
+    },
+    {
+      "t": "21.8",
+      "type": "shot",
+      "text": "舞台特写，艾利希身着白色托加长袍在伴舞女郎身边摆动双臂狂欢舞动。"
+    },
+    {
+      "t": "23.5",
+      "type": "shot",
+      "text": "切理查德近景，他微仰头看着舞台方向，神情混杂惊讶与困惑。"
+    },
+    {
+      "t": "23.8",
+      "type": "dialogue",
+      "text": "How the fuck did he get up there?（他特么是怎么跑上去的？）",
+      "who": "理查德"
+    },
+    {
+      "t": "25.0",
+      "type": "shot",
+      "text": "艾利希在台上和红发女郎亲密互动跳舞的中景。"
+    },
+    {
+      "t": "27.5",
+      "type": "shot",
+      "text": "切理查德侧面特写，他略显激动地挥手向吉尔弗约尔和丹尼什倾诉。"
+    },
+    {
+      "t": "28.0",
+      "type": "dialogue",
+      "text": "Man. See, that's what I wish I had.（看看人家，那才是我想要的。）",
+      "who": "理查德"
+    },
+    {
+      "t": "30.0",
+      "type": "dialogue",
+      "text": "It's like, I don't have any...（我觉得自己没……）",
+      "who": "理查德"
+    },
+    {
+      "t": "31.8",
+      "type": "dialogue",
+      "text": "Game.（没戏。）",
+      "who": "吉尔弗约尔"
+    },
+    {
+      "t": "32.5",
+      "type": "dialogue",
+      "text": "Game, yes! That's it.（没戏，就是这个！）",
+      "who": "理查德"
+    },
+    {
+      "t": "34.5",
+      "type": "dialogue",
+      "text": "You know, I always knew I was missing something and then someone explained to me the concept of game...（我总觉得自己缺点什么，后来有人跟我解释了‘有戏’的概念……）",
+      "who": "理查德"
+    },
+    {
+      "t": "39.0",
+      "type": "dialogue",
+      "text": "I remember very distinctly thinking, 'That's what I don't have. Game.'（我当时真切地意识到：‘我就是没有戏。’）",
+      "who": "理查德"
+    },
+    {
+      "t": "44.0",
+      "type": "action",
+      "text": "理查德说完仰头将杯中红酒一饮而尽。",
+      "who": "理查德"
+    },
+    {
+      "t": "46.0",
+      "type": "action",
+      "text": "一名穿希腊装的女子从旁边穿过，撞到理查德的手臂，酒洒了一身。"
+    },
+    {
+      "t": "47.0",
+      "type": "dialogue",
+      "text": "Sorry.（不好意思。）",
+      "who": "理查德"
+    },
+    {
+      "t": "49.5",
+      "type": "shot",
+      "text": "舞台上艾利希双手举起大笑跳舞的中景切回理查德继续猛灌杯底。"
+    },
+    {
+      "t": "54.5",
+      "type": "scene",
+      "text": "画面瞬间切至清晨卧室内，派对音乐戛然而止，转为单调刺耳的手机震动铃声。"
+    },
+    {
+      "t": "55.0",
+      "type": "shot",
+      "text": "俯拍特写，床单上的iPhone震动响铃，屏幕显示‘Unknown Caller’（未知来电）。"
+    },
+    {
+      "t": "57.0",
+      "type": "shot",
+      "text": "俯拍高架床铺，理查德裹在毯子里熟睡，被铃声惊扰后皱眉翻身。"
+    },
+    {
+      "t": "100.0",
+      "type": "shot",
+      "text": "远景，理查德的高架床及杂乱的房间全貌，阳光从窗外照入。"
+    },
+    {
+      "t": "103.0",
+      "type": "shot",
+      "text": "俯拍近景，理查德半裸上身裹着托加床单，伸手抓起床上的手机接听。"
+    },
+    {
+      "t": "107.0",
+      "type": "dialogue",
+      "text": "Hello?（喂？）",
+      "who": "理查德"
+    },
+    {
+      "t": "107.5",
+      "type": "scene",
+      "text": "切至明亮宽敞的现代办公室，办公桌后坐着一位戴围巾的男子正打座机电话。"
+    },
+    {
+      "t": "108.0",
+      "type": "dialogue",
+      "text": "What's up, Richie Rich? Great seeing you last night, buddy.（你好吗，土豪理奇？真高兴昨晚见到你了，兄弟。）"
+    },
+    {
+      "t": "111.0",
+      "type": "dialogue",
+      "text": "Just wanted you to know I had my associate draft up everything like we talked about and it is all good.（就是通知你我让同事按我们谈的起草好文件了，一切顺利。）"
+    },
+    {
+      "t": "116.0",
+      "type": "shot",
+      "text": "戴围巾男子的半身特写，他一边说话一边惬意地靠在皮椅上滑动桌上笔电。"
+    },
+    {
+      "t": "116.5",
+      "type": "dialogue",
+      "text": "Just emailed you the board consent which appoints your new board member. So just print it, sign it, get it to Gregory to sign and it is donezo.（刚发了任命新董事的决议，打印签字找格里高利签完就搞定了。）"
+    },
+    {
+      "t": "124.0",
+      "type": "shot",
+      "text": "切回理查德侧卧近景，他睡眼惺忪，眉头紧锁露出困惑神色。"
+    },
+    {
+      "t": "124.5",
+      "type": "dialogue",
+      "text": "Uh, new board member, what?（呃，什么新董事会成员？）",
+      "who": "理查德"
+    },
+    {
+      "t": "127.0",
+      "type": "shot",
+      "text": "切回办公室，戴围巾男子急忙起身拿包。",
+      "who": "戴围巾男子"
+    },
+    {
+      "t": "127.2",
+      "type": "dialogue",
+      "text": "It's in the PDF, you'll see. All right, homey, I gotta go. My enema guy is here.（都在PDF里你自己看。好了兄弟我得挂了，给我灌肠的师傅到了。）"
+    },
+    {
+      "t": "131.0",
+      "type": "dialogue",
+      "text": "Gary! Namaste!（加里！合十礼！）"
+    },
+    {
+      "t": "133.0",
+      "type": "shot",
+      "text": "切回理查德近景，他挂掉电话，坐起身点开手机查看邮件。"
+    },
+    {
+      "t": "137.0",
+      "type": "dialogue",
+      "text": "Pied Piper Incorporated amended board of directors: Richard Hendricks, Peter Gregory...（魔笛手公司变更董事会成员：理查德·亨德里克斯、彼得·格里高利……）",
+      "who": "理查德"
+    },
+    {
+      "t": "140.0",
+      "type": "shot",
+      "text": "过肩特写，理查德手机屏幕显示董事决议文档，文字清晰写着Erlich Bachman。"
+    },
+    {
+      "t": "142.5",
+      "type": "dialogue",
+      "text": "Erlich Bachman?（埃利希·巴赫曼？）",
+      "who": "理查德"
+    },
+    {
+      "t": "144.5",
+      "type": "dialogue",
+      "text": "Oh, my God.（我的天啊。）",
+      "who": "理查德"
+    },
+    {
+      "t": "147.5",
+      "type": "action",
+      "text": "房门被推开，大头端着餐盘探头走进来。"
+    },
+    {
+      "t": "148.5",
+      "type": "dialogue",
+      "text": "Is Sleeping Beauty awake? Yes, she is.（睡美人醒了吗？看来醒了。）",
+      "who": "大头"
+    },
+    {
+      "t": "151.0",
+      "type": "shot",
+      "text": "全景，大头端着托盘走向理查德的高架床。"
+    },
+    {
+      "t": "153.0",
+      "type": "dialogue",
+      "text": "Oh, boy. Here, I brought you something for your stomach.（我给你带了暖胃的东西。）",
+      "who": "大头"
+    },
+    {
+      "t": "157.0",
+      "type": "dialogue",
+      "text": "Be forewarned, the orange juice has vodka in it.（先提醒你，橙汁里加了伏特加。）",
+      "who": "大头"
+    }
+  ],
+  "roster": [
+    {
+      "label": "彼得·格里高利",
+      "look": "中年消瘦金发男子，头戴金色桂冠，穿罗马胸甲与紫披风"
+    },
+    {
+      "label": "佛罗·里达",
+      "look": "光头健硕黑人说唱歌手，戴黑超墨镜，身穿黑色燕尾西装"
+    },
+    {
+      "label": "理查德",
+      "look": "卷发瘦削程序员，身上裹白色床单改装的托加袍"
+    },
+    {
+      "label": "吉尔弗约尔",
+      "look": "留及肩棕黑长发、络腮胡，戴黑框眼镜，黑色罗马战袍服"
+    },
+    {
+      "label": "丹尼什",
+      "look": "深发浓眉，身穿白色托加长袍"
+    },
+    {
+      "label": "艾利希",
+      "look": "微胖络腮胡，头戴金色橄榄枝桂冠，穿短款罗马托加长袍"
+    },
+    {
+      "label": "大头",
+      "look": "留棕色微卷及颈短发，穿条纹连帽衫，神情木讷迟缓"
+    },
+    {
+      "label": "戴围巾男子",
+      "look": "留卷曲深发，身穿白色短袖T恤系花色围巾，戴腕表与手串"
+    }
+  ]
+}

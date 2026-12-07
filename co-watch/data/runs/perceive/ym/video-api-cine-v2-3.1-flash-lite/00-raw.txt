@@ -1,0 +1,207 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "[画面] 夜间，远景，一栋砖砌建筑的阳台，几个人影站在阳台上，其中一人对着麦克风说话。"
+    },
+    {
+      "t": "1.5",
+      "type": "dialogue",
+      "text": "[原声] David Lloyd Evans.",
+      "who": "P1"
+    },
+    {
+      "t": "2.0",
+      "type": "dialogue",
+      "text": "[原声] At Birmingham East, the Returning Officer is declaring the result.",
+      "who": "P1"
+    },
+    {
+      "t": "6.0",
+      "type": "dialogue",
+      "text": "[原声] James George Hacker: 21,793.",
+      "who": "P1"
+    },
+    {
+      "t": "10.5",
+      "type": "dialogue",
+      "text": "[原声] Arthur William Gaunt: 19,321.",
+      "who": "P1"
+    },
+    {
+      "t": "14.0",
+      "type": "dialogue",
+      "text": "[原声] So Jim Hacker's back, and after many years as a Shadow Minister seems almost certain to get a post in the new Government.",
+      "who": "P1"
+    },
+    {
+      "t": "22.0",
+      "type": "shot",
+      "text": "[画面] 动画片头，黑白线条画，一名男子挥手。"
+    },
+    {
+      "t": "47.0",
+      "type": "scene",
+      "text": "[画面] 室内，光线明亮，一名男子（P2）坐在书桌前，桌上有一部黑色电话，另一名女子（P3）在背景中走动。"
+    },
+    {
+      "t": "56.0",
+      "type": "dialogue",
+      "text": "[原声] I haven't had a call yet.",
+      "who": "P2"
+    },
+    {
+      "t": "57.0",
+      "type": "dialogue",
+      "text": "[原声] Who from?",
+      "who": "P3"
+    },
+    {
+      "t": "58.0",
+      "type": "dialogue",
+      "text": "[原声] Our new Prime Minister. What do you expect?",
+      "who": "P2"
+    },
+    {
+      "t": "60.0",
+      "type": "dialogue",
+      "text": "[原声] The car's only just got back from the Palace.",
+      "who": "P3"
+    },
+    {
+      "t": "64.0",
+      "type": "dialogue",
+      "text": "[原声] Any moment now, then.",
+      "who": "P2"
+    },
+    {
+      "t": "67.0",
+      "type": "dialogue",
+      "text": "[原声] So who was on the phone?",
+      "who": "P3"
+    },
+    {
+      "t": "69.0",
+      "type": "dialogue",
+      "text": "[原声] Frank Wiesel. He's coming right over.",
+      "who": "P2"
+    },
+    {
+      "t": "71.0",
+      "type": "dialogue",
+      "text": "[原声] Why doesn't he just move in?",
+      "who": "P3"
+    },
+    {
+      "t": "73.0",
+      "type": "dialogue",
+      "text": "[原声] Annie, he's my political adviser.",
+      "who": "P2"
+    },
+    {
+      "t": "76.0",
+      "type": "dialogue",
+      "text": "[原声] I depend on him. Why don't you marry him?",
+      "who": "P2"
+    },
+    {
+      "t": "78.0",
+      "type": "dialogue",
+      "text": "[原声] Why don't you marry him?",
+      "who": "P3"
+    },
+    {
+      "t": "79.0",
+      "type": "dialogue",
+      "text": "[原声] Darling, you do over-react to everything, so.",
+      "who": "P2"
+    },
+    {
+      "t": "82.0",
+      "type": "dialogue",
+      "text": "[原声] Here we are!",
+      "who": "P2"
+    },
+    {
+      "t": "84.0",
+      "type": "dialogue",
+      "text": "[原声] Jim Hacker... yes. Oh, it's you.",
+      "who": "P2"
+    },
+    {
+      "t": "87.0",
+      "type": "dialogue",
+      "text": "[原声] Yes, was a good party, wasn't it?",
+      "who": "P2"
+    },
+    {
+      "t": "89.0",
+      "type": "dialogue",
+      "text": "[原声] Yes, I've got a bit of a headache, too.",
+      "who": "P2"
+    },
+    {
+      "t": "91.0",
+      "type": "dialogue",
+      "text": "[原声] Look, do you mind if I ring you back? I'm waiting for a rather important call... bye bye.",
+      "who": "P2"
+    },
+    {
+      "t": "98.0",
+      "type": "dialogue",
+      "text": "[原声] Alderman Spottiswood.",
+      "who": "P2"
+    },
+    {
+      "t": "101.0",
+      "type": "dialogue",
+      "text": "[原声] I wish people wouldn't ring to congratulate me. Doesn't they realise I'm waiting for the call.",
+      "who": "P2"
+    },
+    {
+      "t": "106.0",
+      "type": "dialogue",
+      "text": "[原声] It's as if you're about to enter the Ministry.",
+      "who": "P3"
+    },
+    {
+      "t": "108.0",
+      "type": "dialogue",
+      "text": "[原声] Yes, but which Ministry, that's the point.",
+      "who": "P2"
+    },
+    {
+      "t": "110.0",
+      "type": "dialogue",
+      "text": "[原声] It was a joke!",
+      "who": "P3"
+    },
+    {
+      "t": "112.0",
+      "type": "dialogue",
+      "text": "[原声] Oh, I see.",
+      "who": "P2"
+    },
+    {
+      "t": "118.0",
+      "type": "dialogue",
+      "text": "[原声] Are you very tense? No, I'm not.",
+      "who": "P2"
+    }
+  ],
+  "roster": [
+    {
+      "label": "P1",
+      "look": "男性，身穿深色西装，站在阳台上。"
+    },
+    {
+      "label": "P2",
+      "look": "中年男性，深色头发，身穿棕色开衫，坐在书桌前。"
+    },
+    {
+      "label": "P3",
+      "look": "女性，深色短发，身穿花色上衣。"
+    }
+  ]
+}

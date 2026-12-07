@@ -1,0 +1,381 @@
+audited 00:00 69
+audited 02:00 71
+audited 04:00 63
+audited 06:00 67
+audited 08:00 66
+{
+ "stats": {
+  "subs": {
+   "entries": 259,
+   "per_min": 25.9,
+   "non_dialogue_share": 0.0,
+   "types": {
+    "dialogue": 259
+   },
+   "secs_total": 0,
+   "secs_per_chunk": 0.0,
+   "in_tokens": 0,
+   "out_tokens": 0,
+   "usd": 0,
+   "failed_chunks": 0
+  },
+  "frames-api": {
+   "entries": 301,
+   "per_min": 30.1,
+   "non_dialogue_share": 0.4,
+   "types": {
+    "dialogue": 181,
+    "action": 47,
+    "shot": 42,
+    "text": 10,
+    "expression": 8,
+    "scene": 6,
+    "sound": 6,
+    "proximity": 1
+   },
+   "secs_total": 134.9,
+   "secs_per_chunk": 27.0,
+   "in_tokens": 49932,
+   "out_tokens": 18781,
+   "usd": 0.1079,
+   "failed_chunks": 0
+  },
+  "video-api": {
+   "entries": 377,
+   "per_min": 37.7,
+   "non_dialogue_share": 0.49,
+   "types": {
+    "dialogue": 193,
+    "shot": 90,
+    "action": 64,
+    "sound": 19,
+    "expression": 5,
+    "text": 2,
+    "gaze": 2,
+    "music": 1,
+    "scene": 1
+   },
+   "secs_total": 187.1,
+   "secs_per_chunk": 37.4,
+   "in_tokens": 65009,
+   "out_tokens": 22548,
+   "usd": 0.1333,
+   "failed_chunks": 0
+  },
+  "video-api-rich": {
+   "entries": 384,
+   "per_min": 38.4,
+   "non_dialogue_share": 0.5,
+   "types": {
+    "dialogue": 192,
+    "shot": 93,
+    "action": 58,
+    "expression": 18,
+    "sound": 11,
+    "proximity": 4,
+    "text": 3,
+    "gaze": 3,
+    "music": 2
+   },
+   "secs_total": 181.3,
+   "secs_per_chunk": 36.3,
+   "in_tokens": 65566,
+   "out_tokens": 23693,
+   "usd": 0.138,
+   "failed_chunks": 0
+  },
+  "frames-agy": {
+   "entries": 460,
+   "per_min": 46.0,
+   "non_dialogue_share": 0.57,
+   "types": {
+    "dialogue": 199,
+    "action": 100,
+    "expression": 54,
+    "shot": 48,
+    "gaze": 23,
+    "proximity": 13,
+    "scene": 12,
+    "text": 11
+   },
+   "secs_total": 414.3,
+   "secs_per_chunk": 82.9,
+   "in_tokens": 130750,
+   "out_tokens": 50232,
+   "usd": 0,
+   "failed_chunks": 0
+  },
+  "video-agy": {
+   "entries": 333,
+   "per_min": 33.3,
+   "non_dialogue_share": 0.47,
+   "types": {
+    "dialogue": 177,
+    "shot": 53,
+    "action": 48,
+    "sound": 18,
+    "scene": 12,
+    "expression": 9,
+    "text": 8,
+    "gaze": 4,
+    "proximity": 2,
+    "music": 1,
+    "silence": 1
+   },
+   "secs_total": 463.4,
+   "secs_per_chunk": 92.7,
+   "in_tokens": 187436,
+   "out_tokens": 36595,
+   "usd": 0,
+   "failed_chunks": 0
+  },
+  "video-agy-rich-cine": {
+   "entries": 672,
+   "per_min": 67.2,
+   "non_dialogue_share": 0.72,
+   "types": {
+    "dialogue": 185,
+    "shot": 106,
+    "expression": 101,
+    "action": 96,
+    "gaze": 73,
+    "sound": 59,
+    "proximity": 26,
+    "scene": 11,
+    "text": 11,
+    "music": 2,
+    "silence": 2
+   },
+   "secs_total": 598.9,
+   "secs_per_chunk": 119.8,
+   "in_tokens": 181372,
+   "out_tokens": 47330,
+   "usd": 0,
+   "failed_chunks": 0
+  },
+  "frames-agy-v2": {
+   "entries": 303,
+   "per_min": 30.3,
+   "non_dialogue_share": 0.42,
+   "types": {
+    "dialogue": 176,
+    "action": 53,
+    "shot": 31,
+    "expression": 15,
+    "text": 11,
+    "scene": 9,
+    "gaze": 5,
+    "proximity": 3
+   },
+   "secs_total": 505.2,
+   "secs_per_chunk": 101.0,
+   "in_tokens": 121568,
+   "out_tokens": 74287,
+   "usd": 0,
+   "failed_chunks": 0
+  },
+  "video-agy-cine-v2": {
+   "entries": 268,
+   "per_min": 26.8,
+   "non_dialogue_share": 0.33,
+   "types": {
+    "dialogue": 180,
+    "action": 31,
+    "sound": 21,
+    "shot": 11,
+    "scene": 10,
+    "text": 10,
+    "expression": 3,
+    "music": 1,
+    "silence": 1
+   },
+   "secs_total": 532.6,
+   "secs_per_chunk": 106.5,
+   "in_tokens": 217051,
+   "out_tokens": 52981,
+   "usd": 0,
+   "failed_chunks": 0
+  },
+  "video-api-cine-v2": {
+   "entries": 326,
+   "per_min": 32.6,
+   "non_dialogue_share": 0.45,
+   "types": {
+    "dialogue": 178,
+    "shot": 64,
+    "action": 45,
+    "sound": 20,
+    "scene": 11,
+    "text": 4,
+    "music": 2,
+    "expression": 1,
+    "proximity": 1
+   },
+   "secs_total": 191.9,
+   "secs_per_chunk": 38.4,
+   "in_tokens": 68447,
+   "out_tokens": 17438,
+   "usd": 0.1167,
+   "failed_chunks": 0
+  },
+  "video-api-cine-v2-3.1-flash-lite": {
+   "entries": 211,
+   "per_min": 21.1,
+   "non_dialogue_share": 0.12,
+   "types": {
+    "dialogue": 186,
+    "action": 12,
+    "shot": 9,
+    "sound": 3,
+    "scene": 1
+   },
+   "secs_total": 157.4,
+   "secs_per_chunk": 31.5,
+   "in_tokens": 67358,
+   "out_tokens": 12887,
+   "usd": 0.0377,
+   "failed_chunks": 0
+  },
+  "video-api-cine-v2-3.5-flash-lite": {
+   "entries": 116,
+   "per_min": 11.6,
+   "non_dialogue_share": 0.22,
+   "types": {
+    "dialogue": 90,
+    "action": 12,
+    "shot": 8,
+    "sound": 3,
+    "text": 2,
+    "scene": 1
+   },
+   "secs_total": 42.9,
+   "secs_per_chunk": 8.6,
+   "in_tokens": 68241,
+   "out_tokens": 6833,
+   "usd": 0.0376,
+   "failed_chunks": 0
+  },
+  "video-agy-cine-v2-4-hydrogen-low": {
+   "entries": 179,
+   "per_min": 17.9,
+   "non_dialogue_share": 0.4,
+   "types": {
+    "dialogue": 107,
+    "shot": 28,
+    "action": 23,
+    "sound": 9,
+    "text": 7,
+    "scene": 4,
+    "music": 1
+   },
+   "secs_total": 317.8,
+   "secs_per_chunk": 63.6,
+   "in_tokens": 163061,
+   "out_tokens": 39628,
+   "usd": 0,
+   "failed_chunks": 1
+  }
+ },
+ "audit": {
+  "frames-api": {
+   "counts": {
+    "对": 24,
+    "部分": 5,
+    "错": 1
+   },
+   "accuracy": 0.88,
+   "wrong_rate": 0.03
+  },
+  "video-api": {
+   "counts": {
+    "部分": 7,
+    "对": 23
+   },
+   "accuracy": 0.88,
+   "wrong_rate": 0.0
+  },
+  "video-api-rich": {
+   "counts": {
+    "对": 24,
+    "部分": 6
+   },
+   "accuracy": 0.9,
+   "wrong_rate": 0.0
+  },
+  "frames-agy": {
+   "counts": {
+    "对": 24,
+    "部分": 5,
+    "错": 1
+   },
+   "accuracy": 0.88,
+   "wrong_rate": 0.03
+  },
+  "video-agy": {
+   "counts": {
+    "对": 26,
+    "部分": 4
+   },
+   "accuracy": 0.93,
+   "wrong_rate": 0.0
+  },
+  "video-agy-rich-cine": {
+   "counts": {
+    "部分": 4,
+    "对": 26
+   },
+   "accuracy": 0.93,
+   "wrong_rate": 0.0
+  },
+  "frames-agy-v2": {
+   "counts": {
+    "对": 23,
+    "部分": 7
+   },
+   "accuracy": 0.88,
+   "wrong_rate": 0.0
+  },
+  "video-agy-cine-v2": {
+   "counts": {
+    "对": 28,
+    "部分": 2
+   },
+   "accuracy": 0.97,
+   "wrong_rate": 0.0
+  },
+  "video-api-cine-v2": {
+   "counts": {
+    "对": 23,
+    "部分": 7
+   },
+   "accuracy": 0.88,
+   "wrong_rate": 0.0
+  },
+  "video-api-cine-v2-3.1-flash-lite": {
+   "counts": {
+    "部分": 7,
+    "对": 13,
+    "错": 1
+   },
+   "accuracy": 0.79,
+   "wrong_rate": 0.05
+  },
+  "video-api-cine-v2-3.5-flash-lite": {
+   "counts": {
+    "对": 18,
+    "部分": 2,
+    "错": 1
+   },
+   "accuracy": 0.9,
+   "wrong_rate": 0.05
+  },
+  "video-agy-cine-v2-4-hydrogen-low": {
+   "counts": {
+    "对": 21,
+    "部分": 3
+   },
+   "accuracy": 0.94,
+   "wrong_rate": 0.0
+  }
+ }
+}

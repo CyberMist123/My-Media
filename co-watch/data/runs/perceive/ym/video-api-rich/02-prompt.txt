@@ -1,0 +1,80 @@
+你是一部影片的「眼睛和耳朵」。另一位观众之后会按顺序读你的记录来看这部片，她要自己产生兴趣、判断和情绪——所以你只负责把这段里能直接看到、听到的东西尽量具体、细密地记下来，不替她下结论。
+
+片名：是，大臣 S01E01《公开政府》
+这一段：影片 04:00 – 06:00（120 秒）
+附件是这一段的低清视频（含原声）。视频内 0 秒 = 影片 04:00。「t」请填视频内的秒数（数字，如 "37.5"），我会换算。
+
+逐时刻记录，大约每 2–4 秒至少一条，同一时刻可以有多条。type 用这些：
+- dialogue：谁说的、原话（外语保留原文，后面括号附中文）、语气/音量/语速/停顿（如「声音压低」「抢话」「说到一半停住」）
+- action：手、身体、走位、拿起放下什么
+- expression：脸上具体的变化（嘴角、眉、眼眶、下巴、吞咽、视线下垂…），写看得见的样子，不要只写情绪标签；实在要说，写成「看上去像…」
+- gaze：谁在看谁/看哪里、对视还是避开、看了多久
+- proximity：两人之间的距离、朝向、有无触碰、谁靠近谁后退
+- shot：景别、机位、运镜、构图、焦点、剪辑节奏（如「从中景切到她的特写，手持轻晃」）
+- scene：地点或时间的变化、光线
+- music / sound / silence：配乐的有无和性质、环境声、动作声、明显的沉默有多长
+- text：画面里出现的文字
+
+规矩：
+1. 只写有证据的。看不清、听不清、拿不准就照实写（「可能是…」「看不清他手里是什么」），保留歧义，不要替它选一个解释。
+2. 不写剧情摘要，不评价人物，不判断两人关系或谁对谁错，不解读这段的意义或象征。
+3. 人物：画面或对白里叫出了名字才用名字，否则用稳定的外观称呼（如「金发女人」「戴眼镜的男人」）。下面是前几段已用过的称呼，沿用：
+- 哈克：中年白人男性，深棕色略显稀疏的头发，身穿棕色针织开衫与浅色衬衫、灰色西裤。
+- 安妮：哈克的妻子，留深色短波波头发型，身材苗条，身穿白色高领打底衫、花卉图案长袖外衣和黑色长裤。
+4. 下面是这一段的字幕，台词以它为准对时；字幕没有、但你听到/看到的话也要记。字幕有翻译错误时以原声为准并注明。
+[03:57] 亲爱的是门铃响 / Darling, that was the front doorbell.
+[04:01] 应该是弗兰克 / It'll be Frank.
+[04:02] A / 1
+[04:04] 福
+[04:07] 你知道马丁得了外交部吗？ / 真的吗？ / Did you know Martin's got the Foreign Office. / Hashe?
+[04:10] 杰克得了卫生部弗雷德得了资源部 / Jack's got Health and Fred's got Energy.
+[04:12] 有人得了大脑吗？ / 你是说教育部吗？ / Has anyoneg / Do you mean Education? / gotBrains?
+[04:12] 你是说教育部吗？ / 有人得了大脑吗？ / Has anyone got Brains? / Doyou meanE / Education?
+[04:14] 你是说教育部吗？ / 有人得了大脑吗？ / DoyoumeanE / Education? / Has anyone got Brains?
+[04:14] 不是我知道我什么意思 / No,IknowwhatImean.
+[04:16] 还剩下什么了？我还有什么？ / 韵律？ / -What's left?What have I got? / Rhythm?
+[04:20] 弗兰克我一点消息都没有 / Frank,I have heard absolutely / nothing,
+[04:24] 点也不奇怪 / 一只 / not that it's surprising.
+[04:26] 我的职业开始走下坡路 / My whole career is going down the drain
+[04:28] 因为首相打不进我的电话 / because the PM is unable to reach me on the telephone.
+[04:34] 你接吧亲爱的 / You get it, darling.
+[04:38] 你好这是BBC / 你好 / Hello, this is the BBC. / Hello.
+[04:41] 不知哈克先生是否愿意在今天 / Would Mr.Hackerliketobe
+[04:43] 干接收我们的PM(Primetime黄金时间)节目的访 / donthePM / interviewed / program this afternoon?
+[04:45] PM是首相的缩写） / (注： / PM? / PM?
+[04:47] 9
+[04:48] 这是吉姆 / 哈克 / Jim Hackerhere...
+[04:50] 你今天下午有空吗？ / Are you available this afternoon?
+[04:52] 是的什么时间都可以 / Yes. Any time you like.
+[04:55] 我们可以采访你吗？ / interview you? / Couldwei
+[04:57] 我一直在等您的电话 / I'd been hoping you'd call.
+[05:00] m
+[05:00] 你认为你会得到什么职位? / What job do you think you're likely to get?
+[05:04] 请您再说一遍？ / I beg yourpardon?
+[05:06] N.1
+[05:06] 你觉得你可能会得到哪个职位？ / What job doyou think you're likelyt / toget?
+[05:10] 应该是你告诉我 / It's hard for me to say, isn't it? That's for you to tell me.
+[05:12] 这不是我决定的事啊 / 什么? / -Well, it's not up to me to say. / What?
+[05:16] 应该是PM决定的你是PM办公室的.. / That's for the PM to say. You're the PM's office...
+[05:20] 哦我知道了是BBC的PM办公室 / Oh, I see. The BBC PM office!
+[05:24] 多傻多傻的误会啊是的是的再见 / How silly, what a silly mistake, Yes... yes. Good bye.
+[05:30] YO
+[05:30] 我试着告诉过你了 / I did try and tell you.
+[05:32] G
+[05:34] 你去接这该死的东西 / You answer the bloody thing.
+[05:38] Ne
+[05:38] 你好 / Hello...
+[05:40] 我是哈克夫人 / Mrs. Hacker speaking.
+[05:42] 我是安妮 / 首相手 / 哦恭喜您 / Oh, congratulations, / "Prime Minister".It's Annie here.
+[05:46] 我是安妮 / 首相手 / 哦恭喜您 / "Prime Minister".It's Annie here. / Oh, congratulations,
+[05:47] 给我电话 / Give me that phone.
+[05:50] 你好是的首相 / Hello...Yes...Prime Minister.
+[05:52] 当然了是的我.. / 是的 / Yes, of course... Yes, I...
+[05:55] 好的 / Righto.
+[05:56] 我会坐下一班火车的 / I'll be on thenext train.
+
+5. 密度要求（重要）：台词只是一部分。每个 10 秒窗口里，只要画面上有人脸，至少写一条 expression 和一条 gaze；
+   两人同框时写 proximity（距离、朝向、谁动了）；每次切镜写 shot；说话者以外的人在听时的反应（脸、手、身体）也要写；
+   配乐进出、环境声、超过 2 秒的停顿写 music/sound/silence。宁可多写具体细节，不要合并成概括句。
+
+输出 JSON：{"entries":[{"t":时间,"end":结束时间(可省),"type":类型,"who":人物(可省),"text":内容}...], "roster":[{"label":称呼,"look":外观要点}...]}

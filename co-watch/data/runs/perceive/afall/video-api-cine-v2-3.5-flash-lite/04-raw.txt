@@ -1,0 +1,158 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "[画面] 中景，P1 背对镜头站在窗前看风景。",
+      "end": "3.0"
+    },
+    {
+      "t": "0.0",
+      "type": "dialogue",
+      "text": "[原声] I can live without sex, but not forever.",
+      "who": "P1"
+    },
+    {
+      "t": "3.0",
+      "type": "shot",
+      "text": "[画面] 镜头切到 P1 侧面，转头看向房间内。",
+      "end": "5.5"
+    },
+    {
+      "t": "3.0",
+      "type": "dialogue",
+      "text": "[原声] So it's my fault? Am I frustrating you?",
+      "who": "P1"
+    },
+    {
+      "t": "5.5",
+      "type": "shot",
+      "text": "[画面] 切到 P2，身穿粉色衬衫内搭白色T恤，双手挥舞说话。",
+      "end": "13.5"
+    },
+    {
+      "t": "5.5",
+      "type": "dialogue",
+      "text": "[原声] The question is not who... who is blaming or frustrating the other.",
+      "who": "P2"
+    },
+    {
+      "t": "13.5",
+      "type": "shot",
+      "text": "[画面] 切回 P1 背影，站在窗前。",
+      "end": "17.0"
+    },
+    {
+      "t": "13.5",
+      "type": "dialogue",
+      "text": "[原声] The frustration is there and we are dealing with it, you see.",
+      "who": "P1"
+    },
+    {
+      "t": "17.0",
+      "type": "dialogue",
+      "text": "[原声] I personally, I refuse to rot inside.",
+      "who": "P1"
+    },
+    {
+      "t": "17.5",
+      "type": "shot",
+      "text": "[画面] 切到 P2 面部特写说话。",
+      "end": "22.5"
+    },
+    {
+      "t": "18.0",
+      "type": "dialogue",
+      "text": "[原声] So, I look for solutions. At this point, sex was just a matter of personal hygiene!",
+      "who": "P2"
+    },
+    {
+      "t": "22.5",
+      "type": "shot",
+      "text": "[画面] 切到 P1 端着装有水果的盘子说话。",
+      "end": "28.5"
+    },
+    {
+      "t": "22.5",
+      "type": "dialogue",
+      "text": "[原声] Yes, but you impose your solutions that serve only you. You don't give a shit if it hurts me and Daniel.",
+      "who": "P1"
+    },
+    {
+      "t": "28.5",
+      "type": "shot",
+      "text": "[画面] 切回 P2 说话。",
+      "end": "47.0"
+    },
+    {
+      "t": "28.5",
+      "type": "dialogue",
+      "text": "[原声] You leave Daniel out of the game here. This is not about Daniel...",
+      "who": "P2"
+    },
+    {
+      "t": "47.0",
+      "type": "shot",
+      "text": "[画面] 镜头切到法庭旁听席，人群坐在木椅上。",
+      "end": "54.0"
+    },
+    {
+      "t": "54.0",
+      "type": "shot",
+      "text": "[画面] 切回 P2 在室内说话。",
+      "end": "70.0"
+    },
+    {
+      "t": "70.0",
+      "type": "shot",
+      "text": "[画面] 切回 P1 端着盘子站立。",
+      "end": "121.0"
+    },
+    {
+      "t": "121.0",
+      "type": "shot",
+      "text": "[画面] 镜头切到法庭旁听席特写，戴眼镜女性戴着耳机或眼镜注视前方。",
+      "end": "125.0"
+    },
+    {
+      "t": "125.0",
+      "type": "shot",
+      "text": "[画面] 切到旁听席另一侧，多名观众坐在座位上。",
+      "end": "129.0"
+    },
+    {
+      "t": "129.0",
+      "type": "shot",
+      "text": "[画面] 切到旁听席中心，短发年轻人低头看着前方。",
+      "end": "144.0"
+    },
+    {
+      "t": "144.0",
+      "type": "shot",
+      "text": "[画面] 切到电脑显示器前，屏幕上滚动播放对话文本。",
+      "end": "148.0"
+    },
+    {
+      "t": "148.0",
+      "type": "shot",
+      "text": "[画面] 切到法庭全景，背影人物站在法庭中央，周围坐满旁听人员。",
+      "end": "156.0"
+    },
+    {
+      "t": "156.0",
+      "type": "sound",
+      "text": "[原声] 突然传来一声巨大的关门或撞击巨响。",
+      "end": "158.0"
+    }
+  ],
+  "roster": [
+    {
+      "label": "P1",
+      "look": "中长发男性，身穿红棕色毛衣"
+    },
+    {
+      "label": "P2",
+      "look": "短金发女性，戴眼镜，身穿粉色衬衫内搭白色T恤"
+    }
+  ]
+}

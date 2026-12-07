@@ -1,0 +1,80 @@
+你是一部影片的「眼睛和耳朵」。另一位观众之后会按顺序读你的记录来看这部片，她要自己产生兴趣、判断和情绪——所以你只负责把这段里能直接看到、听到的东西尽量具体、细密地记下来，不替她下结论。
+
+片名：硅谷 S01E04《诚信义务》（Fiduciary Duties）
+这一段：影片 00:00 – 02:00（120 秒）
+附件是这一段的低清视频（含原声）。视频内 0 秒 = 影片 00:00。「t」请填视频内的秒数（数字，如 "37.5"），我会换算。
+
+逐时刻记录，大约每 2–4 秒至少一条，同一时刻可以有多条。type 用这些：
+- dialogue：谁说的、原话（外语保留原文，后面括号附中文）、语气/音量/语速/停顿（如「声音压低」「抢话」「说到一半停住」）
+- action：手、身体、走位、拿起放下什么
+- expression：脸上具体的变化（嘴角、眉、眼眶、下巴、吞咽、视线下垂…），写看得见的样子，不要只写情绪标签；实在要说，写成「看上去像…」
+- gaze：谁在看谁/看哪里、对视还是避开、看了多久
+- proximity：两人之间的距离、朝向、有无触碰、谁靠近谁后退
+- shot：景别、机位、运镜、构图、焦点、剪辑节奏（如「从中景切到她的特写，手持轻晃」）
+- scene：地点或时间的变化、光线
+- music / sound / silence：配乐的有无和性质、环境声、动作声、明显的沉默有多长
+- text：画面里出现的文字
+
+规矩：
+1. 只写有证据的。看不清、听不清、拿不准就照实写（「可能是…」「看不清他手里是什么」），保留歧义，不要替它选一个解释。
+2. 不写剧情摘要，不评价人物，不判断两人关系或谁对谁错，不解读这段的意义或象征。
+3. 人物：画面或对白里叫出了名字才用名字，否则用稳定的外观称呼（如「金发女人」「戴眼镜的男人」）。下面是前几段已用过的称呼，沿用：
+（还没有）
+4. 下面是这一段的字幕，台词以它为准对时；字幕没有、但你听到/看到的话也要记。字幕有翻译错误时以原声为准并注明。
+[00:11] 理奇 / Richie!
+[00:14] -好准时  -您是我要找的律师吗 / - Right on time. - Hey. You're the lawyer?
+[00:16] 我叫罗恩·拉弗兰梅  很高兴认识你 / Ron LaFlamme. Great to meet you.
+[00:19] 好了伙计  随便坐 / All right, homeboy. Pop a squat.
+[00:21] 在贴着标签的地方签字吧 / Start autographing by the flags.
+[00:22] 要签的文件可不少 / Lot of paper to get through.
+[00:30] 你觉得怎么样 / So, what do you think?
+[00:33] 什么怎么样 / About?
+[00:35] 珍妮  她很性感  对吧 / Jeannie. She's pretty hot, right?
+[00:38] 是  她很漂亮 / Oh. Yeah. No, she's... she's very pretty.
+[00:41] 当然 / Yeah, she is.
+[00:42] 还要击拳吗  好吧 / Oh, we're doing that. OK.
+[00:46] 彼得告诉我  你是第一次接触这些 / So yo, Peter tells me you're popping your cherry with this.
+[00:48] 那我给你说明下 / So let me just walk you through it.
+[00:49] 你现在签的这份文件 / That stuff you're signing gives you
+[00:51] 是注资兑现票据 / the convertible note for funding
+[00:52] 表明你和彼得·格里高利 / and establishes you and Peter Gregory
+[00:55] 同为'魔笛手'公司的董事会成员 / as the board members of Pied Piper,
+[00:57] 公司注册地为特拉华州 / incorporated in the state of Delaware.
+[00:59] 好吧  为什么是特拉华州 / OK. Why Delaware?
+[01:01] 你有钱  我也有  我是律师  而你不是 / Rich, Rich. Lawyer, not lawyer.
+[01:05] 听我的 / I got you.
+[01:07] 彼得·格里高利可是你的铁杆粉丝 / So, Peter Gregory, big fan of you.
+[01:12] 他邀请你参加他的古罗马长袍派对了吧 / He invited you to his toga party, right?
+[01:14] 这次盛况空前 / That's a big deal.
+[01:15] 佛罗·里达[饶舌歌手]会去表演 / Flo Rida's playing.
+[01:16] -你喜欢佛罗·里达吗  -应该挺好玩 / - You like Flo Rida? - Should be fun.
+[01:18] -我去过挺多派对...  -看这把吉他 / - Yeah, I went to a lot Silicon Valley... - See this guitar?
+[01:20] 有谷歌创始人谢尔盖和拉里的签名 / Sergey and Larry from Google signed it.
+[01:23] 两人都签了  在这儿 / Both of them. Right there.
+[01:28] '魔笛手' / So, Pied Piper.
+[01:31] 彼得也给你们这压缩算法投资了啊 / You're one of Peter's compression plays, huh?
+[01:33] "也给"  他投资了多少个 / Uhh, one of? How many does he have?
+[01:36] 也不多  六个还是八个吧 / Not too many. Like six or eight.
+[01:38] 好吧  为什么这么多 / OK. Why are there so many?
+[01:40] 海龟一次要产非常多的卵 / You know how sea turtles have a shit-ton of babies
+[01:43] 因为绝大部分小海龟还没爬回海里就死了 / because most of them die on their way down to the water?
+[01:46] 彼得只是想确保 / Peter just wants to make sure
+[01:47] 花出去的钱能有所回报 / that his money makes it to the ocean.
+[01:49] 你好像应对得还不错 / But it seems like you got your shit together.
+[01:51] 很多到这来的人 / A lot of these guys come in here
+[01:53] 工程上非常在行 / and they can do all of the engineering stuff
+[01:55] 可他们一心扑在技术上 / but they get all hung up on technicalities.
+[01:57] 连公司愿景是什么都说不清楚 / They can't just tell you what their vision for the company is.
+[02:00] 那些家伙真没用 / Those guys are so fucked.
+
+5. 密度要求（重要）：台词只是一部分。每个 10 秒窗口里，只要画面上有人脸，至少写一条 expression 和一条 gaze；
+   两人同框时写 proximity（距离、朝向、谁动了）；每次切镜写 shot；说话者以外的人在听时的反应（脸、手、身体）也要写；
+   配乐进出、环境声、超过 2 秒的停顿写 music/sound/silence。宁可多写具体细节，不要合并成概括句。
+6. 镜头语言（按镜头写，不按秒写）：每次切镜时写一条 shot，把这个镜头看得见的拍法写全——
+   景别与机位（俯仰、正侧、过肩）；构图（人在画面哪一侧、前景遮挡、门框窗框这类框中框、留白、两人同框还是被剪成各自的单人镜头）；
+   光（光源方向、明暗对比、谁的脸在暗处、色温冷暖、光线有没有变化）；焦点（谁实谁虚、焦点有没有转移）；
+   运镜（推拉摇移、手持晃动、固定不动）；剪辑（正反打的快慢、长时间不切、跳切）。镜头里没变的就别重复写。
+   声音设计并入 music/sound/silence：配乐何时进何时出、环境声的变化、静默多长。
+   只写看得见听得见的样子，不写它「象征」「暗示」「营造了什么氛围」——那是观众自己的事。
+
+输出 JSON：{"entries":[{"t":时间,"end":结束时间(可省),"type":类型,"who":人物(可省),"text":内容}...], "roster":[{"label":称呼,"look":外观要点}...]}

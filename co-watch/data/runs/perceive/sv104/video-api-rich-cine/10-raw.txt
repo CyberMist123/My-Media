@@ -1,0 +1,417 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "中景，机位微仰。埃利希身穿黑色开衫站在前景左侧说话，戴浅色夹克男子站在右后方倾听。温暖的室内顶光。"
+    },
+    {
+      "t": "0.1",
+      "type": "dialogue",
+      "text": "埃利希：「Let me show you the room I'm offering.」（让我带你看看房间）语气自信热切，向后方指引。",
+      "who": "埃利希"
+    },
+    {
+      "t": "1.8",
+      "type": "dialogue",
+      "text": "埃利希：「Some of his stuff is still in there, but, as I mentioned, it will soon be gone.」（他的一些员工还住在这儿，但如我所说，他们很快就会搬走）边走边侧头向后说。",
+      "who": "埃利希"
+    },
+    {
+      "t": "3.5",
+      "type": "action",
+      "text": "埃利希与戴浅色夹克男子从背景穿过走廊走向房间，镜头随之稍向下拉低。"
+    },
+    {
+      "t": "4.0",
+      "type": "shot",
+      "text": "切至中近景，侧面角度。理查德坐在前景餐桌前低头看文件，埃利希从其身后背景踱步走过。"
+    },
+    {
+      "t": "5.5",
+      "type": "dialogue",
+      "text": "埃利希在背景中：「Once his company cakes its pants.」（等他的公司一败涂地之后）加重并拖长语调。",
+      "who": "埃利希"
+    },
+    {
+      "t": "6.0",
+      "type": "expression",
+      "text": "理查德眼皮耷拉着，咬住下唇，视线微垂，面部紧绷停顿了几秒。"
+    },
+    {
+      "t": "8.8",
+      "type": "shot",
+      "text": "切至理查德与贾里德的过肩正打镜头。贾里德面朝理查德坐着，前景右侧微带理查德的肩膀。"
+    },
+    {
+      "t": "9.5",
+      "type": "dialogue",
+      "text": "贾里德：「It's OK. Just take a breath.」（没关系，深呼吸一下）语气轻柔，双手微微抬起做安抚手势。",
+      "who": "贾里德"
+    },
+    {
+      "t": "10.0",
+      "type": "action",
+      "text": "理查德右手抬起揉捏鼻梁与太阳穴，神情疲倦。"
+    },
+    {
+      "t": "11.6",
+      "type": "shot",
+      "text": "反打理查德的侧面中近景，左侧前景微带贾里德的侧影。"
+    },
+    {
+      "t": "11.8",
+      "type": "dialogue",
+      "text": "理查德：「It's fine. I'm fine. Uh, we just... let's get through this. OK, so, read this back to me.」（没关系，我很好。我们...先把这个做完吧。再给我念一遍）语速飞快，眼神游移后落向手边的纸张。",
+      "who": "理查德"
+    },
+    {
+      "t": "15.8",
+      "type": "dialogue",
+      "text": "贾里德画外音：「OK. 'Pied Piper's mission...'」（好的。'魔笛手'的使命...）",
+      "who": "贾里德"
+    },
+    {
+      "t": "16.5",
+      "type": "shot",
+      "text": "切至长焦景深镜头，贾里德与理查德坐于左侧桌前，背景走廊门前大头突然推门探头出现。"
+    },
+    {
+      "t": "17.0",
+      "type": "dialogue",
+      "text": "大头：「Hey, guys.」（伙计们）声音随意轻快。",
+      "who": "大头"
+    },
+    {
+      "t": "17.5",
+      "type": "action",
+      "text": "理查德和贾里德同时停下手中动作，回头看向门厅方向的大头。"
+    },
+    {
+      "t": "17.8",
+      "type": "shot",
+      "text": "切至理查德的中景过肩反打，大头在前景右侧，理查德微仰起头看着他。"
+    },
+    {
+      "t": "18.0",
+      "type": "dialogue",
+      "text": "大头：「Hope you don't mind, the front door was just open.」（希望你们不要介意，前门没关）边说边慢悠悠走进屋内。",
+      "who": "大头"
+    },
+    {
+      "t": "20.5",
+      "type": "dialogue",
+      "text": "理查德：「Hi, Big Head. What's up?」（大头，怎么了？）眉毛微微抬起，嘴角扯出一丝客套笑容。",
+      "who": "理查德"
+    },
+    {
+      "t": "22.2",
+      "type": "dialogue",
+      "text": "大头：「Honestly? Nothing. I've just been sitting around all day.」（没怎么。我只是闲了一天）语气平淡散漫。",
+      "who": "大头"
+    },
+    {
+      "t": "23.0",
+      "type": "shot",
+      "text": "切至更宽景别的长焦镜头，展现大头走入公共工作区，桌上堆满显示器、笔记本电脑与杂物。"
+    },
+    {
+      "t": "25.0",
+      "type": "action",
+      "text": "大头双手插兜，从走廊慢慢绕过桌子走到理查德身后拉开一把空椅子坐下。"
+    },
+    {
+      "t": "26.0",
+      "type": "dialogue",
+      "text": "大头：「Not working. It's weird, you know?」（没有事情做，感觉很奇怪）",
+      "who": "大头"
+    },
+    {
+      "t": "28.5",
+      "type": "action",
+      "text": "大头坐下后，顺手从桌上拿起一个透明球形迷宫玩具，双手开始摆弄翻转。"
+    },
+    {
+      "t": "31.5",
+      "type": "sound",
+      "text": "塑料迷宫内小钢珠滚动的清脆喀哒声持续作响。"
+    },
+    {
+      "t": "32.0",
+      "type": "shot",
+      "text": "切至三人横排的中景侧面视角。贾里德在左侧敲笔记本键盘，理查德坐中间低头，大头在右侧低头专心把玩球体。"
+    },
+    {
+      "t": "33.5",
+      "type": "action",
+      "text": "理查德深深叹了口气，身体向后靠在椅背上，抬头望天花板。"
+    },
+    {
+      "t": "34.5",
+      "type": "dialogue",
+      "text": "大头转动着球体随口问：「So, what's up with you guys?」（你们怎么样了？）目光没有离开玩具。",
+      "who": "大头"
+    },
+    {
+      "t": "36.0",
+      "type": "shot",
+      "text": "切至稍微拉近的中近景。贾里德抬起头看向大头，手指停在键盘上方。"
+    },
+    {
+      "t": "36.8",
+      "type": "dialogue",
+      "text": "理查德：「We're just sort of... we're getting ready for this big Peter Gregory meeting.」（我们只是在...我们在准备和彼得·格里高利的重要会议）语调有些犹豫且支吾。",
+      "who": "理查德"
+    },
+    {
+      "t": "39.5",
+      "type": "action",
+      "text": "贾里德把食指贴在下唇上，眼睛在大头和理查德之间来回打量。"
+    },
+    {
+      "t": "40.2",
+      "type": "dialogue",
+      "text": "理查德：「And we have... we have a lot of work to do, so...」（我们...我们还有好多事情要做，所以...）侧头看向大头，语气带有逐客意味。",
+      "who": "理查德"
+    },
+    {
+      "t": "43.5",
+      "type": "shot",
+      "text": "切至大头单人正面中近景。大头两手捧着透明迷宫球，睫毛垂着盯住球芯。"
+    },
+    {
+      "t": "44.0",
+      "type": "dialogue",
+      "text": "大头：「Cool. Very cool.」（很好，太好了）语调毫无起伏，机械地转动球体。",
+      "who": "大头"
+    },
+    {
+      "t": "46.5",
+      "type": "shot",
+      "text": "切回贾里德与理查德的过肩镜头。理查德侧过脸盯着大头，眼神带着戒备与无奈。"
+    },
+    {
+      "t": "49.0",
+      "type": "shot",
+      "text": "切回大头正面中景。他边转球边缓缓开口。"
+    },
+    {
+      "t": "49.2",
+      "type": "dialogue",
+      "text": "大头：「You know, Richard, the irony is that if you had taken the ten million, you'd be kicking back with a ton of money right now and I'd still be working.」（你知道吗，理查德，讽刺的是，如果你接受了那一千万，你现在就能带着大把的钱逍遥自在，而我在工作）",
+      "who": "大头"
+    },
+    {
+      "t": "52.0",
+      "type": "shot",
+      "text": "切回理查德侧面。理查德单手托住下巴，目光低垂盯着桌面，嘴角抿直不发一语。"
+    },
+    {
+      "t": "56.0",
+      "type": "shot",
+      "text": "切至大头半身近景，理查德虚化作为前景边缘。"
+    },
+    {
+      "t": "56.5",
+      "type": "dialogue",
+      "text": "大头：「But you didn't, obviously. And now I've got nothing to do, I'm rolling in it, and you're working your ass off.」（但你没有。所以现在是我无所事事，坐享收入，而你却忙得四脚朝天）语气平静甚至带着点单纯的困惑。",
+      "who": "大头"
+    },
+    {
+      "t": "59.5",
+      "type": "shot",
+      "text": "切至理查德与后方贾里德的焦平。理查德用双手捂住侧脸，整个人陷入沉默僵持状态。"
+    },
+    {
+      "t": "103.0",
+      "type": "shot",
+      "text": "切回大头与理查德同框侧拍。大头依然在专心拨弄迷宫球。"
+    },
+    {
+      "t": "104.5",
+      "type": "dialogue",
+      "text": "大头短促笑了一声：「Life's funny, isn't it?」（生活就是这么有意思）",
+      "who": "大头"
+    },
+    {
+      "t": "106.0",
+      "type": "shot",
+      "text": "切至贾里德单人近景。贾里德低头看着文件，神情尴尬地抿着嘴角，目光微抬看向大头方向。"
+    },
+    {
+      "t": "108.0",
+      "type": "dialogue",
+      "text": "大头画外音：「You guys want to walk to Arby's, maybe grab a bite, play a little hacky sack?」（你们想去阿贝家，吃点东西，踢会儿毽子吗？）",
+      "who": "大头"
+    },
+    {
+      "t": "109.5",
+      "type": "action",
+      "text": "理查德双手搓了一把脸，猛地从大头手里把那个塑料迷宫球夺走，重重按在桌子另一侧。"
+    },
+    {
+      "t": "111.5",
+      "type": "sound",
+      "text": "迷宫球磕在木质桌面上发出「咚」的一声闷响。"
+    },
+    {
+      "t": "112.5",
+      "type": "shot",
+      "text": "切至全景侧面。理查德将球按在桌边，大头双手悬空，愣了一瞬后缓缓收回。"
+    },
+    {
+      "t": "116.0",
+      "type": "dialogue",
+      "text": "大头：「Yeah. I should probably get back to work, anyway.」（好吧，我该回去工作了）吸了一口气起身。",
+      "who": "大头"
+    },
+    {
+      "t": "118.5",
+      "type": "dialogue",
+      "text": "大头：「I mean, not work, exactly, I don't... I don't work. But, you know, just get back to Hooli.」（确切说也不算工作，我并没有事情做。我只是该回'互利'了）双手摊开比划着往外退步。",
+      "who": "大头"
+    },
+    {
+      "t": "120.0",
+      "type": "action",
+      "text": "贾里德和理查德转头目送大头向门口走去。"
+    },
+    {
+      "t": "126.0",
+      "type": "dialogue",
+      "text": "大头在画外走廊边走边嘟囔：「Sit around all day and get paid a bunch of money to do nothing. Weird.」（整天坐在那儿无所事事却有大笔收入，感觉真奇怪）",
+      "who": "大头"
+    },
+    {
+      "t": "127.0",
+      "type": "shot",
+      "text": "切至理查德特写。理查德眼神冷峻，牙齿紧咬，深吸一口气低头继续看手里的文档。"
+    },
+    {
+      "t": "130.5",
+      "type": "shot",
+      "text": "切至户外空镜全景，阳光明媚。一栋现代玻璃幕墙与灰色金属百叶窗的商业办公楼外观，前景有棕榈树与灌木绿植。明亮白昼光。"
+    },
+    {
+      "t": "131.0",
+      "type": "music",
+      "text": "伴随切镜响起轻快有节奏的电子合成器过渡配乐。"
+    },
+    {
+      "t": "133.5",
+      "type": "shot",
+      "text": "切至现代办公室全景。彼得·格里高利坐在书架与砖墙前的大办公桌后，助手正弯腰在桌边递给他文件或低语交谈。窗户引入柔和侧光。"
+    },
+    {
+      "t": "134.8",
+      "type": "shot",
+      "text": "切至走廊候客区中景。理查德换了一身亮蓝色长袖卫衣搭灰色衬衫，坐在左侧带铆钉扶手的高背靠背椅上；贾里德身穿细格纹浅色衬衫坐在右侧双人沙发上，茶几上放着陶瓷花瓶与杂志。背景墙上挂着两幅现代几何抽象画。"
+    },
+    {
+      "t": "135.2",
+      "type": "dialogue",
+      "text": "贾里德：「You ready?」（准备好了吗？）语气关切。",
+      "who": "贾里德"
+    },
+    {
+      "t": "136.2",
+      "type": "dialogue",
+      "text": "贾里德：「You know what you're going to say? You want to run it by me?」（知道自己要说什么吗？要先跟我练一下吗？）双手轻微摊开。",
+      "who": "贾里德"
+    },
+    {
+      "t": "138.0",
+      "type": "shot",
+      "text": "切至理查德正面的近景过肩镜头。贾里德的右肩在前景虚化。"
+    },
+    {
+      "t": "138.2",
+      "type": "dialogue",
+      "text": "理查德：「No, no. I got this. Fuck Erlich.」（不用，我能搞定。去他的埃利希）眼神坚定，语气前所未有地笃定和硬气。",
+      "who": "理查德"
+    },
+    {
+      "t": "140.5",
+      "type": "dialogue",
+      "text": "理查德：「You know, I turned down ten million dollars to build this thing.」（我拒绝了一千万美元就为了创建这个公司）双眼睁大，身体微向前倾。",
+      "who": "理查德"
+    },
+    {
+      "t": "143.5",
+      "type": "dialogue",
+      "text": "理查德：「You want vision, I will show you fucking vision.」（你想要眼界，我就给你看看什么是眼界）重重吐出脏字，下颌用力。",
+      "who": "理查德"
+    },
+    {
+      "t": "146.5",
+      "type": "shot",
+      "text": "反打贾里德的正面中近景。理查德的后脑勺在左侧前景。"
+    },
+    {
+      "t": "147.0",
+      "type": "dialogue",
+      "text": "贾里德嘴角扬起微笑：「I like this new angry side to you.」（我喜欢你愤怒的这一面）眼神流露出欣赏与欣慰。",
+      "who": "贾里德"
+    },
+    {
+      "t": "150.5",
+      "type": "dialogue",
+      "text": "贾里德：「Being around angry people relaxes me, because I know where I stand.」（呆在愤怒的人旁边会让我觉得放松，因为我知道自己站在哪一边）语速平静缓慢。",
+      "who": "贾里德"
+    },
+    {
+      "t": "153.8",
+      "type": "shot",
+      "text": "切回理查德过肩正面镜头。"
+    },
+    {
+      "t": "154.5",
+      "type": "action",
+      "text": "理查德忽然神情一滞，抬起手指摸自己的门牙，舌头在口内顶动。"
+    },
+    {
+      "t": "156.0",
+      "type": "dialogue",
+      "text": "理查德含糊不清地说：「Oh, shoot. I think I got something stuck in my teeth.」（该死，我觉得好像有东西卡在我牙里了）",
+      "who": "理查德"
+    },
+    {
+      "t": "157.5",
+      "type": "shot",
+      "text": "切至候客室两人全景双人镜头。理查德从椅子上迅速站起身。"
+    },
+    {
+      "t": "158.0",
+      "type": "dialogue",
+      "text": "理查德：「I'm just gonna go to the bathroom, check it out. I'll be back in a sec.」（我得去洗手间看一下，马上就回来）边说边快步向右侧走道走去。",
+      "who": "理查德"
+    },
+    {
+      "t": "159.5",
+      "type": "action",
+      "text": "贾里德双手交叠在膝前，微仰头目送理查德离开。"
+    }
+  ],
+  "roster": [
+    {
+      "label": "理查德",
+      "look": "卷发瘦削程序员，身穿浅绿色针织毛衣搭格子衬衫，后换为亮蓝色卫衣与细格子内搭衬衫"
+    },
+    {
+      "label": "贾里德",
+      "look": "高瘦白人男子，留整齐偏分深发，穿天蓝色长袖衬衫，后换为浅色细格纹衬衫配卡其长裤"
+    },
+    {
+      "label": "埃利希",
+      "look": "卷曲长发配落腮胡，身穿黑色针织开衫与彩色印花T恤"
+    },
+    {
+      "label": "戴浅色夹克男子",
+      "look": "短棕发男子，穿浅卡其色连帽夹克与条纹内搭"
+    },
+    {
+      "label": "大头",
+      "look": "留棕色微卷及颈短发，穿黑白条纹连帽长袖T恤和工装裤，戴Hooli胸卡"
+    }
+  ]
+}

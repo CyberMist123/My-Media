@@ -1,0 +1,31 @@
+{
+  "entries": [
+    {"t": "0.0", "type": "shot", "text": "法庭特写：电脑屏幕上显示绿色声波图，右侧为文员黑袍身影。"},
+    {"t": "1.0", "type": "shot", "text": "切换中景：文员在木质法庭工作台前操作电脑。"},
+    {"t": "2.8", "type": "shot", "text": "双显示屏特写，画面显示转录文字“TRADUCTION DE L'ÉCHANGE ENTRE M. MALESKI ET MME VOYTER”。"},
+    {"t": "5.5", "type": "shot", "text": "全景：法庭旁听席坐满听众，正对着讲台方向静坐聆听。"},
+    {"t": "10.0", "type": "shot", "text": "反打全景：从旁听席后方俯瞰法官席与整个法庭。"},
+    {"t": "15.5", "type": "shot", "text": "被告席侧中景：桑德拉身着西装站立，两名律师坐在她身旁，全场仅听录音对白。"},
+    {"t": "24.5", "type": "scene", "text": "场景闪回至室内厨房，采光柔和，色调温暖。"},
+    {"t": "25.0", "type": "shot", "text": "中景：萨穆埃尔身穿深红毛衣在料理台前做饭，撕开调料包装。"},
+    {"t": "26.8", "type": "action", "text": "萨穆埃尔拿起白葡萄酒瓶往高脚杯中倒酒。"},
+    {"t": "31.0", "type": "shot", "text": "切至桑德拉中景：坐在餐桌前低头用叉子吃面，桌面有一杯白葡萄酒。"},
+    {"t": "33.5", "type": "action", "text": "桑德拉咽下食物，抬手抹嘴，随后摊开双手。"},
+    {"t": "36.8", "type": "dialogue", "text": "桑德拉语速平缓回应：“Well, organize your time differently if you want to, it's up to you.”（好吧，想换种方式安排时间随你便，取决于你自己。）"},
+    {"t": "40.5", "type": "dialogue", "text": "萨穆埃尔在背景反问：“When's the last time you've helped him doing his homework?”（你上次帮他做作业是什么时候？）"},
+    {"t": "43.0", "type": "shot", "text": "切至萨穆埃尔：他俯身在料理台前用叉子吃碗里的意面。"},
+    {"t": "48.0", "type": "dialogue", "text": "桑德拉在画面外回应：“Darling, the book just came out. You know very well it's just this time.”（亲爱的，书才刚出版。你很清楚就这一次。）"},
+    {"t": "52.0", "type": "expression", "text": "萨穆埃尔嘴里嚼着面条，眼神斜视，神情冷淡不耐烦。"},
+    {"t": "55.0", "type": "shot", "text": "切回桑德拉中景：低头叉起面条送入口中，继续用餐。"},
+    {"t": "58.0", "type": "action", "text": "桑德拉用手背擦拭嘴角，继续低头咀嚼。"},
+    {"t": "105.0", "type": "action", "text": "桑德拉将叉子放回盘中，发出清脆碰撞声。"},
+    {"t": "108.5", "type": "action", "text": "桑德拉端起白葡萄酒杯喝了一口。"},
+    {"t": "112.5", "type": "shot", "text": "切至萨穆埃尔近景：手撑料理台，身体前倾，情绪激动。"},
+    {"t": "116.0", "type": "dialogue", "text": "萨穆埃尔提高音量：“It's not my time, it's yours!”（那不是我的时间，是你的！）"},
+    {"t": "119.0", "type": "shot", "text": "切回桑德拉：放下酒杯，双手往两侧一摊靠向椅背。"}
+  ],
+  "roster": [
+    {"label": "桑德拉", "look": "留齐肩金短发的中年女性，身穿粉紫色衬衫内搭白T恤。"},
+    {"label": "萨穆埃尔", "look": "微卷灰发、下巴留胡茬的中年男性，身穿深红毛衣。"}
+  ]
+}

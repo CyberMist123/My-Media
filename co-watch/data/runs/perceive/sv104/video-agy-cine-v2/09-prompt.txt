@@ -1,0 +1,113 @@
+你负责记录这一段影片中实际可见、可听的内容，供另一位观众按时间顺序观看。
+你的任务是提供具体感知，不替观众选择立场、理解人物或解释作品。
+
+【输入范围与时钟】
+这一段对应影片 18:00–20:00，长度 120 秒。
+附件是这一段的低清视频（含原声）。视频内 0 秒 = 影片 18:00。「t」「end」填视频内的秒数（数字字符串，如 "37.5"），范围 0–120。
+只记录附件包含的这一段，不调用作品知识补全。
+t 与 end 必须使用上述同一种时钟；end 是这条记录最后一个细节实际发生的时刻。
+一条包含先后动作、整句对白或持续变化的记录必须填写 end。
+不要把后面才发生的动作、才听全的句子或才确认的身份放进更早的记录。
+
+【证据边界】
+1. 每条 text 以来源开头：[画面]、[原声]、[字幕]。同一事件有多个来源时可写 [原声+画面]，但只有你确实获得这些来源时才能使用。
+2. 写看见、听见的具体样子。例如「嘴角一侧抬起，停了约一秒后呼气」，不要改写成「不屑、讽刺、释然」。
+   不写动机、关系结论、谁对谁错、象征、暗示、主题或观众应有的感受。对白中的人物判断照录，并明确它是人物说的话。
+3. 看不清就写看不清，听不清就保留缺口。不从随后拿着的物品倒推此前拿起的动作；不把两张静态画面之间可能发生的动作写成已经看见。
+4. 每条围绕一个事件或一次连续变化。对白按可定位的短语或短句拆分，保留打断、重叠、未说完、画外起声。不用一个起始时间承载后面十几秒的多个新事件。
+
+【人物】
+使用稳定人物编号 P1、P2……，并附简短外观。此前编号：
+- P26：深色中短卷发男性，穿灰身红袖七分袖插肩T恤、灰色长裤
+- P27：浅棕色短发男性，穿土黄色连帽卫衣、绿色长裤
+- P28：深色中短发男性，穿浅卡其色外套与蓝色牛仔裤，坐在天台办公椅上，手持蓝银色易拉罐
+- P29：浅棕色短发男性，穿浅米色长袖上衣与深蓝色长裤，坐在天台办公椅上，手持深色瓶子
+- P30：浅棕色短发男性，穿深绿色长袖上衣与深色裤子，坐在天台折叠椅上，膝上放蓝色笔记本电脑
+- P31：深色短发、深色肤色男性，穿红灰横条纹白色翻领长袖POLO衫、蓝色牛仔裤
+- P32：齐肩棕色微卷长发、留络腮胡、戴眼镜男性，穿深色格子长袖衬衫内搭深红色T恤、黑色长裤
+- P33：浅棕色卷发男性，穿蓝色长袖扣子衬衫、卡其色长裤
+- P34：深色短发男性，穿深绿色无袖抓绒马甲（左胸有小标）、浅色格纹长袖衬衫、深灰色长裤
+- P35：齐肩浅金色卷发、留络腮胡男性，穿棕色灯芯绒西装外套、黑色高领上衣、蓝色牛仔裤、凉鞋
+只有本段画面文字或对白明确提供名字，且能确认对应人物时，才另写一条带时间的 text 或 dialogue，记录「编号—名字」的对应和来源；此前各条仍使用编号，不回填名字。
+名字出现但无法对应到人时，只记录出现了该名字。不要凭片名、演员外貌或作品常识识别人名。
+
+【记录内容】type 可用：
+dialogue：原话；外语保留原文并附中文。标明说话者是否确定、是否画外；语气写可听的音高、音量、重音、停顿。
+action：身体、手、物品、走位的实际变化。
+expression：眉、眼、嘴、下巴等实际可见变化。
+gaze：视线朝向；没有足够证据时不要确定在看谁。
+proximity：相对位置、朝向、靠近、后退、接触；不猜精确米数。
+shot：实际可见的景别、构图、机位、焦点、运动、切镜。
+scene：地点、光线或画面环境变化；不要直接命名为回忆、幻想或真相。
+music / sound / silence：实际听见的声音、进入退出、停顿；沉默要说明是无人说话还是所有声音停止。
+text：画面上确实可读的文字；与外部字幕分开。
+
+【连续性与密度】
+按时间顺序记录。每约十秒检查一次：对白、听者反应、动作、视线、空间、声音是否有遗漏。
+这是检查步骤，不是产出配额；没有可辨变化的类别不必硬写。发生了变化就具体记录；没有变化就不换词重复。
+不要用剧情概括句替代连续事件，也不要把每条记录扩成面面俱到的描述。
+【镜头细节】镜头发生变化时，记录能清楚辨认的拍法：人物在画面的位置、景别、前景遮挡、光线（方向、明暗、谁在暗处、冷暖）、焦点（谁实谁虚、是否转移）、机位和运动、剪辑节奏。
+只写这一镜新增或改变的部分；看不清的项目省略。不要解释这种拍法表达什么、象征什么或令观众产生什么感受。
+
+【参考字幕】
+下面字幕只作为待核对的辅助输入，可能有 OCR 错误、误译或时间偏移。时间已换成和你输出相同的时钟。
+[0.0–1.5] 总得找点事做  对吧 / Gotta do something to fill the day, right?
+[1.8–3.9] 我当时喝醉了  你借机利用我 / I was drunk! You took advantage of me!
+[3.9–6.6] 他俩真是火力全开啊 / Man, they are really going at it.
+[6.6–11.4] 这个  昨晚上的姑娘们如何 / So, um... last night, what was the girl situation?
+[11.5–13.8] 我为你这公司做了那么大的牺牲 / And after all I've given up for this company.
+[13.9–15.5] 你倒说说你牺牲什么了 / Oh, what have you given up?
+[15.5–17.5] 迪尼希的软件我占一成股份 / I owned ten percent of Dinesh's app,
+[17.5–19.0] 吉尔弗约尔的软件也一样 / ten percent of Gilfoyle's app.
+[19.0–21.4] 这都是潜在的收入来源 / Multiple potential streams of income.
+[21.4–23.7] 更别提你公司里所有的员工 / Not to mention that a hundred percent of the team
+[23.7–27.0] 全都是我招进这间房子里的 / that you have, were all guys that I recruited for this house.
+[27.0–29.0] -我没功劳也有苦劳吧  -你有回报啊 / - That must be worth something to me. - It is!
+[29.3–31.0] 就是魔笛手的一成股份 / Ten percent of Pied Piper!
+[31.0–33.6] 我为此放弃了  对  就是如此 / For which I forewent, yes, that's a real word,
+[33.6–36.2] 整整一百万美元 / one million dollars.
+[36.2–38.5] 我一直在支持你  理查德  我相信你 / I supported you, Richard. I bet on you.
+[38.9–41.0] 而你的回报却是许诺我进入董事会之后 / And now you're just gonna give me a seat on the board,
+[41.0–42.8] 现在又反悔了 / only to retract that offer?!
+[42.8–45.0] 我根本就不记得那么说过 / I can't even remember doing that!
+[45.0–46.1] 是吗  那你记得 / Oh, really? Well, do you remember
+[46.1–48.6] 我录下来的这个混蛋说过的话吗 / this particular dick-bag I got on video?
+[49.3–50.5] 你就是说过 / Because you did.
+[52.0–53.1] 没完了你 / Put it away.
+[53.5–54.5] 马上就找到了 / It's right here.
+[56.4–57.5] 该死 / Goddammit.
+[57.5–58.5] 视频我看过了 / I've seen the video.
+[58.5–60.2] 我进错文件夹了  你等一下 / It's the wrong album, just give me a sec...
+[60.2–62.4] 可恶  去你妈的  你说过让我进董事会 / You know what? Fuck it! You offering me a position
+[62.4–64.0] 现在又出尔反尔 / on this board and reneging it
+[64.0–66.2] 这充分证明了你既没眼界 / is a perfect example of you having no vision,
+[66.2–68.5] 也没种  更没戏 / no balls and no game.
+[69.2–70.4] 也许他确实给他吹箫了 / Maybe he did blow him.
+[71.2–74.0] 好一出爱恨情仇  太有张力了 / Well, love and hate... it's all passion.
+[74.4–76.2] 如果你要开的就是这种破公司 / And if that's the kind of company you wanna run,
+[76.2–77.4] 那随你便 / well, then, fine.
+[77.4–80.2] 自求多福吧  我才不会帮你 / God help you. 'Cause I sure as hell ain't.
+[80.7–81.8] 你干什么呢 / Uh, what are you doing?
+[82.0–83.4] 你对我表了忠心  却又 / You give your loyalty to somebody...
+[83.4–84.6] -我帮你脱  -手拿开 / - Let me help you. - Don't touch!
+[85.1–87.6] -我自己脱的下来  -好吧 / - I can do it myself. - All right.
+[91.2–94.0] 老子不脱了  该死 / I just put it back on. Goddammit!
+[96.6–97.9] 麻烦你再念一遍 / OK. Read that back to me.
+[98.0–99.2] '魔笛手'的使命就是 / "Pied Piper's mission is
+[99.2–100.8] 以其独一无二的压缩算法 / to bring its unique compression algorithm
+[100.8–101.6] -应对各种  -想住在我这 / - to a variety..." - One thing you should know
+[101.6–102.8] 有件事你得清楚 / about living in this house
+[102.8–104.8] 那就是我绝对禁止嗑药过量 / is I do not tolerate substance abuse.
+[104.8–107.5] 也不准酗酒和背叛兄弟 / There's no drinking and lying in this house.
+[108.0–108.7] 我本该把这一点 / I should have made that
+[108.7–110.7] 跟现在住在这里的某些人说得更清楚些 / more clear to some of the current residents.
+[110.7–112.9] 比如这位  不用管他 / Like this one. Don't mind him.
+[112.9–115.9] 等他的公司一败涂地后  他很快就会搬走了 / He'll be gone soon when his company cakes its pants.
+[116.0–117.3] 尤根  希望你能 / Hopefully, Jurgen, you'll be
+[117.3–119.7] 给这家里带来些正能量 / able to bring a more positive element to the house.
+[120.0–121.5] 让我带你看看房间 / Let me show you the room I'm offering.
+有音轨时：以可辨原声确定实际说了什么、何时说；字幕与原声冲突时保留两者差异和不确定性，不强行拼成一句。
+连续多句明显对不上时，注明「参考字幕可能错位」，不要跟随字幕移动画面事件。
+
+输出 JSON，不附前言：{"entries":[{"t":"时间","end":"结束时间","type":"类型","who":"人物编号或空字符串","text":"[来源] 具体记录"}],
+"roster":[{"label":"P1","look":"用于继续识别的外观；不写心理、关系或未经确认的名字"}]}

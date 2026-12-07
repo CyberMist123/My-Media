@@ -1,0 +1,234 @@
+```json
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "end": "2.4",
+      "type": "action",
+      "who": "P8",
+      "text": "[画面] P8坐在木桌旁，左手端着酒杯起身向右走去，镜头向右跟拍。"
+    },
+    {
+      "t": "0.0",
+      "end": "2.4",
+      "type": "dialogue",
+      "who": "P8",
+      "text": "[原声] P8说：\"Let's not take an inventory here, please.\"（我们不要在这里清点账目，拜托。）"
+    },
+    {
+      "t": "3.5",
+      "end": "4.7",
+      "type": "dialogue",
+      "who": "P8",
+      "text": "[原声+画面] P8从窗前走过，把东西放到台面上，说：\"Let's relax.\"（我们放松点。）"
+    },
+    {
+      "t": "5.5",
+      "end": "7.5",
+      "type": "shot",
+      "who": "P7",
+      "text": "[画面] 镜头转向逆光剪影中的P7，他抬手摸了摸脸和头。"
+    },
+    {
+      "t": "8.5",
+      "end": "10.5",
+      "type": "sound",
+      "who": "",
+      "text": "[原声+画面] 桌面酒杯的特写，听见往杯中倒酒的水流声。"
+    },
+    {
+      "t": "11.2",
+      "end": "12.5",
+      "type": "dialogue",
+      "who": "P8",
+      "text": "[原声] P8轻声说：\"I love you.\"（我爱你。）"
+    },
+    {
+      "t": "15.5",
+      "end": "17.5",
+      "type": "sound",
+      "who": "",
+      "text": "[原声+画面] 逆光中手举起酒瓶往另一只高脚杯里倒酒，伴随倒酒声。"
+    },
+    {
+      "t": "19.5",
+      "end": "24.1",
+      "type": "dialogue",
+      "who": "P8",
+      "text": "[原声] P8（画外起声）说：\"When you decided to homeschool Daniel, I told you be careful.\"（当你决定在家教丹尼尔时，我告诉过你要小心。）"
+    },
+    {
+      "t": "21.5",
+      "end": "21.5",
+      "type": "shot",
+      "who": "P7, P8",
+      "text": "[画面] 切至P7（左）与P8（右）的双人中近景，P7低头向下看，P8看向P7。"
+    },
+    {
+      "t": "24.8",
+      "end": "30.6",
+      "type": "dialogue",
+      "who": "P8",
+      "text": "[原声+画面] P8继续对P7说：\"It's a beautiful and generous choice and I thank you for it, but you don't have to do it. And I told you it'd force you to...\"（这是一个美好而慷慨的选择，我感谢你，但你不必这么做。我告诉过你这会迫使你……）"
+    },
+    {
+      "t": "30.6",
+      "end": "33.7",
+      "type": "dialogue",
+      "who": "P7",
+      "text": "[原声+画面] P7打断并转头看向P8，语速较快地说：\"What? Force me to spend more time with my son?\"（什么？迫使我花更多时间陪我儿子？）"
+    },
+    {
+      "t": "35.4",
+      "end": "40.9",
+      "type": "dialogue",
+      "who": "P7",
+      "text": "[原声+画面] P7看着P8说：\"I'm glad I did. I wouldn't have the relationship I have with him today if I didn't.\"（我很高兴我这么做了。如果我没有，我就不会有今天和他这样的关系。）"
+    },
+    {
+      "t": "43.0",
+      "end": "47.2",
+      "type": "dialogue",
+      "who": "P8",
+      "text": "[原声+画面] P8先向右侧转头，随后转回面向P7说：\"Yeah, the relationship that I don't have with him, is what you're...\"（是啊，我和他没有的那种关系，你是……）"
+    },
+    {
+      "t": "47.2",
+      "end": "49.2",
+      "type": "dialogue",
+      "who": "P7, P8",
+      "text": "[原声] P7说：\"No, I didn't say that.\"（不，我没这么说。）P8紧接着说：\"No.\"（不。）"
+    },
+    {
+      "t": "48.0",
+      "end": "54.0",
+      "type": "action",
+      "who": "P8",
+      "text": "[画面] P8端着酒杯向右走开，穿过房间后在木桌旁重新坐下，镜头跟随移动。"
+    },
+    {
+      "t": "53.8",
+      "end": "60.1",
+      "type": "dialogue",
+      "who": "P7",
+      "text": "[原声] P7（画外）说：\"I'm saying maybe, just... maybe, things are a little out of balance between us.\"（我是说也许，只是……也许，我们之间有点失衡。）"
+    },
+    {
+      "t": "58.0",
+      "end": "60.0",
+      "type": "action",
+      "who": "P8",
+      "text": "[画面] P8拿起桌上的酒杯喝了一口酒，随后放下。"
+    },
+    {
+      "t": "60.1",
+      "end": "63.1",
+      "type": "dialogue",
+      "who": "P7",
+      "text": "[原声] P7（画外）说：\"And I want you to take a look at that. Why is this so hard to discuss?\"（我想让你看看这个。为什么这这么难讨论？）"
+    },
+    {
+      "t": "63.1",
+      "end": "68.0",
+      "type": "dialogue",
+      "who": "P8",
+      "text": "[原声+画面] P8双手比划着说：\"First of all, I don't believe in the notion of reciprocity in a couple. It's naive and frankly, it's depressing.\"（首先，我不相信夫妻之间互惠互利的概念。这很天真，坦白说，很令人沮丧。）"
+    },
+    {
+      "t": "68.0",
+      "end": "69.3",
+      "type": "dialogue",
+      "who": "P7",
+      "text": "[原声] P7说：\"Yes.\"（是的。）"
+    },
+    {
+      "t": "68.5",
+      "end": "68.5",
+      "type": "shot",
+      "who": "P7",
+      "text": "[画面] 切至P7的近景，他斜靠着看向P8方向。"
+    },
+    {
+      "t": "69.3",
+      "end": "74.7",
+      "type": "dialogue",
+      "who": "P8",
+      "text": "[原声] P8（画外）说：\"And I think discussing it is a waste of time, considering the state you're in, seriously.\"（而且我认为讨论这个是在浪费时间，考虑到你现在的状态，说真的。）"
+    },
+    {
+      "t": "75.2",
+      "end": "78.5",
+      "type": "dialogue",
+      "who": "P8",
+      "text": "[原声+画面] 切回P8中近景，她右手向外挥动，说：\"All this blah-blah-blah here and more time is gone.\"（所有这些废话，更多时间又过去了。）"
+    },
+    {
+      "t": "79.3",
+      "end": "85.1",
+      "type": "dialogue",
+      "who": "P8",
+      "text": "[原声+画面] P8双手摊开比划，继续说：\"All this time spent chit-chatting could be spent in silence doing whatever you want to do, if only you knew what it is you want.\"（所有这些闲聊的时间本可以在沉默中度过，做任何你想做的事，只要你知道自己想要什么。）"
+    },
+    {
+      "t": "85.1",
+      "end": "87.8",
+      "type": "dialogue",
+      "who": "P7",
+      "text": "[原声+画面] 切至P7背对镜头弯腰在台面下翻找东西，说：\"I want time to start writing, just the same as you.\"（我想要时间开始写作，和你一样。）"
+    },
+    {
+      "t": "88.4",
+      "end": "93.2",
+      "type": "dialogue",
+      "who": "P8",
+      "text": "[原声+画面] 切回P8，她说：\"Do it. I don't know a single writer who doesn't write just because he has a son and a house and groceries to buy.\"（写啊。我不知道哪个作家仅仅因为有儿子、有房子和要买菜就不写了。）"
+    },
+    {
+      "t": "93.2",
+      "end": "99.8",
+      "type": "dialogue",
+      "who": "P8",
+      "text": "[原声+画面] P8抬起右手比划，接着画面切至P7转身，P8（画外）继续提高音量说：\"Stop whining about your scheduling bullshit and drop this logic which comes down to casting blame on me for what you did or didn't do.\"（别再抱怨你那套时间安排的屁话了，收起你这套归根结底是把你做了或没做的事都怪到我头上的逻辑。）"
+    },
+    {
+      "t": "99.8",
+      "end": "109.6",
+      "type": "dialogue",
+      "who": "P7",
+      "text": "[原声+画面] P7俯身撑在台面上看向P8方向，说：\"I live with you. I plan my life around you. If I imposed on you what you're imposing on me, neither of us would be able to write.\"（我和你住在一起。我围绕你规划我的人生。如果我把你强加给我的强加给你，我们俩谁也写不了。）"
+    },
+    {
+      "t": "109.6",
+      "end": "112.0",
+      "type": "dialogue",
+      "who": "P8",
+      "text": "[原声] P8（画外）说：\"Don't worry about me, I'll always manage to write.\"（别担心我，我总能设法写作。）"
+    },
+    {
+      "t": "112.5",
+      "end": "117.6",
+      "type": "dialogue",
+      "who": "P7",
+      "text": "[原声+画面] P7说：\"Great. Perfect. I mean if you're so sure of yourself, adapt, that's all I'm asking.\"（太好了。完美。我是说如果你这么自信，那就适应，这就是我唯一的要求。）说话期间他直起身子。"
+    },
+    {
+      "t": "117.6",
+      "end": "119.9",
+      "type": "dialogue",
+      "who": "P8",
+      "text": "[原声+画面] 切至P8近景，她说：\"I do adapt. I take Daniel to school.\"（我确实适应了。我送丹尼尔去学校。）"
+    }
+  ],
+  "roster": [
+    {
+      "label": "P7",
+      "look": "穿酒红色长袖毛衣、灰白夹杂中短发的男性，在厨房备菜台后"
+    },
+    {
+      "label": "P8",
+      "look": "穿浅紫灰色衬衫外套、白色内搭的短金发女性，坐在餐桌旁木椅上"
+    }
+  ]
+}
+```
+{"entries":[{"end":"2.4","t":"0.0","text":"[画面] P8坐在木桌旁，左手端着酒杯起身向右走去，镜头向右跟拍。","type":"action","who":"P8"},{"end":"2.4","t":"0.0","text":"[原声] P8说：\"Let's not take an inventory here, please.\"（我们不要在这里清点账目，拜托。）","type":"dialogue","who":"P8"},{"end":"4.7","t":"3.5","text":"[原声+画面] P8从窗前走过，把东西放到台面上，说：\"Let's relax.\"（我们放松点。）","type":"dialogue","who":"P8"},{"end":"7.5","t":"5.5","text":"[画面] 镜头转向逆光剪影中的P7，他抬手摸了摸脸和头。","type":"shot","who":"P7"},{"end":"10.5","t":"8.5","text":"[原声+画面] 桌面酒杯的特写，听见往杯中倒酒的水流声。","type":"sound","who":""},{"end":"12.5","t":"11.2","text":"[原声] P8轻声说：\"I love you.\"（我爱你。）","type":"dialogue","who":"P8"},{"end":"17.5","t":"15.5","text":"[原声+画面] 逆光中手举起酒瓶往另一只高脚杯里倒酒，伴随倒酒声。","type":"sound","who":""},{"end":"24.1","t":"19.5","text":"[原声] P8（画外起声）说：\"When you decided to homeschool Daniel, I told you be careful.\"（当你决定在家教丹尼尔时，我告诉过你要小心。）","type":"dialogue","who":"P8"},{"end":"21.5","t":"21.5","text":"[画面] 切至P7（左）与P8（右）的双人中近景，P7低头向下看，P8看向P7。","type":"shot","who":"P7, P8"},{"end":"30.6","t":"24.8","text":"[原声+画面] P8继续对P7说：\"It's a beautiful and generous choice and I thank you for it, but you don't have to do it. And I told you it'd force you to...\"（这是一个美好而慷慨的选择，我感谢你，但你不必这么做。我告诉过你这会迫使你……）","type":"dialogue","who":"P8"},{"end":"33.7","t":"30.6","text":"[原声+画面] P7打断并转头看向P8，语速较快地说：\"What? Force me to spend more time with my son?\"（什么？迫使我花更多时间陪我儿子？）","type":"dialogue","who":"P7"},{"end":"40.9","t":"35.4","text":"[原声+画面] P7看着P8说：\"I'm glad I did. I wouldn't have the relationship I have with him today if I didn't.\"（我很高兴我这么做了。如果我没有，我就不会有今天和他这样的关系。）","type":"dialogue","who":"P7"},{"end":"47.2","t":"43.0","text":"[原声+画面] P8先向右侧转头，随后转回面向P7说：\"Yeah, the relationship that I don't have with him, is what you're...\"（是啊，我和他没有的那种关系，你是……）","type":"dialogue","who":"P8"},{"end":"49.2","t":"47.2","text":"[原声] P7说：\"No, I didn't say that.\"（不，我没这么说。）P8紧接着说：\"No.\"（不。）","type":"dialogue","who":"P7, P8"},{"end":"54.0","t":"48.0","text":"[画面] P8端着酒杯向右走开，穿过房间后在木桌旁重新坐下，镜头跟随移动。","type":"action","who":"P8"},{"end":"60.1","t":"53.8","text":"[原声] P7（画外）说：\"I'm saying maybe, just... maybe, things are a little out of balance between us.\"（我是说也许，只是……也许，我们之间有点失衡。）","type":"dialogue","who":"P7"},{"end":"60.0","t":"58.0","text":"[画面] P8拿起桌上的酒杯喝了一口酒，随后放下。","type":"action","who":"P8"},{"end":"63.1","t":"60.1","text":"[原声] P7（画外）说：\"And I want you to take a look at that. Why is this so hard to discuss?\"（我想让你看看这个。为什么这这么难讨论？）","type":"dialogue","who":"P7"},{"end":"68.0","t":"63.1","text":"[原声+画面] P8双手比划着说：\"First of all, I don't believe in the notion of reciprocity in a couple. It's naive and frankly, it's depressing.\"（首先，我不相信夫妻之间互惠互利的概念。这很天真，坦白说，很令人沮丧。）","type":"dialogue","who":"P8"},{"end":"69.3","t":"68.0","text":"[原声] P7说：\"Yes.\"（是的。）","type":"dialogue","who":"P7"},{"end":"68.5","t":"68.5","text":"[画面] 切至P7的近景，他斜靠着看向P8方向。","type":"shot","who":"P7"},{"end":"74.7","t":"69.3","text":"[原声] P8（画外）说：\"And I think discussing it is a waste of time, considering the state you're in, seriously.\"（而且我认为讨论这个是在浪费时间，考虑到你现在的状态，说真的。）","type":"dialogue","who":"P8"},{"end":"78.5","t":"75.2","text":"[原声+画面] 切回P8中近景，她右手向外挥动，说：\"All this blah-blah-blah here and more time is gone.\"（所有这些废话，更多时间又过去了。）","type":"dialogue","who":"P8"},{"end":"85.1","t":"79.3","text":"[原声+画面] P8双手摊开比划，继续说：\"All this time spent chit-chatting could be spent in silence doing whatever you want to do, if only you knew what it is you want.\"（所有这些闲聊的时间本可以在沉默中度过，做任何你想做的事，只要你知道自己想要什么。）","type":"dialogue","who":"P8"},{"end":"87.8","t":"85.1","text":"[原声+画面] 切至P7背对镜头弯腰在台面下翻找东西，说：\"I want time to start writing, just the same as you.\"（我想要时间开始写作，和你一样。）","type":"dialogue","who":"P7"},{"end":"93.2","t":"88.4","text":"[原声+画面] 切回P8，她说：\"Do it. I don't know a single writer who doesn't write just because he has a son and a house and groceries to buy.\"（写啊。我不知道哪个作家仅仅因为有儿子、有房子和要买菜就不写了。）","type":"dialogue","who":"P8"},{"end":"99.8","t":"93.2","text":"[原声+画面] P8抬起右手比划，接着画面切至P7转身，P8（画外）继续提高音量说：\"Stop whining about your scheduling bullshit and drop this logic which comes down to casting blame on me for what you did or didn't do.\"（别再抱怨你那套时间安排的屁话了，收起你这套归根结底是把你做了或没做的事都怪到我头上的逻辑。）","type":"dialogue","who":"P8"},{"end":"109.6","t":"99.8","text":"[原声+画面] P7俯身撑在台面上看向P8方向，说：\"I live with you. I plan my life around you. If I imposed on you what you're imposing on me, neither of us would be able to write.\"（我和你住在一起。我围绕你规划我的人生。如果我把你强加给我的强加给你，我们俩谁也写不了。）","type":"dialogue","who":"P7"},{"end":"112.0","t":"109.6","text":"[原声] P8（画外）说：\"Don't worry about me, I'll always manage to write.\"（别担心我，我总能设法写作。）","type":"dialogue","who":"P8"},{"end":"117.6","t":"112.5","text":"[原声+画面] P7说：\"Great. Perfect. I mean if you're so sure of yourself, adapt, that's all I'm asking.\"（太好了。完美。我是说如果你这么自信，那就适应，这就是我唯一的要求。）说话期间他直起身子。","type":"dialogue","who":"P7"},{"end":"119.9","t":"117.6","text":"[原声+画面] 切至P8近景，她说：\"I do adapt. I take Daniel to school.\"（我确实适应了。我送丹尼尔去学校。）","type":"dialogue","who":"P8"}],"roster":[{"label":"P7","look":"穿酒红色长袖毛衣、灰白夹杂中短发的男性，在厨房备菜台后"},{"label":"P8","look":"穿浅紫灰色衬衫外套、白色内搭的短金发女性，坐在餐桌旁木椅上"}]}

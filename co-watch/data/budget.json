@@ -1,0 +1,662 @@
+{
+ "cap_usd": 3.0,
+ "spent_usd": 1.609663,
+ "calls": [
+  {
+   "at": "2026-12-07 21:38:17",
+   "model": "gemini-3.8-flash",
+   "in": 12882,
+   "out": 1826,
+   "usd": 0.016509,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:38:45",
+   "model": "gemini-3.8-flash",
+   "in": 12882,
+   "out": 1161,
+   "usd": 0.014015,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:39:27",
+   "model": "gemini-3.8-flash",
+   "in": 13093,
+   "out": 3146,
+   "usd": 0.021617,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:40:06",
+   "model": "gemini-3.8-flash",
+   "in": 13457,
+   "out": 3207,
+   "usd": 0.022119,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:41:12",
+   "model": "gemini-3.8-flash",
+   "in": 13004,
+   "out": 4210,
+   "usd": 0.025541,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:41:41",
+   "model": "gemini-3.8-flash",
+   "in": 13233,
+   "out": 3994,
+   "usd": 0.024902,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:41:57",
+   "model": "gemini-3.8-flash",
+   "in": 4107,
+   "out": 1099,
+   "usd": 0.007202,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:42:12",
+   "model": "gemini-3.8-flash",
+   "in": 9679,
+   "out": 1530,
+   "usd": 0.012997,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:42:28",
+   "model": "gemini-3.8-flash",
+   "in": 9911,
+   "out": 2435,
+   "usd": 0.016564,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:42:51",
+   "model": "gemini-3.8-flash",
+   "in": 10240,
+   "out": 3156,
+   "usd": 0.019515,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:43:25",
+   "model": "gemini-3.8-flash",
+   "in": 10090,
+   "out": 5050,
+   "usd": 0.026505,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:43:56",
+   "model": "gemini-3.8-flash",
+   "in": 10016,
+   "out": 4179,
+   "usd": 0.023183,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:44:12",
+   "model": "gemini-3.8-flash",
+   "in": 3576,
+   "out": 1487,
+   "usd": 0.008258,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:48:20",
+   "model": "gemini-3.8-flash",
+   "in": 13000,
+   "out": 3307,
+   "usd": 0.022151,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:49:04",
+   "model": "gemini-3.8-flash",
+   "in": 13238,
+   "out": 5530,
+   "usd": 0.030666,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:49:59",
+   "model": "gemini-3.8-flash",
+   "in": 13584,
+   "out": 4436,
+   "usd": 0.026823,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:50:35",
+   "model": "gemini-3.8-flash",
+   "in": 13434,
+   "out": 5016,
+   "usd": 0.028886,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:51:04",
+   "model": "gemini-3.8-flash",
+   "in": 13360,
+   "out": 3961,
+   "usd": 0.024874,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:51:19",
+   "model": "gemini-3.8-flash",
+   "in": 4237,
+   "out": 1378,
+   "usd": 0.008345,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:52:52",
+   "model": "gemini-3.8-flash",
+   "in": 12894,
+   "out": 4696,
+   "usd": 0.02728,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:53:32",
+   "model": "gemini-3.8-flash",
+   "in": 13439,
+   "out": 5908,
+   "usd": 0.032234,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:54:16",
+   "model": "gemini-3.8-flash",
+   "in": 12899,
+   "out": 4584,
+   "usd": 0.026864,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:54:43",
+   "model": "gemini-3.8-flash",
+   "in": 12987,
+   "out": 3172,
+   "usd": 0.021635,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:55:15",
+   "model": "gemini-3.8-flash",
+   "in": 13347,
+   "out": 5333,
+   "usd": 0.030009,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:55:50",
+   "model": "gemini-3.8-flash",
+   "in": 12776,
+   "out": 4231,
+   "usd": 0.025448,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:56:26",
+   "model": "gemini-3.8-flash",
+   "in": 13339,
+   "out": 5479,
+   "usd": 0.030551,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:57:04",
+   "model": "gemini-3.8-flash",
+   "in": 12782,
+   "out": 5215,
+   "usd": 0.029143,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:57:27",
+   "model": "gemini-3.8-flash",
+   "in": 12878,
+   "out": 2679,
+   "usd": 0.019705,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:58:22",
+   "model": "gemini-3.8-flash",
+   "in": 13234,
+   "out": 4944,
+   "usd": 0.028465,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:58:47",
+   "model": "gemini-3.8-flash",
+   "in": 9795,
+   "out": 3996,
+   "usd": 0.022331,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:59:22",
+   "model": "gemini-3.8-flash",
+   "in": 10282,
+   "out": 3195,
+   "usd": 0.019693,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 21:59:45",
+   "model": "gemini-3.8-flash",
+   "in": 9786,
+   "out": 3395,
+   "usd": 0.020071,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 22:00:06",
+   "model": "gemini-3.8-flash",
+   "in": 9851,
+   "out": 2917,
+   "usd": 0.018327,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 22:00:37",
+   "model": "gemini-3.8-flash",
+   "in": 10218,
+   "out": 5278,
+   "usd": 0.027456,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 22:32:43",
+   "model": "gemini-3.8-flash",
+   "in": 13386,
+   "out": 7260,
+   "usd": 0.037264,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 22:33:22",
+   "model": "gemini-3.8-flash",
+   "in": 13363,
+   "out": 5389,
+   "usd": 0.030231,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 22:34:00",
+   "model": "gemini-3.8-flash",
+   "in": 13825,
+   "out": 5443,
+   "usd": 0.03078,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 22:35:03",
+   "model": "gemini-3.8-flash",
+   "in": 13477,
+   "out": 5820,
+   "usd": 0.031933,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 22:35:42",
+   "model": "gemini-3.8-flash",
+   "in": 13390,
+   "out": 6152,
+   "usd": 0.033113,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 22:36:28",
+   "model": "gemini-3.8-flash",
+   "in": 14000,
+   "out": 3636,
+   "usd": 0.024135,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 22:37:05",
+   "model": "gemini-3.8-flash",
+   "in": 13253,
+   "out": 4989,
+   "usd": 0.028649,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 22:37:55",
+   "model": "gemini-3.8-flash",
+   "in": 13521,
+   "out": 6698,
+   "usd": 0.035258,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 22:38:47",
+   "model": "gemini-3.8-flash",
+   "in": 13722,
+   "out": 4782,
+   "usd": 0.028224,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 22:39:24",
+   "model": "gemini-3.8-flash",
+   "in": 13943,
+   "out": 5496,
+   "usd": 0.031067,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 22:40:00",
+   "model": "gemini-3.8-flash",
+   "in": 13696,
+   "out": 5329,
+   "usd": 0.030256,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 22:40:41",
+   "model": "gemini-3.8-flash",
+   "in": 13403,
+   "out": 5590,
+   "usd": 0.031015,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 22:41:30",
+   "model": "gemini-3.8-flash",
+   "in": 13404,
+   "out": 4044,
+   "usd": 0.025218,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 22:42:10",
+   "model": "gemini-3.8-flash",
+   "in": 12998,
+   "out": 6051,
+   "usd": 0.03244,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 22:42:23",
+   "model": "gemini-3.8-flash",
+   "in": 4194,
+   "out": 920,
+   "usd": 0.006595,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:19:10",
+   "model": "gemini-3.1-flash-lite",
+   "in": 13195,
+   "out": 1912,
+   "usd": 0.006167,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:19:41",
+   "model": "gemini-3.1-flash-lite",
+   "in": 13712,
+   "out": 2488,
+   "usd": 0.00716,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:20:22",
+   "model": "gemini-3.1-flash-lite",
+   "in": 13452,
+   "out": 3175,
+   "usd": 0.008875,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:20:45",
+   "model": "gemini-3.1-flash-lite",
+   "in": 13495,
+   "out": 2533,
+   "usd": 0.007923,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:21:17",
+   "model": "gemini-3.1-flash-lite",
+   "in": 13504,
+   "out": 2779,
+   "usd": 0.007544,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:21:27",
+   "model": "gemini-3.1-flash-lite",
+   "in": 13605,
+   "out": 2661,
+   "usd": 0.008143,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:22:04",
+   "model": "gemini-3.1-flash-lite",
+   "in": 13367,
+   "out": 5046,
+   "usd": 0.010911,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:22:19",
+   "model": "gemini-3.1-flash-lite",
+   "in": 14039,
+   "out": 5548,
+   "usd": 0.012582,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:22:27",
+   "model": "gemini-3.1-flash-lite",
+   "in": 13764,
+   "out": 2323,
+   "usd": 0.007676,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:23:07",
+   "model": "gemini-3.1-flash-lite",
+   "in": 13566,
+   "out": 6596,
+   "usd": 0.013286,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:23:36",
+   "model": "gemini-3.1-flash-lite",
+   "in": 3955,
+   "out": 2418,
+   "usd": 0.004616,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:23:43",
+   "model": "gemini-3.5-flash-lite",
+   "in": 13498,
+   "out": 655,
+   "usd": 0.005687,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:23:55",
+   "model": "gemini-3.5-flash-lite",
+   "in": 13973,
+   "out": 2551,
+   "usd": 0.010569,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:24:04",
+   "model": "gemini-3.5-flash-lite",
+   "in": 13447,
+   "out": 1699,
+   "usd": 0.008282,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:24:11",
+   "model": "gemini-3.5-flash-lite",
+   "in": 13495,
+   "out": 655,
+   "usd": 0.005686,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:24:19",
+   "model": "gemini-3.5-flash-lite",
+   "in": 13828,
+   "out": 1273,
+   "usd": 0.007331,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:24:26",
+   "model": "gemini-3.5-flash-lite",
+   "in": 13605,
+   "out": 2135,
+   "usd": 0.009419,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:24:35",
+   "model": "gemini-3.5-flash-lite",
+   "in": 13646,
+   "out": 2545,
+   "usd": 0.010456,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:24:39",
+   "model": "gemini-3.5-flash-lite",
+   "in": 14045,
+   "out": 293,
+   "usd": 0.004946,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:24:44",
+   "model": "gemini-3.5-flash-lite",
+   "in": 13777,
+   "out": 595,
+   "usd": 0.005621,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:24:53",
+   "model": "gemini-3.5-flash-lite",
+   "in": 13882,
+   "out": 1511,
+   "usd": 0.007942,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:24:56",
+   "model": "gemini-3.5-flash-lite",
+   "in": 4271,
+   "out": 535,
+   "usd": 0.002619,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:25:51",
+   "model": "gemini-3.8-flash",
+   "in": 13498,
+   "out": 3378,
+   "usd": 0.022791,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:26:27",
+   "model": "gemini-3.8-flash",
+   "in": 14033,
+   "out": 5513,
+   "usd": 0.031198,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:26:56",
+   "model": "gemini-3.8-flash",
+   "in": 13473,
+   "out": 3127,
+   "usd": 0.021831,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:27:34",
+   "model": "gemini-3.8-flash",
+   "in": 13526,
+   "out": 2478,
+   "usd": 0.019437,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:28:17",
+   "model": "gemini-3.8-flash",
+   "in": 13917,
+   "out": 2942,
+   "usd": 0.02147,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:29:00",
+   "model": "gemini-3.8-flash",
+   "in": 13605,
+   "out": 3290,
+   "usd": 0.022541,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:29:33",
+   "model": "gemini-3.8-flash",
+   "in": 13667,
+   "out": 3988,
+   "usd": 0.025205,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:30:18",
+   "model": "gemini-3.8-flash",
+   "in": 14055,
+   "out": 3297,
+   "usd": 0.022905,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:30:51",
+   "model": "gemini-3.8-flash",
+   "in": 13790,
+   "out": 3386,
+   "usd": 0.02304,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:31:16",
+   "model": "gemini-3.8-flash",
+   "in": 13900,
+   "out": 3240,
+   "usd": 0.022575,
+   "note": "perceive"
+  },
+  {
+   "at": "2026-12-07 23:31:33",
+   "model": "gemini-3.8-flash",
+   "in": 4299,
+   "out": 1051,
+   "usd": 0.007165,
+   "note": "perceive"
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+22:28:33
+chunk 0 120
+chunk 120 120
+chunk 240 120
+chunk 360 120
+chunk 480 120
+chunk 600 120
+chunk 720 120
+chunk 840 120
+chunk 960 120
+chunk 1080 120
+chunk 1200 120
+chunk 1320 120
+chunk 1440 120
+chunk 1560 120
+chunk 1680 30
+done C:\Users\18717\.co-watch\clips\sv104
+
+real	3m18.280s
+user	0m0.000s
+sys	0m0.031s
+22:31:51
+subs pack 577
+{"chunk": 0, "t0": 0, "dur": 120, "files": ["v_0.mp4"], "in": 13386, "out": 7260, "usd": 0.03726, "backend": "vertex-ai", "ok": true, "n": 111, "secs": 50.8}
+{"chunk": 1, "t0": 120, "dur": 120, "files": ["v_120.mp4"], "in": 13363, "out": 5389, "usd": 0.03023, "backend": "vertex-ai", "ok": true, "n": 77, "secs": 39.1}
+{"chunk": 0, "t0": 0, "dur": 120, "files": ["v_0.mp4"], "in": 35378, "out": 10407, "usd": 0, "status": "SUCCESS", "ok": true, "n": 118, "secs": 124.7}
+{"chunk": 2, "t0": 240, "dur": 120, "files": ["v_240.mp4"], "in": 13825, "out": 5443, "usd": 0.03078, "backend": "vertex-ai", "ok": true, "n": 100, "secs": 38.3}
+{"chunk": 3, "t0": 360, "dur": 120, "files": ["v_360.mp4"], "in": 13477, "out": 5820, "usd": 0.03193, "backend": "vertex-ai", "ok": true, "n": 78, "secs": 62.8}
+{"chunk": 4, "t0": 480, "dur": 120, "files": ["v_480.mp4"], "in": 13390, "out": 6152, "usd": 0.03311, "backend": "vertex-ai", "ok": true, "n": 85, "secs": 39.0}
+{"chunk": 1, "t0": 120, "dur": 120, "files": ["v_120.mp4"], "in": 30612, "out": 9349, "usd": 0, "status": "SUCCESS", "ok": true, "n": 118, "secs": 109.7}
+{"chunk": 5, "t0": 600, "dur": 120, "files": ["v_600.mp4"], "in": 14000, "out": 3636, "usd": 0.02414, "backend": "vertex-ai", "ok": true, "n": 54, "secs": 46.0}
+{"chunk": 6, "t0": 720, "dur": 120, "files": ["v_720.mp4"], "in": 13253, "out": 4989, "usd": 0.02865, "backend": "vertex-ai", "ok": true, "n": 78, "secs": 37.6}
+{"chunk": 2, "t0": 240, "dur": 120, "files": ["v_240.mp4"], "in": 31101, "out": 13329, "usd": 0, "status": "SUCCESS", "ok": true, "n": 104, "secs": 116.8}
+{"chunk": 7, "t0": 840, "dur": 120, "files": ["v_840.mp4"], "in": 13521, "out": 6698, "usd": 0.03526, "backend": "vertex-ai", "ok": true, "n": 93, "secs": 49.4}
+{"chunk": 8, "t0": 960, "dur": 120, "files": ["v_960.mp4"], "in": 13722, "out": 4782, "usd": 0.02822, "backend": "vertex-ai", "ok": true, "n": 71, "secs": 52.2}
+{"chunk": 9, "t0": 1080, "dur": 120, "files": ["v_1080.mp4"], "in": 13943, "out": 5496, "usd": 0.03107, "backend": "vertex-ai", "ok": true, "n": 79, "secs": 36.6}
+{"chunk": 3, "t0": 360, "dur": 120, "files": ["v_360.mp4"], "in": 30726, "out": 15159, "usd": 0, "status": "SUCCESS", "ok": true, "n": 91, "secs": 126.6}
+{"chunk": 10, "t0": 1200, "dur": 120, "files": ["v_1200.mp4"], "in": 13696, "out": 5329, "usd": 0.03026, "backend": "vertex-ai", "ok": true, "n": 72, "secs": 36.2}
+{"chunk": 11, "t0": 1320, "dur": 120, "files": ["v_1320.mp4"], "in": 13403, "out": 5590, "usd": 0.03101, "backend": "vertex-ai", "ok": true, "n": 81, "secs": 40.9}
+{"chunk": 12, "t0": 1440, "dur": 120, "files": ["v_1440.mp4"], "in": 13404, "out": 4044, "usd": 0.02522, "backend": "vertex-ai", "ok": true, "n": 67, "secs": 49.0}
+{"chunk": 4, "t0": 480, "dur": 120, "files": ["v_480.mp4"], "in": 48877, "out": 8980, "usd": 0, "status": "SUCCESS", "ok": true, "n": 109, "secs": 112.3}
+{"chunk": 13, "t0": 1560, "dur": 120, "files": ["v_1560.mp4"], "in": 12998, "out": 6051, "usd": 0.03244, "backend": "vertex-ai", "ok": true, "n": 91, "secs": 40.3}
+{"chunk": 14, "t0": 1680, "dur": 30, "files": ["v_1680.mp4"], "in": 4194, "out": 920, "usd": 0.0066, "backend": "vertex-ai", "ok": true, "n": 23, "secs": 12.6}
+{"chunk": 5, "t0": 600, "dur": 120, "files": ["v_600.mp4"], "in": 49803, "out": 9261, "usd": 0, "status": "SUCCESS", "ok": true, "n": 129, "secs": 121.8}
+{"chunk": 6, "t0": 720, "dur": 120, "files": ["v_720.mp4"], "in": 48845, "out": 8523, "usd": 0, "status": "SUCCESS", "ok": true, "n": 104, "secs": 108.9}
+{"chunk": 7, "t0": 840, "dur": 120, "files": ["v_840.mp4"], "in": 17518, "out": 15371, "usd": 0, "status": "SUCCESS", "ok": true, "n": 86, "secs": 115.8}
+{"chunk": 8, "t0": 960, "dur": 120, "files": ["v_960.mp4"], "in": 31042, "out": 8845, "usd": 0, "status": "SUCCESS", "ok": true, "n": 105, "secs": 105.8}
+{"chunk": 9, "t0": 1080, "dur": 120, "files": ["v_1080.mp4"], "in": 17910, "out": 12143, "usd": 0, "status": "SUCCESS", "ok": true, "n": 158, "secs": 131.4}
+{"chunk": 10, "t0": 1200, "dur": 120, "files": ["v_1200.mp4"], "in": 17621, "out": 10131, "usd": 0, "status": "SUCCESS", "ok": true, "n": 93, "secs": 103.9}
+{"chunk": 11, "t0": 1320, "dur": 120, "files": ["v_1320.mp4"], "in": 15854, "out": 16545, "usd": 0, "status": "SUCCESS", "ok": true, "n": 100, "secs": 122.2}
+{"chunk": 12, "t0": 1440, "dur": 120, "files": ["v_1440.mp4"], "in": 30726, "out": 9594, "usd": 0, "status": "SUCCESS", "ok": true, "n": 109, "secs": 108.7}
+{"chunk": 13, "t0": 1560, "dur": 120, "files": ["v_1560.mp4"], "in": 30296, "out": 8201, "usd": 0, "status": "SUCCESS", "ok": true, "n": 116, "secs": 101.0}
+{"chunk": 14, "t0": 1680, "dur": 30, "files": ["v_1680.mp4"], "in": 6446, "out": 2654, "usd": 0, "status": "SUCCESS", "ok": true, "n": 20, "secs": 46.5}
+22:59:28
+{
+ "stats": {
+  "subs": {
+   "entries": 577,
+   "per_min": 20.2,
+   "non_dialogue_share": 0.0,
+   "types": {
+    "dialogue": 577
+   },
+   "secs_total": 0,
+   "secs_per_chunk": 0.0,
+   "in_tokens": 0,
+   "out_tokens": 0,
+   "usd": 0,
+   "failed_chunks": 0
+  },
+  "video-agy-rich-cine": {
+   "entries": 1560,
+   "per_min": 54.7,
+   "non_dialogue_share": 0.74,
+   "types": {
+    "shot": 502,
+    "dialogue": 403,
+    "expression": 190,
+    "action": 151,
+    "gaze": 132,
+    "proximity": 48,
+    "sound": 35,
+    "text": 32,
+    "scene": 31,
+    "music": 27,
+    "silence": 9
+   },
+   "secs_total": 1656.1,
+   "secs_per_chunk": 110.4,
+   "in_tokens": 442755,
+   "out_tokens": 158492,
+   "usd": 0,
+   "failed_chunks": 0
+  },
+  "video-api-rich-cine": {
+   "entries": 1160,
+   "per_min": 40.7,
+   "non_dialogue_share": 0.57,
+   "types": {
+    "dialogue": 502,
+    "shot": 435,
+    "action": 94,
+    "sound": 28,
+    "text": 28,
+    "expression": 28,
+    "music": 13,
+    "gaze": 11,
+    "scene": 10,
+    "proximity": 8,
+    "silence": 3
+   },
+   "secs_total": 630.8,
+   "secs_per_chunk": 42.1,
+   "in_tokens": 193575,
+   "out_tokens": 77599,
+   "usd": 0.4362,
+   "failed_chunks": 0
+  }
+ },
+ "audit": null
+}

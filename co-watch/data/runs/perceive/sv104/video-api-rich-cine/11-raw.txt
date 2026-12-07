@@ -1,0 +1,474 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "中景固定镜头，平视角度。理查德从米白色扶手椅上猛地站起身，迅速朝画面左侧走去出画；贾里德坐在后方双人沙发上，双手交叠放在腿上看着理查德。"
+    },
+    {
+      "t": "0.1",
+      "type": "dialogue",
+      "text": "马上就回来（I'll be back in a sec.）（走得急促，声音发虚）",
+      "who": "理查德"
+    },
+    {
+      "t": "1.2",
+      "type": "gaze",
+      "text": "贾里德目光随着理查德向左侧门口移动，眼睛一直盯着理查德离去的方向。",
+      "who": "贾里德"
+    },
+    {
+      "t": "3.5",
+      "type": "sound",
+      "text": "左侧传来洗手间门把手转动以及关门的“咔哒”轻响。"
+    },
+    {
+      "t": "4.8",
+      "type": "music",
+      "text": "一阵低沉而轻缓的悬疑感弦乐背景音开始轻轻响起。"
+    },
+    {
+      "t": "6.0",
+      "type": "action",
+      "text": "贾里德两手手指扣紧，不停地在大腿上微微揉搓，视线从门口收回，低头看向茶几上的杂物。",
+      "who": "贾里德"
+    },
+    {
+      "t": "8.5",
+      "type": "gaze",
+      "text": "贾里德再次转头看向左侧理查德进去的门，眉毛微微向上拧起。",
+      "who": "贾里德"
+    },
+    {
+      "t": "11.2",
+      "type": "action",
+      "text": "贾里德双手在裤腿上抹了一下，深吸一口气，从沙发上站起身。",
+      "who": "贾里德"
+    },
+    {
+      "t": "14.5",
+      "type": "action",
+      "text": "贾里德双手插进裤兜，迈步走向左侧洗手间方向，走出画框。",
+      "who": "贾里德"
+    },
+    {
+      "t": "16.8",
+      "type": "shot",
+      "text": "切到走廊内侧中景。贾里德站在洗手间门前，门上贴有男女通用卫生间标识牌。微俯视角度，浅灰色墙壁与冷白色走廊灯光。"
+    },
+    {
+      "t": "17.0",
+      "type": "action",
+      "text": "贾里德屈起右手食指在门板上轻轻叩了两下，发出清脆的敲门声。",
+      "who": "贾里德"
+    },
+    {
+      "t": "18.5",
+      "type": "dialogue",
+      "text": "理查德，我是贾里德，你还好吗（Richard, it's Jared. Are you OK?）（语气关切而轻柔，身体微向前倾凑近门板）",
+      "who": "贾里德"
+    },
+    {
+      "t": "22.2",
+      "type": "action",
+      "text": "门内没有回应。贾里德伸出右手搭在门把手上，轻轻往下一压推开门。",
+      "who": "贾里德"
+    },
+    {
+      "t": "24.5",
+      "type": "shot",
+      "text": "切到洗手间内景，中景固定镜头，对着门口侧面的烘手机和垃圾桶。门从外侧被推开，贾里德从门缝探出头往里看。"
+    },
+    {
+      "t": "27.5",
+      "type": "shot",
+      "text": "切到洗手间全景，侧角机位。右侧洗手台前，理查德脱掉了长裤，仅穿着格子平角内裤、蓝色卫衣和白色短袜，正弯着腰在水槽前用力搓洗裤子，水龙头大开着流出水声。"
+    },
+    {
+      "t": "29.8",
+      "type": "action",
+      "text": "贾里德推门走进洗手间，站在门边停下脚步，双手垂在身体两侧，呆呆地看着理查德。",
+      "who": "贾里德"
+    },
+    {
+      "t": "31.2",
+      "type": "dialogue",
+      "text": "老兄……（Hey buddy...）（声音放低，显得错愕）",
+      "who": "贾里德"
+    },
+    {
+      "t": "32.8",
+      "type": "dialogue",
+      "text": "这是……怎么了（what's... what's going on here?）（手指微微向前摊开比划）",
+      "who": "贾里德"
+    },
+    {
+      "t": "34.5",
+      "type": "shot",
+      "text": "切回侧面中景，过贾里德肩膀拍洗手台前的理查德。大镜子映出理查德泛红、布满汗水的侧脸。"
+    },
+    {
+      "t": "35.2",
+      "type": "dialogue",
+      "text": "我觉得牙齿里卡了东西（I thought I had something in my teeth,）（语速极快，声音有些发颤）",
+      "who": "理查德"
+    },
+    {
+      "t": "37.5",
+      "type": "dialogue",
+      "text": "但当我检查时，我像这样盯着镜子（but when I looked over, right? I looked in the mirror like this,）（模仿着把脸贴近镜子，用手比着牙齿）",
+      "who": "理查德"
+    },
+    {
+      "t": "40.8",
+      "type": "dialogue",
+      "text": "呃，我的裤子碰到了洗手台（uh, my pants they hit the countertop,）（双手指向自己的腰腹和大腿位置）",
+      "who": "理查德"
+    },
+    {
+      "t": "42.5",
+      "type": "dialogue",
+      "text": "洗手台上肯定会有水渍，对不对（and it must have some water on there, right?）",
+      "who": "理查德"
+    },
+    {
+      "t": "44.5",
+      "type": "dialogue",
+      "text": "我的裤子上就会湿一块（so I got a spot on my pants,）",
+      "who": "理查德"
+    },
+    {
+      "t": "46.0",
+      "type": "dialogue",
+      "text": "看起来就像我尿裤子了一样（kinda looked like I pissed myself like a big baby.）（苦笑了一下，嘴唇快速抽搐）",
+      "who": "理查德"
+    },
+    {
+      "t": "47.8",
+      "type": "dialogue",
+      "text": "所以我就脱下了我的裤子（So what I did was, I just took off all my pants）",
+      "who": "理查德"
+    },
+    {
+      "t": "49.5",
+      "type": "dialogue",
+      "text": "把它放进水里让它全部浸湿（and I put it in the water just to make it all completely wet.）（两手把湿漉漉的裤子从水槽里拎起又按下去）",
+      "who": "理查德"
+    },
+    {
+      "t": "51.8",
+      "type": "dialogue",
+      "text": "我想这样就没人会注意到了（You know, that way I figured no one would really notice.）",
+      "who": "理查德"
+    },
+    {
+      "t": "53.5",
+      "type": "shot",
+      "text": "切回贾里德单人中景，靠在垃圾桶旁边，双手交叠放在身前，神情严肃而静止。"
+    },
+    {
+      "t": "54.0",
+      "type": "dialogue",
+      "text": "至少不会那么糟。一切都在掌握之中（So, you know, it wouldn't be as bad. I've got it under control.）（画外音，伴随水声）",
+      "who": "理查德"
+    },
+    {
+      "t": "55.0",
+      "type": "shot",
+      "text": "切到理查德中近景正面镜头。理查德满脸大汗，头发凌乱贴在额头上，眼神涣散飘移。"
+    },
+    {
+      "t": "55.5",
+      "type": "dialogue",
+      "text": "我能搞定的，没事（I've sorted it out. We're good.）",
+      "who": "理查德"
+    },
+    {
+      "t": "57.0",
+      "type": "shot",
+      "text": "切回贾里德中景。贾里德站在洗手间门口，冷静地看着理查德。"
+    },
+    {
+      "t": "57.5",
+      "type": "dialogue",
+      "text": "好的。所以你觉得这样看起来并不那么糟（Yes. So you felt this wouldn't look as bad.）（语调非常平稳，尽量安抚）",
+      "who": "贾里德"
+    },
+    {
+      "t": "60.5",
+      "type": "shot",
+      "text": "切回过贾里德肩部看理查德。理查德弯着腰扶在台面上连连点头。"
+    },
+    {
+      "t": "61.8",
+      "type": "dialogue",
+      "text": "我明白（Understood.）",
+      "who": "贾里德"
+    },
+    {
+      "t": "62.2",
+      "type": "dialogue",
+      "text": "没错（Yeah.）",
+      "who": "理查德"
+    },
+    {
+      "t": "63.0",
+      "type": "shot",
+      "text": "切到贾里德近景，微仰视角度。贾里德抿了抿嘴，眼神非常专注。"
+    },
+    {
+      "t": "63.5",
+      "type": "dialogue",
+      "text": "但是，理查德？（But, Richard?）",
+      "who": "贾里德"
+    },
+    {
+      "t": "66.5",
+      "type": "dialogue",
+      "text": "穿成这样（Consider that maybe this）",
+      "who": "贾里德"
+    },
+    {
+      "t": "68.0",
+      "type": "dialogue",
+      "text": "是不是不太适合参加会议呢（might not be the best choice for the meeting?）（双手微微向两侧一摊）",
+      "who": "贾里德"
+    },
+    {
+      "t": "70.2",
+      "type": "shot",
+      "text": "切到过肩看理查德侧脸。理查德低下头看着水池里泡透的裤子，嘴巴微张，呼吸急促。"
+    },
+    {
+      "t": "71.0",
+      "type": "dialogue",
+      "text": "是啊。我操……（Yeah. Holy...）（声音颤抖）",
+      "who": "理查德"
+    },
+    {
+      "t": "73.5",
+      "type": "shot",
+      "text": "切回贾里德面部近景。贾里德静静注视着理查德，一动不动。"
+    },
+    {
+      "t": "74.0",
+      "type": "dialogue",
+      "text": "我他妈这是在干什么（What the fuck am I doing?）（画外音，理查德声音带着崩溃）",
+      "who": "理查德"
+    },
+    {
+      "t": "75.8",
+      "type": "shot",
+      "text": "切到理查德正对镜子的正面中景，镜中倒映着他的身影。他转过身面对贾里德，双手抓着卫衣下摆。"
+    },
+    {
+      "t": "76.2",
+      "type": "dialogue",
+      "text": "我不能穿成这样去开会（I can't go like this to the meeting.）",
+      "who": "理查德"
+    },
+    {
+      "t": "78.2",
+      "type": "shot",
+      "text": "切到过理查德肩膀看贾里德的正反打镜头。"
+    },
+    {
+      "t": "78.8",
+      "type": "dialogue",
+      "text": "贾里德，我根本没眼界（Jared. I have no vision.）（声音带哭腔，眼眶泛红）",
+      "who": "理查德"
+    },
+    {
+      "t": "80.5",
+      "type": "dialogue",
+      "text": "不，你有（Yes, you do.）（语气坚定，双眼直视理查德）",
+      "who": "贾里德"
+    },
+    {
+      "t": "82.5",
+      "type": "dialogue",
+      "text": "我相信你……（I believe in you...）",
+      "who": "贾里德"
+    },
+    {
+      "t": "83.5",
+      "type": "shot",
+      "text": "切到理查德正面近景。理查德打断对方，双眼瞪大，脸色发青。"
+    },
+    {
+      "t": "83.8",
+      "type": "dialogue",
+      "text": "不，我真的一点眼界都没有（No, no, I literally have no vision.）（语速极快）",
+      "who": "理查德"
+    },
+    {
+      "t": "85.8",
+      "type": "dialogue",
+      "text": "我现在真是眼冒金星，什么都看不到（All I see is stars and swirls. I cannot see right now.）（抬头仰望天花板，眼珠无焦点地晃动）",
+      "who": "理查德"
+    },
+    {
+      "t": "88.8",
+      "type": "shot",
+      "text": "切到两人同框全景。理查德突然膝盖一软，整个人向地面瘫倒下去；贾里德急忙上前伸手扶他。"
+    },
+    {
+      "t": "89.2",
+      "type": "dialogue",
+      "text": "好吧，先把裤子穿上（OK, let's get your pants on.）",
+      "who": "贾里德"
+    },
+    {
+      "t": "91.8",
+      "type": "sound",
+      "text": "门外传来急促的敲门声（笃笃笃）。"
+    },
+    {
+      "t": "92.2",
+      "type": "dialogue",
+      "text": "贾里德？理查德？你们在里面吗？（Jared? Richard? Are you in there?）（画外莫妮卡的声音，隔着门传来）",
+      "who": "莫妮卡"
+    },
+    {
+      "t": "93.0",
+      "type": "action",
+      "text": "理查德已经完全跪倒在灰色地毯上，双手抱头蜷缩成一团；贾里德扶着他的背，惊慌地转头看向门口。",
+      "who": "贾里德"
+    },
+    {
+      "t": "94.2",
+      "type": "shot",
+      "text": "俯拍特写镜头。理查德整个人面朝下趴在灰色长毛地毯上，手肘垫着头，背部因剧烈喘息而起伏。"
+    },
+    {
+      "t": "95.8",
+      "type": "shot",
+      "text": "切到门缝近景。贾里德将洗手间的门拉开一条窄缝，探出小半张脸，神色强装镇定。"
+    },
+    {
+      "t": "96.5",
+      "type": "shot",
+      "text": "切到莫妮卡特写正打镜头。莫妮卡站在门外走廊，深色卷发，身穿深蓝色上衣，脸上带着职业微笑看着贾里德。"
+    },
+    {
+      "t": "97.2",
+      "type": "dialogue",
+      "text": "海上天气不太好（Hey, there's some weather over the ocean）",
+      "who": "莫妮卡"
+    },
+    {
+      "t": "99.0",
+      "type": "dialogue",
+      "text": "所以彼得想赶快开始，你们准备好了吗？（so Peter would love to get started. Are you guys ready?）",
+      "who": "莫妮卡"
+    },
+    {
+      "t": "100.8",
+      "type": "shot",
+      "text": "切回贾里德的门缝特写。贾里德努力挤出一个极其僵硬的笑容，嘴角抽动。"
+    },
+    {
+      "t": "101.5",
+      "type": "dialogue",
+      "text": "是的，没事，马上就来（Yep. All good. Be there in a jiffy.）（声音拔高，尽量表现轻松）",
+      "who": "贾里德"
+    },
+    {
+      "t": "103.5",
+      "type": "shot",
+      "text": "切到莫妮卡门缝视角的近景。"
+    },
+    {
+      "t": "103.8",
+      "type": "dialogue",
+      "text": "好的（OK.）（微笑着点头，转身离开）",
+      "who": "莫妮卡"
+    },
+    {
+      "t": "104.8",
+      "type": "action",
+      "text": "贾里德迅速合上门板，发出“咚”的关门声。"
+    },
+    {
+      "t": "106.0",
+      "type": "shot",
+      "text": "切到地面俯拍中景。前景是理查德趴在地毯上，屁股撅着，露出短裤和细白的小腿；背景中贾里德关上门转过身快步走来。"
+    },
+    {
+      "t": "106.8",
+      "type": "dialogue",
+      "text": "贾里德，我趴在洗手间的地毯上……（Jared, I'm on a carpet in a bathroom.）（声音闷在地毯里，无力而虚弱）",
+      "who": "理查德"
+    },
+    {
+      "t": "109.0",
+      "type": "action",
+      "text": "贾里德走到理查德身旁蹲下，右手温柔地搭在理查德后背上轻轻抚摸。",
+      "who": "贾里德"
+    },
+    {
+      "t": "109.5",
+      "type": "dialogue",
+      "text": "好吧，我知道当一个人恐慌发作的时候（Yeah, OK. Um, I know this isn't the best thing to say）",
+      "who": "贾里德"
+    },
+    {
+      "t": "112.5",
+      "type": "shot",
+      "text": "切到理查德埋在手臂里的面部特写。他侧贴在地毯上，眼睛半睁半闭，额角都是冷汗。"
+    },
+    {
+      "t": "113.0",
+      "type": "dialogue",
+      "text": "说这个不太合适（to someone having a panic attack,）（画外贾里德温和但急切的声音）",
+      "who": "贾里德"
+    },
+    {
+      "t": "114.8",
+      "type": "shot",
+      "text": "切到贾里德蹲着的俯拍近景。贾里德低头看着理查德，双手焦急地互搓手背。"
+    },
+    {
+      "t": "115.2",
+      "type": "dialogue",
+      "text": "但是我们需要抓紧时间了（but we need to hurry here.）",
+      "who": "贾里德"
+    },
+    {
+      "t": "116.8",
+      "type": "shot",
+      "text": "切到会议室门外的走廊全景。画面下方特写两人脚部：贾里德穿深色皮鞋西裤，理查德穿深蓝色运动鞋，双腿套着湿漉漉紧贴在腿上的卡其色长裤，裤脚湿成深暗色且皱缩成团。"
+    },
+    {
+      "t": "117.8",
+      "type": "dialogue",
+      "text": "还好吗？（Doing OK?）",
+      "who": "贾里德"
+    },
+    {
+      "t": "118.5",
+      "type": "dialogue",
+      "text": "好多了（Yes, much better.）（理查德迈着沉重僵硬的步子，声音有气无力）",
+      "who": "理查德"
+    },
+    {
+      "t": "118.8",
+      "type": "shot",
+      "text": "镜头向上摇，拍两人并排推开木质大门走进会议室的背影。理查德的裤子从大腿到裤脚完全湿透变黑，紧紧裹在腿上。"
+    }
+  ],
+  "roster": [
+    {
+      "label": "理查德",
+      "look": "卷发瘦削程序员，穿亮蓝色套头卫衣内搭细格子衬衫，下身穿格子平角短裤及浸满水的卡其裤"
+    },
+    {
+      "label": "贾里德",
+      "look": "高瘦白人男子，留整齐偏分深发，穿浅色细格纹长袖衬衫配卡其色长裤与皮鞋"
+    },
+    {
+      "label": "莫妮卡",
+      "look": "深色波浪卷发女子，面容精致，身穿深蓝色职业衬衫"
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "[画面] 中景。室内自然光，P1坐在餐桌前，身穿淡紫粉色宽松衬衫内搭白T恤，右手端着一杯白葡萄酒。"
+    },
+    {
+      "t": "0.1",
+      "type": "dialogue",
+      "text": "[原声] P1：「Let's not take an inventory here, please.」（我们不要在这算账了，求你了。）",
+      "end": "2.4",
+      "who": "P1"
+    },
+    {
+      "t": "1.2",
+      "type": "action",
+      "text": "[画面] P1端着酒杯从椅子上站起身，向画面右侧走开。",
+      "end": "3.5",
+      "who": "P1"
+    },
+    {
+      "t": "3.6",
+      "type": "dialogue",
+      "text": "[原声] P1走动时侧身说：「Let's relax.」（放松点。）",
+      "end": "4.8",
+      "who": "P1"
+    },
+    {
+      "t": "5.5",
+      "type": "shot",
+      "text": "[画面] 切镜头。特写。近景遮挡中，酒瓶向桌上的高脚杯倒酒，逆光透过玻璃窗照进来。"
+    },
+    {
+      "t": "7.5",
+      "type": "sound",
+      "text": "[原声] 白葡萄酒倒入玻璃杯中的水流声。",
+      "end": "11.0"
+    },
+    {
+      "t": "11.2",
+      "type": "dialogue",
+      "text": "[原声] P1低语：「I love you.」（我爱你。）",
+      "end": "12.7",
+      "who": "P1"
+    },
+    {
+      "t": "13.0",
+      "type": "action",
+      "text": "[画面] P1的手拿起酒瓶和酒杯离开桌面画面。",
+      "end": "18.5",
+      "who": "P1"
+    },
+    {
+      "t": "19.3",
+      "type": "dialogue",
+      "text": "[原声] P1在画外说：「When you decided to homeschool Daniel...」（当你决定在家教丹尼尔的时候……）",
+      "end": "22.0",
+      "who": "P1"
+    },
+    {
+      "t": "22.1",
+      "type": "shot",
+      "text": "[画面] 切镜头。中近景。画面左侧为P2（灰褐色微卷短发中年男性，穿深红/酒红色针织毛衣），低头坐着；P1站在他身旁右侧。"
+    },
+    {
+      "t": "22.4",
+      "type": "dialogue",
+      "text": "[原声] P1继续说：「I told you to be careful.」（我告诉过你要小心。）",
+      "end": "24.1",
+      "who": "P1"
+    },
+    {
+      "t": "24.5",
+      "type": "dialogue",
+      "text": "[原声] P1看着P2说：「It's a beautiful and generous choice, and I thank you for it, but you don't have to do it.」（这是一个美丽又慷慨的选择，我为此感谢你，但你没必要这么做。）",
+      "end": "28.5",
+      "who": "P1"
+    },
+    {
+      "t": "28.8",
+      "type": "dialogue",
+      "text": "[原声] P1继续说：「And I told you it would force you to...」（我告诉过你这会迫使你……）",
+      "end": "30.4",
+      "who": "P1"
+    },
+    {
+      "t": "30.4",
+      "type": "dialogue",
+      "text": "[原声] P2转头打断看她：「What? Force me to spend more time with my son?」（什么？迫使我和儿子多呆呆？）",
+      "end": "33.5",
+      "who": "P2"
+    },
+    {
+      "t": "34.8",
+      "type": "dialogue",
+      "text": "[原声] P2看着P1说：「I'm glad I did.」（我很庆幸我这么做了。）",
+      "end": "36.8",
+      "who": "P2"
+    },
+    {
+      "t": "37.5",
+      "type": "dialogue",
+      "text": "[原声] P2继续说：「I wouldn't have the relationship I have with him today if I didn't.」（如果不这样，我今天就不会和他是这种关系。）",
+      "end": "40.9",
+      "who": "P2"
+    },
+    {
+      "t": "44.0",
+      "type": "dialogue",
+      "text": "[原声] P1端着酒杯反问：「Yeah, the relationship that I don't have with him, is what you mean.」（对，你的意思是我和他没有这种关系。）",
+      "end": "47.0",
+      "who": "P1"
+    },
+    {
+      "t": "47.2",
+      "type": "dialogue",
+      "text": "[原声] P2低头摇头：「No, I didn't say that. No.」（不，我没那么说。没有。）",
+      "end": "49.0",
+      "who": "P2"
+    },
+    {
+      "t": "47.5",
+      "type": "action",
+      "text": "[画面] P1转身从P2身旁走开，穿过门走向客厅另一侧。",
+      "end": "53.5",
+      "who": "P1"
+    },
+    {
+      "t": "53.8",
+      "type": "dialogue",
+      "text": "[原声] P2在画外说：「I'm saying maybe... just maybe...」（我是说也许……仅仅是也许……）",
+      "end": "57.5",
+      "who": "P2"
+    },
+    {
+      "t": "55.0",
+      "type": "action",
+      "text": "[画面] P1走回餐桌前，拉开椅子重新坐下。",
+      "end": "57.8",
+      "who": "P1"
+    },
+    {
+      "t": "57.6",
+      "type": "dialogue",
+      "text": "[原声] P2在画外继续说：「...things are a little out of balance between us.」（……我们之间的事情有点失衡了。）",
+      "end": "60.0",
+      "who": "P2"
+    },
+    {
+      "t": "58.8",
+      "type": "action",
+      "text": "[画面] P1坐下后端起白葡萄酒杯喝了一口。",
+      "end": "60.5",
+      "who": "P1"
+    },
+    {
+      "t": "60.1",
+      "type": "dialogue",
+      "text": "[原声] P2在画外说：「And I want you to take a look at that. Why is this so hard to discuss?」（我希望你正视这一点。为什么讨论这个这么难？）",
+      "end": "63.0",
+      "who": "P2"
+    },
+    {
+      "t": "63.1",
+      "type": "dialogue",
+      "text": "[原声] P1双手摊开，边比画手势边说：「First of all, I don't believe in the notion of reciprocity in a couple. It's naive and, frankly, it's depressing.」（首先，我不相信夫妻间互惠互利的说法。这太天真了，坦白讲，很令人压抑。）",
+      "end": "67.8",
+      "who": "P1"
+    },
+    {
+      "t": "68.0",
+      "type": "dialogue",
+      "text": "[原声] P1继续说：「Yes.」（是的。）",
+      "end": "68.8",
+      "who": "P1"
+    },
+    {
+      "t": "68.9",
+      "type": "shot",
+      "text": "[画面] 切镜头。中近景。画面左侧为P2的侧脸，他正视着前方面露沉默。"
+    },
+    {
+      "t": "69.0",
+      "type": "dialogue",
+      "text": "[原声] P1在画外说：「And I think discussing it is a waste of time, considering the state you're in, seriously.」（而且我认为，考虑到你现在的状态，讨论这个完全是浪费时间，认真的。）",
+      "end": "74.7",
+      "who": "P1"
+    },
+    {
+      "t": "75.0",
+      "type": "shot",
+      "text": "[画面] 切镜头。中景。P1坐在餐桌前，情绪激动地挥动手臂说话。"
+    },
+    {
+      "t": "75.2",
+      "type": "dialogue",
+      "text": "[原声] P1：「All this blah blah blah here, and more time is gone.」（这里所有的废话、扯淡，更多时间就这么没了。）",
+      "end": "78.2",
+      "who": "P1"
+    },
+    {
+      "t": "78.4",
+      "type": "action",
+      "text": "[画面] P1用手掌拍了一下桌子。",
+      "end": "79.0",
+      "who": "P1"
+    },
+    {
+      "t": "79.2",
+      "type": "dialogue",
+      "text": "[原声] P1身体前倾说：「All this time spent chit-chatting could be spent in silence doing whatever you want to do, if only you knew what it is you want.」（所有闲扯的时间本可以静静地用来做任何你想做的事，只要你知道自己到底想要什么。）",
+      "end": "84.8",
+      "who": "P1"
+    },
+    {
+      "t": "84.9",
+      "type": "shot",
+      "text": "[画面] 切镜头。中景。厨房操作台，P2背对镜头弯腰翻找下方的储物柜。"
+    },
+    {
+      "t": "85.0",
+      "type": "dialogue",
+      "text": "[原声] P2背身大声说：「I want time to start writing! Just the same as you!」（我想要时间开始写作！跟你一样！）",
+      "end": "88.0",
+      "who": "P2"
+    },
+    {
+      "t": "88.2",
+      "type": "action",
+      "text": "[画面] P2直起身，伸手关上头顶上方的橱柜门。",
+      "end": "89.5",
+      "who": "P2"
+    },
+    {
+      "t": "88.5",
+      "type": "dialogue",
+      "text": "[原声] P1在画外说：「Do it.」（那就写啊。）",
+      "end": "89.5",
+      "who": "P1"
+    },
+    {
+      "t": "89.6",
+      "type": "shot",
+      "text": "[画面] 切镜头。中近景。P1坐在餐桌边，两手在身前比画动作。"
+    },
+    {
+      "t": "89.8",
+      "type": "dialogue",
+      "text": "[原声] P1语速加快：「I don't know a single writer who doesn't write just because he has a son and a house and groceries to buy.」（我就没见过哪个作家仅仅因为有儿子、有房子、要买生活杂物就写不出来的。）",
+      "end": "93.3",
+      "who": "P1"
+    },
+    {
+      "t": "93.4",
+      "type": "dialogue",
+      "text": "[原声] P1抬手挥动：「Stop whining about your scheduling bullshit...」（别再为你那狗屁时间表抱怨了……）",
+      "end": "95.8",
+      "who": "P1"
+    },
+    {
+      "t": "95.3",
+      "type": "shot",
+      "text": "[画面] 切镜头。中近景。P2侧身站着转过头来听着，嘴角微抿了一下。"
+    },
+    {
+      "t": "95.9",
+      "type": "dialogue",
+      "text": "[原声] P1在画外继续说：「...and drop this logic which comes down to casting blame on me for what you did or didn't do!」（……收起你那套归根结底把你做过或没做过的事都怪到我头上的逻辑！）",
+      "end": "99.8",
+      "who": "P1"
+    },
+    {
+      "t": "99.9",
+      "type": "dialogue",
+      "text": "[原声] P2深呼吸一口气，身体前倾趴在台面上看过去：「I live with you. I plan my life around you.」（我和你生活在一起。我的生活是围绕你规划的。）",
+      "end": "103.5",
+      "who": "P2"
+    },
+    {
+      "t": "104.0",
+      "type": "dialogue",
+      "text": "[原声] P2神情严肃地继续说：「If I imposed on you what you're imposing on me, neither of us would be able to write.」（如果我把我承受的强加到你头上，我们两个人都写不了东西。）",
+      "end": "109.3",
+      "who": "P2"
+    },
+    {
+      "t": "109.4",
+      "type": "dialogue",
+      "text": "[原声] P1在画外平淡回应：「Don't worry about me. I'll always manage to write.」（不用担心我。我总能有办法写的。）",
+      "end": "112.2",
+      "who": "P1"
+    },
+    {
+      "t": "112.3",
+      "type": "dialogue",
+      "text": "[原声] P2咬字：「Great. Perfect.」（太棒了。完美。）",
+      "end": "114.5",
+      "who": "P2"
+    },
+    {
+      "t": "115.0",
+      "type": "dialogue",
+      "text": "[原声] P2盯着前方：「I mean, if you're so sure of yourself, adapt! That's all I'm asking.」（我是说，既然你这么自信，那就适应啊！我要求的就这么多。）",
+      "end": "117.5",
+      "who": "P2"
+    },
+    {
+      "t": "117.6",
+      "type": "shot",
+      "text": "[画面] 切镜头。近景。P1坐在椅子上面向画外方向。"
+    },
+    {
+      "t": "117.7",
+      "type": "dialogue",
+      "text": "[原声] P1面色紧绷地说：「I do adapt. I take Daniel to school.」（我适应了啊。我送丹尼尔去上学。）",
+      "end": "120.0",
+      "who": "P1"
+    }
+  ],
+  "roster": [
+    {
+      "label": "P1",
+      "look": "浅金色短发女性，穿淡紫粉色宽松衬衫内搭白T恤"
+    },
+    {
+      "label": "P2",
+      "look": "灰褐色微卷短发中年男性，穿深红/酒红色针织毛衣与牛仔裤"
+    }
+  ]
+}

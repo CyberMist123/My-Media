@@ -1,0 +1,1924 @@
+{
+ "version": 1,
+ "clip": "afall",
+ "title": "坠落的审判（Anatomie d'une chute, 2023）",
+ "mode": "video",
+ "backend": "api",
+ "model": "gemini-3.8-flash",
+ "start": 5220,
+ "end": 5850,
+ "entries": [
+  {
+   "t": 5220.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "法庭特写：电脑屏幕上显示绿色声波图，右侧为文员黑袍身影。"
+  },
+  {
+   "t": 5221.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切换中景：文员在木质法庭工作台前操作电脑。"
+  },
+  {
+   "t": 5222.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "双显示屏特写，画面显示转录文字“TRADUCTION DE L'ÉCHANGE ENTRE M. MALESKI ET MME VOYTER”。"
+  },
+  {
+   "t": 5225.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "全景：法庭旁听席坐满听众，正对着讲台方向静坐聆听。"
+  },
+  {
+   "t": 5230.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "反打全景：从旁听席后方俯瞰法官席与整个法庭。"
+  },
+  {
+   "t": 5235.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "被告席侧中景：桑德拉身着西装站立，两名律师坐在她身旁，全场仅听录音对白。"
+  },
+  {
+   "t": 5244.5,
+   "end": null,
+   "type": "scene",
+   "who": "",
+   "text": "场景闪回至室内厨房，采光柔和，色调温暖。"
+  },
+  {
+   "t": 5245.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景：萨穆埃尔身穿深红毛衣在料理台前做饭，撕开调料包装。"
+  },
+  {
+   "t": 5246.8,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "萨穆埃尔拿起白葡萄酒瓶往高脚杯中倒酒。"
+  },
+  {
+   "t": 5251.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至桑德拉中景：坐在餐桌前低头用叉子吃面，桌面有一杯白葡萄酒。"
+  },
+  {
+   "t": 5253.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "桑德拉咽下食物，抬手抹嘴，随后摊开双手。"
+  },
+  {
+   "t": 5256.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "桑德拉语速平缓回应：“Well, organize your time differently if you want to, it's up to you.”（好吧，想换种方式安排时间随你便，取决于你自己。）"
+  },
+  {
+   "t": 5260.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "萨穆埃尔在背景反问：“When's the last time you've helped him doing his homework?”（你上次帮他做作业是什么时候？）"
+  },
+  {
+   "t": 5263.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至萨穆埃尔：他俯身在料理台前用叉子吃碗里的意面。"
+  },
+  {
+   "t": 5268.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "桑德拉在画面外回应：“Darling, the book just came out. You know very well it's just this time.”（亲爱的，书才刚出版。你很清楚就这一次。）"
+  },
+  {
+   "t": 5272.0,
+   "end": null,
+   "type": "expression",
+   "who": "",
+   "text": "萨穆埃尔嘴里嚼着面条，眼神斜视，神情冷淡不耐烦。"
+  },
+  {
+   "t": 5275.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回桑德拉中景：低头叉起面条送入口中，继续用餐。"
+  },
+  {
+   "t": 5278.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "桑德拉用手背擦拭嘴角，继续低头咀嚼。"
+  },
+  {
+   "t": 5325.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "桑德拉将叉子放回盘中，发出清脆碰撞声。"
+  },
+  {
+   "t": 5328.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "桑德拉端起白葡萄酒杯喝了一口。"
+  },
+  {
+   "t": 5332.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至萨穆埃尔近景：手撑料理台，身体前倾，情绪激动。"
+  },
+  {
+   "t": 5336.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "",
+   "text": "萨穆埃尔提高音量：“It's not my time, it's yours!”（那不是我的时间，是你的！）"
+  },
+  {
+   "t": 5339.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回桑德拉：放下酒杯，双手往两侧一摊靠向椅背。"
+  },
+  {
+   "t": 5340.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，镜头跟随桑德拉站起身并向右平移。"
+  },
+  {
+   "t": 5340.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "Let's not take an inventory here, please.（原声为：Let's not take an inventory here, please. 字幕对应：我们不要去估价生活，请。）"
+  },
+  {
+   "t": 5341.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "桑德拉手里端着玻璃酒杯站起身，向厨房水槽方向走去。"
+  },
+  {
+   "t": 5343.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "Let's relax.（字幕对应：让我们冷静一下。）"
+  },
+  {
+   "t": 5344.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "桑德拉走到桌旁伸手拿起桌上的白葡萄酒酒瓶。"
+  },
+  {
+   "t": 5345.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至特写，萨穆埃尔的黑色剪影位于画面左侧，右侧逆光处可见桌面上的酒杯。"
+  },
+  {
+   "t": 5347.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "萨穆埃尔伸手将杯子推向前，随后桑德拉的手持酒瓶伸入画面，将白葡萄酒倒入酒杯。"
+  },
+  {
+   "t": 5348.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "酒液注入玻璃杯的声音清脆连续。"
+  },
+  {
+   "t": 5351.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "I love you.（我爱你。）声音放轻、轻柔。"
+  },
+  {
+   "t": 5352.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "萨穆埃尔的手端起倒好酒的酒杯缩回画面左侧剪影中，桑德拉将酒瓶收回。"
+  },
+  {
+   "t": 5359.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "When you decided..."
+  },
+  {
+   "t": 5360.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "...to homeschool Daniel...（字幕：当你在家教丹尼尔的时候，）"
+  },
+  {
+   "t": 5361.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至双人中景，萨穆埃尔和桑德拉并排站在厨房案台前，两人侧身对着彼此。"
+  },
+  {
+   "t": 5362.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "I told you to be careful.（我告诉过你要小心。）"
+  },
+  {
+   "t": 5363.0,
+   "end": null,
+   "type": "gaze",
+   "who": "",
+   "text": "桑德拉侧头看着萨穆埃尔，萨穆埃尔低着头看着手里的动作。"
+  },
+  {
+   "t": 5365.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "It's a beautiful and generous choice, and I thank you for it, but you don't have to do it.（字幕：这是一个美丽而慷慨的选择。对此我深表感激，但你不必这样做。）"
+  },
+  {
+   "t": 5369.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "And I told you it would force you to...（我说这会强迫你...）"
+  },
+  {
+   "t": 5370.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "What?（什么？）萨穆埃尔打断，转头直视桑德拉。"
+  },
+  {
+   "t": 5371.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "Force me to spend more time with my son?（强迫我花更多时间陪伴我的儿子？）语气加重带质问感。"
+  },
+  {
+   "t": 5375.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "I'm glad I did.（原声：I'm glad I did. 字幕：我对这个选择很满意。）"
+  },
+  {
+   "t": 5377.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "I wouldn't have the relationship I have with him today if I didn't.（不然我今天不会和他有这样的关系。）"
+  },
+  {
+   "t": 5382.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "萨穆埃尔转回身低头切菜，桑德拉低头微抿了下嘴唇。"
+  },
+  {
+   "t": 5384.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "Yeah. The relationship that I don't have with him is what you mean?（是啊。你是想说我和他之间没有的那种关系？）"
+  },
+  {
+   "t": 5387.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔 / 桑德拉",
+   "text": "No, I didn't say that. / No.（我没这么说。/ 不。）两人几乎同时重叠应答。"
+  },
+  {
+   "t": 5388.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "桑德拉端着酒杯转身离开厨房台面，走回餐桌方向。"
+  },
+  {
+   "t": 5389.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "镜头跟移拍摄桑德拉的侧面，她穿过门洞走回餐桌坐下。"
+  },
+  {
+   "t": 5393.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "I'm saying maybe...（我是说也许……）画外萨穆埃尔的声音传来。"
+  },
+  {
+   "t": 5396.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "桑德拉在木椅上坐定，长呼了一口气。"
+  },
+  {
+   "t": 5397.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "Just... maybe things are a little out of balance between us.（也许我们之间有点不平衡。）"
+  },
+  {
+   "t": 5399.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "桑德拉端起酒杯低头喝了一大口白葡萄酒。"
+  },
+  {
+   "t": 5400.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "And I want you to take a look at that. Why is this so hard to discuss?（我想让你正视这一点。为什么讨论这个这么难？）"
+  },
+  {
+   "t": 5403.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "First of all, I don't believe in the notion of reciprocity in a couple. It's naive and frankly, it's depressing.（字幕：首先我不相信夫妻之间的互惠互利观念。这很天真，而且坦率地说很压抑。）双手配合着做摊手和摆动手势。"
+  },
+  {
+   "t": 5408.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "Yes.（是的。）"
+  },
+  {
+   "t": 5409.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至萨穆埃尔的中景特写，他趴伏在厨房岛台边缘，目光注视着桑德拉的方向。"
+  },
+  {
+   "t": 5410.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "And I think discussing it is a waste of time, considering the state you're in, seriously.（而且我认为考虑到你的状态，讨论这个完全是浪费时间，认真的。）画外桑德拉说。"
+  },
+  {
+   "t": 5415.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回桑德拉中景特写。"
+  },
+  {
+   "t": 5415.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "All this blah-blah-blah here and more time is gone.（这里没完没了的废话，更多时间就这么流逝了。）她右手向外猛挥了一下。"
+  },
+  {
+   "t": 5418.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "桑德拉的手拍打在桌上发出沉闷的碰撞声。"
+  },
+  {
+   "t": 5419.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "All this time spent chit-chatting could be spent in silence, doing whatever you want to do... if only you knew what it is you want!（原声chit-chatting。字幕：一直以来闲聊的时间都可以默默地度过，做任何你想做的事，只要你知道自己想要什么！）语速极快，情绪激动。"
+  },
+  {
+   "t": 5424.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至萨穆埃尔，低角度镜头，他弯着腰背对着镜头在橱柜下方翻找东西。"
+  },
+  {
+   "t": 5425.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "I want time to start writing! Just the same as you.（我想有时间开始写作！就像你一样。）他直起身猛地关上橱柜门。"
+  },
+  {
+   "t": 5428.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "萨穆埃尔用力合上橱柜门，发出沉重的木板撞击声。"
+  },
+  {
+   "t": 5428.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "橱柜门关闭的重重撞击声。"
+  },
+  {
+   "t": 5429.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "Do it!（写啊！）"
+  },
+  {
+   "t": 5430.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回餐桌旁的桑德拉中景。"
+  },
+  {
+   "t": 5430.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "I don't know a single writer who doesn't write just because he has a son and a house and groceries to buy.（我就不认识有哪个作家仅仅因为有儿子、有房子、要买杂货就不写作的。）"
+  },
+  {
+   "t": 5433.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "Stop whining about your scheduling bullshit...（别再为你那破烂日程发牢骚了……）"
+  },
+  {
+   "t": 5435.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至萨穆埃尔中景侧面，他正走开，脸上带着一丝苦笑与无奈的神情。"
+  },
+  {
+   "t": 5436.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "...and drop this logic which comes down to casting blame on me for what you did or didn't do!（……放下这种最终把你自己做了或没做的事情归咎于我的逻辑！）画外桑德拉语调高亢。"
+  },
+  {
+   "t": 5439.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "萨穆埃尔双手撑在厨房台面上，微弓着背，身体前倾。"
+  },
+  {
+   "t": 5440.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "I live with you. I plan my life around you.（我和你住在一起。我围绕着你规划我的生活。）萨穆埃尔语气压低，一字一顿。"
+  },
+  {
+   "t": 5444.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "If I imposed on you what you're imposing on me, neither of us would be able to write.（如果我把你强加给我的东西强加给你，我们谁也写不了。）"
+  },
+  {
+   "t": 5449.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "Don't worry about me, I'll always manage to write.（别替我操心，我总有办法写作的。）画外桑德拉快速打断回应。"
+  },
+  {
+   "t": 5452.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "Great. Perfect.（太棒了。完美。）萨穆埃尔冷笑了一声。"
+  },
+  {
+   "t": 5455.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "I mean if you're so sure of yourself, adapt. That's all I'm asking.（我是说如果你这么自信，那就去适应啊。我要求的仅此而已。）"
+  },
+  {
+   "t": 5458.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回桑德拉中景。"
+  },
+  {
+   "t": 5458.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "I do adapt! I take Daniel to school...（我一直在适应！我送丹尼尔上学……）"
+  },
+  {
+   "t": 5460.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "中景，镜头对准坐在木桌边的桑德拉，她穿着粉紫色衬衫内搭白T恤，神情冷静。"
+  },
+  {
+   "t": 5461.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "We have Monica on Tuesdays.（周二我们有莫妮卡。）"
+  },
+  {
+   "t": 5463.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "No, Sandra, don't be dishonest.（不，桑德拉，别不诚实。）"
+  },
+  {
+   "t": 5464.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "I'm not, you're the one nitpicking!（我没有，挑剔细节的是你！）"
+  },
+  {
+   "t": 5465.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "桑德拉身体往前倾，抬手指向画面右侧外的萨穆埃尔。"
+  },
+  {
+   "t": 5466.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至萨穆埃尔近景，身穿深红毛衣，站在木质窗边，光线较亮。"
+  },
+  {
+   "t": 5467.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "I've given you too much. Too much time, too many concessions!（我付出了太多。太多时间，太多让步！）"
+  },
+  {
+   "t": 5470.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "I want this time back. And you owe it to me. Be fair!（我想把那些时间找回来。你欠我的。公平点！）"
+  },
+  {
+   "t": 5472.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回桑德拉中景，她短促地笑了笑，眉眼舒展带着嘲讽神色。"
+  },
+  {
+   "t": 5473.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "Sorry, but no. Are you insane? I don't owe you anything.（抱歉，不行。你疯了吗？我什么都不欠你。）"
+  },
+  {
+   "t": 5475.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "桑德拉双手张开在身前摊开，随后又放下。"
+  },
+  {
+   "t": 5478.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "Really, this is about your relationship with your son, and to protect yourself and your comfort, because you get scared to put yourself in that position.（真的，这是你和你儿子之间的问题，你在自我保护、贪图安逸，因为你害怕把自己置于那种境地。）"
+  },
+  {
+   "t": 5485.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "It was your choice to come here and start this renovation! This is your own trap!（搬来这里、开始装修都是你自己的选择！这是你自己的陷阱！）"
+  },
+  {
+   "t": 5491.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "Okay, so now you're talking about the past...（好吧，所以现在你又在扯过去的事……）"
+  },
+  {
+   "t": 5492.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "It's your trap! No, I'm not taking time from you, you've wasted it all on your own!（那是你的陷阱！不，我没有剥夺你的时间，是你自己把它全浪费了！）"
+  },
+  {
+   "t": 5495.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回萨穆埃尔中近景，他侧脸迎光，眼神执拗。"
+  },
+  {
+   "t": 5496.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "Fuck that! I want things to change now. I want time to start writing again.（去他的！我现在就要做出改变。我想要有时间重新开始写作。）"
+  },
+  {
+   "t": 5500.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "Great! Go for it. If you want my advice, go back to the one you ditched.（好啊！去写啊。如果你想要我的建议，回到你放弃的那部去。）"
+  },
+  {
+   "t": 5506.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "That's your advice? Go back to a book that you plundered?（这就是你的建议？回到一本被你掠夺过的书？）"
+  },
+  {
+   "t": 5510.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至桑德拉特写，微俯视角度，她低头整理了一下手中的衣物或物品，表情显得不耐烦。"
+  },
+  {
+   "t": 5511.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "Okay, now Samuel's plundering. Okay, we've discussed it, you'd given up!（好吧，现在成掠夺了。我们讨论过的，是你放弃了它！）"
+  },
+  {
+   "t": 5515.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回萨穆埃尔近景，他苦涩地笑了一下，眼神里流露出被冒犯的不甘。"
+  },
+  {
+   "t": 5516.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "You took the book's best idea! How am I supposed to just go back to it? Do you realize how cynical that is of you?（你拿走了那本书最好的创意！我怎么可能若无其事地回去写？你意识到你有多愤世嫉俗冷酷吗？）"
+  },
+  {
+   "t": 5522.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回桑德拉中景，她一边说话一边用手势强调。"
+  },
+  {
+   "t": 5523.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "You can publish your own version. Say it inspired me, I'll admit to it!（你可以出版你自己的版本。就说它启发了我，我会承认的！）"
+  },
+  {
+   "t": 5526.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "If something needs to be written, someone has to write it, you know?（如果有些东西必须被写出来，总得有人去写，不是吗？）"
+  },
+  {
+   "t": 5530.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至萨穆埃尔侧脸近景，他情绪激动地微张着嘴吸气。"
+  },
+  {
+   "t": 5531.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "You know what? You have animal vision! You pretend to be obliging, but...（你知道吗？你就是动物本能视野！你假装乐于助人，但……）"
+  },
+  {
+   "t": 5533.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回桑德拉，她抬手打断他，语速加快。"
+  },
+  {
+   "t": 5534.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "Look at you! Even your bullshit moral... it's bullshit moralizing, what you do.（看看你！连你的那些狗屁道德……你干的就是狗屁道德说教。）"
+  },
+  {
+   "t": 5538.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "And this, really, is a way for you to waste more time!（而这，说实话，不过是你浪费更多时间的借口！）"
+  },
+  {
+   "t": 5541.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "You should be flattered that I was inspired by you. This is life, things circulate, you know?（你能启发我，本该感到荣幸。生活就是这样，万物流转，你懂吗？）"
+  },
+  {
+   "t": 5546.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "Yes? And frankly, I wish you'd be inspired to plunder me sometimes.（是吗？坦白说，我倒希望你偶尔也能受到启发来掠夺我。）"
+  },
+  {
+   "t": 5551.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "You are not alone in your jungle! I live with you, and you impose everything!（在这个丛林里你不是一个人！我和你生活在一起，而你强加了一切！）"
+  },
+  {
+   "t": 5552.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "桑德拉低下头收整桌上的碗盘或工具，萨穆埃尔从前景晃动着走过或站在旁边继续说话。"
+  },
+  {
+   "t": 5554.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "You impose your rhythm, your use of time, you even impose your language!（你强加你的节奏、你的时间安排，你甚至强加你的语言！）"
+  },
+  {
+   "t": 5559.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "When it comes to language, I'm the one meeting you on your turf! We speak English at home!（说到语言，是我在你的地盘迁就你！我们在家说英语！）"
+  },
+  {
+   "t": 5564.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "萨穆埃尔背对镜头走开，镜头追随切到桑德拉面部特写，她神色转为冷峻与困惑。"
+  },
+  {
+   "t": 5564.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "I'm not on my turf, I don't speak my mother tongue!（我才不是在我的地盘，我说的又不是母语！）"
+  },
+  {
+   "t": 5566.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "You don't speak mine either, even though we live here!（你也不说我的母语，尽管我们住在这儿！）"
+  },
+  {
+   "t": 5568.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "Yes! It's a middle ground, in fact! You know? Because I'm not French, you're not German.（对啊！这实际上是个折中方案！懂吗？因为我不是法国人，你不是德国人。）"
+  },
+  {
+   "t": 5574.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "桑德拉双手在身前比划出中立界限的空间动作。"
+  },
+  {
+   "t": 5575.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "So we create a middle ground, so nobody has to meet the other on their turf. This is what English is for!（所以我们建立了一个中间地带，这样谁都不用迁就对方的地盘。英语就是起这个作用的！）"
+  },
+  {
+   "t": 5580.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "桑德拉的中近景镜头，她面向画面右侧，神情严肃。"
+  },
+  {
+   "t": 5580.1,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "meeting point. You can't blame me for that.（……交汇点。你不能为此怪我。）"
+  },
+  {
+   "t": 5581.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "桑德拉双手抬到脸颊旁晃动比划，强调说话内容。"
+  },
+  {
+   "t": 5582.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "But we live in France.（但我们住在法国。）"
+  },
+  {
+   "t": 5583.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "That is our reality.（这就是我们的现实。）"
+  },
+  {
+   "t": 5584.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到萨穆埃尔的中景侧身镜头，背景是屋内的窗户与雪山反光。"
+  },
+  {
+   "t": 5585.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "Daniel hears you speak a language that has nothing to do with his life,（丹尼尔听着你说一种与他生活无关的语言，）"
+  },
+  {
+   "t": 5588.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "Just because you imposed this on him, just like everything else.（就因为你把这强加给他，就像强加其他所有事一样。）"
+  },
+  {
+   "t": 5590.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "We're on your turf! All the time!（我们在你的地盘上！每时每刻！）"
+  },
+  {
+   "t": 5591.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "萨穆埃尔双手摊开向前比划，语气急促。"
+  },
+  {
+   "t": 5592.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回桑德拉的中景，她坐在餐桌旁，右手直接指向画外萨穆埃尔的方向。"
+  },
+  {
+   "t": 5593.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "Yeah, in your country!（是啊，在你的国家！）"
+  },
+  {
+   "t": 5595.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "Every single day I have to accept that we live in your hometown.（每一天我都必须接受我们住在你的家乡。）"
+  },
+  {
+   "t": 5600.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "The people that you grew up with, they look down on me whenever I don't make the effort to smile at them!（那些和你一起长大的人，只要我不费力去对他们微笑，他们就看不起我！）"
+  },
+  {
+   "t": 5606.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "You don't think me living here counts as meeting you on your turf?（你不觉得我住在这里算是在你的地盘上见你吗？）"
+  },
+  {
+   "t": 5608.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "桑德拉情绪激动，双手在胸前快速拍击掌心并摊开。"
+  },
+  {
+   "t": 5611.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回萨穆埃尔的中景，他站在厨房台面旁，手里拿着一杯葡萄酒。"
+  },
+  {
+   "t": 5611.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "You never smile at anyone.（你从不对任何人微笑。）"
+  },
+  {
+   "t": 5613.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "Yeah.（对。）"
+  },
+  {
+   "t": 5613.8,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "萨穆埃尔将酒杯送到嘴边喝了一口。"
+  },
+  {
+   "t": 5614.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到桑德拉的中景，她迅速从餐椅上站起身。"
+  },
+  {
+   "t": 5614.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "That's why you love me, right?（这就是你爱我的原因，不是吗？）"
+  },
+  {
+   "t": 5616.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "镜头跟随着站起来的桑德拉移动，她手里拿着一包烟和打火机在摆弄。"
+  },
+  {
+   "t": 5617.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "Because if you wanted to have some stupid bitch who grins at your friends at the ski slopes, you'd have picked someone else.（因为如果你想要一个在滑雪场对着你朋友傻笑的蠢货，你早就选别人了。）"
+  },
+  {
+   "t": 5620.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到全景镜头，萨穆埃尔站在厨房操作台后，桑德拉从前景左侧走过。"
+  },
+  {
+   "t": 5621.8,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "萨穆埃尔发出一声短促而带有嘲讽意味的冷笑声。"
+  },
+  {
+   "t": 5623.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "镜头切换到客厅深处，桑德拉背对镜头走入暗光区域，走向壁炉台。"
+  },
+  {
+   "t": 5626.2,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "桑德拉在壁炉旁点燃香烟，打火机火光瞬间照亮她的脸。"
+  },
+  {
+   "t": 5627.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "You really have no shame. That's a superpower.（你真的毫无羞耻心。这真是一种超能力。）"
+  },
+  {
+   "t": 5630.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "That allows you to see no one but yourself.（能让你除了你自己之外谁也看不见。）"
+  },
+  {
+   "t": 5631.8,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "桑德拉抽着烟转过身，朝萨穆埃尔走来。"
+  },
+  {
+   "t": 5632.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "I see you very clearly. I just don't see you as a victim.（我看你很清楚。我只是没把你当受害者。）"
+  },
+  {
+   "t": 5636.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回萨穆埃尔的中景镜头，他一手端着酒杯，另一只手在空中比划。"
+  },
+  {
+   "t": 5636.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "You impose your way of living,（你强加你的生活方式，）"
+  },
+  {
+   "t": 5639.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "speaking,（说话方式，）"
+  },
+  {
+   "t": 5640.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "桑德拉走入画面左侧，近距离面对萨穆埃尔。"
+  },
+  {
+   "t": 5640.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "eating, even fucking.（吃饭方式，甚至是做爱方式。）"
+  },
+  {
+   "t": 5641.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到过肩镜头，前景是萨穆埃尔暗红色的毛衣背影，焦点在桑德拉冷峻的面孔上。"
+  },
+  {
+   "t": 5642.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "I could never get you to fuck any other way.（我从来没能让你换任何其他方式做爱。）"
+  },
+  {
+   "t": 5644.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "机位微调，桑德拉在中近景正对着萨穆埃尔，眼角微缩。"
+  },
+  {
+   "t": 5645.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "Because you just expect me to follow your lead. That's your notion of what a couple is.（因为你只希望我跟着你的节奏走。这就是你对所谓伴侣的概念。）"
+  },
+  {
+   "t": 5647.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "I don't believe that! I don't...（我才不信这个！我才不……）"
+  },
+  {
+   "t": 5648.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "桑德拉夹着烟的双手在身侧激动地上下挥动，眉头紧蹙，表情充满荒谬感。"
+  },
+  {
+   "t": 5650.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "I don't have a notion! I don't give a fuck about couples, really!（我没有什么概念！我根本他妈不在乎什么情侣关系，真的！）"
+  },
+  {
+   "t": 5652.0,
+   "end": null,
+   "type": "proximity",
+   "who": "",
+   "text": "萨穆埃尔的身体轮廓逼近画面右侧前景，两人相距不到一米。"
+  },
+  {
+   "t": 5656.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "So, you say I'm stopping you from fucking the way you want?（所以，你是说我阻止了你按你想要的方式做爱？）"
+  },
+  {
+   "t": 5661.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "Seriously?（认真的吗？）"
+  },
+  {
+   "t": 5662.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "Yes.（是的。）"
+  },
+  {
+   "t": 5663.2,
+   "end": null,
+   "type": "expression",
+   "who": "",
+   "text": "桑德拉脸上露出难以置信的苦笑，眉毛挑起。"
+  },
+  {
+   "t": 5664.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "Be honest, who's been refusing to fuck since the accident?（诚实点，事故发生后到底是谁一直在拒绝做爱？）"
+  },
+  {
+   "t": 5666.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到萨穆埃尔的近景侧脸，他眼神暗淡，嘴唇微张。"
+  },
+  {
+   "t": 5667.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "You know damn well I meant before.（你很清楚我说的是事故发生前。）"
+  },
+  {
+   "t": 5668.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "What did I ever refuse to do sexually?（在性方面我到底拒绝过做什么？）"
+  },
+  {
+   "t": 5673.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "Everything.（所有一切。）"
+  },
+  {
+   "t": 5677.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "Everything, plus I have to accept that you fuck other people.（所有一切，加上我还得接受你跟别人上床。）"
+  },
+  {
+   "t": 5680.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到桑德拉的中景，她双手摊开抗议。"
+  },
+  {
+   "t": 5680.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "I do not fuck other people!（我没有跟别人上床！）"
+  },
+  {
+   "t": 5681.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "Don't deny it.（别否认了。）"
+  },
+  {
+   "t": 5683.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "桑德拉伸出右手食指猛烈指向画外的萨穆埃尔。"
+  },
+  {
+   "t": 5683.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "Once! And you clung to it in order to suffer!（就一次！而你死抓着不放就是为了受罪！）"
+  },
+  {
+   "t": 5685.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "You fucked other people! Several times!（你跟别人上过床！好几次！）"
+  },
+  {
+   "t": 5686.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "To do this whole thing, to make yourself the victim!（搞出这一整套，就是为了把你自己塑造成受害者！）"
+  },
+  {
+   "t": 5689.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "I'm not a victim!（我不是受害者！）"
+  },
+  {
+   "t": 5691.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "I'm a man who's been cheated on! Plundered and cheated on!（我是一个被出轨的男人！被洗劫、被背叛！）"
+  },
+  {
+   "t": 5693.8,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "萨穆埃尔的手臂在前景愤怒挥下，桑德拉别过头重重吐了一口气。"
+  },
+  {
+   "t": 5695.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到萨穆埃尔侧脸特写，他呼吸粗重，目光从桑德拉身上移开。"
+  },
+  {
+   "t": 5696.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "萨穆埃尔转身背对镜头，面向窗外明亮刺眼的白雪光芒。"
+  },
+  {
+   "t": 5698.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "I can't live with...（我没法忍受……）"
+  },
+  {
+   "t": 5700.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "萨穆埃尔的背影中近景，他背对镜头，面朝一扇明亮的木框窗户，窗外是雪山强光。"
+  },
+  {
+   "t": 5700.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "桑德拉画外音：\"...without sex, but not forever.\"（没有性我也能活，但不能永远这样。）"
+  },
+  {
+   "t": 5702.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "萨穆埃尔低声短促地发问：\"So what, you're blaming me? I'm the one frustrating you?\"（所以呢，你在怪我？是我让你沮丧？）"
+  },
+  {
+   "t": 5703.5,
+   "end": null,
+   "type": "action",
+   "who": "萨穆埃尔",
+   "text": "萨穆埃尔抬起右手挠了挠后颈和脸颊，身体微侧，视线望向窗外斜下方。"
+  },
+  {
+   "t": 5705.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至桑德拉的中景，她右手夹着点燃的香烟，背景是木质楼梯。"
+  },
+  {
+   "t": 5705.9,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "桑德拉语速极快，略有结巴：\"It's not about who's who's who's... who's blaming who, or who's frustrating who!\"（问题不是谁在怪谁，或者谁让谁沮丧！）"
+  },
+  {
+   "t": 5707.5,
+   "end": null,
+   "type": "action",
+   "who": "桑德拉",
+   "text": "桑德拉双手在空中夸张地张开、抓挠晃动，夹着烟的右手不断划动。"
+  },
+  {
+   "t": 5711.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "桑德拉语气坚硬：\"The frustration is there and we're both dealing with it, you see.\"（挫败感摆在那里，我们都在承受，明白吗。）"
+  },
+  {
+   "t": 5713.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切回萨穆埃尔中远景，他靠在落地窗门边，侧身背光，双手插在裤袋里看着窗外。"
+  },
+  {
+   "t": 5714.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "桑德拉画外音深吸一口气：\"Me personally, I refuse to rot inside!\"（我个人而言，我拒绝在体内烂掉！）"
+  },
+  {
+   "t": 5717.6,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至桑德拉特写镜头，微仰角，轻微手持晃动。"
+  },
+  {
+   "t": 5718.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "桑德拉嘴角略微浮起一丝讥讽的笑容：\"So I find solutions. And at this point, sex was just a question of personal hygiene!\"（所以我找解决办法。到了这一步，性爱不过是个人的卫生问题！）"
+  },
+  {
+   "t": 5722.3,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至萨穆埃尔的中近景，他趴在木桌或料理台上，身体前倾，面向画左的桑德拉。"
+  },
+  {
+   "t": 5722.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "萨穆埃尔压着嗓子，语气充满压抑的怒火：\"Yes, but you impose your solutions... which are solutions for you only.\"（对，但你强加你的解决办法……那些只对你有利的解决办法。）"
+  },
+  {
+   "t": 5726.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "萨穆埃尔咬牙继续道：\"You don't give a shit if it hurts me and Daniel.\"（你根本不在乎这会不会伤到我和丹尼尔。）"
+  },
+  {
+   "t": 5728.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至桑德拉中景，她往前迈了一步，眼神凌厉。"
+  },
+  {
+   "t": 5729.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "桑德拉抬高音量，伸手指着对方：\"You leave Daniel out of the game here! This is not about Daniel. I do not impose anything on Daniel!\"（你少把丹尼尔扯进来！这跟丹尼尔无关。我没强加任何事给丹尼尔！）"
+  },
+  {
+   "t": 5733.8,
+   "end": null,
+   "type": "action",
+   "who": "桑德拉",
+   "text": "桑德拉右手食指用力指向斜下方和屋外，身体随着言语剧烈顿挫晃动。"
+  },
+  {
+   "t": 5734.3,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "桑德拉连珠炮般斥责：\"You made us live here, among the goats! You complain about the life that you chose!\"（是你让我们住在这个山羊堆里的！你抱怨你自己选择的生活！）"
+  },
+  {
+   "t": 5738.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "桑德拉双目圆睁，一字一顿大吼：\"You are not a victim. Not at all!\"（你不是受害者。根本就不是！）"
+  },
+  {
+   "t": 5742.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "桑德拉继续逼近数落：\"Your generosity conceals something dirtier and meaner!\"（你的慷慨底下藏着更肮脏、更卑劣的东西！）"
+  },
+  {
+   "t": 5747.2,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "镜头微微推进至桑德拉胸部以上的近景，手持轻微摇晃。"
+  },
+  {
+   "t": 5747.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "桑德拉神情严酷：\"You're incapable of facing your ambitions and you resent me for it!\"（你无法正视自己的野心，反而为此怨恨我！）"
+  },
+  {
+   "t": 5750.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "桑德拉尖叫失控：\"But I'm not the one who put you where you are! I've nothing to do with it!\"（但我不是那个把你逼成现状的人！我跟这毫无关系！）"
+  },
+  {
+   "t": 5755.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "桑德拉右手食指疯狂戳向对方：\"You're not sacrificing yourself as you say! You choose to sit on the sidelines because you're afraid!\"（你根本不像你嘴上说的在自我牺牲！你选择坐在冷板凳上是因为你害怕！）"
+  },
+  {
+   "t": 5760.8,
+   "end": null,
+   "type": "action",
+   "who": "桑德拉",
+   "text": "桑德拉抓狂地用双手抱头，指尖抓挠着自己的头发和前额。"
+  },
+  {
+   "t": 5761.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "桑德拉声音尖锐发颤：\"Because your pride makes your head explode before you can even come up with the little germ of an idea!\"（因为你的自尊心在你冒出一丁点微小想法之前就能让你的脑袋炸开！）"
+  },
+  {
+   "t": 5766.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "桑德拉咬牙切齿，面容扭曲：\"And now you wake up and you're 40, and you need someone to blame! And you're the one to blame!\"（现在你一觉醒来四十岁了，你需要找个人来怪罪！而该怪的人是你自己！）"
+  },
+  {
+   "t": 5770.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至萨穆埃尔特写，他趴在桌上，下巴紧绷，默默盯着画左的桑德拉，眼神阴沉。"
+  },
+  {
+   "t": 5773.2,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "桑德拉画外音持续咆哮：\"You're petrified by your own fucking standards! And your fear of failure!\"（你被你自己那该死的标准给吓瘫了！还有你对失败的恐惧！）"
+  },
+  {
+   "t": 5777.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "桑德拉画外音语速极快：\"This is the truth! You're smart, I know you know I'm right!\"（这是事实！你很聪明，我知道你清楚我是对的！）"
+  },
+  {
+   "t": 5780.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "画面瞬间切至现实法庭听众席的近景，一位戴眼镜的年轻女性直视前方，面无表情，周围坐满旁听群众。"
+  },
+  {
+   "t": 5781.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "法庭扬声器里传出争吵录音，桑德拉尖叫：\"And Daniel has nothing to do with it! Stop it!\"（丹尼尔跟这毫无瓜葛！住口！）"
+  },
+  {
+   "t": 5785.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至法庭后排听众席的另一组旁听人员，一名戴围巾的光头/浅肤色男子眉头深锁，双手搭在椅背上凝听。"
+  },
+  {
+   "t": 5788.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "扬声器录音中萨穆埃尔冰冷的声音：\"You're a monster.\"（你是个怪物。）"
+  },
+  {
+   "t": 5789.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至法庭另一位神色肃穆的中年妇女特写。"
+  },
+  {
+   "t": 5791.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "录音中萨穆埃尔继续说：\"Even Daniel says it in his own words.\"（连丹尼尔都用他自己的话这么说。）"
+  },
+  {
+   "t": 5792.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至男孩丹尼尔的侧脸近景，他低着头，视线垂在木制长椅前，神情阴郁僵硬。"
+  },
+  {
+   "t": 5794.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "录音中桑德拉怒极低吼：\"You take that back, you piece of shit! You take it back!\"（你收回去，你这个混蛋！你给我收回去！）"
+  },
+  {
+   "t": 5796.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "录音中萨穆埃尔平静反驳：\"He's told me countless times how hard you are. Do you know that?\"（他跟我说过无数次你有多冷酷无情。你知道吗？）"
+  },
+  {
+   "t": 5800.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "录音中桑德拉激动辩驳：\"He's telling you what you want to hear! He can feel your guilt and he's trying to reassure you, don't you see that?!\"（他在说你想听的话！他感觉到你的内疚，他在试图安抚你，你看不出来吗？！）"
+  },
+  {
+   "t": 5804.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至法庭上的电脑屏幕特写，屏幕上正实时滚动着法语对白录音记录文本。"
+  },
+  {
+   "t": 5806.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "录音中桑德拉吼叫：\"You've never stopped feeling guilty about him!\"（你对他从来没有停止过内疚！）"
+  },
+  {
+   "t": 5808.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至法庭全景远景，中间站着法官与陪审团席，全场肃静，只能听到录音播放的声音。"
+  },
+  {
+   "t": 5809.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "录音中萨穆埃尔的声音：\"You're cold-hearted. You have no pity.\"（你铁石心肠。你毫无同情心。）"
+  },
+  {
+   "t": 5811.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "录音中桑德拉嘲讽顶撞：\"Yes, and you have way too much for yourself! I can't...\"（对，而你对自己同情心泛滥！我受不了……）"
+  },
+  {
+   "t": 5813.8,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "录音中萨穆埃尔彻底失控咆哮：\"I can't stand anymore of your fucking ice!\"（我再也受不了你那该死的冷若冰霜了！）"
+  },
+  {
+   "t": 5815.8,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "录音中传来极为剧烈刺耳的重物击打或砸碎物品声、连续激烈的撞击声。"
+  },
+  {
+   "t": 5818.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "桑德拉",
+   "text": "录音中桑德拉歇斯底里尖叫：\"You're violent!\"（你动手了/你好暴力！）"
+  },
+  {
+   "t": 5820.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "全景，从法庭后方俯视整个法庭大厅，中央站着穿深色西装的男子，两侧与法官席坐满法官、陪审员及旁听人员。"
+  },
+  {
+   "t": 5820.0,
+   "end": null,
+   "type": "dialogue",
+   "who": "萨穆埃尔",
+   "text": "萨穆埃尔在录音中嘶吼：\"...liar!\"（……骗子！）"
+  },
+  {
+   "t": 5821.0,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至桑德拉的中近景特写，背景是法庭的木质护墙板。"
+  },
+  {
+   "t": 5821.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "录音中传来两声连续沉重的击打或重物砸落声：\"咚！咚！\""
+  },
+  {
+   "t": 5821.0,
+   "end": null,
+   "type": "expression",
+   "who": "",
+   "text": "桑德拉面部紧绷，眼眶微睁，视线朝前下方，嘴唇抿着，面无表情地静止。"
+  },
+  {
+   "t": 5823.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "录音中传来金属器物或杂物掉落碰撞的叮咣声，伴随沉重的撞击声。"
+  },
+  {
+   "t": 5826.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "录音中萨穆埃尔发出一声痛苦而长促的叫喊与呻吟声，伴随肢体剧烈摩擦或挣扎的声响。"
+  },
+  {
+   "t": 5828.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "录音中传来断断续续的粗重喘息声和压抑的喉音：\"Uh... Uh...\"，接着又是连续的沉闷撞击声。"
+  },
+  {
+   "t": 5830.0,
+   "end": null,
+   "type": "expression",
+   "who": "",
+   "text": "桑德拉微微咽下一口气，双唇依然紧抿，眼神凝滞未动。"
+  },
+  {
+   "t": 5830.8,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切到法庭被告席与辩护律师席的中景。桑德拉站在后方抱臂而立，前排坐着戴眼镜的女助手与用手指撑着太阳穴的男律师。"
+  },
+  {
+   "t": 5831.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "录音中萨穆埃尔发出痛苦的呜咽与抽泣般的呼吸声。"
+  },
+  {
+   "t": 5834.0,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "前排的男辩护律师手托着脸颊，视线垂在桌上的文件上，一动不动。桑德拉双臂在胸前交叉环抱，笔直站立。"
+  },
+  {
+   "t": 5838.5,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "录音中再次传来一声巨大的重物摔打或拍击声：\"啪！\"随后伴随着沉重的呼吸与抽气声。"
+  },
+  {
+   "t": 5840.5,
+   "end": null,
+   "type": "action",
+   "who": "",
+   "text": "桑德拉微微低下头，视线垂向地面，嘴唇依然抿着。"
+  },
+  {
+   "t": 5841.0,
+   "end": null,
+   "type": "sound",
+   "who": "",
+   "text": "录音中持续传出萨穆埃尔急促、沉重且带着哭腔的粗喘声，随后录音逐渐平息。"
+  },
+  {
+   "t": 5844.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "切至法官席的中景。三位身穿法袍的法官坐在堆满案件卷宗的长桌后，中间的女审判长面朝前方。"
+  },
+  {
+   "t": 5847.5,
+   "end": null,
+   "type": "shot",
+   "who": "",
+   "text": "镜头快速推近至中央女审判长的近景，她面前立着麦克风，桌上放着翻开的卷宗。"
+  },
+  {
+   "t": 5848.5,
+   "end": null,
+   "type": "dialogue",
+   "who": "女法官",
+   "text": "女审判长开口用法语法音低沉平缓地说道：\"Bon.\"（好。）"
+  }
+ ],
+ "chunks": [
+  {
+   "chunk": 0,
+   "t0": 5220,
+   "dur": 120,
+   "files": [
+    "v_5220.mp4"
+   ],
+   "in": 12882,
+   "out": 1161,
+   "usd": 0.01402,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 23,
+   "secs": 17.5
+  },
+  {
+   "chunk": 1,
+   "t0": 5340,
+   "dur": 120,
+   "files": [
+    "v_5340.mp4"
+   ],
+   "in": 13093,
+   "out": 3146,
+   "usd": 0.02162,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 57,
+   "secs": 42.0
+  },
+  {
+   "chunk": 2,
+   "t0": 5460,
+   "dur": 120,
+   "files": [
+    "v_5460.mp4"
+   ],
+   "in": 13457,
+   "out": 3207,
+   "usd": 0.02212,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 43,
+   "secs": 39.5
+  },
+  {
+   "chunk": 3,
+   "t0": 5580,
+   "dur": 120,
+   "files": [
+    "v_5580.mp4"
+   ],
+   "in": 13004,
+   "out": 4210,
+   "usd": 0.02554,
+   "backend": "ai-studio",
+   "ok": true,
+   "n": 68,
+   "secs": 65.7
+  },
+  {
+   "chunk": 4,
+   "t0": 5700,
+   "dur": 120,
+   "files": [
+    "v_5700.mp4"
+   ],
+   "in": 13233,
+   "out": 3994,
+   "usd": 0.0249,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 49,
+   "secs": 28.9
+  },
+  {
+   "chunk": 5,
+   "t0": 5820,
+   "dur": 30,
+   "files": [
+    "v_5820.mp4"
+   ],
+   "in": 4107,
+   "out": 1099,
+   "usd": 0.0072,
+   "backend": "vertex-ai",
+   "ok": true,
+   "n": 18,
+   "secs": 16.6
+  }
+ ],
+ "roster": [
+  {
+   "label": "桑德拉",
+   "look": "留齐肩金短发的中年女性，身穿深蓝色西装外套，法庭上站在被告席。"
+  },
+  {
+   "label": "萨穆埃尔",
+   "look": "微卷灰发中年男性，声音在录音中播放。"
+  },
+  {
+   "label": "女法官",
+   "look": "留长直棕发的中年女性，身穿红黑相间法袍，坐在法官席正中央。"
+  }
+ ]
+}

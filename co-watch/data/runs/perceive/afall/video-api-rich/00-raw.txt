@@ -1,0 +1,240 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "法庭内特写，电脑屏幕上显示着正在播放的绿色音频波形，右侧露出戴眼镜女书记官的黑色法袍背影。"
+    },
+    {
+      "t": "0.8",
+      "type": "shot",
+      "text": "镜头切至书记官的侧面中景，她戴眼镜，身穿法袍，双手在键盘上操作，神情专注冷淡。"
+    },
+    {
+      "t": "2.8",
+      "type": "shot",
+      "text": "切至法庭两侧悬挂的双液晶显示屏特写，屏幕上打出放大的法文录音转录字幕：“TRADUCTION DE L'ÉCHANGE ENTRE M. MALESKI ET MME VOYTER / DU 04 MARS 2018”。"
+    },
+    {
+      "t": "5.6",
+      "type": "shot",
+      "text": "全景切至法庭旁听席，满座的听众静坐在木长凳上，全场鸦雀无声，全都朝前方凝视。"
+    },
+    {
+      "t": "10.6",
+      "type": "shot",
+      "text": "从旁听席后方向前的大全景，看到审判席、法官们与两块同步显示转录文本的屏幕，大厅气氛肃穆凝滞。"
+    },
+    {
+      "t": "15.8",
+      "type": "shot",
+      "text": "切至被告席与辩护席中景。桑德拉站立在后方木栏后，身穿灰色西装，短发，神色克制而凝重；前排坐着女律师与灰发男辩护律师。"
+    },
+    {
+      "t": "18.5",
+      "type": "gaze",
+      "text": "桑德拉视线微微低垂，随即凝视着前方法庭某处，下颌紧绷，没有多余表情。"
+    },
+    {
+      "t": "22.2",
+      "type": "sound",
+      "text": "法庭音响中持续传出萨穆埃尔在录音里说英语的男声：“I need time. Not just a few hours.”声音带有焦躁与压抑。"
+    },
+    {
+      "t": "24.6",
+      "type": "scene",
+      "text": "场景突转：画面从法庭切换到木屋厨房的闪回场景。自然暖光，厨房操作台堆放着食材。"
+    },
+    {
+      "t": "25.0",
+      "type": "shot",
+      "text": "中景，萨穆埃尔站在厨房操作台后，身穿深红棕色毛衣，正在低头用纸巾擦手，神情沉郁。"
+    },
+    {
+      "t": "27.0",
+      "type": "action",
+      "text": "萨穆埃尔伸手拿起旁边的一瓶白葡萄酒，往台面上的高脚杯里倒酒。"
+    },
+    {
+      "t": "30.8",
+      "type": "shot",
+      "text": "切至餐桌前的桑德拉中近景，身穿浅紫粉色衬衫内搭白T恤，面前放着意面盘和半杯白葡萄酒，正低头叉起面条吃。"
+    },
+    {
+      "t": "33.2",
+      "type": "action",
+      "text": "桑德拉吃了一口面，抬起手用手背擦了擦嘴唇，随后停下动作。"
+    },
+    {
+      "t": "35.5",
+      "type": "dialogue",
+      "text": "桑德拉：“Well, organize your time differently if you want to, it's up to you.”（好吧，你想的话就把时间安排得不一样点，这取决于你。）语气平静而略带疏离，双手向外摊开摊手动作。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "40.5",
+      "type": "dialogue",
+      "text": "萨穆埃尔画外音接话质问：“When's the last time you've helped him doing his homework?”（你上次辅导他做作业是什么时候？）语气冲且带着质问。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "42.8",
+      "type": "shot",
+      "text": "切回萨穆埃尔中景。他正俯身在操作台前，手里拿着叉子卷碗里的面条往嘴里送。"
+    },
+    {
+      "t": "43.5",
+      "type": "dialogue",
+      "text": "萨穆埃尔边吃边说：“It's delicious. There's a ton of things you don't give a shit about, but that's the time I'm talking about.”（很好吃。有很多事你根本不在乎，但我说的就是那部分时间。）咬字含糊又用力。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "47.8",
+      "type": "dialogue",
+      "text": "桑德拉画外音：“Darling, the book just came out. You know very well it's just this time.”（亲爱的，书才刚出版。你很清楚就这一次。）音调放软劝抚。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "52.0",
+      "type": "dialogue",
+      "text": "萨穆埃尔低着头吃面，冷冷驳斥：“It's always 'just this time'.”（总是“就这一次”。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "54.8",
+      "type": "shot",
+      "text": "切回餐桌边的桑德拉中近景。她低头叉起一块胡萝卜塞进嘴里咀嚼。"
+    },
+    {
+      "t": "56.5",
+      "type": "dialogue",
+      "text": "萨穆埃尔画外音继续数落：“Whether you have a book out, or you're writing, or you need space to figure out what to write...”语调不断上扬并加速。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "58.2",
+      "type": "action",
+      "text": "桑德拉再次抬手擦嘴，低头用叉子拨弄盘里的食物，眼睛垂视桌面，没有抬头看他。"
+    },
+    {
+      "t": "64.8",
+      "type": "sound",
+      "text": "画外传来萨穆埃尔猛地将叉子或碗重重磕碰在木桌/操作台上的清脆撞击响声。"
+    },
+    {
+      "t": "65.5",
+      "type": "dialogue",
+      "text": "萨穆埃尔画外音拔高音量大喊：“I mean, I've been following your lead for years!”（我是说，多年来我一直跟着你的节奏走！）情绪开始失控爆发。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "68.2",
+      "type": "action",
+      "text": "桑德拉伸手端起面前的高脚酒杯，仰头喝了一大口白葡萄酒，喉头微动。"
+    },
+    {
+      "t": "70.2",
+      "type": "dialogue",
+      "text": "萨穆埃尔画外音：“I can't do anything with my time. Do you understand?!”（我的时间什么都做不了。你明白吗？！）尾音破裂颤抖。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "72.8",
+      "type": "shot",
+      "text": "切至萨穆埃尔近景。他双手撑在台面，身体前倾，灰白杂乱的头发，眼眶微红，嘴唇紧抿后深吸一口气。"
+    },
+    {
+      "t": "76.0",
+      "type": "dialogue",
+      "text": "萨穆埃尔压抑着呼吸后低吼：“It's not my time, it's yours!”（那不是属于我的时间，全是你的！）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "78.8",
+      "type": "shot",
+      "text": "切回桑德拉中景。她将酒杯放回桌上，整个人向后靠在椅背上，调整坐姿面对萨穆埃尔的方向。"
+    },
+    {
+      "t": "82.5",
+      "type": "dialogue",
+      "text": "桑德拉单手摊开，语气平缓清晰地反问：“Do I force you to teach? Do I force you to homeschool Daniel?”（我强迫你教书了吗？我强迫你在家教丹尼尔了吗？）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "91.0",
+      "type": "dialogue",
+      "text": "桑德拉继续摊开双手，语速不紧不慢：“No one's forcing you. If you want to make more time for yourself, I've never stopped you.”（没人强迫你。如果你想为自己留出更多时间，我从未阻止过你。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "96.2",
+      "type": "dialogue",
+      "text": "萨穆埃尔打断抢话：“Are you fucking serious?!”（你他妈当真的吗？！）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "97.5",
+      "type": "shot",
+      "text": "切至萨穆埃尔近景。他整个人激动地站直，一手拍击自己的胸口，面部肌肉抽搐扭曲。"
+    },
+    {
+      "t": "98.5",
+      "type": "dialogue",
+      "text": "萨穆埃尔：“I cut my course load in half this year to gain more time, and it's still not enough! I have to finish the renovation!”（我今年把课时减半就是为了多赢出时间，结果还是不够！我还要搞完装修！）激昂咆哮。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "104.5",
+      "type": "action",
+      "text": "萨穆埃尔抬起右手在空中激动挥舞，手势凌乱，随后再次抚住胸口大喘气：“Plus I'm dealing with everything else!”（而且我还得应付其他所有烂摊子！）"
+    },
+    {
+      "t": "106.0",
+      "type": "shot",
+      "text": "切回桑德拉。她微侧着头注视着萨穆埃尔，嘴角微抿，神情冷峻冷静，身体纹丝不动。"
+    },
+    {
+      "t": "108.0",
+      "type": "dialogue",
+      "text": "萨穆埃尔画外音情绪激烈地连声质问：“Why do you refuse to talk about it? Why can't you just admit that it has to do with how things are divided between us?”（你为什么拒绝谈这个？你为什么就不能承认这跟我们之间的分工有关？）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "112.5",
+      "type": "shot",
+      "text": "切至萨穆埃尔近景。他双手在胸前剧烈抖动比划，眼神满是痛苦与怨愤。"
+    },
+    {
+      "t": "114.5",
+      "type": "dialogue",
+      "text": "桑德拉画外音干脆切入：“Because you are wrong.”（因为你错了。）声线平稳坚定。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "115.5",
+      "type": "action",
+      "text": "听到这句话，萨穆埃尔瞬间泄气般低下头，抬起左手掌心死死捂住整个额头与眼眶，发出沉重的喘息呻吟。"
+    },
+    {
+      "t": "116.5",
+      "type": "dialogue",
+      "text": "桑德拉画外音继续陈述：“I don't owe you any time. I do my part.”（我不欠你任何时间。我做好了我自己的部分。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "118.8",
+      "type": "shot",
+      "text": "切回桑德拉近景，她轻叹一口气，眼神里带着倦意与无奈，低声说：“Come on, S...”"
+    }
+  ],
+  "roster": [
+    {
+      "label": "桑德拉",
+      "look": "浅金色短发女人，法庭上身穿深灰色西装内搭黑衬衫；木屋回忆中身穿浅紫粉色长袖衬衫内搭白色圆领T恤。"
+    },
+    {
+      "label": "萨穆埃尔",
+      "look": "中年男子，略带灰白的中长卷发，回忆中身穿深红棕色长袖针织毛衣。"
+    }
+  ]
+}

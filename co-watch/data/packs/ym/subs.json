@@ -1,0 +1,1829 @@
+{
+ "version": 2,
+ "clip": "ym",
+ "title": "是，大臣 S01E01《透明政府》",
+ "mode": "subs",
+ "backend": "api",
+ "model": "gemini-3.8-flash",
+ "rich": false,
+ "cine": false,
+ "start": 0,
+ "end": 600,
+ "entries": [
+  {
+   "t": 2.0,
+   "end": 4.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 在西伯明翰 / AtBirminghamEast,"
+  },
+  {
+   "t": 4.0,
+   "end": 6.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 选举主任宣布了投票结果 / theReturning Officeris declaring theresult."
+  },
+  {
+   "t": 6.5,
+   "end": 10.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 哈克 2万1千793票 / 詹姆斯·乔治·哈 / s GeorgeHacker:21,793. / James"
+  },
+  {
+   "t": 11.0,
+   "end": 13.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] ·威廉·冈特 / 1万9千321票 / 亚瑟 / 王王 / F / ArthurWilliamGaunt:19,321."
+  },
+  {
+   "t": 13.5,
+   "end": 14.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] ·威廉· / 亚瑟 / 冈特 1万9千321票 / ArthurWilliamGaunt:19.321."
+  },
+  {
+   "t": 14.0,
+   "end": 16.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 所以在当了这么多年的影子大臣后 / So Jim Hacker'sback,and after"
+  },
+  {
+   "t": 16.0,
+   "end": 18.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 哈克又回来了 / many years as a Shadow Minister"
+  },
+  {
+   "t": 18.5,
+   "end": 19.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 而且看来肯定 / seemsalmostcertain"
+  },
+  {
+   "t": 19.5,
+   "end": 21.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 能在新政府中有一席之地 / to get a post in the new / Government."
+  },
+  {
+   "t": 21.0,
+   "end": 21.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 能在新政府中有一席之地 / Government. / toget a post in the new"
+  },
+  {
+   "t": 25.0,
+   "end": 27.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] http://www.ragbear.com==- / 是大臣第1季第1集"
+  },
+  {
+   "t": 30.0,
+   "end": 31.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 本字幕仅供学习交流，严禁用于商业用途"
+  },
+  {
+   "t": 31.0,
+   "end": 31.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 严禁用于商业用途 / 本字幕仅供学习交流，严"
+  },
+  {
+   "t": 31.5,
+   "end": 34.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 本字幕仅供学习交流， / 严禁用于商业用途"
+  },
+  {
+   "t": 36.5,
+   "end": 37.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 3"
+  },
+  {
+   "t": 37.0,
+   "end": 42.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] --破烂熊字幕组 / 8- / 翻译：rp萌校对：i1984"
+  },
+  {
+   "t": 43.5,
+   "end": 44.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] “透明政府”"
+  },
+  {
+   "t": 44.0,
+   "end": 44.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] ? / “透明政府” / D"
+  },
+  {
+   "t": 44.5,
+   "end": 45.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] “透明政府”"
+  },
+  {
+   "t": 45.0,
+   "end": 46.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] TNTOTTATNTOTAI / “透明政府”"
+  },
+  {
+   "t": 46.5,
+   "end": 47.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] TNTOTTATNTOTG"
+  },
+  {
+   "t": 56.0,
+   "end": 58.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我到现在都没接到个电话 / 谁的电话？ / - I haven't had a call yet. / Whofrom?"
+  },
+  {
+   "t": 58.5,
+   "end": 61.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你等什么呢？ / Whatdoyouexpect? / OurnewPrimeMinister."
+  },
+  {
+   "t": 61.0,
+   "end": 63.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 车队刚从王宫回来我在新闻上看到的 / The car's only just got back from the Palace."
+  },
+  {
+   "t": 64.5,
+   "end": 66.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 那随时都会打来了 / Any moment now, then."
+  },
+  {
+   "t": 67.5,
+   "end": 69.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 刚才是谁打过来？ / So who was on the phone?"
+  },
+  {
+   "t": 69.5,
+   "end": 71.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 弗兰克·埃瑟尔他马上就过来; / 王王 / FrankWiesel.He'scomingr / rightover."
+  },
+  {
+   "t": 71.5,
+   "end": 73.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 他干吗不直接搬过来住? / Why doesn't he just move in?"
+  },
+  {
+   "t": 73.5,
+   "end": 76.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 安妮他是我的政治顾问 / Annie, he's my political adviser."
+  },
+  {
+   "t": 76.5,
+   "end": 79.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你干吗不和他结婚？ / 我依赖他 / Why don't you marry h / Idepend on.him. / him?"
+  },
+  {
+   "t": 79.5,
+   "end": 82.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 亲爱的你对事情总是反映过于强烈 / Darling, you do over-react to everything, so."
+  },
+  {
+   "t": 82.5,
+   "end": 84.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 来了！ / Here we are!"
+  },
+  {
+   "t": 84.5,
+   "end": 87.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 吉姆·哈克是的哦是你啊 / Jim Hacker... yes. Oh, it's you."
+  },
+  {
+   "t": 87.5,
+   "end": 89.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 是的派对很棒不是吗？ / Yes, was a good party,wasn't it?."
+  },
+  {
+   "t": 89.5,
+   "end": 91.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 是的我最后也有点头疼了. / Yes, I've got a bit of a headache,too.."
+  },
+  {
+   "t": 91.5,
+   "end": 92.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 听着你介意我等一下再打给你吗？ / Look, do you mind if I ring you back."
+  },
+  {
+   "t": 93.0,
+   "end": 96.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我在等一个很重要的电话是的再见 / I'm waiting fora rather important call.. bye bye."
+  },
+  {
+   "t": 98.0,
+   "end": 98.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] ho"
+  },
+  {
+   "t": 98.5,
+   "end": 100.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 斯伯特斯伍德参议员 / Alderman Spottiswood."
+  },
+  {
+   "t": 100.5,
+   "end": 101.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] D / 7"
+  },
+  {
+   "t": 101.0,
+   "end": 104.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我希望人们别打电话过来祝贺我 / I wish people wouldn't ring to congratulate me."
+  },
+  {
+   "t": 104.0,
+   "end": 106.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 他们不知道我在等电话吗？ / Doesn't they realise I'm waiting for the call."
+  },
+  {
+   "t": 106.0,
+   "end": 108.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 感觉就像是你要作大臣一样 / It's as if you're about to enter the Ministry."
+  },
+  {
+   "t": 108.5,
+   "end": 110.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 是的不过关键是哪个大臣 / Yes, but which Ministry,that's the point."
+  },
+  {
+   "t": 110.5,
+   "end": 111.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 这是个玩笑！ / It was a joke!"
+  },
+  {
+   "t": 112.5,
+   "end": 114.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 哦这样啊 / Oh,I see."
+  },
+  {
+   "t": 117.0,
+   "end": 117.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] P"
+  },
+  {
+   "t": 118.0,
+   "end": 119.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 不我不紧张 / 你很紧张吗? / -No, I'm not. / -Are you very tense?"
+  },
+  {
+   "t": 119.0,
+   "end": 120.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你很紧张吗？ / 不我不紧张 / - Are you very tense? / No, I'm not."
+  },
+  {
+   "t": 120.0,
+   "end": 123.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我只是个不准闹情绪的政治家的妻子 / I'm just a politician's wife is not allowed to have f / feels."
+  },
+  {
+   "t": 123.0,
+   "end": 126.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 一个快乐的无忧无虑的政治家妻子 / Ahappy / carefreep / politician's wife."
+  },
+  {
+   "t": 128.5,
+   "end": 131.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我一根都找不到 / 你在找什么？ / 烟  / - A cigarette. I can't find any / What are you looking for?"
+  },
+  {
+   "t": 131.0,
+   "end": 132.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 看看烟盒 / Try the cigarette box."
+  },
+  {
+   "t": 132.5,
+   "end": 134.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 吃片安定药 / 是空的 / Take alibrium. / It'sempty."
+  },
+  {
+   "t": 135.0,
+   "end": 138.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我找不到安定片所以我才找烟 / I can't find the librium, that's why I'm looking for a c / cigarette."
+  },
+  {
+   "t": 139.5,
+   "end": 143.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 哦吉姆我受够了你能不能出去买点？ / Oh, Jim, I've had it. Would you pop out and g / getsome?"
+  },
+  {
+   "t": 143.0,
+   "end": 143.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 山"
+  },
+  {
+   "t": 143.5,
+   "end": 145.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 抱歉我可不敢离开电话 / Sorry, I daren't leave the phone."
+  },
+  {
+   "t": 146.0,
+   "end": 146.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 听着如果首相想让你进什么愚蠢内阁的话 / wantsyou tobeinthecabinet, / Look,ifthePM"
+  },
+  {
+   "t": 146.5,
+   "end": 147.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 听着如果首相想让你进什么愚蠢内阁的话 / Look, if the PM wants youito be in the cabinet,"
+  },
+  {
+   "t": 147.0,
+   "end": 147.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 听着如果首相想让你进什么愚蠢内阁的话"
+  },
+  {
+   "t": 147.5,
+   "end": 149.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 听着如果首相想让你进什么愚蠢内阁的话 / Look,ifthePMv / wants you to be in the cabinet,"
+  },
+  {
+   "t": 149.0,
+   "end": 150.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 他就一定会再给你打的或者你可以给他打 / he'll phone back. Or you can / back. / phone"
+  },
+  {
+   "t": 150.0,
+   "end": 150.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 他就一定会再给你打的或者你可以给他打 / back. Or you can / he'll phone b / phoneback."
+  },
+  {
+   "t": 150.5,
+   "end": 151.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 他就一定会再给你打的或者你可以给他打 / he'll phone back. Or you can / phoneback."
+  },
+  {
+   "t": 151.5,
+   "end": 155.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 关键是我发起过反对首相任职的运动 / I ran the campaign against the PM forthe leadership."
+  },
+  {
+   "t": 155.5,
+   "end": 157.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 如果我出去了谁知道呢 / 我可以转话 / -I could take a message. / If I'm out, well, who knows."
+  },
+  {
+   "t": 157.5,
+   "end": 158.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我可以转话 / 如果我出去了谁知道呢 / 0-If I'm out,well,whoknows. / -Icould takea message."
+  },
+  {
+   "t": 158.5,
+   "end": 159.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我可以转话 / 如果我出去了谁知道呢 / -Icould takeamessage. / If I'm out, well, who knows."
+  },
+  {
+   "t": 161.0,
+   "end": 162.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 来了 / There it is."
+  },
+  {
+   "t": 163.0,
+   "end": 163.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 之"
+  },
+  {
+   "t": 164.0,
+   "end": 165.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你好是的请讲 / Hello... yes, speaking..."
+  },
+  {
+   "t": 166.0,
+   "end": 168.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 哦是你啊迈克尔... / Oh, it's you Michae... / m"
+  },
+  {
+   "t": 168.0,
+   "end": 168.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] mm"
+  },
+  {
+   "t": 169.0,
+   "end": 171.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我还没接到电话呢你接到了吗? / I haven't had a call, have you had a call?"
+  },
+  {
+   "t": 171.0,
+   "end": 172.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 比尔接到电话了？ / Bill's had a call?"
+  },
+  {
+   "t": 172.5,
+   "end": 175.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 他得到什么差事了？欧洲? / What's he got? Europe? / C"
+  },
+  {
+   "t": 175.0,
+   "end": 175.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 比尔得了欧洲 / 幸运的欧洲 / Lucky Europe. / Bill's got Europe."
+  },
+  {
+   "t": 175.5,
+   "end": 177.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 比尔得了欧洲 / 幸运的欧洲 / Bill's got Europe. / Europe. / LuckyE"
+  },
+  {
+   "t": 178.5,
+   "end": 180.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 他连英语都说不好 / 比尔会说法语吗？ / He can hardly speak English. / Bill speakFrench? / DoesB"
+  },
+  {
+   "t": 180.5,
+   "end": 181.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 他连英语都说不好 / 比尔会说法语吗？ / Does Bill speak French? / He can hardly speak English."
+  },
+  {
+   "t": 181.0,
+   "end": 181.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 比尔会说法语吗？ / 他连英语都说不好 / He can hardly speak English. / speakFrench? / DoesBills"
+  },
+  {
+   "t": 181.5,
+   "end": 182.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 他连英语都说不好 / 比尔会说法语吗？ / He can hardly speak English. / Bill speakFrench? / DoesB"
+  },
+  {
+   "t": 182.5,
+   "end": 186.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我一有消息就给你打过去好的再见 / back if I hear anything. Right... Bye. / I'llcall / youb"
+  },
+  {
+   "t": 186.0,
+   "end": 186.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] D"
+  },
+  {
+   "t": 189.0,
+   "end": 189.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 14"
+  },
+  {
+   "t": 191.0,
+   "end": 192.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 祷告吧 / Fingers crossed."
+  },
+  {
+   "t": 192.5,
+   "end": 194.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你好 是的 请讲 / Hello... Yes, speaking..."
+  },
+  {
+   "t": 195.5,
+   "end": 197.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 气暖部 / The Gas Board."
+  },
+  {
+   "t": 199.5,
+   "end": 202.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 上帝啊那都是几周前的事了 / Good Lord man, that was weeks ago."
+  },
+  {
+   "t": 202.0,
+   "end": 203.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你不介意的话我在等一个很重要的电话 / Would you mind I'm waiting fora rather important cal.."
+  },
+  {
+   "t": 203.0,
+   "end": 203.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你不介意的话我在等一个很重要的电话"
+  },
+  {
+   "t": 203.5,
+   "end": 204.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你不介意的话我在等一个很重要的电话 / Would you mind I'm waiting fora rather important ca..."
+  },
+  {
+   "t": 204.0,
+   "end": 204.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你不介意的话我在等一个很重要的电话"
+  },
+  {
+   "t": 204.5,
+   "end": 205.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你不介意的话我在等一个很重要的电话 / Would you mind I'm waiting fora rather important cal."
+  },
+  {
+   "t": 205.5,
+   "end": 206.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 3"
+  },
+  {
+   "t": 206.0,
+   "end": 210.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 听看弗兰克林昨天有 / 选举 / Look,Franklin thereh / happened to / be a general election yesterday..."
+  },
+  {
+   "t": 210.0,
+   "end": 210.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 之"
+  },
+  {
+   "t": 210.5,
+   "end": 213.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 哦你投的是另一方是吗? / You voted forthe otherside, did you?"
+  },
+  {
+   "t": 213.5,
+   "end": 217.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你居然能在正确的日期找到投票点？ / How did you get to the polling booth on the right day?"
+  },
+  {
+   "t": 217.0,
+   "end": 220.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 带着两个助手来回跑了三次找空位？ / With two assistants, three return visits forspare / eparts?"
+  },
+  {
+   "t": 220.5,
+   "end": 222.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 听着弗兰克林先生...事实上弗兰克林 / Look, Mr. Franklin... Frankly Franklin,"
+  },
+  {
+   "t": 222.5,
+   "end": 225.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我才不关心整个取暖系统会不会跨掉 / I don't care if the whole central heating / W / sinruins. / systemcollapses"
+  },
+  {
+   "t": 225.5,
+   "end": 228.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我必须要挂电话了再见 / I've got to get off this phone, goodbye."
+  },
+  {
+   "t": 228.5,
+   "end": 229.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 他们现在不会过来 / They won't come now."
+  },
+  {
+   "t": 230.0,
+   "end": 232.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 如果我去了消费者事务部他们就会来了 / If I get Consumer Affairs, they'll come."
+  },
+  {
+   "t": 233.5,
+   "end": 235.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你好？ / Hello?"
+  },
+  {
+   "t": 235.5,
+   "end": 237.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 喂？ / 喂？ / Hello?Hello?"
+  },
+  {
+   "t": 237.0,
+   "end": 240.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 亲爱的是门铃响 / Darling, that was the front doorbell."
+  },
+  {
+   "t": 241.0,
+   "end": 242.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 应该是弗兰克 / It'll be Frank."
+  },
+  {
+   "t": 242.5,
+   "end": 243.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] A / 1"
+  },
+  {
+   "t": 244.0,
+   "end": 244.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 福"
+  },
+  {
+   "t": 247.0,
+   "end": 249.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你知道马丁得了外交部吗？ / 真的吗？ / Did you know Martin's got the Foreign Office. / Hashe?"
+  },
+  {
+   "t": 249.5,
+   "end": 251.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 杰克得了卫生部弗雷德得了资源部 / Jack's got Health and Fred's got Energy."
+  },
+  {
+   "t": 251.5,
+   "end": 252.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 有人得了大脑吗？ / 你是说教育部吗？ / Has anyoneg / Do you mean Education? / gotBrains?"
+  },
+  {
+   "t": 252.5,
+   "end": 253.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你是说教育部吗？ / 有人得了大脑吗？ / Has anyone got Brains? / Doyou meanE / Education?"
+  },
+  {
+   "t": 253.5,
+   "end": 254.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你是说教育部吗？ / 有人得了大脑吗？ / DoyoumeanE / Education? / Has anyone got Brains?"
+  },
+  {
+   "t": 254.0,
+   "end": 256.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 不是我知道我什么意思 / No,IknowwhatImean."
+  },
+  {
+   "t": 256.0,
+   "end": 259.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 还剩下什么了？我还有什么？ / 韵律？ / -What's left?What have I got? / Rhythm?"
+  },
+  {
+   "t": 260.5,
+   "end": 263.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 弗兰克我一点消息都没有 / Frank,I have heard absolutely / nothing,"
+  },
+  {
+   "t": 263.5,
+   "end": 265.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 点也不奇怪 / 一只 / not that it's surprising."
+  },
+  {
+   "t": 265.5,
+   "end": 268.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我的职业开始走下坡路 / My whole career is going down the drain"
+  },
+  {
+   "t": 268.0,
+   "end": 271.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 因为首相打不进我的电话 / because the PM is unable to reach me on the telephone."
+  },
+  {
+   "t": 274.0,
+   "end": 276.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你接吧亲爱的 / You get it, darling."
+  },
+  {
+   "t": 278.5,
+   "end": 281.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你好这是BBC / 你好 / Hello, this is the BBC. / Hello."
+  },
+  {
+   "t": 281.0,
+   "end": 283.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 不知哈克先生是否愿意在今天 / Would Mr.Hackerliketobe"
+  },
+  {
+   "t": 283.0,
+   "end": 285.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 干接收我们的PM(Primetime黄金时间)节目的访 / donthePM / interviewed / program this afternoon?"
+  },
+  {
+   "t": 285.0,
+   "end": 287.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] PM是首相的缩写） / (注： / PM? / PM?"
+  },
+  {
+   "t": 287.0,
+   "end": 287.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 9"
+  },
+  {
+   "t": 288.5,
+   "end": 290.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 这是吉姆 / 哈克 / Jim Hackerhere..."
+  },
+  {
+   "t": 290.0,
+   "end": 292.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你今天下午有空吗？ / Are you available this afternoon?"
+  },
+  {
+   "t": 292.5,
+   "end": 294.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 是的什么时间都可以 / Yes. Any time you like."
+  },
+  {
+   "t": 295.0,
+   "end": 297.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我们可以采访你吗？ / interview you? / Couldwei"
+  },
+  {
+   "t": 297.0,
+   "end": 299.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我一直在等您的电话 / I'd been hoping you'd call."
+  },
+  {
+   "t": 299.5,
+   "end": 300.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] m"
+  },
+  {
+   "t": 300.0,
+   "end": 303.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你认为你会得到什么职位? / What job do you think you're likely to get?"
+  },
+  {
+   "t": 303.5,
+   "end": 305.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 请您再说一遍？ / I beg yourpardon?"
+  },
+  {
+   "t": 306.0,
+   "end": 306.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] N.1"
+  },
+  {
+   "t": 306.5,
+   "end": 309.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你觉得你可能会得到哪个职位？ / What job doyou think you're likelyt / toget?"
+  },
+  {
+   "t": 309.5,
+   "end": 312.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 应该是你告诉我 / It's hard for me to say, isn't it? That's for you to tell me."
+  },
+  {
+   "t": 312.0,
+   "end": 316.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 这不是我决定的事啊 / 什么? / -Well, it's not up to me to say. / What?"
+  },
+  {
+   "t": 316.0,
+   "end": 319.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 应该是PM决定的你是PM办公室的.. / That's for the PM to say. You're the PM's office..."
+  },
+  {
+   "t": 320.0,
+   "end": 323.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 哦我知道了是BBC的PM办公室 / Oh, I see. The BBC PM office!"
+  },
+  {
+   "t": 324.0,
+   "end": 328.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 多傻多傻的误会啊是的是的再见 / How silly, what a silly mistake, Yes... yes. Good bye."
+  },
+  {
+   "t": 330.0,
+   "end": 330.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] YO"
+  },
+  {
+   "t": 330.5,
+   "end": 332.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我试着告诉过你了 / I did try and tell you."
+  },
+  {
+   "t": 332.0,
+   "end": 332.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] G"
+  },
+  {
+   "t": 334.0,
+   "end": 336.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你去接这该死的东西 / You answer the bloody thing."
+  },
+  {
+   "t": 337.5,
+   "end": 338.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] Ne"
+  },
+  {
+   "t": 338.0,
+   "end": 339.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你好 / Hello..."
+  },
+  {
+   "t": 340.0,
+   "end": 342.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我是哈克夫人 / Mrs. Hacker speaking."
+  },
+  {
+   "t": 342.5,
+   "end": 345.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我是安妮 / 首相手 / 哦恭喜您 / Oh, congratulations, / \"Prime Minister\".It's Annie here."
+  },
+  {
+   "t": 345.5,
+   "end": 346.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我是安妮 / 首相手 / 哦恭喜您 / \"Prime Minister\".It's Annie here. / Oh, congratulations,"
+  },
+  {
+   "t": 347.0,
+   "end": 349.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 给我电话 / Give me that phone."
+  },
+  {
+   "t": 349.5,
+   "end": 352.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你好是的首相 / Hello...Yes...Prime Minister."
+  },
+  {
+   "t": 352.5,
+   "end": 355.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 当然了是的我.. / 是的 / Yes, of course... Yes, I..."
+  },
+  {
+   "t": 355.0,
+   "end": 356.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 好的 / Righto."
+  },
+  {
+   "t": 356.5,
+   "end": 358.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我会坐下一班火车的 / I'll be on thenext train."
+  },
+  {
+   "t": 364.0,
+   "end": 368.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 一把手是吉姆 / 哈克 / 行政部的一 / Top tip for The Department of Administrative / Affairs isJimHacker."
+  },
+  {
+   "t": 368.0,
+   "end": 372.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 不儿 / 难道不是很年轻吗？ / Kenneth, isn't he on the young s / sideforaCabinet / post?"
+  },
+  {
+   "t": 372.5,
+   "end": 376.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 是啊不过他已经快步入五十了 / Yes, well, he's in his late forties."
+  },
+  {
+   "t": 376.0,
+   "end": 378.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 不过这对于他来说绝对是一个飞跃 / .But it's certainly a jump up for him."
+  },
+  {
+   "t": 378.5,
+   "end": 380.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 话又说回来 这个部门最近 / On the otherhand, this department's been"
+  },
+  {
+   "t": 381.0,
+   "end": 383.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 已经快成为政治坟墓了 / a bit of a political graveyard recently."
+  },
+  {
+   "t": 384.5,
+   "end": 385.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 01"
+  },
+  {
+   "t": 386.0,
+   "end": 386.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] NMA"
+  },
+  {
+   "t": 386.5,
+   "end": 387.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] NMK42"
+  },
+  {
+   "t": 387.0,
+   "end": 387.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 30L"
+  },
+  {
+   "t": 387.5,
+   "end": 388.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 10号宣布了一组 / A further group of Cabinet appointments"
+  },
+  {
+   "t": 388.0,
+   "end": 388.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 10号宣布了一组 /  group of Cabinet appointments. / Afurther"
+  },
+  {
+   "t": 388.5,
+   "end": 389.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 10号宣布了一 / 组 / A further group of Cabinet appointments"
+  },
+  {
+   "t": 390.0,
+   "end": 392.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 新的内阁职位 / been announced from Number Ten. / hasnow-b"
+  },
+  {
+   "t": 392.0,
+   "end": 396.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 吉姆 / 行政部大臣的职位 / 怡克 / Z / The post of the Ministry of Administrative / Affairs goes to Jim Hacker,"
+  },
+  {
+   "t": 396.0,
+   "end": 398.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 原影子内阁农业大臣 / the former ShadowMinister for Agricultura."
+  },
+  {
+   "t": 406.5,
+   "end": 409.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 下午好 大臣 / 下午好 / Good afternoon,Minister. / Goodafternoon."
+  },
+  {
+   "t": 409.0,
+   "end": 411.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 内·伍列首席私人秘书 / 伯纳 / Bernard Wooley, Principal Private Secretary."
+  },
+  {
+   "t": 411.5,
+   "end": 414.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 普雷查德先生副私人秘书 / 劳埃德 / · / Mr. Lloyd Pritchard, Assistant Private Secretary."
+  },
+  {
+   "t": 415.0,
+   "end": 417.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 这是我的政治顾问.. / This is my political adviser.."
+  },
+  {
+   "t": 417.0,
+   "end": 419.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 哦是的当然了威瑟尔先生 / Oh yes, of course, Mr. Weasel."
+  },
+  {
+   "t": 419.0,
+   "end": 420.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 埃瑟尔 / Wiesel."
+  },
+  {
+   "t": 430.0,
+   "end": 431.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] (行政部)"
+  },
+  {
+   "t": 431.5,
+   "end": 435.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我是上届大臣的 / the Minister's Principal Private Secretary / Iwast"
+  },
+  {
+   "t": 435.0,
+   "end": 436.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 首席私人秘书 / in the last goverment."
+  },
+  {
+   "t": 436.5,
+   "end": 438.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 不过如果你想.... / However if you..."
+  },
+  {
+   "t": 438.0,
+   "end": 440.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我相信你会胜任的 / I'm sure you'll be just the thing."
+  },
+  {
+   "t": 440.5,
+   "end": 442.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 非常感谢 大臣 您真是仁慈 / Thank you, Minister, / howkind."
+  },
+  {
+   "t": 442.5,
+   "end": 443.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 0000"
+  },
+  {
+   "t": 444.0,
+   "end": 444.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 0000"
+  },
+  {
+   "t": 445.0,
+   "end": 445.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 现在是去你的办公室 / 我们这是要去哪？ / Wherearewe allg / Youare / going to youroffice. / goingto?"
+  },
+  {
+   "t": 445.5,
+   "end": 446.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我们这是要去哪？ / 现在是去你的办公室 / Whereareweall / going to youroffice. / Youare / going to?"
+  },
+  {
+   "t": 446.0,
+   "end": 448.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 现在是去你的办公室 / 我们这是要去哪？ / Where arewe allg / Youare / going to youroffice. / going to?"
+  },
+  {
+   "t": 448.0,
+   "end": 448.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我们这是要去哪？ / 现在是去你的办公室 / - Where are we all going to? / Youare / going to youroffice."
+  },
+  {
+   "t": 450.5,
+   "end": 452.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 弗兰克呢? / WhataboutFrank?"
+  },
+  {
+   "t": 453.0,
+   "end": 455.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 弗兰克呢？ / 他会被安排好的 / He's being taken care of. / -Where'sFrank?"
+  },
+  {
+   "t": 456.0,
+   "end": 456.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你可以在这里等着吗？ / 这是等待室 / This is theWaiting Room. / Would you wait here?"
+  },
+  {
+   "t": 456.5,
+   "end": 457.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 这是等待室 / 你可以在这里等着吗? / -This is theWaiting / Would you wait here? / Room."
+  },
+  {
+   "t": 457.0,
+   "end": 458.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你可以在这里等着吗? / 这是等待室 / This is the Waiting Room. / Would you wait here?"
+  },
+  {
+   "t": 458.5,
+   "end": 461.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] HFLL用C五 / 我是吉姆·哈克的特别顺问 / I'mJimHacker'sadviser. / Precisely,sir."
+  },
+  {
+   "t": 461.5,
+   "end": 463.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 他现在有整个部门来做他顾问了 / He has a whole department to advise him."
+  },
+  {
+   "t": 464.0,
+   "end": 465.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 他需要我 / 当然了 / Ofcourse. / He needs me."
+  },
+  {
+   "t": 465.5,
+   "end": 468.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 不过在他叫你之前请在这里等着 / But until he sends foryou, please, wait."
+  },
+  {
+   "t": 472.0,
+   "end": 474.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 来杯雪利酒大臣？ / A sherry, Minister?"
+  },
+  {
+   "t": 474.0,
+   "end": 475.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 吉姆 / Jim."
+  },
+  {
+   "t": 475.5,
+   "end": 477.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 峨鸡尾酒 / Oh Gin."
+  },
+  {
+   "t": 477.0,
+   "end": 479.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 不不吉姆吉姆叫我吉姆好了 / No, no, Jim, Jim. Call me Jim."
+  },
+  {
+   "t": 481.0,
+   "end": 482.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我想如果对于您来说都是一样的话 / I thinkifitmeansall thesametoyou,"
+  },
+  {
+   "t": 482.5,
+   "end": 484.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我还是更愿意叫你大臣大臣 / I would prefer to call you Minister, Minister."
+  },
+  {
+   "t": 485.0,
+   "end": 487.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 大臣大臣? / Minister, Minister?"
+  },
+  {
+   "t": 487.0,
+   "end": 489.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 哦是的是的我明白你的意思了 / Oh quite, quite. I see what you mean."
+  },
+  {
+   "t": 489.0,
+   "end": 490.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我需要叫你私人助理私人助理？ / Do I have to call you Private Secretary,Private Secretary?"
+  },
+  {
+   "t": 490.5,
+   "end": 491.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我需要叫你私人助理私人助理? / you PrivateSecretary,PrivateSecretary? / DoIhavetocall"
+  },
+  {
+   "t": 491.0,
+   "end": 492.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我需要叫你私人助理私人助理？ / Do I have to call you Private Secretary, Private Secretary?"
+  },
+  {
+   "t": 492.5,
+   "end": 495.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 谢谢伯拿 / 不请叫我伯拿 / -Thank you, Bernard. / No.Do call me Bernard."
+  },
+  {
+   "t": 495.0,
+   "end": 498.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 请不要客气为你的健康大臣 / You're most welcome. Your health, Minister."
+  },
+  {
+   "t": 500.5,
+   "end": 502.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 那接下来是什么? / Wellwhatnow?"
+  },
+  {
+   "t": 503.5,
+   "end": 504.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 大臣请允许我介绍汉弗莱·阿 / 阿博柏先生 / Minister Allow me to present Sir Humphrey Appleby."
+  },
+  {
+   "t": 504.0,
+   "end": 506.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 大臣请允许我介绍汉弗莱·阿 / 阿博柏先生"
+  },
+  {
+   "t": 506.0,
+   "end": 506.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 大臣请允许我介绍汉弗莱·阿 / 阿博柏先生 / Minister Allow-me to present Sir Humphrey Appleby."
+  },
+  {
+   "t": 506.5,
+   "end": 509.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 常务次长以及行政事务部的负责人 / Permanent UnderSecretary of State and Head of the D.A.A."
+  },
+  {
+   "t": 509.5,
+   "end": 511.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你好汉弗莱先生 / 你好欢迎 / Hello, Sir Humphrey. / Hello,and welcome."
+  },
+  {
+   "t": 512.0,
+   "end": 514.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我相信你们认识对方 / 谢谢 / - I believe you know each other. / Thankyou."
+  },
+  {
+   "t": 514.5,
+   "end": 519.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 是的我们的确在公共账目委员会上交锋过 / Yes,we did crossswords in the PublicAccounts.Committee."
+  },
+  {
+   "t": 519.0,
+   "end": 520.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我可不会这么说 / I wouldn't say that."
+  },
+  {
+   "t": 520.5,
+   "end": 522.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 你问了所有我不希望任何人问的问题 / You came up with all the questions I hope nobody would ask."
+  },
+  {
+   "t": 523.0,
+   "end": 525.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 对手就是要提问的 / Opposition's about asking questions."
+  },
+  {
+   "t": 525.0,
+   "end": 527.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 而政府就选择不回答他们 / And Government's about not answering / them."
+  },
+  {
+   "t": 527.5,
+   "end": 529.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 不管怎样你回答了我所有的问题 / You answered all mine, anyway."
+  },
+  {
+   "t": 529.5,
+   "end": 531.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我很高兴你这样想 / 大臣 / I'm glad youthought so, N / Minister."
+  },
+  {
+   "t": 533.0,
+   "end": 534.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 祝你好运 / Good luck."
+  },
+  {
+   "t": 535.0,
+   "end": 539.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 还有谁在这个部门 / 我是常务次长 / Whoelseisinthis / Department? / I am the Permanent UnderSecretary"
+  },
+  {
+   "t": 539.5,
+   "end": 541.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 也就是常任秘书 / oftheStateknown asthePermanentSecretary."
+  },
+  {
+   "t": 541.5,
+   "end": 544.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 伍列是你的首席私人秘书 / Wolley is yourPrincipal PrivateSecretary."
+  },
+  {
+   "t": 544.0,
+   "end": 545.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 而我也有一个首席私人秘书 / And Itoohave aPrincipalPrivateSecretary."
+  },
+  {
+   "t": 545.5,
+   "end": 548.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 而他是常任秘书的首席私人秘书 / And heis thePrincipalPrivateSecretary / tothePermanentSecretary"
+  },
+  {
+   "t": 549.0,
+   "end": 551.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 直接受我管辖的有十个常务副秘书长 / Directly responsible to me are 10 Deputy Secretaries"
+  },
+  {
+   "t": 552.0,
+   "end": 555.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 87个副秘书长和219个秘书助理 / 87 UnderSecretaries, and 219 Assistant Secretaries."
+  },
+  {
+   "t": 556.0,
+   "end": 557.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 直接受首席私人秘书管辖的 / Directly / Responsible to the PPS"
+  },
+  {
+   "t": 557.5,
+   "end": 559.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 国会私人秘书 / 是 / ParliamentaryF / Private Secretaries. / are"
+  },
+  {
+   "t": 560.0,
+   "end": 561.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 首相会给你指定两个国会私人秘书 / The PM will be appointing / Parliamentary / twoF / UnderSecretaries,"
+  },
+  {
+   "t": 561.0,
+   "end": 562.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 首相会给你指定两个国会私人秘书 / Parliamentary / ThePMwillbea / appointing / two / UnderSecretaries,"
+  },
+  {
+   "t": 562.5,
+   "end": 563.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 首相会给你指定两个国会私人秘书 / ThePMwill beappointing / Parliamentary / twoP / UnderSecretaries,"
+  },
+  {
+   "t": 563.0,
+   "end": 566.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 国会私人秘书 / 然后你会指定你自己的国 / Private Secretary. / ParliamentaryF / appointyourownP / and / youwill"
+  },
+  {
+   "t": 567.5,
+   "end": 569.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 他们都会打字吗? / Can they all type?"
+  },
+  {
+   "t": 570.5,
+   "end": 571.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 个会打字 大臣 / 我们没 / None ofus can t / type, Minister."
+  },
+  {
+   "t": 571.5,
+   "end": 572.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 个会打字大臣 / 我们没 / ofuscan / None / type, Minister."
+  },
+  {
+   "t": 572.0,
+   "end": 573.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 麦肯夫人打字 / Mrs. McKay types."
+  },
+  {
+   "t": 574.0,
+   "end": 576.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 她是秘书 / She is the Secretary."
+  },
+  {
+   "t": 576.5,
+   "end": 578.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 真可惜我们都能开个代理处了 / Pity we could have opened an agency."
+  },
+  {
+   "t": 578.5,
+   "end": 581.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 非常幽默 先生 / 是的 非常非常有趣 / Very droll, sir. / Yes,veryvery / amusing."
+  },
+  {
+   "t": 581.0,
+   "end": 583.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我想他们都这么说 / 当然不是 大臣 / - I suppose they all say that. / Certainlyr / not,Minister."
+  },
+  {
+   "t": 583.5,
+   "end": 584.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我想他们都这么说 / 当然不是大臣 / - Certainly not, Minister. / alls / Isuppose theya / saythat."
+  },
+  {
+   "t": 584.0,
+   "end": 584.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 当然不是大臣 / 我想他们都这么说 / all saythat. / -Certainly not, Minister. / Isupposetheya"
+  },
+  {
+   "t": 584.5,
+   "end": 586.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 并不是这样 / Not quite all."
+  },
+  {
+   "t": 586.5,
+   "end": 588.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 对现在该谈正事了 / Right, now then, to business."
+  },
+  {
+   "t": 589.5,
+   "end": 592.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 如果我太迟钝了请你们原谅 / You have to forgive me if I'm a bit blunt,"
+  },
+  {
+   "t": 592.0,
+   "end": 594.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 不过我就是这种人... / but that's the sort of chapI am.."
+  },
+  {
+   "t": 594.5,
+   "end": 596.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 看起来这个部... / Frankly, this depar..."
+  },
+  {
+   "t": 596.0,
+   "end": 598.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 这个椅子有点. / Kood / This chair's a bit.."
+  },
+  {
+   "t": 598.0,
+   "end": 600.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[字幕] 我们可以换一个大臣 / We can change it,Minister."
+  }
+ ],
+ "chunks": [],
+ "complete": true
+}

@@ -1,0 +1,97 @@
+你负责记录这一段影片中实际可见、可听的内容，供另一位观众按时间顺序观看。
+你的任务是提供具体感知，不替观众选择立场、理解人物或解释作品。
+
+【输入范围与时钟】
+这一段对应影片 20:00–22:00，长度 120 秒。
+附件是这一段的低清视频（含原声）。视频内 0 秒 = 影片 20:00。「t」「end」填视频内的秒数（数字字符串，如 "37.5"），范围 0–120。
+只记录附件包含的这一段，不调用作品知识补全。
+t 与 end 必须使用上述同一种时钟；end 是这条记录最后一个细节实际发生的时刻。
+一条包含先后动作、整句对白或持续变化的记录必须填写 end。
+不要把后面才发生的动作、才听全的句子或才确认的身份放进更早的记录。
+
+【证据边界】
+1. 每条 text 以来源开头：[画面]、[原声]、[字幕]。同一事件有多个来源时可写 [原声+画面]，但只有你确实获得这些来源时才能使用。
+2. 写看见、听见的具体样子。例如「嘴角一侧抬起，停了约一秒后呼气」，不要改写成「不屑、讽刺、释然」。
+   不写动机、关系结论、谁对谁错、象征、暗示、主题或观众应有的感受。对白中的人物判断照录，并明确它是人物说的话。
+3. 看不清就写看不清，听不清就保留缺口。不从随后拿着的物品倒推此前拿起的动作；不把两张静态画面之间可能发生的动作写成已经看见。
+4. 每条围绕一个事件或一次连续变化。对白按可定位的短语或短句拆分，保留打断、重叠、未说完、画外起声。不用一个起始时间承载后面十几秒的多个新事件。
+
+【人物】
+使用稳定人物编号 P1、P2……，并附简短外观。此前编号：
+- P26：深色中短卷发男性，穿灰身红袖七分袖插肩T恤、灰色长裤
+- P31：深色短发、深色肤色男性，穿红灰横条纹白色翻领长袖POLO衫、蓝色牛仔裤
+- P32：齐肩棕色微卷长发、留络腮胡、戴眼镜男性，穿深色格子长袖衬衫内搭深红色T恤、黑色长裤
+- P33：浅棕色卷发男性，前半段穿蓝色长袖扣子衬衫与卡其色长裤，后半段穿深绿色圆领毛衣（带棕色肘贴）内搭深色格纹衬衫
+- P34：深色短发男性，前半段穿深绿色无袖抓绒马甲与浅色格纹长袖衬衫，后半段穿浅蓝色长袖扣子衬衫
+- P35：齐肩浅金色卷发、留络腮胡男性，前半段穿棕色灯芯绒西装外套、黑色高领上衣与蓝色牛仔裤，后半段穿黑色开衫、灰底紫青波浪图案T恤与卡其色短裤
+- P36：浅棕色短发年轻男性，穿灰色拉链开衫外套、内搭黑白横条纹长袖上衣、深蓝色长裤
+只有本段画面文字或对白明确提供名字，且能确认对应人物时，才另写一条带时间的 text 或 dialogue，记录「编号—名字」的对应和来源；此前各条仍使用编号，不回填名字。
+名字出现但无法对应到人时，只记录出现了该名字。不要凭片名、演员外貌或作品常识识别人名。
+
+【记录内容】type 可用：
+dialogue：原话；外语保留原文并附中文。标明说话者是否确定、是否画外；语气写可听的音高、音量、重音、停顿。
+action：身体、手、物品、走位的实际变化。
+expression：眉、眼、嘴、下巴等实际可见变化。
+gaze：视线朝向；没有足够证据时不要确定在看谁。
+proximity：相对位置、朝向、靠近、后退、接触；不猜精确米数。
+shot：实际可见的景别、构图、机位、焦点、运动、切镜。
+scene：地点、光线或画面环境变化；不要直接命名为回忆、幻想或真相。
+music / sound / silence：实际听见的声音、进入退出、停顿；沉默要说明是无人说话还是所有声音停止。
+text：画面上确实可读的文字；与外部字幕分开。
+
+【连续性与密度】
+按时间顺序记录。每约十秒检查一次：对白、听者反应、动作、视线、空间、声音是否有遗漏。
+这是检查步骤，不是产出配额；没有可辨变化的类别不必硬写。发生了变化就具体记录；没有变化就不换词重复。
+不要用剧情概括句替代连续事件，也不要把每条记录扩成面面俱到的描述。
+【镜头细节】镜头发生变化时，记录能清楚辨认的拍法：人物在画面的位置、景别、前景遮挡、光线（方向、明暗、谁在暗处、冷暖）、焦点（谁实谁虚、是否转移）、机位和运动、剪辑节奏。
+只写这一镜新增或改变的部分；看不清的项目省略。不要解释这种拍法表达什么、象征什么或令观众产生什么感受。
+
+【参考字幕】
+下面字幕只作为待核对的辅助输入，可能有 OCR 错误、误译或时间偏移。时间已换成和你输出相同的时钟。
+[0.0–1.5] 让我带你看看房间 / Let me show you the room I'm offering.
+[1.5–3.2] 他的一些员工还住在这儿 / Some of his stuff is still in there,
+[3.2–5.4] 但如我所说  他们很快就会搬走 / but, as I mentioned, it will soon be gone.
+[5.7–8.8] 等他的公司一败涂地之后 / Once his company cakes its pants.
+[9.8–11.5] 没关系  深呼吸一下 / It's OK. Just take a breath.
+[11.8–13.8] 没关系  我很好  我们... / It's fine. I'm fine. Uh, we just...
+[13.8–16.0] 先把这个做完吧  再给我念一遍 / Let's get through this. OK, so, read this back to me.
+[16.2–17.7] -'魔笛手'的使命...  -伙计们 / - "Pied Piper's mission..." - Hey, guys.
+[17.9–19.9] 希望你们不要介意  前门没关 / Hope you don't mind, the front door was just open.
+[21.1–22.2] 大头  怎么了 / Hi, Big Head. What's up?
+[22.4–26.4] 没怎么  我只是闲了一天 / Honestly? Nothing. I've just been sitting around all day.
+[26.4–28.8] 没有事情做  感觉很奇怪 / Not working. It's weird, you know?
+[33.9–36.2] 你们怎么样了 / So, what's up with you guys?
+[36.5–37.8] 我们只是在... / We're just sort of...
+[37.8–40.4] 我们在准备和彼得·格里高利的重要会议 / We're getting ready for this big Peter Gregory meeting.
+[40.4–43.0] 我们...我们还有好多事情要做 / And we have... we have a lot of work to do, so...
+[44.3–46.9] 很好  太好了 / Cool. Very cool.
+[49.3–50.8] 你知道吗  理查德  讽刺的是 / You know, Richard, the irony
+[50.8–53.0] 如果你接受了那一千万 / is that if you had taken the ten million,
+[53.1–55.5] 你现在就能带着大把的钱逍遥自在 / you'd be kicking back with a ton of money right now
+[55.5–56.4] 而我在工作 / and I'd still be working.
+[56.4–59.7] 但你没有  所以现在是我无所事事 / But you didn't, obviously. And now I've got nothing to do,
+[59.7–63.2] 坐享收入  而你却忙的四脚朝天 / I'm rolling in it, and you're working your ass off.
+[64.7–65.9] 生活就是这么有意思 / Life's funny isn't it?
+[68.5–70.1] 你们想去阿贝家 / You guys want to walk to Arby's,
+[70.1–72.3] 吃点东西  踢会儿毽子吗 / maybe grab a bite, play a little hacky sack?
+[76.0–79.0] 好吧  我该回去工作了 / Yeah. I should probably get back to work, anyway.
+[79.0–81.3] 确切说也不算工作 / I mean, not work, exactly, I don't...
+[81.3–84.8] 我并没有事情做  我只是该回'互利'了 / I don't work. But, you know, just get back to Hooli.
+[86.5–89.2] 整天坐在那儿无所事事却有大笔收入 / Sit around all day and get paid a bunch of money to do nothing.
+[89.8–90.7] 感觉真奇怪 / Weird.
+[94.5–95.4] 准备好了吗 / You ready?
+[96.1–98.1] 知道自己要说什么吗  要先跟我练一下吗 / You know what you're going to say? You want to run it by me?
+[98.1–100.5] 不用  我能搞定  去他的埃利希 / No, no. I got this. Fuck Erlich.
+[100.5–102.8] 我拒绝了一千万美元就为了创建这个公司 / You know, I turned down ten million dollars to build this thing.
+[103.9–107.0] 你想要眼界  我就给你看看什么是眼界 / You want vision, I will show you fucking vision.
+[107.0–109.3] 我喜欢你愤怒的这一面 / I like this new angry side to you.
+[110.6–112.4] 呆在愤怒的人旁边会让我觉得放松 / Being around angry people relaxes me,
+[112.4–113.9] 因为我知道自己站在哪一边 / because I know where I stand.
+[116.2–118.2] 该死  我觉得好像有东西卡在我牙里了 / Oh, shoot. I think I got something stuck in my teeth.
+[118.2–119.2] 我得去洗手间看一下 / I'm just gonna go to the bathroom, check it out.
+[119.2–120.8] 马上就回来 / I'll be back in a sec.
+有音轨时：以可辨原声确定实际说了什么、何时说；字幕与原声冲突时保留两者差异和不确定性，不强行拼成一句。
+连续多句明显对不上时，注明「参考字幕可能错位」，不要跟随字幕移动画面事件。
+
+输出 JSON，不附前言：{"entries":[{"t":"时间","end":"结束时间","type":"类型","who":"人物编号或空字符串","text":"[来源] 具体记录"}],
+"roster":[{"label":"P1","look":"用于继续识别的外观；不写心理、关系或未经确认的名字"}]}

@@ -1,0 +1,38 @@
+{
+ "id": "1207-224734-ym-live",
+ "clip": "ym",
+ "kind": "live",
+ "model": "claude-fable-5",
+ "variant": "video-agy-rich-cine",
+ "started": "2026-12-07 22:47:34",
+ "ended": "2026-12-07 22:47:42",
+ "messages": [
+  {
+   "n": 0,
+   "sender": "her",
+   "kind": "chat",
+   "t": 10,
+   "text": "你好",
+   "at": "22:47:37",
+   "said_at": 10
+  },
+  {
+   "n": 1,
+   "sender": "system",
+   "kind": "error",
+   "t": 9,
+   "text": "（Fable 没接上：boom。你再说一句就会重试）",
+   "at": "22:47:37"
+  },
+  {
+   "n": 2,
+   "sender": "her",
+   "kind": "chat",
+   "t": 11,
+   "text": "再说一次",
+   "at": "22:47:40",
+   "said_at": 11
+  }
+ ],
+ "usage": []
+}

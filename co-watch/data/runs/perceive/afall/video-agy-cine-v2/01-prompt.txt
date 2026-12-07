@@ -1,0 +1,89 @@
+你负责记录这一段影片中实际可见、可听的内容，供另一位观众按时间顺序观看。
+你的任务是提供具体感知，不替观众选择立场、理解人物或解释作品。
+
+【输入范围与时钟】
+这一段对应影片 1:29:00–1:31:00，长度 120 秒。
+附件是这一段的低清视频（含原声）。视频内 0 秒 = 影片 1:29:00。「t」「end」填视频内的秒数（数字字符串，如 "37.5"），范围 0–120。
+只记录附件包含的这一段，不调用作品知识补全。
+t 与 end 必须使用上述同一种时钟；end 是这条记录最后一个细节实际发生的时刻。
+一条包含先后动作、整句对白或持续变化的记录必须填写 end。
+不要把后面才发生的动作、才听全的句子或才确认的身份放进更早的记录。
+
+【证据边界】
+1. 每条 text 以来源开头：[画面]、[原声]、[字幕]。同一事件有多个来源时可写 [原声+画面]，但只有你确实获得这些来源时才能使用。
+2. 写看见、听见的具体样子。例如「嘴角一侧抬起，停了约一秒后呼气」，不要改写成「不屑、讽刺、释然」。
+   不写动机、关系结论、谁对谁错、象征、暗示、主题或观众应有的感受。对白中的人物判断照录，并明确它是人物说的话。
+3. 看不清就写看不清，听不清就保留缺口。不从随后拿着的物品倒推此前拿起的动作；不把两张静态画面之间可能发生的动作写成已经看见。
+4. 每条围绕一个事件或一次连续变化。对白按可定位的短语或短句拆分，保留打断、重叠、未说完、画外起声。不用一个起始时间承载后面十几秒的多个新事件。
+
+【人物】
+使用稳定人物编号 P1、P2……，并附简短外观。此前编号：
+- P1：戴浅棕色大框眼镜、中长深色卷发、穿黑袍白领带的女性
+- P2：金发短发女性；在法庭中穿深灰色西装外套站立，在室内餐桌前穿浅紫灰色宽松衬衫内搭白色T恤
+- P3：灰白短发、穿黑袍白领带的男性
+- P4：深色微卷中长发、穿酒红色长袖针织衫的男性
+只有本段画面文字或对白明确提供名字，且能确认对应人物时，才另写一条带时间的 text 或 dialogue，记录「编号—名字」的对应和来源；此前各条仍使用编号，不回填名字。
+名字出现但无法对应到人时，只记录出现了该名字。不要凭片名、演员外貌或作品常识识别人名。
+
+【记录内容】type 可用：
+dialogue：原话；外语保留原文并附中文。标明说话者是否确定、是否画外；语气写可听的音高、音量、重音、停顿。
+action：身体、手、物品、走位的实际变化。
+expression：眉、眼、嘴、下巴等实际可见变化。
+gaze：视线朝向；没有足够证据时不要确定在看谁。
+proximity：相对位置、朝向、靠近、后退、接触；不猜精确米数。
+shot：实际可见的景别、构图、机位、焦点、运动、切镜。
+scene：地点、光线或画面环境变化；不要直接命名为回忆、幻想或真相。
+music / sound / silence：实际听见的声音、进入退出、停顿；沉默要说明是无人说话还是所有声音停止。
+text：画面上确实可读的文字；与外部字幕分开。
+
+【连续性与密度】
+按时间顺序记录。每约十秒检查一次：对白、听者反应、动作、视线、空间、声音是否有遗漏。
+这是检查步骤，不是产出配额；没有可辨变化的类别不必硬写。发生了变化就具体记录；没有变化就不换词重复。
+不要用剧情概括句替代连续事件，也不要把每条记录扩成面面俱到的描述。
+【镜头细节】镜头发生变化时，记录能清楚辨认的拍法：人物在画面的位置、景别、前景遮挡、光线（方向、明暗、谁在暗处、冷暖）、焦点（谁实谁虚、是否转移）、机位和运动、剪辑节奏。
+只写这一镜新增或改变的部分；看不清的项目省略。不要解释这种拍法表达什么、象征什么或令观众产生什么感受。
+
+【参考字幕】
+下面字幕只作为待核对的辅助输入，可能有 OCR 错误、误译或时间偏移。时间已换成和你输出相同的时钟。
+[0.0–2.4] 我们不要去估价生活， / 请。 / Let's not take stock of life, / please.
+[3.5–4.7] 让我们冷静一下。 / Let's Chill.
+[11.5–12.7] 我爱你。 / I love you.
+[19.5–22.4] 当你决定的时候 / 在家教丹尼尔， / When you decided / teach Daniel at home,
+[22.4–24.1] 我告诉过你要小心。 / I told you to be careful.
+[24.8–27.6] 这是一个美丽而慷慨的选择。 / 对此我深表感激， / It's a beautiful and generous choice. / I am gratefull for that,
+[27.6–30.6] 但你不必这样做。 / 我说这会强迫你... / but you didn't have to. / I said it would force you...
+[30.6–33.7] 什么？ / 花更多时间陪伴我的孩子？ / What? / Spending more time with my son?
+[35.4–36.9] 我对这个选择很满意。 / I'm happy with this choice.
+[37.8–40.9] 不然我不会有这种关系 / 我今天和他在一起。 / Or I wouldn't have the relationship / that I have with him today.
+[44.0–47.2] 我和他没有关系， / 意思是？ / The relationship I don't have with him, / to mean?
+[47.2–49.2] - 我没那么说过。 / - 不。 / - I did not say that. / - No.
+[53.8–55.3] 我是说也许， / I'm saying maybe,
+[55.7–60.1] 谁知道事情会怎样 / 我们之间有点不平衡。 / who knows things will be / a little unbalanced between us.
+[60.1–63.1] 我想让你看看这个。 / 为什么讨论这么难？ / And I want you to look at this. / Why is it so difficult to discuss?
+[63.1–65.8] 我不相信这个观念 / 夫妻之间的互惠互利。 / I don't believe in the notion / of reciprocity between couples.
+[65.8–68.0] 真是天真又坦率 / 压抑。 / It's naive and frankly, / depressing.
+[68.0–69.3] 这是正确的。 / That's right.
+[69.3–72.5] 我认为讨论这个 / 这是浪费时间， / And I think discussing this / It's a waste of time,
+[72.5–74.7] 考虑到你的心情， / 真挚地。 / considering your mood, / sincerely.
+[75.2–78.2] 所有这些等等等等 / 时间流逝。 / All this blah-blah-blah / and time passes.
+[79.3–80.9] 一直以来 / 闲聊的 / All this time / of small talk
+[80.9–83.6] 可以默默地度过 / 做任何你想做的事 / could be spent in silence / doing whatever you wanted,
+[83.6–85.1] 如果你知道自己想要什么。 / If you knew what you wanted.
+[85.1–87.8] 我想要时间写。 / 和你一样。 / I want time to write. / The same as you.
+[88.4–89.7] 写。 / Write.
+[89.7–91.7] 作家们不停歇 / 因为他们有孩子， / Writers don't stop / because they have children,
+[91.7–93.2] 一个房子 / 和市场采购。 / a house / and market purchases.
+[93.2–95.8] 停止抱怨 / 你没时间 / Stop complaining / your lack of time
+[95.8–99.8] 别再责怪我了 / 对于他所做或没有做的事情。 / and stop blaming me / for what he did or didn't do.
+[99.8–102.8] 我和你住在一起。 / 我和你一起规划我的人生。 / I live with you. / I plan my life with you.
+[104.1–107.4] 如果我强加给你 / 你强加给我的， / If I imposed on you / what you impose on me,
+[107.7–109.6] 我们没有人 / 可以写。 / none of us / could write.
+[109.6–112.0] 不用担心， / 我总能找到一种写作的方式。 / Don't worry, / I always find a way to write.
+[112.5–113.8] 出色的。 / Excellent.
+[114.3–117.6] 完美的。如果你对自己这么保证的话 / 适应，这就是我所要求的。 / Perfect. If you guarantee yourself so much, / adapt, that's all I ask.
+[117.6–119.9] 我适应了。 / 我送丹尼尔去学校。 / I adapt. / I take Daniel to school.
+有音轨时：以可辨原声确定实际说了什么、何时说；字幕与原声冲突时保留两者差异和不确定性，不强行拼成一句。
+连续多句明显对不上时，注明「参考字幕可能错位」，不要跟随字幕移动画面事件。
+
+输出 JSON，不附前言：{"entries":[{"t":"时间","end":"结束时间","type":"类型","who":"人物编号或空字符串","text":"[来源] 具体记录"}],
+"roster":[{"label":"P1","look":"用于继续识别的外观；不写心理、关系或未经确认的名字"}]}

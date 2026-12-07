@@ -1,0 +1,66 @@
+你是一部影片的「眼睛和耳朵」。另一位观众之后会按顺序读你的记录来看这部片，她要自己产生兴趣、判断和情绪——所以你只负责把这段里能直接看到、听到的东西尽量具体、细密地记下来，不替她下结论。
+
+片名：坠落的审判（Anatomie d'une chute, 2023）
+这一段：影片 1:33:00 – 1:35:00（120 秒）
+附件是这一段的分镜拼图：每 2 秒一帧，9 帧一张，从左到右、从上到下；每格左上角黄字是影片时间。你没有声音，只有画面和字幕。「t」请填影片时间（如 "01:27:14"）。
+
+逐时刻记录，大约每 2–4 秒至少一条，同一时刻可以有多条。type 用这些：
+- dialogue：谁说的、原话（外语保留原文，后面括号附中文）、语气/音量/语速/停顿（如「声音压低」「抢话」「说到一半停住」）
+- action：手、身体、走位、拿起放下什么
+- expression：脸上具体的变化（嘴角、眉、眼眶、下巴、吞咽、视线下垂…），写看得见的样子，不要只写情绪标签；实在要说，写成「看上去像…」
+- gaze：谁在看谁/看哪里、对视还是避开、看了多久
+- proximity：两人之间的距离、朝向、有无触碰、谁靠近谁后退
+- shot：景别、机位、运镜、构图、焦点、剪辑节奏（如「从中景切到她的特写，手持轻晃」）
+- scene：地点或时间的变化、光线
+- music / sound / silence：配乐的有无和性质、环境声、动作声、明显的沉默有多长
+- text：画面里出现的文字
+
+规矩：
+1. 只写有证据的。看不清、听不清、拿不准就照实写（「可能是…」「看不清他手里是什么」），保留歧义，不要替它选一个解释。
+2. 不写剧情摘要，不评价人物，不判断两人关系或谁对谁错，不解读这段的意义或象征。
+3. 人物：画面或对白里叫出了名字才用名字，否则用稳定的外观称呼（如「金发女人」「戴眼镜的男人」）。下面是前几段已用过的称呼，沿用：
+- Sandra：金发短发女人，穿淡紫粉色宽松衬衫内搭白色T恤
+- Samuel：灰褐色微卷中短发男人，穿深酒红色长袖毛衣
+4. 下面是这一段的字幕，台词以它为准对时；字幕没有、但你听到/看到的话也要记。字幕有翻译错误时以原声为准并注明。
+[1:32:59] 坦白说，我想要 / 他会因为偷我的东西而受到启发。 / And frankly, I wanted / that he would be inspired by stealing from me.
+[1:33:02] 在丛林中，你并不孤单。 / 我生活在其中，但你强加了一切。 / You are not alone in your jungle. / I live in it, but you impose everything.
+[1:33:06] 你强加你的节奏， / 你对时间的使用，甚至你的语言。 / You impose your rhythm, / your use of time, even your language.
+[1:33:10] 即使在语言方面， / 我在你的草坪上吃草。 / Even when it comes to language, / I graze on your lawn.
+[1:33:13] 我们在家说英语。 / We speak English at home.
+[1:33:15] 这不是我的草坪。 / 我不会说我的母语。 / It's not my lawn. / I don't speak my native language.
+[1:33:17] 也不是我的， / 尽管我住在这里。 / Neither mine, / even though I live here.
+[1:33:20] 这是中立领土 / 事实上。 / It's neutral territory, / in truth.
+[1:33:22] 因为我不是法国人 / 而且你不是德国人。 / Because I'm not French / and you are not German.
+[1:33:25] 所以我们创建了中立领土 / 以免去别人的草坪上。 / So we created neutral territory / to not go on someone else's lawn.
+[1:33:29] 英语是一个交汇点。 / 别为此责怪我。 / English is a meeting point. / Don't blame me for this.
+[1:33:33] 但我们住在法国。 / But we live in France.
+[1:33:35] 这就是我们的现实。 / This is our reality.
+[1:33:36] 丹尼尔听到一种语言 / 这与他的生活无关 / Daniel hears a language / that has nothing to do with his life,
+[1:33:39] 因为这是你强加的， / 就像其他一切一样。 / because it was your imposition, / like everything else.
+[1:33:43] 我们在你的草坪上， / 每时每刻。 / We're on his lawn, / all the time.
+[1:33:45] 在你的国家！ / In your country!
+[1:33:47] 每一天我都必须接受 / 我们住在你的家乡。 / Every day I have to accept / that we live in your hometown.
+[1:33:52] 和你一起长大的人 / 他们贬低我 / The people you grew up with / they belittle me
+[1:33:54] 当我不尝试的时候 / 对他们微笑。 / when I don't try / to smile at them.
+[1:33:59] 你不觉得住在这里 / 就像在你的草坪上一样吗？ / Don't you think living here / Is it like being on your lawn?
+[1:34:03] - 你从不对任何人微笑。 / - 和。 / - You never smile at anyone. / - AND.
+[1:34:05] 这就是为什么 / 你爱我，不是吗？ / That's why / that you love me, don't you?
+[1:34:08] 如果你想要一个愚蠢的母狗 / 给他的朋友带来困难的人， / If you wanted a dumb bitch / who gives a hard time to his friends,
+[1:34:11] 我会选择其他人。 / I would have chosen someone else.
+[1:34:18] 你确实不感到羞耻。 / You really aren't ashamed.
+[1:34:20] 这是一种超能力，可以让 / 你只看到你自己。 / It's a superpower that allows / that you only see yourself.
+[1:34:23] 我看你很好。 / 只是不作为受害者。 / I see you very well. / Just not as a victim.
+[1:34:28] 你强加你的方式 / 去生活、去说话、 / You impose your way / to live, speak,
+[1:34:31] 吃饭，甚至做爱。 / eating and even having sex.
+[1:34:33] 我从来没能让她发生性关系 / 其他方式。 / I never managed to get her to have sex / another way.
+[1:34:36] 你要我听从你的命令。 / 这就是你们心目中的情侣关系。 / You want me to follow your command. / It's your notion of a couple.
+[1:34:39] 我不这样做。 / I do not do this.
+[1:34:41] 我不知道。 / 我根本不关心情侣！ / I don't have a clue. / I don't give a shit about couples!
+[1:34:48] 所以你是说 / 我阻止你 / So you're saying / that I stop you
+[1:34:51] 发生性行为 / 你想要的方式。 / to have sex / the way you want.
+[1:34:53] - 严肃的？ / - 是的。 / - Serious? / - Yes.
+[1:34:55] 要真诚。谁拒绝 / 事故发生后有过性行为吗？ / Be sincere. Who refuses / having sex since the accident?
+[1:34:58] 你知道我的意思 / 在那之前。 / You know what I mean / before that.
+[1:34:59] 我已经拒绝的 / 在性爱中做什么？ / What I have already refused / to do in sex?
+
+输出 JSON：{"entries":[{"t":时间,"end":结束时间(可省),"type":类型,"who":人物(可省),"text":内容}...], "roster":[{"label":称呼,"look":外观要点}...]}

@@ -1,0 +1,301 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "[画面] 夜景远景，一座建筑的石砌阳台上站着数人，栏杆上挂着彩旗，建筑窗户透出暖光。"
+    },
+    {
+      "t": "1.0",
+      "type": "sound",
+      "text": "[原声] 现场人群的嘈杂声与欢呼声。"
+    },
+    {
+      "t": "1.5",
+      "type": "dialogue",
+      "text": "[原声] 画外男解说声：「And here at Birmingham East, the Returning Officer is just declaring the result.」",
+      "end": "5.5"
+    },
+    {
+      "t": "5.6",
+      "type": "dialogue",
+      "text": "[原声] 阳台中央拿话筒男子高声宣布：「James George Hacker, 21,793.」",
+      "end": "10.0"
+    },
+    {
+      "t": "10.5",
+      "type": "dialogue",
+      "text": "[原声] 拿话筒男子继续宣布：「Arthur William Gaunt, 19,321.」",
+      "end": "14.0"
+    },
+    {
+      "t": "13.5",
+      "type": "action",
+      "text": "[画面] 站在麦克风旁围着围巾的男子转身与身旁女子亲吻，随后与左侧男子握手致意。"
+    },
+    {
+      "t": "14.1",
+      "type": "dialogue",
+      "text": "[原声] 画外男解说声：「So Jim Hacker's back with an increased majority, and after many years as a Shadow Minister, seems almost certain to get a post in the new Government.」",
+      "end": "21.5"
+    },
+    {
+      "t": "18.8",
+      "type": "shot",
+      "text": "[画面] 切至近景，戴围巾的男子（P1）站在话筒前笑着向人群挥右手。"
+    },
+    {
+      "t": "21.6",
+      "type": "scene",
+      "text": "[画面] 画面定格，P1挥手的彩色影像转为手绘黑白漫画线条插画风格。"
+    },
+    {
+      "t": "22.5",
+      "type": "music",
+      "text": "[原声] 片头轻快管乐与打击乐主题曲响起。"
+    },
+    {
+      "t": "24.5",
+      "type": "text",
+      "text": "[画面] 漫画右侧出现黑色印刷体文字：「YES MINISTER Written by ANTONY JAY and JONATHAN LYNN」。"
+    },
+    {
+      "t": "27.5",
+      "type": "scene",
+      "text": "[画面] 动画片段：手绘男子手提公文包走过大本钟与议会大厦前，画面依次出现演职人员名单字幕。"
+    },
+    {
+      "t": "43.0",
+      "type": "text",
+      "text": "[画面] 动画中几名官员围看一份标有英国国徽的文件，文件封面印有大字「OPEN GOVERNMENT」。"
+    },
+    {
+      "t": "46.8",
+      "type": "shot",
+      "text": "[画面] 镜头切至实景室内，特写桌上的黑色老式转盘拨号电话机，背景虚化处坐着一人。"
+    },
+    {
+      "t": "47.0",
+      "type": "music",
+      "text": "[原声] 片头音乐淡出结束。"
+    },
+    {
+      "t": "49.0",
+      "type": "action",
+      "text": "[画面] 焦点移向背景，P1身穿棕色针织开衫坐在书桌后，右手食指抵在嘴唇旁，眼睛盯着桌上的黑色电话机。"
+    },
+    {
+      "t": "51.0",
+      "type": "action",
+      "text": "[画面] 短发女子P2端着空托盘从后方走过，穿过门厅走到客厅另一侧收拾。"
+    },
+    {
+      "t": "56.0",
+      "type": "dialogue",
+      "text": "[原声] P1眼睛仍盯着电话，开口说：「I haven't had a call yet.」",
+      "end": "57.5",
+      "who": "P1"
+    },
+    {
+      "t": "57.5",
+      "type": "dialogue",
+      "text": "[原声] P2在后方收拾茶几，随口问：「Who from?」",
+      "end": "58.5",
+      "who": "P2"
+    },
+    {
+      "t": "58.8",
+      "type": "dialogue",
+      "text": "[原声] P1转头看她：「Our new Prime Minister, of course. Who do you think?」",
+      "end": "60.5",
+      "who": "P1"
+    },
+    {
+      "t": "60.6",
+      "type": "dialogue",
+      "text": "[原声] P2直起身反问：「Well, what do you expect? The car's only just got back from the Palace, I saw it on the news.」",
+      "end": "63.8",
+      "who": "P2"
+    },
+    {
+      "t": "64.0",
+      "type": "action",
+      "text": "[画面] P1双手托着右腮帮，低头看着面前的电话机。"
+    },
+    {
+      "t": "64.8",
+      "type": "dialogue",
+      "text": "[原声] P1自语：「Any moment now, then.」",
+      "end": "66.5",
+      "who": "P1"
+    },
+    {
+      "t": "67.0",
+      "type": "dialogue",
+      "text": "[原声] P2端着托盘走向P1，开口问：「So who was on the phone?」",
+      "end": "69.0",
+      "who": "P2"
+    },
+    {
+      "t": "69.2",
+      "type": "dialogue",
+      "text": "[原声] P1单手托腮回答：「Frank Weisel. He's coming right over.」",
+      "end": "71.4",
+      "who": "P1"
+    },
+    {
+      "t": "71.5",
+      "type": "dialogue",
+      "text": "[原声] P2双手抱胸站在桌旁，皱眉说：「Why doesn't he just move in?」",
+      "end": "73.5",
+      "who": "P2"
+    },
+    {
+      "t": "73.8",
+      "type": "shot",
+      "text": "[画面] 镜头切至P1近景。P1转头面对P2。"
+    },
+    {
+      "t": "74.0",
+      "type": "dialogue",
+      "text": "[原声] P1解释：「Annie, he's my political adviser. I depend on him more than anyone.」",
+      "end": "78.0",
+      "who": "P1"
+    },
+    {
+      "t": "78.2",
+      "type": "dialogue",
+      "text": "[原声] P2面无表情地说：「Why don't you marry him?」",
+      "end": "79.5",
+      "who": "P2"
+    },
+    {
+      "t": "79.8",
+      "type": "dialogue",
+      "text": "[原声] P1轻笑一下，仰头说：「Darling, you do over-react to everything so.」",
+      "end": "82.5",
+      "who": "P1"
+    },
+    {
+      "t": "82.6",
+      "type": "sound",
+      "text": "[原声] 桌上的电话铃声突然响起。"
+    },
+    {
+      "t": "83.0",
+      "type": "dialogue",
+      "text": "[原声] P1迅速抓起听筒喊道：「Here we are!」",
+      "end": "84.2",
+      "who": "P1"
+    },
+    {
+      "t": "84.5",
+      "type": "dialogue",
+      "text": "[原声] P1对着听筒说：「Jim Hacker... yes. Oh, it's you.」神情迅速从期待变为平淡。",
+      "end": "87.5",
+      "who": "P1"
+    },
+    {
+      "t": "87.6",
+      "type": "dialogue",
+      "text": "[原声] P1继续对着听筒说：「Yes. Was a good party, wasn't it?」",
+      "end": "89.5",
+      "who": "P1"
+    },
+    {
+      "t": "89.6",
+      "type": "dialogue",
+      "text": "[原声] P1微微皱眉：「Yes, I've got a bit of a headache too. Look, do you mind if I ring you back?」",
+      "end": "92.8",
+      "who": "P1"
+    },
+    {
+      "t": "92.9",
+      "type": "dialogue",
+      "text": "[原声] P1：「I'm waiting for a rather important call. Yes. Bye-bye.」",
+      "end": "95.5",
+      "who": "P1"
+    },
+    {
+      "t": "96.0",
+      "type": "action",
+      "text": "[画面] P1将电话听筒用力按回座机上，叹了一口气。"
+    },
+    {
+      "t": "98.0",
+      "type": "dialogue",
+      "text": "[原声] P1站起身整理开衫，对身后的P2低声说：「Alderman Spottiswood.」",
+      "end": "100.2",
+      "who": "P1"
+    },
+    {
+      "t": "100.5",
+      "type": "action",
+      "text": "[画面] P1端起桌上的咖啡杯和茶碟，转身朝客厅沙发方向走去。"
+    },
+    {
+      "t": "101.0",
+      "type": "dialogue",
+      "text": "[原声] P1边走边抱怨：「I wish people wouldn't keep ringing me up to congratulate me. Don't they realise I'm waiting for the call?」",
+      "end": "106.0",
+      "who": "P1"
+    },
+    {
+      "t": "106.2",
+      "type": "dialogue",
+      "text": "[原声] P2在后方书架整理，转身嘲讽般地说：「It's as if you're about to enter the Ministry.」",
+      "end": "108.3",
+      "who": "P2"
+    },
+    {
+      "t": "108.5",
+      "type": "dialogue",
+      "text": "[原声] P1在单人扶手椅坐下，喝了一口咖啡并回答：「Yes, but which Ministry, that's the whole point.」",
+      "end": "110.2",
+      "who": "P1"
+    },
+    {
+      "t": "110.5",
+      "type": "dialogue",
+      "text": "[原声] P2抱着沙发靠垫转头对P1喊道：「It was a joke!」",
+      "end": "112.0",
+      "who": "P2"
+    },
+    {
+      "t": "112.5",
+      "type": "dialogue",
+      "text": "[原声] P1停下手中茶杯，眨了眨眼：「Oh, I see.」",
+      "end": "114.2",
+      "who": "P1"
+    },
+    {
+      "t": "114.5",
+      "type": "action",
+      "text": "[画面] P1低头继续喝茶，P2弯腰收拾沙发边的杂物。"
+    },
+    {
+      "t": "117.8",
+      "type": "dialogue",
+      "text": "[原声] P1放下茶杯转头问P2：「Are you very tense?」",
+      "end": "119.0",
+      "who": "P1"
+    },
+    {
+      "t": "119.1",
+      "type": "dialogue",
+      "text": "[原声] P2迅速直起身反驳：「No, I'm not.」",
+      "end": "120.0",
+      "who": "P2"
+    }
+  ],
+  "roster": [
+    {
+      "label": "P1",
+      "look": "中年男子，深色头发，穿棕灰色针织开衫与浅色衬衫，经剧中自称确认名字为Jim Hacker（吉姆·哈克）。"
+    },
+    {
+      "label": "P2",
+      "look": "留齐刘海短发女子，穿印花图案上衣与深色裤子，经P1称呼确认名字为Annie（安妮）。"
+    }
+  ]
+}

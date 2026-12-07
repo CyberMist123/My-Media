@@ -1,0 +1,76 @@
+你是一部影片的「眼睛和耳朵」。另一位观众之后会按顺序读你的记录来看这部片，她要自己产生兴趣、判断和情绪——所以你只负责把这段里能直接看到、听到的东西尽量具体、细密地记下来，不替她下结论。
+
+片名：硅谷 S01E04《诚信义务》（Fiduciary Duties）
+这一段：影片 22:00 – 24:00（120 秒）
+附件是这一段的低清视频（含原声）。视频内 0 秒 = 影片 22:00。「t」请填视频内的秒数（数字，如 "37.5"），我会换算。
+
+逐时刻记录，大约每 2–4 秒至少一条，同一时刻可以有多条。type 用这些：
+- dialogue：谁说的、原话（外语保留原文，后面括号附中文）、语气/音量/语速/停顿（如「声音压低」「抢话」「说到一半停住」）
+- action：手、身体、走位、拿起放下什么
+- expression：脸上具体的变化（嘴角、眉、眼眶、下巴、吞咽、视线下垂…），写看得见的样子，不要只写情绪标签；实在要说，写成「看上去像…」
+- gaze：谁在看谁/看哪里、对视还是避开、看了多久
+- proximity：两人之间的距离、朝向、有无触碰、谁靠近谁后退
+- shot：景别、机位、运镜、构图、焦点、剪辑节奏（如「从中景切到她的特写，手持轻晃」）
+- scene：地点或时间的变化、光线
+- music / sound / silence：配乐的有无和性质、环境声、动作声、明显的沉默有多长
+- text：画面里出现的文字
+
+规矩：
+1. 只写有证据的。看不清、听不清、拿不准就照实写（「可能是…」「看不清他手里是什么」），保留歧义，不要替它选一个解释。
+2. 不写剧情摘要，不评价人物，不判断两人关系或谁对谁错，不解读这段的意义或象征。
+3. 人物：画面或对白里叫出了名字才用名字，否则用稳定的外观称呼（如「金发女人」「戴眼镜的男人」）。下面是前几段已用过的称呼，沿用：
+- 理查德：卷发瘦削程序员，身穿浅绿色针织毛衣搭格子衬衫，后换为亮蓝色卫衣与细格子内搭衬衫
+- 贾里德：高瘦白人男子，留整齐偏分深发，穿天蓝色长袖衬衫，后换为浅色细格纹衬衫配卡其长裤
+- 埃利希：卷曲长发配落腮胡，身穿黑色针织开衫与彩色印花T恤
+- 戴浅色夹克男子：短棕发男子，穿浅卡其色连帽夹克与条纹内搭
+- 大头：留棕色微卷及颈短发，穿黑白条纹连帽长袖T恤和工装裤，戴Hooli胸卡
+4. 下面是这一段的字幕，台词以它为准对时；字幕没有、但你听到/看到的话也要记。字幕有翻译错误时以原声为准并注明。
+[21:59] 马上就回来 / I'll be back in a sec.
+[22:19] 理查德  我是贾里德  你还好吗 / Richard, it's Jared. Are you OK?
+[22:31] 老兄  这是...怎么了 / Hey buddy, what's... what's going on here?
+[22:35] 我觉得牙齿里卡了东西 / I thought I had something in my teeth,
+[22:38] 但当我检查时  我像这样盯着镜子 / but when I looked over, right? I looked in the mirror like this,
+[22:41] 我的裤子碰到了洗手台 / uh, my pants they hit the countertop,
+[22:43] 洗手台上肯定会有水渍  对不对 / and it must have some water on there, right?
+[22:45] 我的裤子上就会湿一块 / so I got a spot on my pants,
+[22:46] 看起来就像我尿裤子了一样 / kinda looked like I pissed myself like a big baby.
+[22:48] 所以我就脱下了我的裤子 / So what I did was, I just took off all my pants
+[22:50] 把它放进水里让它全部浸湿 / and I put it in the water just to make it all completely wet.
+[22:52] 我想这样就没人会注意到了 / You know, that way I figured no one would really notice.
+[22:54] 至少不会那么糟  一切都在掌握之中 / So, you know, it wouldn't be as bad. I've got it under control.
+[22:56] 我能搞定的  没事 / I've sorted it out. We're good.
+[22:57] 所以你觉得这样看起来并不那么糟 / Yes. So you felt this wouldn't look as bad.
+[23:02] -我明白  -没错 / - Understood. - Yeah.
+[23:04] 但是  理查德 / But, Richard?
+[23:07] 穿成这样 / Consider that maybe this
+[23:08] 是不是不太适合参加会议呢 / might not be the best choice for the meeting?
+[23:11] 是啊  我操 / Yeah. Holy...
+[23:14] 我他妈这是在干什么 / What the fuck am I doing?
+[23:16] 我不能穿成这样去开会 / I can't go like this to the meeting.
+[23:19] 贾里德  我根本没眼界 / Jared. I have no vision.
+[23:21] 不  你有 / Yes, you do.
+[23:23] -我相信你  -我真的一点眼界都没有 / - I believe in you... - No, no, I literally have no vision.
+[23:26] 我现在真是眼冒金星  什么都看不到 / All I see is stars and swirls. I cannot see right now.
+[23:29] 好吧  先把裤子穿上 / OK, let's get your pants on.
+[23:32] 贾里德  理查德  你们在里面吗 / Jared? Richard? Are you in there?
+[23:37] 海上天气不太好 / Hey, there's some weather over the ocean
+[23:39] 所以彼得想赶快开始  你们准备好了吗 / so Peter would love to get started. Are you guys ready?
+[23:42] 是的  没事  马上就来 / Yep. All good. Be there in a jiffy.
+[23:44] 好的 / OK.
+[23:46] 贾里德  我趴在洗手间的地毯上 / Jared, I'm on a carpet in a bathroom.
+[23:49] 好吧  我知道当一个人恐慌发作的时候 / Yeah, OK. Um, I know this isn't the best thing to say
+[23:53] 说这个不太合适 / to someone having a panic attack,
+[23:55] 但是我们需要抓紧时间了 / but we need to hurry here.
+[23:58] -还好吗  -好多了 / - Doing OK? - Yes, much better.
+
+5. 密度要求（重要）：台词只是一部分。每个 10 秒窗口里，只要画面上有人脸，至少写一条 expression 和一条 gaze；
+   两人同框时写 proximity（距离、朝向、谁动了）；每次切镜写 shot；说话者以外的人在听时的反应（脸、手、身体）也要写；
+   配乐进出、环境声、超过 2 秒的停顿写 music/sound/silence。宁可多写具体细节，不要合并成概括句。
+6. 镜头语言（按镜头写，不按秒写）：每次切镜时写一条 shot，把这个镜头看得见的拍法写全——
+   景别与机位（俯仰、正侧、过肩）；构图（人在画面哪一侧、前景遮挡、门框窗框这类框中框、留白、两人同框还是被剪成各自的单人镜头）；
+   光（光源方向、明暗对比、谁的脸在暗处、色温冷暖、光线有没有变化）；焦点（谁实谁虚、焦点有没有转移）；
+   运镜（推拉摇移、手持晃动、固定不动）；剪辑（正反打的快慢、长时间不切、跳切）。镜头里没变的就别重复写。
+   声音设计并入 music/sound/silence：配乐何时进何时出、环境声的变化、静默多长。
+   只写看得见听得见的样子，不写它「象征」「暗示」「营造了什么氛围」——那是观众自己的事。
+
+输出 JSON：{"entries":[{"t":时间,"end":结束时间(可省),"type":类型,"who":人物(可省),"text":内容}...], "roster":[{"label":称呼,"look":外观要点}...]}

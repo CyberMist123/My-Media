@@ -1,0 +1,429 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "桑德拉的特写镜头，画框微微手持晃动，她面朝右侧画面外坐着。"
+    },
+    {
+      "t": "0.1",
+      "type": "dialogue",
+      "text": "meeting point. You can't blame me for that.（……交汇点。你不能为此责怪我。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "0.8",
+      "type": "action",
+      "text": "桑德拉双手抬起在脸颊两侧晃动示意，随后放下。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "2.0",
+      "type": "dialogue",
+      "text": "But we live in France.（但我们住在法国。）声音低沉平静。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "2.8",
+      "type": "expression",
+      "text": "桑德拉抿住下唇，视线向右下方垂落，嘴角带着一丝无奈的苦笑。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "3.5",
+      "type": "dialogue",
+      "text": "That is our reality.（这就是我们的现实。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "4.6",
+      "type": "shot",
+      "text": "切到萨穆埃尔的中景镜头，他身穿红棕色毛衣站在窗前逆光处，身体微偏朝向画框左侧。"
+    },
+    {
+      "t": "5.0",
+      "type": "dialogue",
+      "text": "Daniel hears you speak a language that has nothing to do with his life,（丹尼尔听着你说一种与他生活毫无关系的语言，）语速加快，身体略带前倾。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "7.5",
+      "type": "gaze",
+      "text": "萨穆埃尔直视着画框左侧的桑德拉，眼神紧绷。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "8.5",
+      "type": "dialogue",
+      "text": "just because you imposed this on him, just like everything else.（就因为你把这强加给他，就像强加其他所有事一样。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "11.2",
+      "type": "dialogue",
+      "text": "We're on your turf. All the time.（我们在你的地盘上。每时每刻。）双手在身前摊开比划。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "12.8",
+      "type": "shot",
+      "text": "切回桑德拉的中景侧面镜头，她坐在餐桌旁，桌上放着盛有白葡萄酒的酒杯。"
+    },
+    {
+      "t": "13.2",
+      "type": "dialogue",
+      "text": "Yeah, in your country!（是啊，在你的国家！）声音拔高打断对方，右手指向窗外。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "15.8",
+      "type": "dialogue",
+      "text": "Every single day I have to accept that we live in your hometown.（每一天我都必须接受我们住在你的家乡。）手臂持续用力在空中挥动指点。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "18.5",
+      "type": "expression",
+      "text": "桑德拉眉毛挑起，下颌紧绷，情绪激动，语速飞快。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "20.5",
+      "type": "dialogue",
+      "text": "The people that you grew up with, they look down on me whenever I don't make the effort to smile at them.（那些和你一起长大的人，只要我不费力向他们微笑，他们就看不起我。）说到一半发出一声冷笑。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "26.5",
+      "type": "dialogue",
+      "text": "You don't think me living here counts as meeting you on your turf?（你觉得我住在这里不算在你的地盘上迁就你吗？）双手在胸前合十拍打了一下。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "30.4",
+      "type": "shot",
+      "text": "切到萨穆埃尔的中景，他站在厨房吧台旁，右手端着一杯白葡萄酒。"
+    },
+    {
+      "t": "31.2",
+      "type": "dialogue",
+      "text": "You never smile at anyone.（你从不对任何人微笑。）语气平缓但带着讽刺。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "32.8",
+      "type": "action",
+      "text": "萨穆埃尔举起酒杯喝了一口酒。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "33.2",
+      "type": "dialogue",
+      "text": "Yeah!（是啊！）画外桑德拉的声音传来抢话。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "34.5",
+      "type": "shot",
+      "text": "切到桑德拉，她从椅子上站起身，推开椅子向右走动。"
+    },
+    {
+      "t": "34.6",
+      "type": "dialogue",
+      "text": "That's why you love me, right?（这就是你爱我的原因，对吧？）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "36.8",
+      "type": "action",
+      "text": "镜头跟随着桑德拉，她低头从口袋里掏出香烟盒，抽出一根烟。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "37.2",
+      "type": "dialogue",
+      "text": "Because if you wanted to have some stupid bitch who grins at your friends at the ski slopes, you'd have picked someone else.（因为如果你想要一个在滑雪场对你朋友傻笑的蠢货，你早就选别人了。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "39.5",
+      "type": "proximity",
+      "text": "桑德拉从前景走过，萨穆埃尔在后方吧台端着酒杯侧身看着她走过，两人相距约四五米。"
+    },
+    {
+      "t": "41.8",
+      "type": "sound",
+      "text": "萨穆埃尔发出一声短促的嗤笑声「呵」。"
+    },
+    {
+      "t": "42.5",
+      "type": "shot",
+      "text": "全景镜头，桑德拉走向昏暗的客厅壁炉旁，萨穆埃尔在画框外。"
+    },
+    {
+      "t": "44.5",
+      "type": "action",
+      "text": "桑德拉站在壁炉架前拿起打火机点烟，打火机火光在暗处闪烁。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "47.2",
+      "type": "dialogue",
+      "text": "You really have no shame. That's a superpower...（你真的不知羞耻。这是种超能力……）萨穆埃尔画外音传来，语调低沉冷淡。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "49.5",
+      "type": "action",
+      "text": "桑德拉点燃烟，甩了甩手灭掉火苗，嘴里叼着烟转身往回走。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "50.8",
+      "type": "dialogue",
+      "text": "...that allows you to see no one but yourself.（……能让你眼里除了你自己谁也看不见。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "52.2",
+      "type": "dialogue",
+      "text": "I see you very clearly, I just don't see you as a victim.（我把你看得一清二楚，我只是没把你当受害者看。）桑德拉一边向前走一边吸了口烟回答。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "56.4",
+      "type": "shot",
+      "text": "切到萨穆埃尔的中近景，他拿着酒杯比划着，身体向前倾，朝向画面左侧走来。"
+    },
+    {
+      "t": "56.5",
+      "type": "dialogue",
+      "text": "You impose your way of living, speaking,（你强加你的生活方式、说话方式，）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "59.8",
+      "type": "action",
+      "text": "桑德拉走入画框左侧前景，背对镜头，萨穆埃尔迎面走近。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "1:00.2",
+      "type": "dialogue",
+      "text": "eating, even fucking.（吃饭，甚至做爱。）萨穆埃尔直勾勾盯着桑德拉。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "1:01.0",
+      "type": "shot",
+      "text": "切到过萨穆埃尔肩膀拍桑德拉面部的近景镜头，萨穆埃尔的深色毛衣肩膀占据前景右侧。"
+    },
+    {
+      "t": "1:01.8",
+      "type": "expression",
+      "text": "桑德拉嘴唇微抿，抬眼盯着萨穆埃尔，眼神中带着难以置信与冷峻。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "1:02.2",
+      "type": "dialogue",
+      "text": "I could never get you to fuck any other way.（我从来没法让你换个方式做爱。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "1:04.2",
+      "type": "action",
+      "text": "桑德拉吐出一口烟，稍微转开脸又转回来。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "1:04.5",
+      "type": "dialogue",
+      "text": "Because you just expect me to follow your lead. That's your notion of what a couple is.（因为你只指望我听你指挥。这就是你心目中对夫妻的定义。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "1:07.8",
+      "type": "expression",
+      "text": "桑德拉紧闭双眼，皱起眉头，露出忍耐至极的痛苦表情。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "1:08.5",
+      "type": "dialogue",
+      "text": "I don't believe it! I don't...（我真不敢相信！我不……）桑德拉大声打断，双手在两侧大幅度摊开摇晃。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "1:10.5",
+      "type": "dialogue",
+      "text": "I don't have a notion, I don't give a fuck about couples, really!（我没有什么定义，我根本他妈不在乎什么夫妻模式，真的！）右手夹着烟用力挥舞。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "1:13.5",
+      "type": "sound",
+      "text": "萨穆埃尔从鼻腔里发出轻蔑的哼声「Hm」。"
+    },
+    {
+      "t": "1:14.2",
+      "type": "proximity",
+      "text": "萨穆埃尔在右前景，桑德拉站在离他不到一米处，两人正面相对。"
+    },
+    {
+      "t": "1:16.2",
+      "type": "dialogue",
+      "text": "So, you say I'm stopping you from fucking the way you want?（所以，你是说我阻止了你按你想要的方式做爱？）桑德拉双手夸张地比划，语气荒谬。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "1:21.5",
+      "type": "dialogue",
+      "text": "Seriously?（认真的吗？）桑德拉嘴角泛起讽刺的笑意。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "1:22.5",
+      "type": "dialogue",
+      "text": "Yes.（对。）萨穆埃尔平静而生硬地回答。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "1:23.8",
+      "type": "dialogue",
+      "text": "Be honest, who's been refusing to fuck since the accident?（诚实点，事故发生后到底是谁一直在拒绝做爱？）桑德拉冷冷发问。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "1:26.5",
+      "type": "shot",
+      "text": "切到萨穆埃尔的特写侧脸镜头，背景是木窗和明亮的窗外雪光。"
+    },
+    {
+      "t": "1:26.6",
+      "type": "dialogue",
+      "text": "You know damn well I meant before.（你心里很清楚我说的是事故之前。）萨穆埃尔咬牙低语。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "1:28.0",
+      "type": "dialogue",
+      "text": "What did I ever refuse to do sexually?（我到底在性方面拒绝过你什么？）画外桑德拉紧逼着追问。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "1:31.5",
+      "type": "silence",
+      "text": "萨穆埃尔沉默了大约两秒，眼神定格在前方没有立刻回答。"
+    },
+    {
+      "t": "1:33.8",
+      "type": "dialogue",
+      "text": "Everything.（所有的一切。）萨穆埃尔轻声说道。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "1:36.2",
+      "type": "dialogue",
+      "text": "Everything, plus I have to accept that you fuck other people.（所有的一切，再加上我还得接受你跟别人上床。）语气变得更加沉痛冰冷。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "1:39.8",
+      "type": "shot",
+      "text": "切回桑德拉的中景镜头，她双手向前摊开，神情错愕而愤怒。"
+    },
+    {
+      "t": "1:40.0",
+      "type": "dialogue",
+      "text": "I do not fuck other people!（我没有跟别人上床！）桑德拉立刻大声反驳。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "1:41.8",
+      "type": "sound",
+      "text": "萨穆埃尔发出一声讽刺的短笑「Tch」。"
+    },
+    {
+      "t": "1:42.1",
+      "type": "dialogue",
+      "text": "Don't deny it.（别否认了。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "1:42.8",
+      "type": "dialogue",
+      "text": "Once! And you cling to it in order to suffer!（就一次！而你死抓着不放就为了能继续受苦！）桑德拉声音尖锐，食指狠狠指着萨穆埃尔。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "1:45.5",
+      "type": "dialogue",
+      "text": "You have fucked other people...（你跟别人上过床……）萨穆埃尔在画外抢白。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "1:46.0",
+      "type": "dialogue",
+      "text": "You do this all the time to make yourself the victim!（你一直都这样，就为了把自己变成受害者！）桑德拉完全盖过萨穆埃尔的声音怒吼，双手在头侧激动比划。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "1:46.8",
+      "type": "dialogue",
+      "text": "...several times.（……好几次。）萨穆埃尔继续在背景中冷冷补充。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "1:49.0",
+      "type": "dialogue",
+      "text": "I'm not a victim!（我不是受害者！）萨穆埃尔突然声调暴涨，怒喝出来。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "1:50.5",
+      "type": "dialogue",
+      "text": "I'm a man who's been cheated on!（我是一个被戴了绿帽子的男人！）萨穆埃尔的手出现在画面右边缘指点着。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "1:52.2",
+      "type": "dialogue",
+      "text": "Plundered and cheated on!（被掠夺、被背叛的男人！）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "1:53.8",
+      "type": "expression",
+      "text": "桑德拉闭上眼别过头，发出一声极其沉重的叹息「Haaah」，眉头紧锁。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "1:55.0",
+      "type": "shot",
+      "text": "切到萨穆埃尔的侧面中景，他愤然转身背对桑德拉，朝窗边走去。"
+    },
+    {
+      "t": "1:56.2",
+      "type": "action",
+      "text": "萨穆埃尔大步走到窗前，背对着镜头和桑德拉，喘着粗气。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "1:58.8",
+      "type": "dialogue",
+      "text": "I can't live with...（我无法再忍受……）桑德拉在画外低声开口。",
+      "who": "桑德拉"
+    }
+  ],
+  "roster": [
+    {
+      "label": "桑德拉",
+      "look": "浅金色短发女人，木屋回忆中身穿浅紫粉色长袖衬衫内搭白色圆领T恤。"
+    },
+    {
+      "label": "萨穆埃尔",
+      "look": "中年男子，略带灰白的中长卷发，回忆中身穿深红棕色长袖针织毛衣。"
+    }
+  ]
+}

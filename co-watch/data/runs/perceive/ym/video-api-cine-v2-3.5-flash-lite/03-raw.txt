@@ -1,0 +1,73 @@
+{
+  "entries": [
+    {
+      "t": "3.5",
+      "type": "shot",
+      "text": "[画面] 全景，车站站台，P1穿呢子西装与围巾，P3穿棕色大衣，两人并行向前走，周围有其他行人和列车"
+    },
+    {
+      "t": "4.0",
+      "type": "dialogue",
+      "text": "[原声] Top tip for The Department of Administrative Affairs is Jim Hacker.",
+      "end": "7.5",
+      "who": ""
+    },
+    {
+      "t": "8.0",
+      "type": "dialogue",
+      "text": "[原声] Kenneth, isn't he on the young side for a Cabinet post?",
+      "end": "11.5",
+      "who": ""
+    },
+    {
+      "t": "12.5",
+      "type": "dialogue",
+      "text": "[原声] Yes, well, he's in his late forties.",
+      "end": "15.5",
+      "who": ""
+    },
+    {
+      "t": "16.0",
+      "type": "dialogue",
+      "text": "[原声] But it's certainly a jump up for him.",
+      "end": "18.0",
+      "who": ""
+    },
+    {
+      "t": "18.5",
+      "type": "dialogue",
+      "text": "[原声] On the other hand, this department's been a bit of a political graveyard recently.",
+      "end": "23.5",
+      "who": ""
+    },
+    {
+      "t": "46.5",
+      "type": "dialogue",
+      "text": "[原声] Good afternoon, Minister. - Good afternoon.",
+      "end": "48.5",
+      "who": ""
+    }
+  ],
+  "roster": [
+    {
+      "label": "P1",
+      "look": "微胖，卷发，穿呢子西装与围巾"
+    },
+    {
+      "label": "P2",
+      "look": "短发，穿印花上衣与高领白色内衬"
+    },
+    {
+      "label": "P3",
+      "look": "短发，穿棕色大衣与西装领带"
+    },
+    {
+      "label": "P4",
+      "look": "西装革履，戴戒指，接听BBC电话的男子"
+    },
+    {
+      "label": "P5",
+      "look": "电话那头的女性声音，自称安妮"
+    }
+  ]
+}

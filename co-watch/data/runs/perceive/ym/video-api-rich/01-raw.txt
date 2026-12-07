@@ -1,0 +1,538 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "近景，安妮面朝左侧微仰，背景为室内墙面。"
+    },
+    {
+      "t": "0.1",
+      "type": "dialogue",
+      "text": "I'm just a politician's wife, I'm not allowed to have feelings.（我只是个不准闹情绪的政治家的妻子。）语气略带讽刺与急促。",
+      "who": "安妮"
+    },
+    {
+      "t": "2.8",
+      "type": "dialogue",
+      "text": "A happy, carefree politician's wife.（一个快乐的、无忧无虑的政治家妻子。）边说边苦笑。",
+      "who": "安妮"
+    },
+    {
+      "t": "3.5",
+      "type": "expression",
+      "text": "安妮嘴角强行扯出一丝僵硬的微笑，眼皮迅速眨动，接着视线下垂，脸庞垮下。",
+      "who": "安妮"
+    },
+    {
+      "t": "5.3",
+      "type": "action",
+      "text": "安妮低头弯腰，跪伏在地毯上，双手在茶几下方及手提包里翻找东西。",
+      "who": "安妮"
+    },
+    {
+      "t": "5.8",
+      "type": "shot",
+      "text": "切全景，客厅内景。哈克坐在左侧扶手椅上端着茶杯，安妮跪在右侧茶几旁翻找东西。"
+    },
+    {
+      "t": "6.0",
+      "type": "proximity",
+      "text": "哈克坐在安妮左前方约两米处的扶手椅上，安妮跪趴在茶几前的地上，两人距离约一米半。"
+    },
+    {
+      "t": "8.5",
+      "type": "dialogue",
+      "text": "What are you looking for?（你在找什么？）语气平缓，一边端着茶杯饮茶。",
+      "who": "哈克"
+    },
+    {
+      "t": "9.4",
+      "type": "dialogue",
+      "text": "A cigarette, I can't find any.（烟。我一根都找不到。）声音仓促、焦躁。",
+      "who": "安妮"
+    },
+    {
+      "t": "10.0",
+      "type": "action",
+      "text": "安妮从地上半起身，转向茶几旁，双手在桌面上寻找。",
+      "who": "安妮"
+    },
+    {
+      "t": "11.2",
+      "type": "dialogue",
+      "text": "Try the cigarette box.（看看烟盒。）",
+      "who": "哈克"
+    },
+    {
+      "t": "12.0",
+      "type": "action",
+      "text": "安妮拿起茶几上的方形烟盒打开查看。",
+      "who": "安妮"
+    },
+    {
+      "t": "12.6",
+      "type": "shot",
+      "text": "切中景，哈克在画面左侧坐着端茶杯，安妮跪在右侧手拿敞开的烟盒探身靠近哈克。"
+    },
+    {
+      "t": "13.0",
+      "type": "dialogue",
+      "text": "It's empty.（是空的。）短促硬邦邦。",
+      "who": "安妮"
+    },
+    {
+      "t": "13.9",
+      "type": "dialogue",
+      "text": "Take a librium.（吃片安定药。）语气随意。",
+      "who": "哈克"
+    },
+    {
+      "t": "14.5",
+      "type": "expression",
+      "text": "安妮双眉紧锁，嘴唇紧绷，直勾勾盯着哈克。",
+      "who": "安妮"
+    },
+    {
+      "t": "15.0",
+      "type": "dialogue",
+      "text": "I can't find the librium, that's why I'm looking for a cigarette.（我找不到安定片，所以我才找烟。）语速加快，情绪克制不住地提高。",
+      "who": "安妮"
+    },
+    {
+      "t": "17.0",
+      "type": "gaze",
+      "text": "安妮紧盯哈克，哈克将茶杯凑到嘴边喝茶，避开安妮的注视低头看杯子。",
+      "who": "哈克"
+    },
+    {
+      "t": "19.5",
+      "type": "action",
+      "text": "安妮把烟盒放回茶几，转身走向后方的沙发坐下。",
+      "who": "安妮"
+    },
+    {
+      "t": "20.3",
+      "type": "dialogue",
+      "text": "Oh, Jim, I've had it. Would you pop out and get some?（哦，吉姆，我受够了。你能不能出去买点？）在沙发上坐下时叹气并央求。",
+      "who": "安妮"
+    },
+    {
+      "t": "22.8",
+      "type": "shot",
+      "text": "切哈克特写。哈克双手端着茶杯茶托，面色犹豫紧绷。"
+    },
+    {
+      "t": "23.5",
+      "type": "dialogue",
+      "text": "Sorry, love, daren't leave the phone.（抱歉，亲爱的，我可不敢离开电话。）",
+      "who": "哈克"
+    },
+    {
+      "t": "24.5",
+      "type": "expression",
+      "text": "哈克眉心微蹙，眼神有些心虚地朝右侧看去，嘴唇抿了一下。",
+      "who": "哈克"
+    },
+    {
+      "t": "25.7",
+      "type": "shot",
+      "text": "切安妮中景，安妮坐在条纹沙发上，身旁立着一盏落地灯。"
+    },
+    {
+      "t": "26.3",
+      "type": "dialogue",
+      "text": "Look, if the PM wants you to be in the stupid cabinet, the PM will phone back if you're out. Or you can phone back.（听着，如果首相想让你进那个愚蠢内阁，如果你出去了他会再打过来的，或者你可以打回去。）边说边激动地比划双手。",
+      "who": "安妮"
+    },
+    {
+      "t": "31.7",
+      "type": "shot",
+      "text": "切哈克特写，哈克端着茶杯，表情严肃而急迫地向前倾身解释。"
+    },
+    {
+      "t": "32.0",
+      "type": "dialogue",
+      "text": "Darling, the whole point is that I ran the campaign against the PM for the leadership.（亲爱的，关键在于我曾在党首竞选中组织过反对首相的运动。）语气加重，放慢解释。",
+      "who": "哈克"
+    },
+    {
+      "t": "35.3",
+      "type": "dialogue",
+      "text": "If I'm out, well, who knows.（如果我不在，那么，谁知道呢。）两手抬起摊开一点。",
+      "who": "哈克"
+    },
+    {
+      "t": "36.2",
+      "type": "shot",
+      "text": "切安妮中景，安妮端坐在沙发上。"
+    },
+    {
+      "t": "37.0",
+      "type": "dialogue",
+      "text": "I could take a message.（我可以转话。）语速平直简短。",
+      "who": "安妮"
+    },
+    {
+      "t": "38.5",
+      "type": "shot",
+      "text": "切哈克特写，哈克端着茶杯欲送到嘴边，视线看向旁边。",
+      "who": "哈克"
+    },
+    {
+      "t": "39.2",
+      "type": "sound",
+      "text": "桌上的老式转盘电话突然发出尖锐清脆的双铃打铃声。"
+    },
+    {
+      "t": "39.5",
+      "type": "expression",
+      "text": "哈克双眼猛地一睁，目光迅速下移转向电话方向，端着茶杯的手顿住。",
+      "who": "哈克"
+    },
+    {
+      "t": "40.5",
+      "type": "shot",
+      "text": "切客厅全景。哈克从扶手椅上猛地弹起，迅速将茶杯茶托重重放下在茶几托盘上。"
+    },
+    {
+      "t": "41.0",
+      "type": "dialogue",
+      "text": "There it is.（来了。）语气紧张短促。",
+      "who": "哈克"
+    },
+    {
+      "t": "41.2",
+      "type": "sound",
+      "text": "茶杯落回茶托的瓷器碰撞脆响。"
+    },
+    {
+      "t": "41.8",
+      "type": "action",
+      "text": "哈克快步跨过椅子和茶几间的空隙，向左前方的书桌扑去。",
+      "who": "哈克"
+    },
+    {
+      "t": "43.0",
+      "type": "action",
+      "text": "哈克一把抓起黑色的电话听筒贴到耳边。",
+      "who": "哈克"
+    },
+    {
+      "t": "43.8",
+      "type": "dialogue",
+      "text": "Hello... yes, speaking...（你好……是的，请讲……）语调刻意压低并表现得庄重、恭敬。",
+      "who": "哈克"
+    },
+    {
+      "t": "45.5",
+      "type": "shot",
+      "text": "切哈克近景侧面，背景为立式书架。哈克手持电话听筒，神情瞬间变化。"
+    },
+    {
+      "t": "46.2",
+      "type": "expression",
+      "text": "哈克原本挺直紧绷的肩膀和脸颊一下子垮下来，双眼无精打采地眨了眨。",
+      "who": "哈克"
+    },
+    {
+      "t": "46.8",
+      "type": "dialogue",
+      "text": "Oh, it's you Michael...（哦，是你啊，迈克尔……）失望地叹了一口气。",
+      "who": "哈克"
+    },
+    {
+      "t": "49.0",
+      "type": "dialogue",
+      "text": "No, I haven't had a call, have you had a call?（没，我还没接到电话呢，你接到了吗？）",
+      "who": "哈克"
+    },
+    {
+      "t": "51.0",
+      "type": "dialogue",
+      "text": "Bill's had a call?（比尔接到电话了？）声音突然拔高，神色错愕。",
+      "who": "哈克"
+    },
+    {
+      "t": "52.8",
+      "type": "dialogue",
+      "text": "What's he got? Europe?（他得到什么差事了？欧洲？）",
+      "who": "哈克"
+    },
+    {
+      "t": "54.8",
+      "type": "action",
+      "text": "哈克侧身把听筒移开嘴边，回头朝安妮的方向低声转述。",
+      "who": "哈克"
+    },
+    {
+      "t": "55.0",
+      "type": "dialogue",
+      "text": "Bill's got Europe.（比尔得了欧洲。）",
+      "who": "哈克"
+    },
+    {
+      "t": "55.7",
+      "type": "shot",
+      "text": "切安妮中景，安妮正端着咖啡杯坐在沙发上。"
+    },
+    {
+      "t": "56.1",
+      "type": "dialogue",
+      "text": "Lucky Europe.（幸运的欧洲。）语气讽刺，嘴角带着冷笑。",
+      "who": "安妮"
+    },
+    {
+      "t": "57.8",
+      "type": "dialogue",
+      "text": "I didn't know Bill could speak French.（我都不知道比尔会说法语。）（字幕作：Does Bill speak French? 比尔会说法语吗？）",
+      "who": "安妮"
+    },
+    {
+      "t": "59.8",
+      "type": "shot",
+      "text": "切哈克近景，哈克握着电话对着话筒讲话。"
+    },
+    {
+      "t": "60.2",
+      "type": "dialogue",
+      "text": "He can hardly speak English.（他连英语都说不好。）毫不留情地撇嘴。",
+      "who": "哈克"
+    },
+    {
+      "t": "62.8",
+      "type": "dialogue",
+      "text": "Yeah, I'll call you back if I hear anything. Right... Bye.（好，我一有消息就给你打过去。好的……再见。）语速加快，急于挂断。",
+      "who": "哈克"
+    },
+    {
+      "t": "65.5",
+      "type": "action",
+      "text": "哈克将黑色听筒用力扣回座机叉簧上。",
+      "who": "哈克"
+    },
+    {
+      "t": "66.0",
+      "type": "sound",
+      "text": "电话听筒砸在底座上的沉重塑料咔哒声。"
+    },
+    {
+      "t": "66.8",
+      "type": "shot",
+      "text": "切全景，哈克放下电话，长叹一口气，转身朝中央扶手椅走去。"
+    },
+    {
+      "t": "69.0",
+      "type": "gaze",
+      "text": "安妮在沙发上静静喝着茶，眼神冷淡地看着来回踱步的哈克。",
+      "who": "安妮"
+    },
+    {
+      "t": "70.0",
+      "type": "action",
+      "text": "哈克正准备在椅子上坐下，刚挨着坐垫。",
+      "who": "哈克"
+    },
+    {
+      "t": "70.3",
+      "type": "sound",
+      "text": "电话铃声突然再次急促地大响起来。"
+    },
+    {
+      "t": "70.8",
+      "type": "action",
+      "text": "哈克像弹簧一样猛地跳起，兴奋地向天高举右手挥了一下手指。",
+      "who": "哈克"
+    },
+    {
+      "t": "71.2",
+      "type": "dialogue",
+      "text": "Fingers crossed.（祈祷吧。）边冲向书桌边喊道。",
+      "who": "哈克"
+    },
+    {
+      "t": "72.4",
+      "type": "action",
+      "text": "哈克再次一把抓起听筒贴在耳边。",
+      "who": "哈克"
+    },
+    {
+      "t": "72.8",
+      "type": "shot",
+      "text": "切哈克近景，哈克满面春风、笑容满面地对着话筒。"
+    },
+    {
+      "t": "73.1",
+      "type": "dialogue",
+      "text": "Hello... Yes, speaking...（你好……是的，请讲……）声音洪亮且极具亲和力。",
+      "who": "哈克"
+    },
+    {
+      "t": "74.8",
+      "type": "expression",
+      "text": "哈克脸上的笑容凝固，嘴角慢慢撇下，眼神瞬间呆滞，听筒略微移开耳边。",
+      "who": "哈克"
+    },
+    {
+      "t": "76.0",
+      "type": "dialogue",
+      "text": "The Gas Board.（煤气公司/气暖部。）转头对着安妮的方向极度无语地低念。",
+      "who": "哈克"
+    },
+    {
+      "t": "78.2",
+      "type": "action",
+      "text": "哈克把听筒重新贴回耳边，眉头紧蹙，神情烦躁。",
+      "who": "哈克"
+    },
+    {
+      "t": "79.2",
+      "type": "dialogue",
+      "text": "Good Lord, man, that was weeks ago.（天哪老兄，那都是几周前的事了。）",
+      "who": "哈克"
+    },
+    {
+      "t": "82.0",
+      "type": "dialogue",
+      "text": "Yeah, well, would you mind, I'm waiting for a rather important call...（那个，你介意吗，我正在等一个相当重要的电话……）试图打断对方。",
+      "who": "哈克"
+    },
+    {
+      "t": "85.8",
+      "type": "dialogue",
+      "text": "Look, Franklin, there happened to be a general election yesterday...（听着，富兰克林，昨天碰巧举行了大选……）语气带着压抑的讽刺。",
+      "who": "哈克"
+    },
+    {
+      "t": "89.8",
+      "type": "expression",
+      "text": "哈克眼睛睁大，挑了挑眉毛，露出一抹讥诮的冷笑。",
+      "who": "哈克"
+    },
+    {
+      "t": "90.5",
+      "type": "dialogue",
+      "text": "Oh, you voted for the other side, did you?（哦，你投的是另一方，是吗？）",
+      "who": "哈克"
+    },
+    {
+      "t": "93.0",
+      "type": "dialogue",
+      "text": "How on earth did you manage to get to the polling booth on the right day?（你究竟是怎么在正确的日子摸到投票站的？）",
+      "who": "哈克"
+    },
+    {
+      "t": "96.8",
+      "type": "dialogue",
+      "text": "With two assistants, three return visits for spare parts?（带着两个助手、为了备件来回跑了三趟吗？）语速飞快，火力全开。",
+      "who": "哈克"
+    },
+    {
+      "t": "100.5",
+      "type": "action",
+      "text": "哈克身体转开对着书桌，左手在桌面上烦躁地敲动。",
+      "who": "哈克"
+    },
+    {
+      "t": "101.0",
+      "type": "dialogue",
+      "text": "Look, Mr. Franklin... No, frankly Franklin, I don't care if the whole central heating system collapses in ruins. I have got to get off this phone, goodbye!（听着，富兰克林先生……坦白说，富兰克林，就算整个中央供暖系统崩溃成废墟我也不在乎。我必须挂电话了，再见！）",
+      "who": "哈克"
+    },
+    {
+      "t": "106.8",
+      "type": "action",
+      "text": "哈克重重将电话按死在座机上。",
+      "who": "哈克"
+    },
+    {
+      "t": "107.0",
+      "type": "sound",
+      "text": "用力砸下电话听筒的撞击声。"
+    },
+    {
+      "t": "107.8",
+      "type": "shot",
+      "text": "切安妮特写，安妮单手托着耳畔，侧躺靠在沙发背上。"
+    },
+    {
+      "t": "108.5",
+      "type": "dialogue",
+      "text": "They won't come now.（他们现在不会过来了。）平淡冷静地叙述。",
+      "who": "安妮"
+    },
+    {
+      "t": "109.8",
+      "type": "shot",
+      "text": "切哈克中景，哈克站在桌前，双手抱头抓弄凌乱的头发，焦躁不安。",
+      "who": "哈克"
+    },
+    {
+      "t": "110.5",
+      "type": "dialogue",
+      "text": "If the PM gives me Consumer Affairs, they'll come.（如果首相给我消费者事务部，他们就会来。）（字幕作：If I get Consumer Affairs, they'll come.）",
+      "who": "哈克"
+    },
+    {
+      "t": "112.5",
+      "type": "sound",
+      "text": "叮咚两声清脆的双音门铃声响起。"
+    },
+    {
+      "t": "113.0",
+      "type": "action",
+      "text": "哈克条件反射地扑到书桌前，再度一把抓起桌上的电话听筒贴到耳旁。",
+      "who": "哈克"
+    },
+    {
+      "t": "113.8",
+      "type": "shot",
+      "text": "切全景，哈克俯在书桌前左手抓着听筒，右手按着座机开关，安妮依然坐在沙发上。"
+    },
+    {
+      "t": "114.2",
+      "type": "dialogue",
+      "text": "Hello?（喂/你好？）",
+      "who": "哈克"
+    },
+    {
+      "t": "115.2",
+      "type": "action",
+      "text": "安妮听到门铃声，放下杯子站起身，向后方的门厅玄关走去。",
+      "who": "安妮"
+    },
+    {
+      "t": "115.8",
+      "type": "dialogue",
+      "text": "Hello? Hello?（喂？喂？）哈克按着听筒大声呼叫，神情纳闷。",
+      "who": "哈克"
+    },
+    {
+      "t": "117.0",
+      "type": "action",
+      "text": "安妮走到门厅边，停下脚步转过身看向哈克，脸上带着一丝无可奈何的笑意。",
+      "who": "安妮"
+    },
+    {
+      "t": "117.3",
+      "type": "dialogue",
+      "text": "Darling, that was the front doorbell.（亲爱的，刚才那是大门门铃。）",
+      "who": "安妮"
+    },
+    {
+      "t": "118.0",
+      "type": "gaze",
+      "text": "哈克握着电话听筒猛然转头，愣愣地望向站在玄关处的安妮。",
+      "who": "哈克"
+    }
+  ],
+  "roster": [
+    {
+      "label": "哈克",
+      "look": "中年白人男性，深棕色略显稀疏的头发，身穿棕色针织开衫与浅色衬衫、灰色西裤。"
+    },
+    {
+      "label": "安妮",
+      "look": "哈克的妻子，留深色短波波头发型，身材苗条，身穿白色高领打底衫、花卉图案长袖外衣和黑色长裤。"
+    }
+  ]
+}

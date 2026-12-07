@@ -1,0 +1,374 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "中景，桑德拉坐在木质餐桌前，面向画面右侧，背景是木屋室内的储物架与墙面。"
+    },
+    {
+      "t": "0.8",
+      "type": "dialogue",
+      "text": "Once a week.（一周一次。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "1.7",
+      "type": "dialogue",
+      "text": "We have Monica on Tuesdays.（我们周二有莫妮卡。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "2.8",
+      "type": "dialogue",
+      "text": "Sandra, don't be dishonest.（桑德拉，别不诚实。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "4.2",
+      "type": "action",
+      "text": "桑德拉向后仰头笑了一声，抬起右手食指向画面左侧的萨穆埃尔方向指去。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "4.7",
+      "type": "dialogue",
+      "text": "I'm not, you're the one nitpicking.（我没有，挑刺的是你。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "6.1",
+      "type": "shot",
+      "text": "切至萨穆埃尔的中近景侧面仰角镜头，他面向右侧，右侧窗外透进明亮的白光。"
+    },
+    {
+      "t": "6.3",
+      "type": "dialogue",
+      "text": "I've given you too much, too much time, too many concessions!（我给你的太多了，太多时间，太多让步！）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "8.1",
+      "type": "expression",
+      "text": "萨穆埃尔说话时眉头紧锁，下唇紧绷，随着呼吸胸口起伏。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "9.9",
+      "type": "dialogue",
+      "text": "I want this time back. And you owe it to me. Be fair!（我要把那些时间拿回来。你欠我的。讲点公道！）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "12.8",
+      "type": "shot",
+      "text": "切回桑德拉中景，她嘴角咧开笑，随即无奈地摇了摇头。"
+    },
+    {
+      "t": "13.5",
+      "type": "dialogue",
+      "text": "Sorry, but no. Are you insane? I don't owe you anything.（抱歉，不可能。你疯了吗？我不欠你任何东西。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "15.0",
+      "type": "action",
+      "text": "桑德拉双手张开举在脸颊两侧，向空中摊开，脸上挂着讥诮的笑容。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "17.6",
+      "type": "expression",
+      "text": "桑德拉收起笑容，收紧下巴，眼神直直逼向前方。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "18.4",
+      "type": "dialogue",
+      "text": "Really, this is about your relationship with your son, and to protect yourself and your comfort, because you get scared to put yourself in that position.（真的，这根本是你和你儿子之间的关系，是为了保护你自己和你的舒适区，因为你害怕把自己置于那种境地。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "22.2",
+      "type": "action",
+      "text": "桑德拉右手抬起指指点点，身体前倾。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "25.3",
+      "type": "dialogue",
+      "text": "It was your choice to come here and start this renovation! This is your own trap!（搬来这里、开始搞装修全是你自己的选择！这是你自己设的陷阱！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "29.8",
+      "type": "expression",
+      "text": "桑德拉嘴唇微张，双手摊在桌前，眼睛定定地看着前方。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "31.2",
+      "type": "dialogue",
+      "text": "Okay, so now you're talking about the past, I could...（好啊，那你现在又提过去，我也能……）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "32.1",
+      "type": "dialogue",
+      "text": "It's your trap, no! I'm not taking time that you've wasted, that you're on!（这是你自己的陷阱，不是！我没有偷走你浪费掉的那些时间！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "35.8",
+      "type": "shot",
+      "text": "切至萨穆埃尔的中近景侧面，他目光向下微垂随后抬起看向桑德拉方向。"
+    },
+    {
+      "t": "36.2",
+      "type": "dialogue",
+      "text": "I want things to change now. I want time to start writing again.（我现在要事情发生改变。我要有时间重新开始写作。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "40.5",
+      "type": "dialogue",
+      "text": "Great. Go for it.（太好了，去写啊。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "42.0",
+      "type": "dialogue",
+      "text": "If you want my advice, go back to the one you ditched.（如果你要我的建议，回过头写你扔掉的那本。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "44.2",
+      "type": "gaze",
+      "text": "萨穆埃尔听着桑德拉画外的话，眼珠微微转动，呼吸沉重。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "46.2",
+      "type": "dialogue",
+      "text": "That's your advice? Go back to a book that you plundered?（那是你的建议？回去写一本被你洗劫一空的书？）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "50.0",
+      "type": "shot",
+      "text": "切至桑德拉中景，她低头又抬头，身子猛然靠向椅背。"
+    },
+    {
+      "t": "50.5",
+      "type": "dialogue",
+      "text": "Okay, now it's plundering. Okay. We've discussed it, you'd given up.（行，现在变成洗劫了。行啊。我们讨论过这事，是你自己放弃了。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "54.6",
+      "type": "expression",
+      "text": "桑德拉语速加快，双眉紧皱，嘴唇抿住后又松开。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "55.5",
+      "type": "shot",
+      "text": "切至萨穆埃尔侧脸，他冷笑着摇头，眼神锐利。"
+    },
+    {
+      "t": "56.0",
+      "type": "dialogue",
+      "text": "You took the book's best idea! How am I supposed to just go back to it?（你把整本书里最好的点子拿走了！我怎么可能就这么回去写？）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "60.1",
+      "type": "dialogue",
+      "text": "Do you realize how cynical that is of you?（你意识到你自己有多愤世嫉俗、多么冷酷自私吗？）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "62.0",
+      "type": "shot",
+      "text": "切回桑德拉中景，她身体前倾，右手平摊指向前方。"
+    },
+    {
+      "t": "62.3",
+      "type": "dialogue",
+      "text": "You can publish your own version. Say it inspired me, I'll admit to it.（你可以出版你自己的版本啊。就说那是你启发了我，我承认。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "66.3",
+      "type": "action",
+      "text": "桑德拉长吁一口气，胸口起伏，抬起下巴。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "67.0",
+      "type": "dialogue",
+      "text": "If something needs to be written, someone has to write it, you know?（如果有东西需要被写出来，总得有人去把它写出来，懂吗？）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "70.2",
+      "type": "shot",
+      "text": "切至萨穆埃尔中近景，他身子往后晃动一下，眼神充满抗拒与讥嘲。"
+    },
+    {
+      "t": "70.8",
+      "type": "dialogue",
+      "text": "You know what, you have animal vision. You pretend to be obliging, but...（你知道吗，你有野兽一般的视角。你假装通情达理，但是……）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "74.0",
+      "type": "shot",
+      "text": "切回桑德拉，她抢过话头，抬起左手掌心朝外向前推。"
+    },
+    {
+      "t": "74.4",
+      "type": "dialogue",
+      "text": "Look at you! Even your bullshit moral... It's bullshit moralizing what you do.（看看你自己吧！连你那套屁话道德……你做的事纯粹就是狗屁说教。）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "78.0",
+      "type": "expression",
+      "text": "桑德拉眼睛直视萨穆埃尔，语气加重，嘴唇用力咬字。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "78.8",
+      "type": "dialogue",
+      "text": "And it's, yeah, and this really is a way for you to waste more time!（而且，是的，这完完全全就是你用来浪费更多时间的一种手段！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "81.6",
+      "type": "dialogue",
+      "text": "You should be flattered that I was inspired by you. This is life, things circulate, you know?（你应该为我受到你的启发而感到荣幸。这就是生活，万事万物都在流动流转，你明白吗？）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "85.2",
+      "type": "dialogue",
+      "text": "Yes.（对。）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "86.5",
+      "type": "dialogue",
+      "text": "Yes? And frankly, I wish you'd be inspired to plunder me sometimes!（对？而且坦白讲，我倒希望你有时也能受启发来剽窃我一下！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "89.8",
+      "type": "expression",
+      "text": "桑德拉歪着头，下巴微扬，脸上带着冷嘲的表情打量着对方。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "91.3",
+      "type": "dialogue",
+      "text": "You're not alone in your jungle! I live with you, and you impose everything!（在你的丛林里可不止你一个人！我和你一起生活，而你强加了一切！）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "93.0",
+      "type": "action",
+      "text": "桑德拉低头拿起桌上的酒杯抿了一口酒。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "94.2",
+      "type": "shot",
+      "text": "切至萨穆埃尔特写镜头，他面色涨红，身体前探，直视镜头前方的桑德拉。"
+    },
+    {
+      "t": "95.1",
+      "type": "dialogue",
+      "text": "You impose your rhythm, your use of time, you... even impose your language!（你强加你的节奏，你支配时间的方式，你……甚至强加你的语言！）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "99.8",
+      "type": "expression",
+      "text": "萨穆埃尔眉头深陷，说话时喉结剧烈滑动，眼神充满怨愤。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "100.8",
+      "type": "dialogue",
+      "text": "I mean, even when it comes to language, I'm the one meeting you on your turf! We... we speak English at home!（我的意思是，就连语言问题上，也是我到你的地盘上来就迁就你！我们……我们在家说英语！）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "103.8",
+      "type": "action",
+      "text": "萨穆埃尔双手在身前挥舞，情绪越发激动，上身微颤。",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "104.5",
+      "type": "shot",
+      "text": "切回桑德拉中景，萨穆埃尔从前景走过，背对镜头，挡在桑德拉与镜头之间后离开。"
+    },
+    {
+      "t": "104.7",
+      "type": "proximity",
+      "text": "萨穆埃尔从餐桌旁走过，背部靠近镜头，离桑德拉约两步距离，随后走向一旁。"
+    },
+    {
+      "t": "105.1",
+      "type": "dialogue",
+      "text": "I'm not on my turf, I don't speak my mother tongue!（我才没在我的地盘上，我说的根本不是我的母语！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "106.8",
+      "type": "dialogue",
+      "text": "You don't speak mine either, even though we live here!（你也没说我的母语，尽管我们住在这儿！）",
+      "who": "萨穆埃尔"
+    },
+    {
+      "t": "107.5",
+      "type": "gaze",
+      "text": "桑德拉目光随着移动的萨穆埃尔移动，眼神紧紧盯着他。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "108.8",
+      "type": "dialogue",
+      "text": "Yes, it's a middle ground, in fact. You know, because I'm not French, you're not German...（对啊，这其实是个中间地带。因为我不是法国人，你不是德国人……）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "113.8",
+      "type": "action",
+      "text": "桑德拉双手在胸前相对张开，上下比划着空间大小来解释。",
+      "who": "桑德拉"
+    },
+    {
+      "t": "115.0",
+      "type": "dialogue",
+      "text": "So we create a middle ground, so nobody has to meet the other on their turf. This is what English is for!（所以我们建立了一个中间地带，这样谁都不用去对方的地盘迁就对方。英语就是用来干这个的！）",
+      "who": "桑德拉"
+    },
+    {
+      "t": "118.5",
+      "type": "expression",
+      "text": "桑德拉挑了挑眉，抿紧嘴唇摊开手，仿佛在陈述一件理所当然的事。",
+      "who": "桑德拉"
+    }
+  ],
+  "roster": [
+    {
+      "label": "桑德拉",
+      "look": "浅金色短发女人，木屋回忆中身穿浅紫粉色长袖衬衫内搭白色圆领T恤。"
+    },
+    {
+      "label": "萨穆埃尔",
+      "look": "中年男子，略带灰白的中长卷发，回忆中身穿深红棕色长袖针织毛衣。"
+    }
+  ]
+}

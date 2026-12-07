@@ -1,0 +1,2084 @@
+{
+ "version": 2,
+ "clip": "afall",
+ "title": "坠落的审判（Anatomie d'une chute, 2023）",
+ "mode": "video",
+ "backend": "agy",
+ "model": "gemini-4-neon-low",
+ "rich": false,
+ "cine": true,
+ "start": 5220,
+ "end": 5850,
+ "entries": [
+  {
+   "t": 5220.0,
+   "end": 5221.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 中近景，一台黑色电脑显示器斜置于木质桌面上，屏幕显示音频波形及跳动的绿色电平条；画面右侧可见穿黑袍人物的手臂与袖口。"
+  },
+  {
+   "t": 5220.0,
+   "end": 5222.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] 画外女声（带室内扩音混响）：\"You need to organize yourself differently.\"（你需要换种方式安排自己。）语速平稳。"
+  },
+  {
+   "t": 5221.0,
+   "end": 5222.8,
+   "type": "shot",
+   "who": "P1",
+   "text": "[画面] 切镜至中景，木质护墙板与深绿软包背景前，P1坐在笔记本电脑前，双手放在键盘上操作，随即抬头看向画左方向；其左侧另一名穿条纹毛衣的男子坐在电脑屏后。"
+  },
+  {
+   "t": 5222.2,
+   "end": 5223.1,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] 画外女声（带扩音混响）：\"I'm not going to cancel.\"（我不会取消。）"
+  },
+  {
+   "t": 5222.8,
+   "end": 5225.5,
+   "type": "text",
+   "who": "",
+   "text": "[画面] 切镜，仰拍悬挂于高处的两块白色显示屏。右侧主屏清晰显示法语标题「TRADUCTION DE L'ÉCHANGE ENTRE M. MALESKI ET MME VOYTER / DU 04 MARS 2018」，下方列出以「SANDRA :」与「SAMUEL :」开头的法语对话文本（此时尚未能与画面人物对应）。"
+  },
+  {
+   "t": 5223.0,
+   "end": 5225.3,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] 画外男声（带扩音混响，与女声尾音略有重叠）：\"How am I supposed to get organized differently on my own?\"（我自己一个人怎么换种方式安排？）"
+  },
+  {
+   "t": 5225.5,
+   "end": 5230.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切镜至大远景，对称构图拍满座的木质旁听席，观众大多面朝画前及略偏上方静坐；室内光线偏暗，两侧高窗透入冷白自然光。"
+  },
+  {
+   "t": 5225.6,
+   "end": 5227.8,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] 画外男声（带扩音混响）：\"You know we have to plan things together.\"（你知道我们得一起计划事情。）"
+  },
+  {
+   "t": 5227.9,
+   "end": 5230.2,
+   "type": "sound",
+   "who": "",
+   "text": "[原声] 对白暂停，听见轻微的纸张翻动与轻敲声。"
+  },
+  {
+   "t": 5230.0,
+   "end": 5235.6,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切镜至法庭全景，机位位于旁听席后方，前景左右为虚焦观众背影；正前方高台悬挂大型挂毯，一排穿黑袍人员就坐，两侧屏幕亮起。12.5秒左右，画左一名穿深色外套的男子起身弯腰从过道走过。"
+  },
+  {
+   "t": 5230.2,
+   "end": 5232.8,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] 画外男声（带扩音混响）：\"I'm not just going to leave Daniel alone because you're off on your own.\"（我不会因为你自己要走就把丹尼尔一个人留下。）"
+  },
+  {
+   "t": 5232.8,
+   "end": 5235.2,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] 画外女声（带扩音混响，紧接男声）：\"Well, leave him with Monica, what's the big deal?\"（那就把他留给莫妮卡，有什么大不了的？）"
+  },
+  {
+   "t": 5235.6,
+   "end": 5244.8,
+   "type": "shot",
+   "who": "P2",
+   "text": "[画面] 切镜至中景，木质与深绿墙板前，P2站立于后排、双臂抱胸，视线朝画右前方，身体保持静止；前排右侧P3坐着，左手抬至下巴附近，看向画右前方；前排左侧坐着一名戴黑框眼镜、穿黑袍白领带的女性。19.0至22.0秒间，一名扎发穿黑袍女性低头从前景左下经过并整理文件。"
+  },
+  {
+   "t": 5235.8,
+   "end": 5240.6,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] 画外男声（带扩音混响）：\"Three days a week? We'd have to pay her for that. We can't afford it.\"（每周三天？我们得为此付她钱。我们负担不起。）语速较快。"
+  },
+  {
+   "t": 5240.7,
+   "end": 5243.1,
+   "type": "silence",
+   "who": "",
+   "text": "[原声] 无人说话，可听见轻微的翻页与衣料摩擦声。"
+  },
+  {
+   "t": 5243.2,
+   "end": 5244.8,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] 画外男声（带扩音混响）：\"I need time.\"（我需要时间。）语气低沉短促。"
+  },
+  {
+   "t": 5244.8,
+   "end": 5250.8,
+   "type": "scene",
+   "who": "P4",
+   "text": "[画面] 切镜并切换场景至暖色调室内厨房。中景，P4站在操作台后，背景为米色吊柜与贴着儿童画的银色冰箱；P4低头摆弄手中餐具与食材，26.5秒起左手拿起右侧酒瓶往高脚杯里倒白葡萄酒。"
+  },
+  {
+   "t": 5245.0,
+   "end": 5246.8,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] 原声变为无扩音混响的现场人声，P4低头说话：\"Not just a few hours.\"（不只是几个小时。）由此确认此前录音男声及屏幕上的「SAMUEL」对应P4。"
+  },
+  {
+   "t": 5247.6,
+   "end": 5250.5,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4边倒酒边抬头看向画左前方说：\"I'm talking about blocking out time for myself for the whole year.\"（我说的是为我自己留出全年的时间。）伴随倒酒水流声。"
+  },
+  {
+   "t": 5250.8,
+   "end": 5262.8,
+   "type": "shot",
+   "who": "P2",
+   "text": "[画面] 切镜至中近景，P2坐在木质餐桌前，暖光从画右照亮其右侧脸颊，背景为贴着照片与画作的木柜、台灯及窗户。P2低头用叉子进食，随后放下餐具，左手轻擦嘴角并吞咽。"
+  },
+  {
+   "t": 5251.3,
+   "end": 5253.2,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] P4（画外）：\"This isn't working for me anymore.\"（这对我来说已经行不通了。）"
+  },
+  {
+   "t": 5254.5,
+   "end": 5260.3,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2抬起双手向两侧摊开，边咀嚼边看向画右前方说：\"Well, organize your time differently if you want to, it's up to you.\"（好吧，如果你想的话就换种方式安排你的时间，随你。）由此确认此前录音女声及屏幕上的「SANDRA」对应P2。"
+  },
+  {
+   "t": 5260.3,
+   "end": 5262.8,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4（画外）紧接发问：\"When's the last time you've helped him doing his homework?\"（你上次帮他做作业是什么时候？）P2闻言低头，收回摊开的双手。"
+  },
+  {
+   "t": 5262.3,
+   "end": 5263.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2（略低声，与P4下一句开头略有重叠）：\"It's delicious.\"（这很好吃。）"
+  },
+  {
+   "t": 5262.8,
+   "end": 5274.8,
+   "type": "shot",
+   "who": "P4",
+   "text": "[画面] 切镜回厨房中景，P4俯身撑在操作台上，用叉子从绿碗里卷起意面，视线投向画左前方，46.5秒将意面送入口中咀嚼。"
+  },
+  {
+   "t": 5263.1,
+   "end": 5266.8,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4边卷意面边说：\"There's a ton of things you don't give a shit about, but that's the time I'm talking about.\"（有一大堆事你根本不在乎，但我说的就是那些时间。）语速较快。"
+  },
+  {
+   "t": 5268.0,
+   "end": 5271.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2（画外）：\"Darling, the book just came out. You know very well it's just this time.\"（亲爱的，书刚出版。你很清楚只是这一次。）期间P4停下拿叉子的动作，侧头看向画左，咀嚼着听。"
+  },
+  {
+   "t": 5271.8,
+   "end": 5274.4,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4看向画左前方，放慢语速说：\"It's always 'just this time'.\"（总是“就这一次”。）说完低头继续拨弄碗中食物。"
+  },
+  {
+   "t": 5274.8,
+   "end": 5292.8,
+   "type": "action",
+   "who": "P2",
+   "text": "[画面] 切镜回P2中近景。P2低头叉起食物送入口中，用左手轻抹鼻尖与嘴角，随后低头切食物；68.0至70.5秒端起右侧高脚杯喝了一口白葡萄酒再放回桌上，全程视线多向下。"
+  },
+  {
+   "t": 5276.2,
+   "end": 5282.8,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] P4（画外）：\"Whether you have a book out, or um you're writing, or you need space to figure out what to write...\"（不管你是出了书，还是嗯你在写作，还是你需要空间去想写什么……）"
+  },
+  {
+   "t": 5285.0,
+   "end": 5287.8,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] P4（画外，音量明显提高，重音落在 years）：\"I mean, I've been following your lead for years!\"（我是说，我多年来一直在跟着你的节奏走！）"
+  },
+  {
+   "t": 5288.5,
+   "end": 5290.8,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] P4（画外，保持高音量）：\"I can't do anything with my time!\"（我拿我的时间什么都做不了！）"
+  },
+  {
+   "t": 5291.1,
+   "end": 5292.5,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] P4（画外，短促高声）：\"Do you understand?\"（你明白吗？）"
+  },
+  {
+   "t": 5292.8,
+   "end": 5298.8,
+   "type": "shot",
+   "who": "P4",
+   "text": "[画面] 切镜至P4近景，背景抽油烟机与窗户虚化。P4身体前倾看向画左，短暂抿嘴吸气，76.0秒起右手拍向自己胸口。"
+  },
+  {
+   "t": 5296.0,
+   "end": 5298.6,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4高声说：\"It's not my time, it's yours!\"（这不是我的时间，是你的！）重音落在 yours。"
+  },
+  {
+   "t": 5298.8,
+   "end": 5303.0,
+   "type": "action",
+   "who": "P2",
+   "text": "[原声+画面] 切镜回P2中近景。P2放下手中餐具（发出清脆碰撞声），身体向后靠在椅背上，右臂搭在椅背边，静静注视画左前方约两秒。"
+  },
+  {
+   "t": 5303.0,
+   "end": 5306.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2抬起右手、掌心朝内做手势，语速缓慢、音量平稳地说：\"Do I... force you to teach?\"（我……强迫你去教书了吗？）"
+  },
+  {
+   "t": 5307.5,
+   "end": 5310.6,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2维持手势与视线继续说：\"Do I force you to homeschool Daniel?\"（我强迫你在家教丹尼尔了吗？）"
+  },
+  {
+   "t": 5311.2,
+   "end": 5312.8,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2音量略低地说：\"No one's forcing you.\"（没人在强迫你。）"
+  },
+  {
+   "t": 5313.1,
+   "end": 5315.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2继续平稳地说：\"If you want to make more time for yourself, I've never stopped you.\"（如果你想给自己多留点时间，我从来没拦过你。）"
+  },
+  {
+   "t": 5315.3,
+   "end": 5317.2,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4（画外，在P2尾音处切入，高声）：\"Are you fucking serious?\"（你他妈是认真的吗？）伴随餐具重重放下的碰撞声。P2嘴唇微抿，保持抬手姿势看着画左。"
+  },
+  {
+   "t": 5317.2,
+   "end": 5326.5,
+   "type": "shot",
+   "who": "P4",
+   "text": "[画面] 切镜回P4近景。P4身体前倾，说话间反复用左手拍胸口、右手扬起挥动，视线紧盯画左前方。"
+  },
+  {
+   "t": 5317.8,
+   "end": 5322.6,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4语速加快、高声说：\"I cut my course load in half this year to gain more time, and it's still not enough!\"（我今年把课时减半来多腾出时间，但还是不够！）"
+  },
+  {
+   "t": 5322.7,
+   "end": 5324.5,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4扬起右手高声说：\"I have to finish the renovation!\"（我还得把装修弄完！）"
+  },
+  {
+   "t": 5324.5,
+   "end": 5326.5,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4双手在胸前比划并高声说：\"Plus I'm dealing with everything else!\"（而且我还在处理其他所有事！）"
+  },
+  {
+   "t": 5326.5,
+   "end": 5332.4,
+   "type": "expression",
+   "who": "P2",
+   "text": "[画面] 切镜回P2中近景。P2坐姿未变，眉头微蹙，盯着画左前方；111.5秒左右低头眨眼。"
+  },
+  {
+   "t": 5328.0,
+   "end": 5332.4,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] P4（画外，高声急促）：\"Why do you refuse to talk about it? Why can't you just admit that it has to do...\"（你为什么拒绝谈这件事？你为什么就不能承认这跟……）"
+  },
+  {
+   "t": 5332.4,
+   "end": 5334.2,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] 切镜回P4近景，P4边挥手边接完上句：\"...with how things are divided between us?\"（……我们之间怎么分工有关？）"
+  },
+  {
+   "t": 5334.3,
+   "end": 5338.4,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2（画外，紧接P4话音，声音平稳清晰）：\"Because you are wrong. I don't owe you any time. I do my part.\"（因为你错了。我不欠你任何时间。我尽了我的本分。）期间P4低头，抬起左手捂住额头与双眼，轻轻呼气。"
+  },
+  {
+   "t": 5338.8,
+   "end": 5340.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] 切镜回P2中近景。P2微微摇头闭眼，低声说：\"Come on.\"（行了吧 / 拜托。）（注：参考字幕119.4秒处的下一句在本段120秒内尚未听到。）"
+  },
+  {
+   "t": 5340.0,
+   "end": 5342.4,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2坐在室内餐桌前（背景有贴满照片的木墙、台灯和亮窗），左手拿起酒杯起身向右走，同时说：「Let's not take an inventory here, please.」（我们别在这里清点算账了，拜托。），语速平稳、声音略低。"
+  },
+  {
+   "t": 5341.2,
+   "end": 5345.5,
+   "type": "shot",
+   "who": "P2",
+   "text": "[画面] 镜头向右横摇跟拍P2走过明亮的门洞与窗边，来到放有绿色酒瓶的厨房台面旁。"
+  },
+  {
+   "t": 5343.3,
+   "end": 5344.6,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2走到台面旁，放轻声音说：「Let's relax.」（我们放松点。）"
+  },
+  {
+   "t": 5345.5,
+   "end": 5361.5,
+   "type": "shot",
+   "who": "P4",
+   "text": "[画面] 切至低角度近景，背景为强逆光亮窗。P4在画面左侧呈暗部剪影，手一度抵在嘴边后放下；前景桌面有一只高脚酒杯，更近处有虚化的食物盘。"
+  },
+  {
+   "t": 5347.5,
+   "end": 5351.3,
+   "type": "action",
+   "who": "",
+   "text": "[原声+画面] 酒瓶向桌面酒杯中倒入浅色液体，可听见倒酒声。"
+  },
+  {
+   "t": 5351.4,
+   "end": 5352.6,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2（画外/仅见手部）以极低、近乎耳语的音量说：「I love you.」（我爱你。）"
+  },
+  {
+   "t": 5353.0,
+   "end": 5358.8,
+   "type": "action",
+   "who": "P2",
+   "text": "[原声+画面] 一只手将另一只高脚杯举向逆光处并往里倒酒，伴随倒酒声；约15.0秒处可听见一声吸鼻子声；约18.5秒酒瓶放回桌面右侧，约20.5秒酒杯放回桌面左侧。"
+  },
+  {
+   "t": 5359.5,
+   "end": 5361.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2（画外）以较慢、平缓的语速说：「When you decided to homeschool Daniel,」（当你决定在家教丹尼尔的时候，）"
+  },
+  {
+   "t": 5361.5,
+   "end": 5387.5,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切至中景双人镜头：P4在左、低头垂眼，P2在右、面向P4站在厨房台面旁；右侧木框窗外可见石墙，室内光线从右侧柔和照入。"
+  },
+  {
+   "t": 5361.8,
+   "end": 5364.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2看着P4说：「I told you, be careful.」（我告诉过你，要小心。）"
+  },
+  {
+   "t": 5364.5,
+   "end": 5368.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2继续说：「It's a beautiful and generous choice and I thank you for it, but you don't have to do it.」（这是一个美好而慷慨的选择，我为此感谢你，但你不必这么做。）P4保持低头。"
+  },
+  {
+   "t": 5368.8,
+   "end": 5371.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2说：「And I told you it would force you to... cut your...」（而且我告诉过你，这会迫使你……削减你的……），话未说完被P4打断。"
+  },
+  {
+   "t": 5370.2,
+   "end": 5373.6,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4抬头转脸直视P2并打断说：「What? Force me to spend more time with my son?」（什么？迫使我花更多时间陪我儿子？），重音落在「What」与「more time」。"
+  },
+  {
+   "t": 5373.6,
+   "end": 5375.2,
+   "type": "silence",
+   "who": "",
+   "text": "[原声+画面] 两人对视，无人说话。"
+  },
+  {
+   "t": 5375.2,
+   "end": 5376.8,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4看着P2，语调平稳地说：「I'm glad I did.」（我很高兴我这么做了。）"
+  },
+  {
+   "t": 5377.6,
+   "end": 5380.6,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4说：「I wouldn't have the relationship I have with him today if I didn't.」（如果我没这么做，我今天就和他不会有现在这样的关系。）期间P2移开视线低下头，右手在身前轻动。"
+  },
+  {
+   "t": 5381.0,
+   "end": 5383.5,
+   "type": "expression",
+   "who": "P2",
+   "text": "[画面] P2闭眼、嘴唇抿紧并呼气，随后向右侧转头看了一眼，又转回面向P4。"
+  },
+  {
+   "t": 5383.8,
+   "end": 5386.8,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2用拿酒杯的手指向自己说：「Yeah, the relationship that I don't have with him, is what you're trying to say.」（对，我跟他没有的那种关系，这就是你想说的。），说完转身向右离开。"
+  },
+  {
+   "t": 5386.8,
+   "end": 5388.8,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4（46.8–48.1秒）说：「No, I didn't say that.」（不，我没那么说。）P2（48.1–48.8秒）边走边回：「No.」（没有。）"
+  },
+  {
+   "t": 5387.5,
+   "end": 5393.8,
+   "type": "action",
+   "who": "P2",
+   "text": "[原声+画面] 镜头向右横摇跟拍P2走回餐桌旁坐下，期间可听见脚步声与椅子挪动声。"
+  },
+  {
+   "t": 5393.5,
+   "end": 5400.0,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4在画外说：「I'm saying maybe... just maybe, things are a little out of balance between us.」（我是说也许……只是也许，我们之间有点失衡了。）期间P2坐下、轻微摇头，于58.5–60.5秒端起酒杯喝了一口。"
+  },
+  {
+   "t": 5393.8,
+   "end": 5408.5,
+   "type": "shot",
+   "who": "P2",
+   "text": "[画面] 镜头停留在P2的中近景，她坐在餐桌前面向画面左侧，背景为贴着照片的木墙、台灯与窗户。"
+  },
+  {
+   "t": 5400.0,
+   "end": 5403.0,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] P4在画外音量略升说：「And I want you to take a look at that. Why is this so hard to discuss?」（我想让你看看这个问题。为什么这这么难讨论？）"
+  },
+  {
+   "t": 5403.0,
+   "end": 5408.3,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2放下酒杯，双手抬起比划，语速加快说：「First of all, I don't believe in the notion of reciprocity in a couple. It's naive and frankly, it's depressing.」（首先，我不相信伴侣之间互惠互利这种观念。这很天真，坦白说，令人压抑。）略停后说：「Yes.」（是的。）"
+  },
+  {
+   "t": 5408.5,
+   "end": 5415.0,
+   "type": "shot",
+   "who": "P4",
+   "text": "[画面] 切至P4的特写，他俯身面向画面右侧，背景右下方有一盏虚化的台灯。P4目光固定望向右侧，约73.5秒眨眼并微微抿嘴。"
+  },
+  {
+   "t": 5409.0,
+   "end": 5414.6,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2在画外说：「And I think discussing it is a waste of time, considering the state you're in, seriously.」（而且考虑到你现在的状态，我觉得讨论这个纯粹是浪费时间，说真的。）"
+  },
+  {
+   "t": 5415.0,
+   "end": 5418.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] 切回P2中近景；她右手向画面左侧大幅挥出，说：「All this blah-blah-blah here and more time is gone.」（在这儿说这么多废话，更多时间又过去了。）"
+  },
+  {
+   "t": 5419.0,
+   "end": 5424.6,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2双手在胸前比划，语速较快、重音明显地说：「All this time spent chit-chatting could be spent in silence doing whatever you want to do, if only you knew what it is you wanted.」（所有用来闲聊的时间本来都可以安静地用来做任何你想做的事，只要你知道自己到底想要什么。）尾句时双手向两侧摊开，视线转向画面右侧，同时画外传来碗碟碰撞声。"
+  },
+  {
+   "t": 5424.8,
+   "end": 5429.5,
+   "type": "action",
+   "who": "P4",
+   "text": "[原声+画面] 切至P4背影中景：他在厨房弯腰探入下方柜子，前景台面有酒杯与绿色酒瓶，伴随餐具碰撞声；约87.5秒直起身面向橱柜。"
+  },
+  {
+   "t": 5424.9,
+   "end": 5427.6,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4弯着腰说：「I want time to start writing, just the same as you.」（我想要时间开始写作，就跟你一样。）声音偏低但清晰。"
+  },
+  {
+   "t": 5428.3,
+   "end": 5429.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2在画外简短说：「Do it.」（那就写啊。）"
+  },
+  {
+   "t": 5429.6,
+   "end": 5433.3,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] 切回P2中近景，她望向P4方向并手部比划，语速较快说：「I don't know a single writer who doesn't write just because he has a son and a house and groceries to buy.」（我没见过哪个作家仅仅因为有儿子、有房子、要买菜就不写作的。）"
+  },
+  {
+   "t": 5433.3,
+   "end": 5439.3,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2右手抬起挥了一下说：「Stop whining about your scheduling bullshit and drop this logic which comes down to casting blame on me for what you did or didn't do.」（别再抱怨你那些狗屁时间安排了，也别再用这种归根结底是把我当替罪羊、责怪我为你做过或没做过的事负责的逻辑了。）94.8秒起镜头切至P4，后半句为P2画外音。"
+  },
+  {
+   "t": 5434.8,
+   "end": 5439.3,
+   "type": "action",
+   "who": "P4",
+   "text": "[画面] 切至P4中近景（背景右侧为亮窗），他转头并转身面向P2方向，嘴角短暂上扬、闭眼微晃头，约99.0秒俯身撑在台面上。"
+  },
+  {
+   "t": 5439.4,
+   "end": 5442.5,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4俯身望着P2方向，声音低沉平稳地说：「I live with you. I plan my life around you.」（我跟你住在一起。我围绕着你规划我的生活。）"
+  },
+  {
+   "t": 5443.8,
+   "end": 5449.4,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4停顿后继续说：「If I imposed on you what you're imposing on me, neither of us would be able to write.」（如果我把你强加给我的东西强加给你，我们俩谁都写不了。）"
+  },
+  {
+   "t": 5449.5,
+   "end": 5452.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2在画外语速较快、音量略低地说：「Don't worry about me, I'll always manage to write.」（别担心我，我总能找到办法写作。）"
+  },
+  {
+   "t": 5452.2,
+   "end": 5457.4,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4视线微偏，说：「Great.」（太好了。）停顿后说：「Perfect.」（完美。）（114.9秒画外P2轻声说：「Yeah.」）P4随即直起身，语速加快、音量略提说：「I mean, if you're so sure of yourself, adapt, that's all I'm asking.」（我是说，如果你对自己这么有把握，那就去适应啊，这就是我唯一要求的。）"
+  },
+  {
+   "t": 5457.5,
+   "end": 5459.9,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] 切回P2中近景，她语速较快、重音落在「do」与「I take」地说：「I do adapt. I take Daniel to school.」（我确实在适应。我送丹尼尔去上学。）"
+  },
+  {
+   "t": 5460.0,
+   "end": 5460.8,
+   "type": "shot",
+   "who": "P2",
+   "text": "[画面] 近景，固定机位略偏右侧拍 P2（面朝画面左侧）。背景左侧为贴着纸张与照片的木色门柜，右侧为虚化的台灯与窗边亮光；暖光从左前方照亮 P2 左侧脸，右侧脸略暗。"
+  },
+  {
+   "t": 5460.0,
+   "end": 5461.1,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] 画外男声（后续确认为 P4）低声说：“Once a week.”（一个星期一次。）"
+  },
+  {
+   "t": 5461.1,
+   "end": 5462.4,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 视线朝画面左侧，语速平稳地说：“We have Monica on Tuesdays.”（周二我们有莫妮卡。）（对白中出现名字 Monica，未见对应人物。）"
+  },
+  {
+   "t": 5462.4,
+   "end": 5464.1,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] 画外男声（P4）略提高音量接话：“No, Sandra, don't be dishonest.”（不，桑德拉，别不诚实。）（对白直接称呼 P2 为 Sandra，确认 P2—Sandra。）"
+  },
+  {
+   "t": 5463.5,
+   "end": 5464.8,
+   "type": "expression",
+   "who": "P2",
+   "text": "[画面] P2 嘴微张，头略向后仰并向左偏，随后张嘴呼气。"
+  },
+  {
+   "t": 5464.5,
+   "end": 5466.6,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 轻呼一口气，抬起右手向前伸出指向画面左侧，语速加快说：“I'm not, you're the one nitpicking.”（我没有，是你一直在吹毛求疵。）（参考字幕为“You are very detailed.”，原声为“I'm not, you're the one nitpicking.”）"
+  },
+  {
+   "t": 5466.6,
+   "end": 5467.0,
+   "type": "shot",
+   "who": "P4",
+   "text": "[画面] 切至近景，机位略低、从左侧拍 P4（面朝画面右侧）。背景为浅色墙面与右下方虚化的亮窗框，光线从右下方窗边打来，P4 左侧脸在暗处、右侧受光。"
+  },
+  {
+   "t": 5466.6,
+   "end": 5469.8,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4 紧接打断，身体前倾，音量渐大，重音落在“too much”“time”“concessions”上：“I've given you too much, too much time, too many concessions!”（我给了你太多，太多时间，太多让步！）"
+  },
+  {
+   "t": 5469.8,
+   "end": 5471.3,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4 略顿后提高音量，重音落在“back”上：“I want this time back!”（我要把这些时间要回来！）"
+  },
+  {
+   "t": 5471.3,
+   "end": 5473.3,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4 音量略降后再次扬高：“And you owe it to me. Be fair!”（这是你欠我的。公平点！）"
+  },
+  {
+   "t": 5472.5,
+   "end": 5472.9,
+   "type": "shot",
+   "who": "P2",
+   "text": "[画面] 切回 P2 近景，机位与光线同前。"
+  },
+  {
+   "t": 5472.5,
+   "end": 5473.5,
+   "type": "expression",
+   "who": "P2",
+   "text": "[原声+画面] P2 嘴角上扬，发出短促笑声。"
+  },
+  {
+   "t": 5473.5,
+   "end": 5476.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 笑着开口，说到“insane”时双手在身前抬起张开，音量提高：“I'm sorry, but no, are you insane?”（对不起，不行，你疯了吗？）"
+  },
+  {
+   "t": 5476.0,
+   "end": 5477.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 放下手，视线朝左侧，语调放平：“I don't owe you anything.”（我不欠你任何东西。）"
+  },
+  {
+   "t": 5477.5,
+   "end": 5478.8,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 略停后加重语气：“Really.”（真的。）（参考字幕为“Serious.”，原声为“Really.”）"
+  },
+  {
+   "t": 5478.8,
+   "end": 5481.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 收起笑容、皱眉，语速加快：“This is about your relationship with your son,”（这是关于你和你儿子的关系，）"
+  },
+  {
+   "t": 5481.0,
+   "end": 5484.8,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 身体略前倾，右手在画面下方挥动，连续快语速说：“and to protect yourself and your comfort, and because you got scared you put yourself in that position.”（以及为了保护你自己和你的舒适，因为你害怕，是你把自己放到那个位置上的。）"
+  },
+  {
+   "t": 5485.3,
+   "end": 5488.6,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 停顿约半秒后头向前轻点，重音落在“your choice”上：“It was your choice to come here and start this renovation.”（来这里、开始这项翻修是你的选择。）"
+  },
+  {
+   "t": 5488.8,
+   "end": 5491.3,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 抬起双手，眉心皱紧，拉长重音在“your own”上：“This is your own trap!”（这是你自己的陷阱！）"
+  },
+  {
+   "t": 5491.3,
+   "end": 5495.8,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] 画外 P4 开口与 P2 重叠，语速快，中间部分被 P2 声音盖过听不清，可辨开头与结尾：“Okay, so now you're talking about the past like this... [重叠听不清] ...fuck that!”（好吧，现在你又像这样提过去……去他的！）"
+  },
+  {
+   "t": 5491.8,
+   "end": 5495.8,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 紧接压过 P4 声音，音量提高，双手在胸前比划：“It's your trap, no! I'm not taking time from you, you've wasted it all yourself!”（这是你的陷阱，不！我没拿走你的时间，全是你自己浪费的！）"
+  },
+  {
+   "t": 5495.8,
+   "end": 5496.2,
+   "type": "shot",
+   "who": "P4",
+   "text": "[画面] 切至 P4 近景，机位与光线同前。"
+  },
+  {
+   "t": 5496.2,
+   "end": 5500.3,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4 语速放缓，声音低沉但重音清晰：“I want things to change now. I want time to start writing again.”（我现在想要事情改变。我想要时间重新开始写作。）"
+  },
+  {
+   "t": 5500.3,
+   "end": 5501.9,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] 画外 P2 轻声平调说：“Great, go for it.”（很好，去做吧。）"
+  },
+  {
+   "t": 5500.5,
+   "end": 5505.5,
+   "type": "expression",
+   "who": "P4",
+   "text": "[画面] P4 面向右侧，眼神直视右侧，嘴唇微闭未动，随后嘴角略动了一下。"
+  },
+  {
+   "t": 5501.9,
+   "end": 5505.2,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] 画外 P2 略停后继续平声说：“If you want my advice, go back to the one you ditched.”（如果你要我的建议，回到你丢掉的那本去。）"
+  },
+  {
+   "t": 5505.8,
+   "end": 5507.4,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4 压低声音，语调上扬：“That's your advice?”（那就是你的建议？）"
+  },
+  {
+   "t": 5507.8,
+   "end": 5509.7,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4 停顿片刻，声音更低：“Go back to a book that you plundered?”（回到一本被你掠夺的书？）"
+  },
+  {
+   "t": 5509.8,
+   "end": 5510.2,
+   "type": "shot",
+   "who": "P2",
+   "text": "[画面] 切回 P2 近景，机位与光线同前。"
+  },
+  {
+   "t": 5510.0,
+   "end": 5511.9,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 先低头看向画面下方，随后向右晃身抬头看向左侧，快语速说：“Okay, now it sounds like plundering. Okay.”（好吧，现在听起来像掠夺了。好吧。）"
+  },
+  {
+   "t": 5511.9,
+   "end": 5513.9,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 停下晃动，直视左侧，语调平稳：“We've discussed it, you'd given up.”（我们讨论过了，你已经放弃了。）"
+  },
+  {
+   "t": 5514.0,
+   "end": 5515.2,
+   "type": "sound",
+   "who": "P4",
+   "text": "[原声] 画外传来 P4 两声短促的鼻笑声。"
+  },
+  {
+   "t": 5515.2,
+   "end": 5515.6,
+   "type": "shot",
+   "who": "P4",
+   "text": "[画面] 切至 P4 近景，背景右侧亮窗框仍在，左侧边缘可见深色物体一角。"
+  },
+  {
+   "t": 5515.6,
+   "end": 5517.5,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4 嘴角上扬带着笑意开口：“You took the book's best idea.”（你拿走了这本书最好的主意。）"
+  },
+  {
+   "t": 5517.5,
+   "end": 5519.6,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4 收起笑容，头微歪：“How am I supposed to just go back to it?”（我怎么可能就这么回去写它？）"
+  },
+  {
+   "t": 5519.6,
+   "end": 5520.2,
+   "type": "gaze",
+   "who": "P4",
+   "text": "[画面] P4 视线向下垂落。"
+  },
+  {
+   "t": 5520.2,
+   "end": 5522.2,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4 低着眼说，随后抬眼看右侧：“Do you realize how cynical that is of you?”（你意识到你这样有多犬儒吗？）"
+  },
+  {
+   "t": 5522.0,
+   "end": 5522.4,
+   "type": "shot",
+   "who": "P2",
+   "text": "[画面] 切回 P2 近景，机位与光线同前。"
+  },
+  {
+   "t": 5522.2,
+   "end": 5526.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 右手伸向左侧比划，语速平稳：“You can publish your own version, say it inspired me, I'll admit to it.”（你可以出版你自己的版本，说它启发了我，我会承认的。）"
+  },
+  {
+   "t": 5526.0,
+   "end": 5526.8,
+   "type": "sound",
+   "who": "P4",
+   "text": "[原声] 画外传来一声响亮的鼻息声。"
+  },
+  {
+   "t": 5526.8,
+   "end": 5529.8,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 身体微前倾，头轻摇，重音落在“write it”上：“If something needs to be written, someone has to write it, you know? It's almost...”（如果有东西需要被写出来，总得有人去写，你知道吗？这几乎……）"
+  },
+  {
+   "t": 5529.5,
+   "end": 5530.2,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] 画外 P4 重叠插话：“Oh, wow...”（哦，哇……）"
+  },
+  {
+   "t": 5530.0,
+   "end": 5530.4,
+   "type": "shot",
+   "who": "P4",
+   "text": "[画面] 切至 P4 近景，机位与光线同前。"
+  },
+  {
+   "t": 5530.2,
+   "end": 5533.6,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4 抬手在胸前比划，语速加快：“You know what, you have animal vision. You pretend to be obliging, but...”（你知道吗，你有动物般的视野。你假装乐于助人，但是……）"
+  },
+  {
+   "t": 5533.6,
+   "end": 5534.0,
+   "type": "shot",
+   "who": "P2",
+   "text": "[画面] 切回 P2 近景，机位与光线同前。"
+  },
+  {
+   "t": 5533.6,
+   "end": 5537.4,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 抬起右手张开朝向左侧，打断 P4（画外 P4 仍有低声重叠“your logic is...”后半句听不清）：“Look at you, even your bullshit moral—it's bullshit moralizing what you do,”（看看你，连你那套胡扯的道德——你做的就是胡扯的道德说教，）"
+  },
+  {
+   "t": 5537.4,
+   "end": 5540.8,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 略停、轻笑一声后右手继续小幅比划，语调放平：“and it's, yeah, and this really is a way for you to waste more time.”（而且这，对，这真的只是你用来浪费更多时间的方式。）"
+  },
+  {
+   "t": 5540.8,
+   "end": 5541.6,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] 画外 P4 低声插话，后半句被盖过：“Each one in his...”（各自在他的……）"
+  },
+  {
+   "t": 5541.3,
+   "end": 5545.6,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 双手抬起比划，语速较快，随后右手划圈：“You should be flattered that I was inspired by you. This is life, things circulate, you know?”（你应该因为启发了我而感到受宠若惊。这就是生活，事物会流通，你知道吗？）"
+  },
+  {
+   "t": 5545.6,
+   "end": 5546.4,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] 画外 P4 轻声说：“Yes.”（是的。）"
+  },
+  {
+   "t": 5546.4,
+   "end": 5547.1,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 注视左侧，短促反问：“Yes?”（是的？）"
+  },
+  {
+   "t": 5547.8,
+   "end": 5551.2,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 抬起右手，说到“inspired”时略咬牙，随后语调放低：“And frankly, I wish you'd be inspired to plunder me sometimes.”（坦白说，我希望你有时也能受到启发来掠夺我。）"
+  },
+  {
+   "t": 5551.0,
+   "end": 5553.8,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] 画外 P4 紧接开口，语速快：“You're not alone in your jungle, I live with you and you impose everything.”（你在你的丛林里不是一个人，我和你住在一起，你强加了一切。）"
+  },
+  {
+   "t": 5551.5,
+   "end": 5553.8,
+   "type": "action",
+   "who": "P2",
+   "text": "[画面] P2 视线向下移，低头看向画面下方，身体略微前倾。"
+  },
+  {
+   "t": 5553.8,
+   "end": 5556.0,
+   "type": "shot",
+   "who": "P4",
+   "text": "[画面] 切至 P4 近景，机位跟随 P4 从前倾直起身、向左转头再转向右侧；背景变为虚化的厨房区域，可见黑色抽油烟机与架子上的瓶罐，光线较均匀。"
+  },
+  {
+   "t": 5554.2,
+   "end": 5558.7,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4 直起身，停顿吸气后继续说：“You impose your rhythm, your use of time, you... even impose your language.”（你强加你的节奏，你对时间的使用，你……甚至强加你的语言。）"
+  },
+  {
+   "t": 5558.7,
+   "end": 5561.4,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4 面向右侧，语速平稳：“I mean even when it comes to language, I'm the one meeting you on your turf,”（我是说哪怕说到语言，也是我在你的地盘上迁就你，）"
+  },
+  {
+   "t": 5561.4,
+   "end": 5563.6,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4 轻笑一声，音调略扬，头微抬：“we speak English at home!”（我们在家说英语！）"
+  },
+  {
+   "t": 5563.6,
+   "end": 5565.8,
+   "type": "action",
+   "who": "P4",
+   "text": "[画面] P4 说完嘴角微咧，低头转身背对镜头向左侧走开，背景可见堆放的纸箱。"
+  },
+  {
+   "t": 5563.6,
+   "end": 5565.9,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] 画外 P2 立刻接话，语速快：“I'm not on my turf, I don't speak my mother tongue.”（我不在我的地盘上，我说的不是我的母语。）"
+  },
+  {
+   "t": 5565.9,
+   "end": 5566.3,
+   "type": "shot",
+   "who": "P2",
+   "text": "[画面] 切回 P2 近景，机位与光线同前。"
+  },
+  {
+   "t": 5566.1,
+   "end": 5568.5,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] 画外 P4 声音略远，语调平：“You don't speak mine either, even though we live here.”（你也不说我的，尽管我们住在这里。）"
+  },
+  {
+   "t": 5568.5,
+   "end": 5570.7,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 先说“Yes”，随后轻吐一口气、皱眉说：“It's a middle ground in fact,”（是的，事实上这是中立地带，）"
+  },
+  {
+   "t": 5570.7,
+   "end": 5571.2,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] 画外 P4 低声应：“Yes.”（是的。）"
+  },
+  {
+   "t": 5571.2,
+   "end": 5574.2,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 语速平稳，重音落在“French”和“German”上：“you know, because I'm not French, you're not German,”（你知道，因为我不是法国人，你不是德国人，）"
+  },
+  {
+   "t": 5574.2,
+   "end": 5577.7,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 双手在身前抬起比划，掌心相对，语速加快：“so we create a middle ground so nobody has to meet the other on their turf.”（所以我们创造了一个中立地带，这样谁也不用去对方的地盘。）"
+  },
+  {
+   "t": 5577.7,
+   "end": 5580.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 右手继续比划，说到“English”时略闭眼，视频在句尾处结束：“This is what English is for, it's—it's...”（这就是英语的作用，它是——它是……）"
+  },
+  {
+   "t": 5580.0,
+   "end": 5581.8,
+   "type": "shot",
+   "who": "P2",
+   "text": "[画面] 室内暖色调近景，P2 位于画面中央偏右，坐姿面向左侧；背景虚化可见贴着照片的墙面与暖色台灯，光线从左前方照亮其面部。"
+  },
+  {
+   "t": 5580.0,
+   "end": 5581.8,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 抬起双手在胸前比划，语速较快、带重音说：\"meeting point. You can't blame me for that.\"（……交汇点。你不能为此责怪我。，句首在片段起点处截断。）"
+  },
+  {
+   "t": 5581.8,
+   "end": 5584.4,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] P4 画外发声，声音低沉平稳：\"But we live in France. That is our reality.\"（但我们住在法国。这就是我们的现实。）"
+  },
+  {
+   "t": 5582.0,
+   "end": 5584.4,
+   "type": "expression",
+   "who": "P2",
+   "text": "[画面] P2 嘴唇微张，目光停在画面左侧；约 3.8 秒时微微低头，视线垂向下方，嘴角轻微收紧。"
+  },
+  {
+   "t": 5584.5,
+   "end": 5593.0,
+   "type": "shot",
+   "who": "P4",
+   "text": "[画面] 切至室内中近景，P4 站在画面左侧面朝右侧，身后是过曝的明亮窗户（窗外隐约可见雪山轮廓），左侧边缘可见抽油烟机；P4 处于背光暗处。"
+  },
+  {
+   "t": 5584.5,
+   "end": 5590.5,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4 身体微微前倾，语速加快、音量提高说：\"Daniel hears you speak a language that has nothing to do with his life, just because you imposed this on him, just like everything else.\"（丹尼尔听着你说一种与他的生活毫无关系的语言，只是因为你把这强加给了他，就像其他一切一样。）对白中出现名字\"Daniel\"，本段画面未对应到在场人物。"
+  },
+  {
+   "t": 5591.0,
+   "end": 5593.0,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4 抬起双手手掌向上摊开，加重语气说：\"We're on your turf! All the time!\"（我们一直在你的地盘上！每时每刻！）"
+  },
+  {
+   "t": 5593.0,
+   "end": 5611.0,
+   "type": "shot",
+   "who": "P2",
+   "text": "[画面] 切回 P2 中景，P2 坐在木椅上，右臂伸向画面左侧，面前木桌边缘放着一只盛有浅色液体的高脚杯；背景可见木柜、台灯、花瓶与相框。"
+  },
+  {
+   "t": 5593.0,
+   "end": 5594.8,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 提高音量、拉长重音接话道：\"Yeah, in your country!\"（对，在你的国家！）"
+  },
+  {
+   "t": 5595.5,
+   "end": 5600.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 右手在空中挥动、手掌张开，声调拔高说：\"Every single day, I have to accept that we live in your hometown!\"（每一天，我都必须接受我们住在你的家乡！）"
+  },
+  {
+   "t": 5600.8,
+   "end": 5606.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 继续用右手比划，中间夹带一声短促的笑气音说：\"The people that you grew up with, they look down on me whenever I don't make the effort to smile at them!\"（和你一起长大的人，只要我不刻意对他们微笑，他们就看不起我！）"
+  },
+  {
+   "t": 5606.0,
+   "end": 5607.0,
+   "type": "silence",
+   "who": "",
+   "text": "[原声] 短暂停顿，无人说话。"
+  },
+  {
+   "t": 5607.0,
+   "end": 5610.9,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 双手抬起在胸前合拢又摊开，语调上扬说：\"You don't think me living here counts as meeting you on your turf?\"（你不觉得我住在这里，也算是在你的地盘上迁就你吗？）"
+  },
+  {
+   "t": 5611.0,
+   "end": 5614.5,
+   "type": "shot",
+   "who": "P4",
+   "text": "[画面] 切至 P4 中近景，P4 站在厨房吊柜与黑色抽油烟机前，右手端着高脚杯，面向画面右侧。"
+  },
+  {
+   "t": 5611.1,
+   "end": 5612.8,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4 嘴角微翘、语调平缓地说：\"You never smile at anyone.\"（你从不对任何人微笑。）"
+  },
+  {
+   "t": 5612.8,
+   "end": 5613.6,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2 画外高声回应：\"Yeah!\"（对！）"
+  },
+  {
+   "t": 5613.0,
+   "end": 5614.5,
+   "type": "action",
+   "who": "P4",
+   "text": "[画面] P4 将高脚杯举到嘴边喝了一口。"
+  },
+  {
+   "t": 5614.5,
+   "end": 5619.5,
+   "type": "shot",
+   "who": "P2",
+   "text": "[画面] 切至 P2 中景；P2 从椅子上站起身，镜头随之向上并向左跟移，背景露出明亮的木门窗。"
+  },
+  {
+   "t": 5614.5,
+   "end": 5621.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 起身时边说边低头摆弄手中细小物品，随后向画面右侧走去：\"That's why you love me, right? Because if you wanted to have some stupid bitch who grins at your friends at the ski slopes, you'd have picked someone else.\"（这就是你爱我的原因，不是吗？因为如果你想要一个在滑雪场上对着你朋友傻笑的蠢婊子，你早就选别人了。，约 39.5 秒切镜后转为画外音。）"
+  },
+  {
+   "t": 5619.5,
+   "end": 5622.8,
+   "type": "shot",
+   "who": "P4",
+   "text": "[画面] 镜头横摇至站在厨房台面后的 P4（中景，前景桌上有酒瓶、碗与杂物），P4 手持高脚杯侧身看向画面左侧。"
+  },
+  {
+   "t": 5621.6,
+   "end": 5623.0,
+   "type": "sound",
+   "who": "P4",
+   "text": "[原声+画面] P4 发出两声短促的笑声，视线转向画面左侧。"
+  },
+  {
+   "t": 5623.0,
+   "end": 5636.5,
+   "type": "shot",
+   "who": "P2",
+   "text": "[画面] 切至光线较暗的客厅全景，前景有格纹单人沙发与木椅，背景为电视机、皮扶手椅、暖色落地灯及右侧壁炉台。P2 背对镜头走向壁炉台，此时可见其下身穿深色牛仔裤。"
+  },
+  {
+   "t": 5624.0,
+   "end": 5627.5,
+   "type": "action",
+   "who": "P2",
+   "text": "[原声+画面] P2 走到壁炉台前，将一支烟叼在嘴里，拿起打火机\"咔嗒\"打火点烟。"
+  },
+  {
+   "t": 5627.0,
+   "end": 5631.8,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] P4 画外发声，语气低沉平稳：\"You really have no shame. That's a superpower, that allows you to see no one but yourself.\"（你真是不知羞耻。这是一种超能力，让你眼里除了自己什么都看不见。）"
+  },
+  {
+   "t": 5629.5,
+   "end": 5636.5,
+   "type": "action",
+   "who": "P2",
+   "text": "[画面] P2 将打火机放回壁炉台，转身朝镜头方向走来，在房间中央停步，右手夹烟举到嘴边吸了一口。"
+  },
+  {
+   "t": 5632.0,
+   "end": 5635.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 边向前走边以平稳语调说：\"I see you very clearly, I just don't see you as a victim.\"（我看你非常清楚，我只是不把你看作受害者。）"
+  },
+  {
+   "t": 5636.5,
+   "end": 5641.0,
+   "type": "shot",
+   "who": "P4",
+   "text": "[画面] 切至 P4 中近景，P4 端着高脚杯向画面左侧走近，镜头随之横摇；约 59.5 秒时 P2 的背影进入画面左侧，两人面对面站得很近。"
+  },
+  {
+   "t": 5636.5,
+   "end": 5641.5,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4 边走近边用左手比划，逐词加重语气说：\"You impose your way of living, speaking, eating, even fucking.\"（你强加你的生活方式、说话方式、吃饭方式，甚至做爱方式。）"
+  },
+  {
+   "t": 5641.0,
+   "end": 5656.0,
+   "type": "shot",
+   "who": "P2",
+   "text": "[画面] 切至过肩近景，画面右侧前景为 P4 穿酒红色针织衫的虚焦肩背，焦点在面对镜头的 P2 脸上；约 64.5 秒时 P4 移出右侧前景，约 71.5 秒重新进入前景遮挡画面右侧，75.5 秒再次移开。"
+  },
+  {
+   "t": 5641.0,
+   "end": 5647.8,
+   "type": "expression",
+   "who": "P2",
+   "text": "[画面] P2 目光直视前方，嘴唇微张，眉毛轻抬。"
+  },
+  {
+   "t": 5641.8,
+   "end": 5647.8,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] P4（背对镜头/画外）语速较快地说：\"I could never get you to fuck any other way. Because you just expect me to follow your lead, that's your notion of what a couple is.\"（我从来没法让你用别的方式做爱。因为你只指望我听你的，这就是你对伴侣的理解。）"
+  },
+  {
+   "t": 5647.8,
+   "end": 5654.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 皱眉，抬起双手（右手夹着烟），先结巴重复，随后提高音量加重语气说：\"I don't believe— I don't— I don't have a notion! I don't give a fuck about couples, really!\"（我不相信——我不——我没有什么理解！我根本不在乎什么伴侣，真的！）"
+  },
+  {
+   "t": 5654.2,
+   "end": 5654.8,
+   "type": "sound",
+   "who": "P4",
+   "text": "[原声] P4 发出低沉的鼻音：\"Mm-hm.\"（嗯哼。）"
+  },
+  {
+   "t": 5656.3,
+   "end": 5662.6,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 双手在胸前张开又放下，语调带重音说：\"So, you say I'm stopping you from fucking the way you want. Seriously?\"（所以，你是说我阻止你按你想要的方式做爱。认真的吗？）说完嘴角微翘。"
+  },
+  {
+   "t": 5662.6,
+   "end": 5663.3,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] P4 画外简短回答：\"Yes.\"（是的。）"
+  },
+  {
+   "t": 5663.6,
+   "end": 5666.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 歪头看向前面，语速加快问：\"Be honest, who's been refusing to fuck since the accident?\"（老实说，自从事故以来是谁一直拒绝做爱？）"
+  },
+  {
+   "t": 5666.5,
+   "end": 5679.8,
+   "type": "shot",
+   "who": "P4",
+   "text": "[画面] 切至 P4 侧面近景，P4 位于画面中央偏右面朝左侧，背景为过曝的明亮窗户与灰暗墙面。"
+  },
+  {
+   "t": 5666.5,
+   "end": 5668.1,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4 紧接着打断，语速急促地说：\"You know damn well I meant before.\"（你心里清楚得很，我说的是那之前。）"
+  },
+  {
+   "t": 5668.1,
+   "end": 5671.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2 画外逐字放慢语速问：\"What did I ever refuse to do sexually?\"（在性方面我到底拒绝过做什么？）"
+  },
+  {
+   "t": 5671.5,
+   "end": 5673.8,
+   "type": "silence",
+   "who": "P4",
+   "text": "[原声+画面] 无人说话，P4 紧盯着画面左侧，嘴唇紧闭。"
+  },
+  {
+   "t": 5673.8,
+   "end": 5675.0,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4 低声说：\"Everything.\"（全部。）"
+  },
+  {
+   "t": 5675.0,
+   "end": 5676.5,
+   "type": "silence",
+   "who": "",
+   "text": "[原声] 短暂停顿，无人说话。"
+  },
+  {
+   "t": 5676.5,
+   "end": 5679.8,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4 继续说，语速加快：\"Everything. Plus I have to accept that you fuck other people.\"（全部。而且我还得接受你和别人上床。）"
+  },
+  {
+   "t": 5679.8,
+   "end": 5694.5,
+   "type": "shot",
+   "who": "P2",
+   "text": "[画面] 切回 P2 正面中近景，P2 站在房间中央面对镜头，背景为木柱、门框与台灯。"
+  },
+  {
+   "t": 5679.8,
+   "end": 5681.4,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 双手摊开，高声反驳：\"I do not fuck other people!\"（我没有和别人上床！）"
+  },
+  {
+   "t": 5681.5,
+   "end": 5682.6,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] P4 画外发出短促喷气声后说：\"Don't deny it.\"（别否认。）"
+  },
+  {
+   "t": 5682.7,
+   "end": 5685.6,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 左手伸出食指指向前方，声调尖锐拔高喊道：\"Once! And you cling to it in order to suffer!\"（就一次！你就抓着它不放，好让自己受苦！）"
+  },
+  {
+   "t": 5685.6,
+   "end": 5689.1,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] P4 画外高声与 P2 重叠喊道：\"You have fucked other people, several times!\"（你和别人上过床，好几次！）"
+  },
+  {
+   "t": 5686.0,
+   "end": 5689.1,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2 双手挥动，与 P4 的声音重叠高声喊道：\"To do the self-flagellation, to make yourself the victim!\"（来搞自我鞭笞，把自己塑造成受害者！）"
+  },
+  {
+   "t": 5689.1,
+   "end": 5693.8,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4 走入画面右侧前景（肩背与挥动的手臂入画），大声喊道：\"I'm not a victim! I am a man who's been cheated on! Plundered and cheated on!\"（我不是受害者！我是一个被背叛的男人！被洗劫一空、被背叛！）"
+  },
+  {
+   "t": 5693.5,
+   "end": 5694.5,
+   "type": "expression",
+   "who": "P2",
+   "text": "[原声+画面] P2 闭眼、头转向画面左侧，发出一声长而响的叹气。"
+  },
+  {
+   "t": 5694.5,
+   "end": 5700.0,
+   "type": "shot",
+   "who": "P4",
+   "text": "[画面] 切至 P4 侧面近景，随后 P4 转身背对镜头走向明亮的窗户，镜头跟随其背影移动，画面逆光。"
+  },
+  {
+   "t": 5694.5,
+   "end": 5698.8,
+   "type": "sound",
+   "who": "P4",
+   "text": "[原声+画面] 无人说话，可听见 P4 粗重的喘息声。"
+  },
+  {
+   "t": 5698.9,
+   "end": 5700.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2 画外以较平稳的音量开始说：\"I can live...\"（我能活……，句子在片段结尾 120.0 秒处截断。）"
+  },
+  {
+   "t": 5700.0,
+   "end": 5705.8,
+   "type": "shot",
+   "who": "P4",
+   "text": "[画面] 室内背光中近景，P4背对镜头站在明亮的窗户前，位于画面右侧；窗外强光过曝呈白色，P4处于逆光暗处。"
+  },
+  {
+   "t": 5700.0,
+   "end": 5702.2,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2（画外，女声，音量偏轻、语速平稳）：\"I can live without sex, but not forever.\"（没有性我也能活下去，但不会永远。）"
+  },
+  {
+   "t": 5700.0,
+   "end": 5705.8,
+   "type": "action",
+   "who": "P4",
+   "text": "[画面] P4抬起左手揉擦左眼及额头附近，约4.0秒放下手；4.5秒起向左侧转头，露出左侧脸轮廓。"
+  },
+  {
+   "t": 5703.2,
+   "end": 5705.8,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4（音量中等，句间微停顿，末尾与P2重叠）：\"So what, you're blaming me? I'm the one frustrating you?\"（所以怎么着，你在怪我？是我让你挫败的？）"
+  },
+  {
+   "t": 5705.8,
+   "end": 5713.5,
+   "type": "shot",
+   "who": "P2",
+   "text": "[画面] 切镜至P2中近景，P2位于画面中央偏左，背景为木质楼梯和浅色墙面，光线较均匀。"
+  },
+  {
+   "t": 5705.8,
+   "end": 5711.0,
+   "type": "action",
+   "who": "P2",
+   "text": "[画面] P2双手抬至胸前比划，右手夹着一根白色细长物，随说话节奏摆动双手。"
+  },
+  {
+   "t": 5705.8,
+   "end": 5711.2,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2（音量提高，开头结巴重复）：\"It's not about who's—who's—who's—who's blaming who or who's frustrating who,\"（重点不是谁、谁、谁、谁在怪谁，或者谁让谁挫败，）"
+  },
+  {
+   "t": 5711.2,
+   "end": 5714.8,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2（语速加快，声调上扬，13.5秒后转为画外）：\"the frustration is there, and we're both dealing with it, you see.\"（挫败感就在那里，我们都在应对它，你明白吗。）"
+  },
+  {
+   "t": 5713.5,
+   "end": 5717.2,
+   "type": "shot",
+   "who": "P4",
+   "text": "[画面] 切镜回P4逆光中景，P4靠在画面右侧贴有照片的木墙边，面向画面左侧，左侧玻璃门/窗过曝呈白色，P4侧脸处于暗处。"
+  },
+  {
+   "t": 5714.8,
+   "end": 5717.2,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2（画外，吸气后音量陡然拔高、重音突出）：\"Me personally, I refuse to rot inside!\"（我个人来说，我拒绝在内心腐烂！）"
+  },
+  {
+   "t": 5717.2,
+   "end": 5722.5,
+   "type": "shot",
+   "who": "P2",
+   "text": "[画面] 切镜回P2中近景，背景仍为木楼梯。"
+  },
+  {
+   "t": 5717.2,
+   "end": 5722.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2（语速快、音调高、夹带急促喘息，末句高声强调）：\"So I find solutions! And at this point, sex was just a question of personal hygiene!\"（所以我寻找解决办法！到那个地步，性只是个人卫生问题！）"
+  },
+  {
+   "t": 5718.0,
+   "end": 5722.5,
+   "type": "expression",
+   "who": "P2",
+   "text": "[画面] P2双眼睁大，嘴角向两侧拉扯露出牙齿，头部随重音晃动。"
+  },
+  {
+   "t": 5722.5,
+   "end": 5729.0,
+   "type": "shot",
+   "who": "P4",
+   "text": "[画面] 切镜至过肩中景，P2背影及左肩位于画面左前景（虚焦），P4位于画面右侧（实焦），身体前倾撑在桌上，桌上放着盛有水果的小盘子，背景窗户过曝呈白色。"
+  },
+  {
+   "t": 5722.5,
+   "end": 5729.0,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4（语调低沉有力，重音落在 impose、only、shit）：\"Yes, but you impose your solutions, which are solutions for you only. You don't give a shit if it hurts me and Daniel.\"（是的，但你强加你的解决办法，那只是对你自己有用的办法。你根本不在乎这会不会伤害我和丹尼尔。）注：对白中出现名字 Daniel（丹尼尔），尚无法对应到画面人物。"
+  },
+  {
+   "t": 5724.0,
+   "end": 5729.0,
+   "type": "action",
+   "who": "P4",
+   "text": "[画面] P4右手在胸前摊开并向前比划。"
+  },
+  {
+   "t": 5729.0,
+   "end": 5770.8,
+   "type": "shot",
+   "who": "P2",
+   "text": "[画面] 切镜回P2中近景，背景为木楼梯，镜头随P2动作轻微晃动跟移。"
+  },
+  {
+   "t": 5729.0,
+   "end": 5734.2,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2（语速快、音调高亢、重音密集）：\"You leave Daniel out of the game here! This is not about Daniel! I do not impose anything on Daniel!\"（你把丹尼尔排除在这事之外！这和丹尼尔无关！我没有把任何东西强加给丹尼尔！）"
+  },
+  {
+   "t": 5729.0,
+   "end": 5738.5,
+   "type": "action",
+   "who": "P2",
+   "text": "[画面] P2抬起左手反复挥动，伸出食指指向前方及上方。"
+  },
+  {
+   "t": 5734.2,
+   "end": 5738.6,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2（高声喊叫）：\"You made us live here, among the goats! You complain about a life that you chose!\"（是你让我们住在这里，和山羊作伴！你在抱怨你自己选择的生活！）"
+  },
+  {
+   "t": 5738.6,
+   "end": 5742.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2（停顿一瞬后一字一顿高声喊出）：\"You are not a victim! Not at all!\"（你不是受害者！一点也不是！）"
+  },
+  {
+   "t": 5742.3,
+   "end": 5746.2,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2（语速略缓但咬字用力，音调尖锐）：\"Your generosity conceals something dirtier and meaner!\"（你的慷慨掩盖着更肮脏、更卑劣的东西！）"
+  },
+  {
+   "t": 5747.2,
+   "end": 5754.3,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2（吸气后加快语速，末句高声尖喊，51.5秒抬手指向一侧）：\"You're incapable of facing your ambitions and you resent me for it, but I'm not the one who put you where you are! I've nothing to do with it!\"（你无力面对自己的野心，因此怨恨我，但把你弄到这步田地的不是我！我与此毫无关系！）"
+  },
+  {
+   "t": 5754.8,
+   "end": 5760.8,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2（高声喊叫，身体前倾，双臂挥舞）：\"You're not sacrificing yourself as you say! You choose to sit on the sidelines because you're afraid!\"（你并没有像你说的那样牺牲自己！你选择袖手旁观，因为你害怕！）"
+  },
+  {
+   "t": 5760.8,
+   "end": 5766.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2（声嘶力竭地喊叫，头部低俯后迅速抬起）：\"Because your pride makes your head explode before you can even come up with the little germ of an idea!\"（因为你的骄傲让你在还没想出一点点念头的萌芽之前就脑袋炸裂！）"
+  },
+  {
+   "t": 5761.0,
+   "end": 5763.5,
+   "type": "action",
+   "who": "P2",
+   "text": "[画面] P2双手抬至头部两侧，五指张开向外比划。"
+  },
+  {
+   "t": 5766.5,
+   "end": 5770.8,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声+画面] P2（高声喊叫，69.0秒抬起左手挥动）：\"And now you wake up and you're 40 and you need someone to blame! And you're the one to blame!\"（现在你醒来发现自己40岁了，需要找个人怪罪！该怪的人是你自己！）"
+  },
+  {
+   "t": 5770.8,
+   "end": 5780.2,
+   "type": "shot",
+   "who": "P4",
+   "text": "[画面] 切镜回P4中近景，P4仍前倾撑在桌上，左手握着盛水果盘子的底座，背景窗外过曝白光。"
+  },
+  {
+   "t": 5770.8,
+   "end": 5772.8,
+   "type": "silence",
+   "who": "",
+   "text": "[原声] 无人说话，仅可听见P2画外急促的喘息声。"
+  },
+  {
+   "t": 5770.8,
+   "end": 5780.2,
+   "type": "gaze",
+   "who": "P4",
+   "text": "[画面] P4面部保持静止，嘴微张，双眼直视画面左方，未说话。"
+  },
+  {
+   "t": 5772.8,
+   "end": 5780.2,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2（画外，高声喊叫、带有喘息，随后语速稍稳）：\"You're petrified by your own fucking standards and your fear of failure! This is the truth! You're smart, I know you know I'm right!\"（你被你自己那套该死的标准和对失败的恐惧吓僵了！这就是事实！你很聪明，我知道你知道我是对的！）"
+  },
+  {
+   "t": 5780.2,
+   "end": 5785.5,
+   "type": "scene",
+   "who": "",
+   "text": "[画面] 场景切换至室内木质墙面与长椅的大厅（旁听席），光线较暗偏暖，坐满观众。"
+  },
+  {
+   "t": 5780.2,
+   "end": 5785.5,
+   "type": "shot",
+   "who": "P5",
+   "text": "[画面] 中近景对准坐在前排中央的P5，其周围及后排坐着多名旁听者（略虚焦）；P5面朝正前方，面部平静，偶尔眨眼。"
+  },
+  {
+   "t": 5780.2,
+   "end": 5784.6,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2（画外，声音带有空旷室内回响，高声尖喊）：\"And Daniel has nothing to do with it! Stop it!\"（而丹尼尔与此毫无关系！住手！）"
+  },
+  {
+   "t": 5784.6,
+   "end": 5789.0,
+   "type": "silence",
+   "who": "",
+   "text": "[原声] 画外人声暂停，大厅内可听见轻微的衣物摩擦和低微环境杂音。"
+  },
+  {
+   "t": 5785.5,
+   "end": 5789.5,
+   "type": "shot",
+   "who": "P6",
+   "text": "[画面] 切镜至旁听席另一处中近景，P6位于画面右侧实焦，身体微前倾看向正前方；左后方两名留胡须的男性处于虚焦。"
+  },
+  {
+   "t": 5789.0,
+   "end": 5790.8,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] P4（画外，带室内回响，音量低沉）：\"You're a monster.\"（你是个怪物。）"
+  },
+  {
+   "t": 5789.5,
+   "end": 5792.5,
+   "type": "shot",
+   "who": "P7",
+   "text": "[画面] 切镜至旁听席中近景，P7位于画面中央实焦，直视正前方，嘴角下抿；前景左右两侧人物虚焦。"
+  },
+  {
+   "t": 5792.0,
+   "end": 5794.3,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] P4（画外，带室内回响，语调平缓低沉）：\"Even Daniel says it, with his own words.\"（连丹尼尔都这么说，用他自己的话。）"
+  },
+  {
+   "t": 5792.5,
+   "end": 5804.5,
+   "type": "shot",
+   "who": "P8",
+   "text": "[画面] 切镜至侧面近景，P8坐在木质长椅上，头微低，眼睑垂落，面部静止不动；镜头极缓慢地向左平移。"
+  },
+  {
+   "t": 5794.3,
+   "end": 5797.0,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2（画外，带室内回响，压低声音急促道）：\"You take that back, you piece of shit. You take it back.\"（你把那话收回去，你这个混蛋。你收回去。）"
+  },
+  {
+   "t": 5796.5,
+   "end": 5799.2,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] P4（画外，带室内回响，与P2末尾重叠，音量中等）：\"He's told me countless times how hard you are, do you know that?\"（他跟我说过无数次你有多严厉，你知道吗？）"
+  },
+  {
+   "t": 5799.2,
+   "end": 5804.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2（画外，带室内回响，吸气后高声反驳，声音尖锐）：\"He's telling you what you want to hear! He can feel your guilt and he's trying to reassure you!\"（他在说你想听的话！他能感觉到你的负罪感，他在试图安慰你！）"
+  },
+  {
+   "t": 5804.5,
+   "end": 5808.5,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切镜至大厅上方悬挂的两块黑色电子屏幕特写，仰拍视角。"
+  },
+  {
+   "t": 5804.5,
+   "end": 5808.5,
+   "type": "text",
+   "who": "",
+   "text": "[画面] 屏幕上显示白底黑字与蓝色说话人标注的法语逐字稿，对应当前播放的男女对话录音，可见“SANDRA :”与“SAMUEL :”交替出现（含“SAMUEL : Tu es un monstre. Même Daniel le dit, avec ses mots à lui.”、“SANDRA : Retire ça, espèce de merde !”、“SAMUEL : Tu es un monstre froid... tu n'as aucune pitié.”、“SANDRA : Oui ! tu t'en as beaucoup trop pour toi-même !”、“SAMUEL : J'en peux plus de ta putain de froideur !... Tu es violente !”、“SANDRA : Oui, je suis violente !”）。由此画面文字对应：P2（女声）—SANDRA，P4（男声）—SAMUEL。"
+  },
+  {
+   "t": 5804.5,
+   "end": 5808.5,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2（画外，带室内回响，高声喊叫）：\"Don't you see that?! You've never stopped feeling guilty about him!\"（你不明白吗？！你从未停止过对他感到内疚！）"
+  },
+  {
+   "t": 5808.5,
+   "end": 5820.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切镜至大厅大远景，从旁听席后方高机位俯拍木质装潢的大厅，两侧墙上各挂一块显示文字的屏幕，正前方高台坐着一排人，一名穿深色西装的男性背对镜头站在大厅中央过道；在座众人几乎静止不动。"
+  },
+  {
+   "t": 5808.8,
+   "end": 5811.7,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] P4（画外，带室内回响，语调低沉）：\"You're cold-hearted. You have no pity.\"（你冷酷无情。你毫无怜悯。）"
+  },
+  {
+   "t": 5811.7,
+   "end": 5813.8,
+   "type": "dialogue",
+   "who": "P2",
+   "text": "[原声] P2（画外，带室内回响，快速接话）：\"Yes, and you have way too much for yourself!\"（是的，而你对自己的怜悯太多了！）"
+  },
+  {
+   "t": 5813.5,
+   "end": 5816.8,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] P4（画外，带室内回响，打断P2，音量骤然提高至怒吼）：\"I can't stand any more of your fucking ice!\"（我再也受不了你那该死的冰冷了！）"
+  },
+  {
+   "t": 5816.8,
+   "end": 5819.0,
+   "type": "sound",
+   "who": "",
+   "text": "[原声] 录音中传出一声响亮的撞击与玻璃或瓷器碎裂声，随后有物体滚落的清脆声响。"
+  },
+  {
+   "t": 5819.0,
+   "end": 5820.0,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声] P4（画外，带室内回响，高声喊叫）：\"You're violent!\"（你很暴力！）"
+  },
+  {
+   "t": 5820.0,
+   "end": 5821.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 高机位全景，从旁听席后方拍向木质嵌板大厅前方；左右两侧墙上各挂一块白色屏幕，中间过道站着一名穿深色衣服的背影人物面向前方主台，旁听席坐满观众。"
+  },
+  {
+   "t": 5820.0,
+   "end": 5821.0,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声+字幕] 画外传出男女大声喊叫与重叠嘶吼声，语速急促、音量很高；参考字幕对应「- 你很暴力！ / - 我真的是！ / - You are violent! / - I really am!」，原声在片头已处喊叫中段。"
+  },
+  {
+   "t": 5821.0,
+   "end": 5830.0,
+   "type": "shot",
+   "who": "P2",
+   "text": "[画面] 切至P2的正面近景，人物居中，穿深灰色西装外套内搭深色立领衬衫，背景为虚化的深棕色木板与墨绿色嵌板；室内暖光从右上方照亮，左侧面颊略暗，机位固定。"
+  },
+  {
+   "t": 5821.0,
+   "end": 5830.0,
+   "type": "gaze",
+   "who": "P2",
+   "text": "[画面] P2头部保持静止，视线向下偏左，嘴唇紧闭，面部几乎没有动作，其间有眨眼。"
+  },
+  {
+   "t": 5821.2,
+   "end": 5830.0,
+   "type": "sound",
+   "who": "",
+   "text": "[原声] 画外持续传出连续的拍击声、重物撞击声、摩擦拖动声，以及约6至8秒处类似器皿或物品摔落碎裂的哗啦声，夹杂男女低吼与喊叫声。"
+  },
+  {
+   "t": 5830.2,
+   "end": 5845.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切至法庭木质围栏区中景，机位固定，背景为木质与墨绿色墙板；P2站在后方偏左，P9坐在前景左侧，P10坐在前景右侧，中央斜伸出一支细麦克风。"
+  },
+  {
+   "t": 5830.2,
+   "end": 5845.0,
+   "type": "action",
+   "who": "P2",
+   "text": "[画面] P2双臂交叉抱在胸前站立，低头向下看，身体基本不动；P9坐着微微低头看向前下方；P10坐着低头，左手托在下巴与嘴部附近。"
+  },
+  {
+   "t": 5830.2,
+   "end": 5840.5,
+   "type": "sound",
+   "who": "",
+   "text": "[原声] 画外先传出多次男性低沉的闷哼、喘息与拍击声（约10至15秒），约17秒出现一声短促的女性抽气或哽咽声，约18至20秒再次响起沉重撞击声与男性闷哼。"
+  },
+  {
+   "t": 5840.5,
+   "end": 5845.0,
+   "type": "sound",
+   "who": "",
+   "text": "[原声] 画外持续传出急促而沉重的男女喘息与呼气声，未再听到明显撞击声。"
+  },
+  {
+   "t": 5841.0,
+   "end": 5843.5,
+   "type": "action",
+   "who": "P10",
+   "text": "[画面] P10将托在下巴上的左手向上移至左脸颊与耳侧，头部略微向下倾斜。"
+  },
+  {
+   "t": 5845.0,
+   "end": 5847.5,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切至前方木质主台的低机位中全景，桌上堆放多叠文件夹；P11坐左侧、P12坐中央、P13坐右侧，三人均面向前方，最右侧暗处另有一人部分入画。"
+  },
+  {
+   "t": 5845.0,
+   "end": 5847.0,
+   "type": "sound",
+   "who": "",
+   "text": "[原声] 画外喘息声持续约一秒后，在约26至27秒响起一声清晰的按键或设备停止声，录音随即中断。"
+  },
+  {
+   "t": 5847.0,
+   "end": 5849.3,
+   "type": "silence",
+   "who": "",
+   "text": "[原声] 录音停止后大厅内无人说话，仅余极轻微的室内环境声。"
+  },
+  {
+   "t": 5847.6,
+   "end": 5850.0,
+   "type": "shot",
+   "who": "P12",
+   "text": "[画面] 切至主台中央P12的中近景，略微仰拍，镜头平稳略微贴近，前景桌面有文件夹与麦克风。"
+  },
+  {
+   "t": 5849.4,
+   "end": 5850.0,
+   "type": "dialogue",
+   "who": "P12",
+   "text": "[原声+画面] P12抬眼看向前方并开口，以平稳、中等偏低音量说出短促法语词（接近「Bon...」或「Alors...」），随即片段结束；参考字幕对应「然后... / Then...」。"
+  }
+ ],
+ "chunks": [
+  {
+   "chunk": 0,
+   "t0": 5220,
+   "dur": 120,
+   "files": [
+    "v_5220.mp4"
+   ],
+   "in": 22333,
+   "out": 12568,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 50,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 99.8
+  },
+  {
+   "chunk": 1,
+   "t0": 5340,
+   "dur": 120,
+   "files": [
+    "v_5340.mp4"
+   ],
+   "in": 17519,
+   "out": 10409,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 39,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 86.0
+  },
+  {
+   "chunk": 2,
+   "t0": 5460,
+   "dur": 120,
+   "files": [
+    "v_5460.mp4"
+   ],
+   "in": 36340,
+   "out": 15269,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 67,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 106.1
+  },
+  {
+   "chunk": 3,
+   "t0": 5580,
+   "dur": 120,
+   "files": [
+    "v_5580.mp4"
+   ],
+   "in": 49664,
+   "out": 13195,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 54,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 104.2
+  },
+  {
+   "chunk": 4,
+   "t0": 5700,
+   "dur": 120,
+   "files": [
+    "v_5700.mp4"
+   ],
+   "in": 31106,
+   "out": 13383,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 52,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 92.7
+  },
+  {
+   "chunk": 5,
+   "t0": 5820,
+   "dur": 30,
+   "files": [
+    "v_5820.mp4"
+   ],
+   "in": 20373,
+   "out": 5241,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 15,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 49.2
+  }
+ ],
+ "roster": [
+  {
+   "label": "P2",
+   "look": "金发短发女性，本段在大厅内穿深灰色西装外套内搭深色立领衬衫"
+  },
+  {
+   "label": "P9",
+   "look": "坐在大厅木桌左侧、戴眼镜、深色头发扎起、穿黑袍配白领巾的女性"
+  },
+  {
+   "label": "P10",
+   "look": "坐在大厅木桌右侧、留灰白微卷中长发、穿黑袍配白领巾的男性"
+  },
+  {
+   "label": "P11",
+   "look": "坐在前方主台左侧、留金色长发、穿黑袍配白领巾的女性"
+  },
+  {
+   "label": "P12",
+   "look": "坐在前方主台中央、留深棕色长直发、穿红袍配白领巾的女性"
+  },
+  {
+   "label": "P13",
+   "look": "坐在前方主台右侧、光头、穿黑袍配白领巾的男性"
+  }
+ ],
+ "complete": true
+}

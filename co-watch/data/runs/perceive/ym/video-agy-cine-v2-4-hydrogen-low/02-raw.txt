@@ -1,0 +1,84 @@
+{
+  "entries": [
+    {"t": "0.0", "end": "2.0", "type": "shot", "who": "", "text": "[画面] 室内中全景，P2坐在前景左侧桌旁手持电话听筒，P3站在背景右侧门边背对镜头。"},
+    {"t": "0.0", "end": "0.8", "type": "sound", "who": "", "text": "[原声] 观众笑声持续。"},
+    {"t": "1.0", "end": "2.2", "type": "dialogue", "who": "P2", "text": "[原声] P2对着电话说：\"It'll be Frank.\"（应该是弗兰克）。"},
+    {"t": "1.8", "end": "2.8", "type": "action", "who": "P2", "text": "[画面] P2将电话听筒放回桌上的电话机座。"},
+    {"t": "2.8", "end": "3.0", "type": "shot", "who": "", "text": "[画面] 切至P2的近景，坐在书架前的椅子上。"},
+    {"t": "3.5", "end": "5.2", "type": "action", "who": "P2", "text": "[画面] P2身体向后靠在椅背上，右手抬起扶住左侧额头，嘴角向下。"},
+    {"t": "5.2", "end": "6.5", "type": "shot", "who": "", "text": "[画面] 切至门口中景，P4推门走进室内，P3跟在他身后。"},
+    {"t": "6.8", "end": "9.2", "type": "dialogue", "who": "P4", "text": "[原声] P4边走边说：\"Did you know Martin's got the Foreign Office?\"（你知道马丁得了外交部吗？），语速较快。"},
+    {"t": "8.8", "end": "9.4", "type": "dialogue", "who": "P3", "text": "[原声] P3在后方问：\"Has he?\"（真的吗？）。"},
+    {"t": "9.4", "end": "11.5", "type": "dialogue", "who": "P4", "text": "[原声+画面] P4边脱下棕色长风衣边说：\"Jack's got Health and Fred's got Energy.\"（杰克得了卫生部，弗雷德得了资源部。）。"},
+    {"t": "10.0", "end": "12.0", "type": "shot", "who": "", "text": "[画面] 镜头拉远至三人同框中全景，P2站在左侧，P3在中间，P4在右侧。"},
+    {"t": "11.5", "end": "12.8", "type": "dialogue", "who": "P3", "text": "[原声] P3问：\"Has anyone got Brains?\"（有人得了大脑吗？）。"},
+    {"t": "12.8", "end": "13.8", "type": "dialogue", "who": "P4", "text": "[原声] P4接话：\"Do you mean Education?\"（你是说教育部吗？）。"},
+    {"t": "13.8", "end": "15.8", "type": "dialogue", "who": "P3", "text": "[原声+画面] P3接过P4递来的棕色风衣，说：\"No, I know what I mean.\"（不，我知道我什么意思。）。"},
+    {"t": "15.8", "end": "18.0", "type": "dialogue", "who": "P2", "text": "[原声] P2说：\"What's left? I mean, what have I got?\"（还剩下什么了？我是说，我还有什么？）。"},
+    {"t": "18.0", "end": "18.8", "type": "dialogue", "who": "P3", "text": "[原声] P3说：\"Rhythm?\"（韵律？）。"},
+    {"t": "18.8", "end": "20.8", "type": "sound", "who": "", "text": "[原声] 观众笑声响起并持续；P3拿着风衣向背景走去。"},
+    {"t": "20.8", "end": "23.5", "type": "dialogue", "who": "P2", "text": "[原声+画面] P2面向P4抬起双手摊开，说：\"Frank, I have heard absolutely nothing,\"（弗兰克，我一点消息都没有，）。"},
+    {"t": "21.0", "end": "23.5", "type": "text", "who": "P4", "text": "[原声] 对白中P2称呼P4为“Frank”（弗兰克），确认P4对应名字弗兰克。"},
+    {"t": "23.5", "end": "25.0", "type": "dialogue", "who": "P2", "text": "[原声+画面] P2转身坐向左侧单人沙发，说：\"not that it's surprising.\"（一点也不奇怪。）。"},
+    {"t": "24.0", "end": "25.2", "type": "shot", "who": "", "text": "[画面] 切至P2坐下的近景。"},
+    {"t": "25.2", "end": "31.5", "type": "dialogue", "who": "P2", "text": "[原声] P2说：\"My whole career is going down the drain and up the spout because the Prime Minister of England is totally unable to reach me on the electric telephone.\"（我的整个职业生涯都完蛋了，因为英国首相在电话上完全联系不到我。）。"},
+    {"t": "31.5", "end": "33.5", "type": "sound", "who": "", "text": "[原声] 电话铃声响起；镜头切至室内全景，P4坐在右侧沙发，P3从门边走近。"},
+    {"t": "33.5", "end": "35.5", "type": "dialogue", "who": "P2", "text": "[原声+画面] P2左手向上挥了挥，说：\"You get it, would you, darling?\"（你接吧，好吗，亲爱的？）。"},
+    {"t": "35.5", "end": "38.2", "type": "action", "who": "P3", "text": "[画面] P3走到左侧桌旁拿起电话听筒，期间电话铃声持续。"},
+    {"t": "38.2", "end": "39.0", "type": "dialogue", "who": "P3", "text": "[原声] P3对着听筒说：\"Hello?\"（你好？）。"},
+    {"t": "39.0", "end": "44.5", "type": "shot", "who": "", "text": "[画面] 切至另一处室内办公室中近景，P5坐在桌前，背景墙上贴着多张纸质文件，P5左手拿着电话听筒。"},
+    {"t": "39.2", "end": "44.8", "type": "dialogue", "who": "P5", "text": "[原声] P5说：\"Hello, this is the BBC. We were wondering if Mr. Hacker would like to be interviewed on the PM programme this afternoon?\"（你好，这里是BBC。我们想问问哈克先生今天下午是否愿意接受《PM》节目的采访？）。"},
+    {"t": "44.8", "end": "45.8", "type": "shot", "who": "", "text": "[画面] 切至P3持听筒的近景。"},
+    {"t": "45.0", "end": "46.2", "type": "dialogue", "who": "P3", "text": "[原声] P3提高音调问：\"PM?\"（PM？）。"},
+    {"t": "46.2", "end": "48.8", "type": "action", "who": "P2", "text": "[画面+原声] P2喊着\"PM!\"从沙发上起身快步走过来，从P3手中拿过电话听筒。"},
+    {"t": "48.8", "end": "50.0", "type": "dialogue", "who": "P2", "text": "[原声] P2对着听筒说：\"Hello, yes, Jim Hacker here.\"（你好，是的，我是吉姆·哈克。）。"},
+    {"t": "48.8", "end": "50.0", "type": "text", "who": "P2", "text": "[原声] 对白中P2自称“Jim Hacker”（吉姆·哈克），确认P2对应名字吉姆·哈克。"},
+    {"t": "50.0", "end": "52.5", "type": "dialogue", "who": "P5", "text": "[原声+画面] 切至P5近景，P5问：\"Are you available this afternoon?\"（你今天下午有空吗？）。"},
+    {"t": "52.5", "end": "54.5", "type": "dialogue", "who": "P2", "text": "[原声+画面] 切回P2、P3、P4同框中景，P2急切地说：\"Yes, any time you like, any time!\"（是的，任何时间都可以，任何时间！）。"},
+    {"t": "54.5", "end": "57.0", "type": "dialogue", "who": "P5", "text": "[原声+画面] 切至P5近景，P5说：\"We were wondering if perhaps we could interview you?\"（我们想问是否可以采访您？）。"},
+    {"t": "57.0", "end": "59.0", "type": "dialogue", "who": "P2", "text": "[原声+画面] 切至P2、P3、P4中景，P2说：\"Oh yes, I'd been hoping you'd call.\"（哦，是的，我一直希望你们打来。）。"},
+    {"t": "59.0", "end": "62.8", "type": "dialogue", "who": "P5", "text": "[原声+画面] 切至P5近景，P5笑着说：\"Tell me, what job do you think you're likely to get?\"（告诉我，你认为你可能会得到什么职位？）。"},
+    {"t": "62.8", "end": "63.8", "type": "dialogue", "who": "P2", "text": "[原声+画面] 切至P2近景，P2微皱眉问：\"I beg your pardon?\"（请您再说一遍？）。"},
+    {"t": "63.8", "end": "65.8", "type": "sound", "who": "", "text": "[原声] 切至P5近景，观众笑声响起。"},
+    {"t": "65.8", "end": "69.0", "type": "dialogue", "who": "P5", "text": "[原声] P5重复问：\"Tell me, what job do you think you're likely to get?\"（告诉我，你觉得你可能会得到哪个职位？）。"},
+    {"t": "69.0", "end": "72.0", "type": "dialogue", "who": "P2", "text": "[原声+画面] 切至P2近景，P2说：\"Well, it's hard for me to say, isn't it? That's for you to tell me.\"（这很难由我来说，不是吗？这该由你告诉我。）。"},
+    {"t": "72.0", "end": "73.0", "type": "dialogue", "who": "P5", "text": "[原声+画面] 切至P5近景，P5疑惑地问：\"What?\"（什么？）。"},
+    {"t": "73.0", "end": "79.0", "type": "dialogue", "who": "P2", "text": "[原声+画面] 切至P2近景，P2说：\"What? I mean, well, it's not up to me to say, I mean, that's for the PM to say, I mean, you're the PM's office...\"（什么？我是说，这不是我能决定的，这该由首相决定，我是说，你是首相办公室……）。"},
+    {"t": "79.0", "end": "80.0", "type": "silence", "who": "P2", "text": "[原声+画面] P2停顿张嘴，未继续说话，约一秒。"},
+    {"t": "80.0", "end": "83.5", "type": "dialogue", "who": "P2", "text": "[原声] P2说：\"Oh, I see, the... the BBC PM office.\"（哦，我知道了，是……BBC的PM办公室。）。"},
+    {"t": "83.5", "end": "88.5", "type": "dialogue", "who": "P2", "text": "[原声+画面] P2笑着低头，边笑边说：\"How silly, what a silly mistake, yes... yes. Goodbye.\"（多傻，多傻的误会啊，是的……是的。再见。），随后挂断电话。"},
+    {"t": "88.5", "end": "90.0", "type": "shot", "who": "", "text": "[画面] 切至P3端着茶盘和P4站在一起的中景。"},
+    {"t": "90.0", "end": "91.8", "type": "dialogue", "who": "P3", "text": "[原声] P3说：\"Well, I did try and tell you.\"（我试着告诉过你了。）。"},
+    {"t": "91.8", "end": "93.8", "type": "sound", "who": "", "text": "[原声+画面] 切至P2近景，电话铃声再次响起，P2低头看了一眼电话。"},
+    {"t": "93.8", "end": "96.0", "type": "dialogue", "who": "P2", "text": "[原声+画面] P2转身走向客厅，对迎面走来的P3大声说：\"You answer the bloody thing!\"（你去接这该死的东西！）。"},
+    {"t": "97.5", "end": "99.0", "type": "dialogue", "who": "P3", "text": "[原声+画面] P3拿起电话听筒，说：\"Hello?\"（你好？）。"},
+    {"t": "99.0", "end": "101.5", "type": "dialogue", "who": "P3", "text": "[原声] P3说：\"Mrs. Hacker speaking.\"（我是哈克夫人。）。"},
+    {"t": "101.5", "end": "105.5", "type": "dialogue", "who": "P3", "text": "[原声+画面] P3露出笑容，提高音调说：\"Oh, congratulations, Prime Minister! It's Annie here.\"（哦，恭喜您，首相！我是安妮。）。"},
+    {"t": "101.5", "end": "105.5", "type": "text", "who": "P3", "text": "[原声] 对白中P3自称“Mrs. Hacker”（哈克夫人）和“Annie”（安妮），确认P3对应名字哈克夫人/安妮。"},
+    {"t": "105.5", "end": "108.5", "type": "action", "who": "P2", "text": "[画面+原声] P2从门外快步冲回，喊着\"Give me that phone!\"（把电话给我！），从P3手中夺过听筒。"},
+    {"t": "108.5", "end": "112.0", "type": "dialogue", "who": "P2", "text": "[原声] P2对着听筒说：\"Hello... Yes... Prime Minister.\"（你好……是的……首相。）。"},
+    {"t": "112.0", "end": "114.5", "type": "dialogue", "who": "P2", "text": "[原声] P2说：\"Yes, of course... Yes, I...\"（是的，当然……是的，我……）。"},
+    {"t": "114.5", "end": "115.8", "type": "dialogue", "who": "P2", "text": "[原声] P2说：\"Righto.\"（好的。）。"},
+    {"t": "115.8", "end": "118.2", "type": "dialogue", "who": "P2", "text": "[原声] P2说：\"I'll be on the next train.\"（我会坐下一班火车的。）。"},
+    {"t": "118.2", "end": "120.0", "type": "action", "who": "P2", "text": "[画面] P2挂断电话，转身面向P3。"}
+  ],
+  "roster": [
+    {
+      "label": "P2",
+      "look": "穿棕色开衫毛衣、浅色衬衫、浅色长裤的男士（室内场景）"
+    },
+    {
+      "label": "P3",
+      "look": "短发女士，穿棕白格纹长袖上衣配白色高领内搭、深色长裤，戴白色细项链（室内场景）"
+    },
+    {
+      "label": "P4",
+      "look": "穿棕色长风衣（后脱下）、灰色西装、浅色衬衫、戴深色手套的男士（室内场景）"
+    },
+    {
+      "label": "P5",
+      "look": "穿深色西装、浅色衬衫、深色领带的男士（办公室接电话场景）"
+    }
+  ]
+}
+{"entries":[{"end":"2.0","t":"0.0","text":"[画面] 室内中全景，P2坐在前景左侧桌旁手持电话听筒，P3站在背景右侧门边背对镜头。","type":"shot","who":""},{"end":"0.8","t":"0.0","text":"[原声] 观众笑声持续。","type":"sound","who":""},{"end":"2.2","t":"1.0","text":"[原声] P2对着电话说：\"It'll be Frank.\"（应该是弗兰克）。","type":"dialogue","who":"P2"},{"end":"2.8","t":"1.8","text":"[画面] P2将电话听筒放回桌上的电话机座。","type":"action","who":"P2"},{"end":"3.0","t":"2.8","text":"[画面] 切至P2的近景，坐在书架前的椅子上。","type":"shot","who":""},{"end":"5.2","t":"3.5","text":"[画面] P2身体向后靠在椅背上，右手抬起扶住左侧额头，嘴角向下。","type":"action","who":"P2"},{"end":"6.5","t":"5.2","text":"[画面] 切至门口中景，P4推门走进室内，P3跟在他身后。","type":"shot","who":""},{"end":"9.2","t":"6.8","text":"[原声] P4边走边说：\"Did you know Martin's got the Foreign Office?\"（你知道马丁得了外交部吗？），语速较快。","type":"dialogue","who":"P4"},{"end":"9.4","t":"8.8","text":"[原声] P3在后方问：\"Has he?\"（真的吗？）。","type":"dialogue","who":"P3"},{"end":"11.5","t":"9.4","text":"[原声+画面] P4边脱下棕色长风衣边说：\"Jack's got Health and Fred's got Energy.\"（杰克得了卫生部，弗雷德得了资源部。）。","type":"dialogue","who":"P4"},{"end":"12.0","t":"10.0","text":"[画面] 镜头拉远至三人同框中全景，P2站在左侧，P3在中间，P4在右侧。","type":"shot","who":""},{"end":"12.8","t":"11.5","text":"[原声] P3问：\"Has anyone got Brains?\"（有人得了大脑吗？）。","type":"dialogue","who":"P3"},{"end":"13.8","t":"12.8","text":"[原声] P4接话：\"Do you mean Education?\"（你是说教育部吗？）。","type":"dialogue","who":"P4"},{"end":"15.8","t":"13.8","text":"[原声+画面] P3接过P4递来的棕色风衣，说：\"No, I know what I mean.\"（不，我知道我什么意思。）。","type":"dialogue","who":"P3"},{"end":"18.0","t":"15.8","text":"[原声] P2说：\"What's left? I mean, what have I got?\"（还剩下什么了？我是说，我还有什么？）。","type":"dialogue","who":"P2"},{"end":"18.8","t":"18.0","text":"[原声] P3说：\"Rhythm?\"（韵律？）。","type":"dialogue","who":"P3"},{"end":"20.8","t":"18.8","text":"[原声] 观众笑声响起并持续；P3拿着风衣向背景走去。","type":"sound","who":""},{"end":"23.5","t":"20.8","text":"[原声+画面] P2面向P4抬起双手摊开，说：\"Frank, I have heard absolutely nothing,\"（弗兰克，我一点消息都没有，）。","type":"dialogue","who":"P2"},{"end":"23.5","t":"21.0","text":"[原声] 对白中P2称呼P4为“Frank”（弗兰克），确认P4对应名字弗兰克。","type":"text","who":"P4"},{"end":"25.0","t":"23.5","text":"[原声+画面] P2转身坐向左侧单人沙发，说：\"not that it's surprising.\"（一点也不奇怪。）。","type":"dialogue","who":"P2"},{"end":"25.2","t":"24.0","text":"[画面] 切至P2坐下的近景。","type":"shot","who":""},{"end":"31.5","t":"25.2","text":"[原声] P2说：\"My whole career is going down the drain and up the spout because the Prime Minister of England is totally unable to reach me on the electric telephone.\"（我的整个职业生涯都完蛋了，因为英国首相在电话上完全联系不到我。）。","type":"dialogue","who":"P2"},{"end":"33.5","t":"31.5","text":"[原声] 电话铃声响起；镜头切至室内全景，P4坐在右侧沙发，P3从门边走近。","type":"sound","who":""},{"end":"35.5","t":"33.5","text":"[原声+画面] P2左手向上挥了挥，说：\"You get it, would you, darling?\"（你接吧，好吗，亲爱的？）。","type":"dialogue","who":"P2"},{"end":"38.2","t":"35.5","text":"[画面] P3走到左侧桌旁拿起电话听筒，期间电话铃声持续。","type":"action","who":"P3"},{"end":"39.0","t":"38.2","text":"[原声] P3对着听筒说：\"Hello?\"（你好？）。","type":"dialogue","who":"P3"},{"end":"44.5","t":"39.0","text":"[画面] 切至另一处室内办公室中近景，P5坐在桌前，背景墙上贴着多张纸质文件，P5左手拿着电话听筒。","type":"shot","who":""},{"end":"44.8","t":"39.2","text":"[原声] P5说：\"Hello, this is the BBC. We were wondering if Mr. Hacker would like to be interviewed on the PM programme this afternoon?\"（你好，这里是BBC。我们想问问哈克先生今天下午是否愿意接受《PM》节目的采访？）。","type":"dialogue","who":"P5"},{"end":"45.8","t":"44.8","text":"[画面] 切至P3持听筒的近景。","type":"shot","who":""},{"end":"46.2","t":"45.0","text":"[原声] P3提高音调问：\"PM?\"（PM？）。","type":"dialogue","who":"P3"},{"end":"48.8","t":"46.2","text":"[画面+原声] P2喊着\"PM!\"从沙发上起身快步走过来，从P3手中拿过电话听筒。","type":"action","who":"P2"},{"end":"50.0","t":"48.8","text":"[原声] P2对着听筒说：\"Hello, yes, Jim Hacker here.\"（你好，是的，我是吉姆·哈克。）。","type":"dialogue","who":"P2"},{"end":"50.0","t":"48.8","text":"[原声] 对白中P2自称“Jim Hacker”（吉姆·哈克），确认P2对应名字吉姆·哈克。","type":"text","who":"P2"},{"end":"52.5","t":"50.0","text":"[原声+画面] 切至P5近景，P5问：\"Are you available this afternoon?\"（你今天下午有空吗？）。","type":"dialogue","who":"P5"},{"end":"54.5","t":"52.5","text":"[原声+画面] 切回P2、P3、P4同框中景，P2急切地说：\"Yes, any time you like, any time!\"（是的，任何时间都可以，任何时间！）。","type":"dialogue","who":"P2"},{"end":"57.0","t":"54.5","text":"[原声+画面] 切至P5近景，P5说：\"We were wondering if perhaps we could interview you?\"（我们想问是否可以采访您？）。","type":"dialogue","who":"P5"},{"end":"59.0","t":"57.0","text":"[原声+画面] 切至P2、P3、P4中景，P2说：\"Oh yes, I'd been hoping you'd call.\"（哦，是的，我一直希望你们打来。）。","type":"dialogue","who":"P2"},{"end":"62.8","t":"59.0","text":"[原声+画面] 切至P5近景，P5笑着说：\"Tell me, what job do you think you're likely to get?\"（告诉我，你认为你可能会得到什么职位？）。","type":"dialogue","who":"P5"},{"end":"63.8","t":"62.8","text":"[原声+画面] 切至P2近景，P2微皱眉问：\"I beg your pardon?\"（请您再说一遍？）。","type":"dialogue","who":"P2"},{"end":"65.8","t":"63.8","text":"[原声] 切至P5近景，观众笑声响起。","type":"sound","who":""},{"end":"69.0","t":"65.8","text":"[原声] P5重复问：\"Tell me, what job do you think you're likely to get?\"（告诉我，你觉得你可能会得到哪个职位？）。","type":"dialogue","who":"P5"},{"end":"72.0","t":"69.0","text":"[原声+画面] 切至P2近景，P2说：\"Well, it's hard for me to say, isn't it? That's for you to tell me.\"（这很难由我来说，不是吗？这该由你告诉我。）。","type":"dialogue","who":"P2"},{"end":"73.0","t":"72.0","text":"[原声+画面] 切至P5近景，P5疑惑地问：\"What?\"（什么？）。","type":"dialogue","who":"P5"},{"end":"79.0","t":"73.0","text":"[原声+画面] 切至P2近景，P2说：\"What? I mean, well, it's not up to me to say, I mean, that's for the PM to say, I mean, you're the PM's office...\"（什么？我是说，这不是我能决定的，这该由首相决定，我是说，你是首相办公室……）。","type":"dialogue","who":"P2"},{"end":"80.0","t":"79.0","text":"[原声+画面] P2停顿张嘴，未继续说话，约一秒。","type":"silence","who":"P2"},{"end":"83.5","t":"80.0","text":"[原声] P2说：\"Oh, I see, the... the BBC PM office.\"（哦，我知道了，是……BBC的PM办公室。）。","type":"dialogue","who":"P2"},{"end":"88.5","t":"83.5","text":"[原声+画面] P2笑着低头，边笑边说：\"How silly, what a silly mistake, yes... yes. Goodbye.\"（多傻，多傻的误会啊，是的……是的。再见。），随后挂断电话。","type":"dialogue","who":"P2"},{"end":"90.0","t":"88.5","text":"[画面] 切至P3端着茶盘和P4站在一起的中景。","type":"shot","who":""},{"end":"91.8","t":"90.0","text":"[原声] P3说：\"Well, I did try and tell you.\"（我试着告诉过你了。）。","type":"dialogue","who":"P3"},{"end":"93.8","t":"91.8","text":"[原声+画面] 切至P2近景，电话铃声再次响起，P2低头看了一眼电话。","type":"sound","who":""},{"end":"96.0","t":"93.8","text":"[原声+画面] P2转身走向客厅，对迎面走来的P3大声说：\"You answer the bloody thing!\"（你去接这该死的东西！）。","type":"dialogue","who":"P2"},{"end":"99.0","t":"97.5","text":"[原声+画面] P3拿起电话听筒，说：\"Hello?\"（你好？）。","type":"dialogue","who":"P3"},{"end":"101.5","t":"99.0","text":"[原声] P3说：\"Mrs. Hacker speaking.\"（我是哈克夫人。）。","type":"dialogue","who":"P3"},{"end":"105.5","t":"101.5","text":"[原声+画面] P3露出笑容，提高音调说：\"Oh, congratulations, Prime Minister! It's Annie here.\"（哦，恭喜您，首相！我是安妮。）。","type":"dialogue","who":"P3"},{"end":"105.5","t":"101.5","text":"[原声] 对白中P3自称“Mrs. Hacker”（哈克夫人）和“Annie”（安妮），确认P3对应名字哈克夫人/安妮。","type":"text","who":"P3"},{"end":"108.5","t":"105.5","text":"[画面+原声] P2从门外快步冲回，喊着\"Give me that phone!\"（把电话给我！），从P3手中夺过听筒。","type":"action","who":"P2"},{"end":"112.0","t":"108.5","text":"[原声] P2对着听筒说：\"Hello... Yes... Prime Minister.\"（你好……是的……首相。）。","type":"dialogue","who":"P2"},{"end":"114.5","t":"112.0","text":"[原声] P2说：\"Yes, of course... Yes, I...\"（是的，当然……是的，我……）。","type":"dialogue","who":"P2"},{"end":"115.8","t":"114.5","text":"[原声] P2说：\"Righto.\"（好的。）。","type":"dialogue","who":"P2"},{"end":"118.2","t":"115.8","text":"[原声] P2说：\"I'll be on the next train.\"（我会坐下一班火车的。）。","type":"dialogue","who":"P2"},{"end":"120.0","t":"118.2","text":"[画面] P2挂断电话，转身面向P3。","type":"action","who":"P2"}],"roster":[{"label":"P2","look":"穿棕色开衫毛衣、浅色衬衫、浅色长裤的男士（室内场景）"},{"label":"P3","look":"短发女士，穿棕白格纹长袖上衣配白色高领内搭、深色长裤，戴白色细项链（室内场景）"},{"label":"P4","look":"穿棕色长风衣（后脱下）、灰色西装、浅色衬衫、戴深色手套的男士（室内场景）"},{"label":"P5","look":"穿深色西装、浅色衬衫、深色领带的男士（办公室接电话场景）"}]}

@@ -1,0 +1,75 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "[画面] 夜晚，全黑镜头。"
+    },
+    {
+      "t": "1.0",
+      "type": "shot",
+      "text": "[画面] 夜间外观，一栋建筑的阳台上站着一群人，正中间的人手持话筒说话。"
+    },
+    {
+      "t": "2.0",
+      "type": "dialogue",
+      "text": "[原声] 21,793 votes."
+    },
+    {
+      "t": "14.0",
+      "type": "shot",
+      "text": "[画面] 镜头切近，阳台上的人鼓掌、握手。"
+    },
+    {
+      "t": "19.0",
+      "type": "action",
+      "text": "[画面] P1（微胖，卷发，穿呢子西装和围巾）举起右手挥手致意，微笑着张嘴。"
+    },
+    {
+      "t": "22.0",
+      "type": "scene",
+      "text": "[画面] 转换为黑白线条动画，画中人物模仿P1挥手。"
+    },
+    {
+      "t": "25.0",
+      "type": "text",
+      "text": "[字幕] YES MINISTER"
+    },
+    {
+      "t": "43.5",
+      "type": "text",
+      "text": "[字幕] OPEN GOVERNMENT"
+    },
+    {
+      "t": "47.0",
+      "type": "shot",
+      "text": "[画面] 室内场景，一张桌子上放着黑色老式电话机，右侧背景中P1坐在一旁。"
+    },
+    {
+      "t": "55.5",
+      "type": "dialogue",
+      "text": "[原声] I haven't had a call yet."
+    },
+    {
+      "t": "57.0",
+      "type": "dialogue",
+      "text": "[原声] Who from?"
+    },
+    {
+      "t": "58.0",
+      "type": "dialogue",
+      "text": "[原声] Our new Prime Minister."
+    },
+    {
+      "t": "123.0",
+      "type": "action",
+      "text": "[画面] P1迅速拿起电话听筒放到耳边。"
+    }
+  ],
+  "roster": [
+    {
+      "label": "P1",
+      "look": "微胖，卷发，穿呢子西装与围巾"
+    }
+  ]
+}

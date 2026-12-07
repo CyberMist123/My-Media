@@ -1,0 +1,68 @@
+你是一部影片的「眼睛和耳朵」。另一位观众之后会按顺序读你的记录来看这部片，她要自己产生兴趣、判断和情绪——所以你只负责把这段里能直接看到、听到的东西尽量具体、细密地记下来，不替她下结论。
+
+片名：坠落的审判（Anatomie d'une chute, 2023）
+这一段：影片 1:29:00 – 1:31:00（120 秒）
+附件是这一段的分镜拼图：每 2 秒一帧，9 帧一张，从左到右、从上到下；每格左上角黄字是影片时间。你没有声音，只有画面和字幕。「t」请填影片时间（如 "01:27:14"）。
+
+逐时刻记录，大约每 2–4 秒至少一条，同一时刻可以有多条。type 用这些：
+- dialogue：谁说的、原话（外语保留原文，后面括号附中文）、语气/音量/语速/停顿（如「声音压低」「抢话」「说到一半停住」）
+- action：手、身体、走位、拿起放下什么
+- expression：脸上具体的变化（嘴角、眉、眼眶、下巴、吞咽、视线下垂…），写看得见的样子，不要只写情绪标签；实在要说，写成「看上去像…」
+- gaze：谁在看谁/看哪里、对视还是避开、看了多久
+- proximity：两人之间的距离、朝向、有无触碰、谁靠近谁后退
+- shot：景别、机位、运镜、构图、焦点、剪辑节奏（如「从中景切到她的特写，手持轻晃」）
+- scene：地点或时间的变化、光线
+- music / sound / silence：配乐的有无和性质、环境声、动作声、明显的沉默有多长
+- text：画面里出现的文字
+
+规矩：
+1. 只写有证据的。看不清、听不清、拿不准就照实写（「可能是…」「看不清他手里是什么」），保留歧义，不要替它选一个解释。
+2. 不写剧情摘要，不评价人物，不判断两人关系或谁对谁错，不解读这段的意义或象征。
+3. 人物：画面或对白里叫出了名字才用名字，否则用稳定的外观称呼（如「金发女人」「戴眼镜的男人」）。下面是前几段已用过的称呼，沿用：
+- Sandra：金发短发女人；法庭中穿灰色西装外套，厨房/餐桌场景中穿淡紫粉色宽松衬衫内搭白色T恤
+- Samuel：灰褐色微卷中短发男人，厨房场景中穿深酒红色长袖毛衣
+- 女文员：戴圆框眼镜、齐肩卷发、穿黑袍白领的法庭女文员
+- 戴眼镜的女律师：深色头发束起、戴眼镜、穿黑袍白领，坐在法庭辩护席前排左侧
+- 灰白卷发男律师：灰白卷发、穿黑袍白领，坐在法庭辩护席前排右侧
+- 黑衣工作人员：深色头发、穿黑衣，从辩护席前经过
+4. 下面是这一段的字幕，台词以它为准对时；字幕没有、但你听到/看到的话也要记。字幕有翻译错误时以原声为准并注明。
+[1:28:59] 我强迫你在家教书 / 为了丹尼尔？ / I force you to teach at home / for Daniel?
+[1:29:03] 没有人强迫你做任何事情。 / Nobody forces you to do anything.
+[1:29:05] 如果你想要更多属于自己的时间， / 我从来没有停止过。 / If you want more time for yourself, / I never stopped it.
+[1:29:07] 该死的，你是认真的吗？ / Damn, are you serious?
+[1:29:10] 我减少了工作量 / 减半以获得更多时间 / I cut my workload / in half to have more time
+[1:29:13] 但这还不够。 / and it's still not enough.
+[1:29:14] 我必须完成装修 / I have to finish the renovation
+[1:29:16] 我还得照顾 / 从其他一切！ / and I still have to take care / from everything else!
+[1:29:20] 你为什么拒绝 / 谈论它吗？ / Why do you refuse / talking about it?
+[1:29:22] 你为什么不承认这是 / 我们如何划分事物？ / Why don't you admit that this is / How do we divide things?
+[1:29:26] 因为你错了。 / Because you are wrong.
+[1:29:27] 我不欠你任何时间。 / 我尽自己的一份力量。 / I don't owe you any time. / I do my part.
+[1:29:31] 我们不要去估价生活， / 请。 / Let's not take stock of life, / please.
+[1:29:35] 让我们冷静一下。 / Let's Chill.
+[1:29:43] 我爱你。 / I love you.
+[1:29:51] 当你决定的时候 / 在家教丹尼尔， / When you decided / teach Daniel at home,
+[1:29:54] 我告诉过你要小心。 / I told you to be careful.
+[1:29:56] 这是一个美丽而慷慨的选择。 / 对此我深表感激， / It's a beautiful and generous choice. / I am gratefull for that,
+[1:29:59] 但你不必这样做。 / 我说这会强迫你... / but you didn't have to. / I said it would force you...
+[1:30:02] 什么？ / 花更多时间陪伴我的孩子？ / What? / Spending more time with my son?
+[1:30:07] 我对这个选择很满意。 / I'm happy with this choice.
+[1:30:09] 不然我不会有这种关系 / 我今天和他在一起。 / Or I wouldn't have the relationship / that I have with him today.
+[1:30:15] 我和他没有关系， / 意思是？ / The relationship I don't have with him, / to mean?
+[1:30:19] - 我没那么说过。 / - 不。 / - I did not say that. / - No.
+[1:30:25] 我是说也许， / I'm saying maybe,
+[1:30:27] 谁知道事情会怎样 / 我们之间有点不平衡。 / who knows things will be / a little unbalanced between us.
+[1:30:31] 我想让你看看这个。 / 为什么讨论这么难？ / And I want you to look at this. / Why is it so difficult to discuss?
+[1:30:34] 我不相信这个观念 / 夫妻之间的互惠互利。 / I don't believe in the notion / of reciprocity between couples.
+[1:30:37] 真是天真又坦率 / 压抑。 / It's naive and frankly, / depressing.
+[1:30:39] 这是正确的。 / That's right.
+[1:30:41] 我认为讨论这个 / 这是浪费时间， / And I think discussing this / It's a waste of time,
+[1:30:44] 考虑到你的心情， / 真挚地。 / considering your mood, / sincerely.
+[1:30:47] 所有这些等等等等 / 时间流逝。 / All this blah-blah-blah / and time passes.
+[1:30:51] 一直以来 / 闲聊的 / All this time / of small talk
+[1:30:52] 可以默默地度过 / 做任何你想做的事 / could be spent in silence / doing whatever you wanted,
+[1:30:55] 如果你知道自己想要什么。 / If you knew what you wanted.
+[1:30:56] 我想要时间写。 / 和你一样。 / I want time to write. / The same as you.
+[1:31:00] 写。 / Write.
+
+输出 JSON：{"entries":[{"t":时间,"end":结束时间(可省),"type":类型,"who":人物(可省),"text":内容}...], "roster":[{"label":称呼,"look":外观要点}...]}

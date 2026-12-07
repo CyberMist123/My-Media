@@ -1,0 +1,4278 @@
+{
+ "version": 2,
+ "clip": "sv104",
+ "title": "硅谷 S01E04《诚信义务》（Fiduciary Duties）",
+ "mode": "video",
+ "backend": "agy",
+ "model": "gemini-4-neon-low",
+ "rich": false,
+ "cine": true,
+ "start": 0,
+ "end": 1710,
+ "entries": [
+  {
+   "t": 0.0,
+   "end": 6.0,
+   "type": "scene",
+   "who": "",
+   "text": "[画面+原声] 黑屏后出现灰色雪花噪点，伴随电流杂音；画面中央浮现“HBO ENTERTAINMENT”银色立体字样，随后转为黑底白字，响起低沉的合唱和弦声，最后渐暗至黑屏。"
+  },
+  {
+   "t": 6.5,
+   "end": 8.2,
+   "type": "scene",
+   "who": "P1",
+   "text": "[画面+原声] 切至日间室内办公室中近景，响起轻快的节奏感背景音乐。P1坐在黑色皮椅上，左手托着下巴看向桌上的银色笔记本电脑；身后落地窗边立着几把吉他，前景右侧有一处模糊的深色兽头骨摆件。"
+  },
+  {
+   "t": 8.2,
+   "end": 10.0,
+   "type": "action",
+   "who": "P2",
+   "text": "[画面] 切至门口中景。P2走在前，P3跟在后，两人从敞开的房门走进办公室。"
+  },
+  {
+   "t": 10.0,
+   "end": 13.6,
+   "type": "proximity",
+   "who": "P1",
+   "text": "[画面] 切至办公室全景。P2从前景右侧走出画面，P3向办公桌走去；P1从桌后皮椅起身，绕过办公桌迎向P3。"
+  },
+  {
+   "t": 10.6,
+   "end": 11.8,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] P1边起身边扬声喊：“Richie!（理奇！）”由此可知P1称呼P3为Richie。"
+  },
+  {
+   "t": 13.6,
+   "end": 14.6,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声] P1画外说：“Right on time.（好准时。）”"
+  },
+  {
+   "t": 14.4,
+   "end": 15.8,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切至P3近景，P3看着前方的P1问：“Hey, you're the lawyer?（嘿，你就是那位律师吗？）”"
+  },
+  {
+   "t": 15.8,
+   "end": 17.9,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] 切至两人中景。P1走到P3面前伸手说：“Ron LaFlamme. Great to meet you.（罗恩·拉弗兰梅。很高兴认识你。）”由此可知P1自称Ron LaFlamme。"
+  },
+  {
+   "t": 16.8,
+   "end": 19.3,
+   "type": "action",
+   "who": "P1",
+   "text": "[画面+原声] 两人握手后，P1顺势把P3拉近并单肩轻撞拥抱，P3身体顿了一下，口中发出短促的轻哼声；随后两人分开，P1转身走回办公桌后。"
+  },
+  {
+   "t": 19.3,
+   "end": 24.5,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] 镜头跟拍P1走回窗前办公桌后坐下，背景音乐渐停。P1边走边说：“All right, homeboy, pop a squat, start autographing by the flags. Lot of paper to get through.（好了伙计，随便坐，在贴着标签的地方开始签字吧。要签的文件可不少。）”"
+  },
+  {
+   "t": 24.5,
+   "end": 30.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面+原声] P1靠在黑色皮椅上，左手抬起摸了摸鼻子，看向桌前；切至P3中景，P3走到桌前在几摞贴满彩色标签的文件前坐下，皮椅发出摩擦声。"
+  },
+  {
+   "t": 30.2,
+   "end": 33.3,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] 过肩近景拍P1，P1仰靠椅背看着P3，停顿后说：“So... what do you think?（那么……你觉得怎么样？）”"
+  },
+  {
+   "t": 33.3,
+   "end": 34.4,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切至过肩近景拍P3，P3看着P1问：“About?（什么怎么样？）”"
+  },
+  {
+   "t": 34.8,
+   "end": 37.8,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] 切回P1近景，P1嘴角上扬说：“Jeannie. She's pretty hot, right?（珍妮。她很性感，对吧？）”期间画面切至P3侧景，P3转头往右侧门方向看了一眼。"
+  },
+  {
+   "t": 37.8,
+   "end": 40.6,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] P3转回头，手里拿着笔低头看了看，说：“Oh, yeah, no, she's, uh, she's very pretty.（哦，是的，不，她……她非常漂亮。）”"
+  },
+  {
+   "t": 40.6,
+   "end": 41.8,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] 切至P1中景，P1笑着说：“Yeah, she is.（是啊，她确实是。）”同时伸出左拳悬在桌面中央。"
+  },
+  {
+   "t": 42.0,
+   "end": 45.5,
+   "type": "action",
+   "who": "P3",
+   "text": "[原声+画面] 切至P3中景，P3看着P1伸出的拳头说：“Oh, we're doing that. OK.（哦，我们要击拳。好吧。）”随后伸出右拳轻碰了一下P1的拳头，收回手后两人轻笑。"
+  },
+  {
+   "t": 45.7,
+   "end": 49.2,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] P1身体前倾，把桌上的笔记本电脑推到左侧，双手张开放在桌面上说：“So yo, Peter tells me you're popping your cherry with this. Let me just walk you through it.（那么，彼得告诉我你是第一次接触这些。让我给你走一遍流程。）”"
+  },
+  {
+   "t": 49.2,
+   "end": 59.3,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] P1双手在桌上比划，说到两人名字时竖起左右手食指，说：“That stuff you're signing gives you the convertible note for funding and establishes you and Peter Gregory as the board members of Pied Piper, incorporated in the state of Delaware.（你现在签的这些东西给你提供融资用的可转换票据，并确立你和彼得·格里高利为魔笛手公司的董事会成员，公司注册在特拉华州。）”说完P1双手张开靠回椅背；期间镜头短暂切至P3低头看文件。"
+  },
+  {
+   "t": 59.3,
+   "end": 61.4,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切至P3中近景，P3低头摆弄文件，抬头问：“OK, uh, why Delaware?（好吧，呃，为什么是特拉华州？）”"
+  },
+  {
+   "t": 61.4,
+   "end": 66.6,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] 切至P1中景，P1靠在椅背上，双手食指先指自己再指P3，说：“Rich, Rich. Lawyer, not lawyer.（理奇，理奇。律师，非律师。）”随后双手张开抬起，压低声音说：“I got you.（有我罩着你。）”"
+  },
+  {
+   "t": 66.0,
+   "end": 67.3,
+   "type": "gaze",
+   "who": "P3",
+   "text": "[画面] 切至P3近景，P3手里捏着笔，目光看着P1，没有说话。"
+  },
+  {
+   "t": 67.3,
+   "end": 72.2,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] 切至P1中景，P1双手按在桌面上撑起身子前倾，左手伸出指了一下P3说：“So, Peter Gregory, big fan of you.（那么，彼得·格里高利，你的铁杆粉丝。）”"
+  },
+  {
+   "t": 72.2,
+   "end": 76.8,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] P1站起身走向身后窗边的吉他架，边走边说：“Invited you to his toga party, right? That's a big deal. Flo Rida's playing. You dig Flo Rida?（他邀请你参加他的古罗马长袍派对了吧？那可是大事。佛罗·里达会去演出。你喜欢佛罗·里达吗？）”[原声为“You dig Flo Rida?”，参考字幕为“You like Flo Rida?”]"
+  },
+  {
+   "t": 76.8,
+   "end": 78.0,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切至P3中近景，P3低头在文件上签字，说：“Should be fun.（应该挺好玩。）”"
+  },
+  {
+   "t": 78.0,
+   "end": 79.8,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] P3继续低头签字并说：“Yeah, I went to a lot of toga parties...（是的，我去过很多长袍派对……）”[原声听起来为“toga parties”，参考字幕为“Silicon Valley...”]，话未说完被P1打断。"
+  },
+  {
+   "t": 79.0,
+   "end": 82.8,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] 切至P1中景，P1手里抱着一把黑色电吉他走回桌边，说：“See this guitar?（看这把吉他？）”切至P3抬头看向他，再切回P1，P1指着琴身上的白色签名说：“Sergey and Larry from Google signed it.（谷歌的谢尔盖和拉里在上面签了名。）”"
+  },
+  {
+   "t": 83.0,
+   "end": 85.3,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] P1继续指着琴身说：“Both of them. Right there.（两人都签了。就在这儿。）”画外P3轻声应了一句“Oh.”。"
+  },
+  {
+   "t": 85.3,
+   "end": 87.5,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面+原声] 切至P3近景，P3低头翻开一页贴着黄色标签的文件，嘴角微抿，轻声发出“Mm. Mhm.”的声音。"
+  },
+  {
+   "t": 87.5,
+   "end": 93.2,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] 切至P1中景，P1拨响一声吉他弦后坐回皮椅，说：“So, Pied Piper. You're one of Peter's compression plays, huh?（那么，魔笛手。你是彼得的压缩算法投资之一，对吧？）”说完低头拨了几个音。"
+  },
+  {
+   "t": 93.2,
+   "end": 96.3,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切至P3中近景，P3翻页的手停在半空，抬头看向P1问：“Uhh, one of? How many does he have?（呃，“之一”？他投资了多少个？）”"
+  },
+  {
+   "t": 96.3,
+   "end": 98.0,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] 切至P1近景，P1靠在椅背上说：“Not too many, like six or eight.（也不多，大概六个或八个。）”"
+  },
+  {
+   "t": 98.0,
+   "end": 100.2,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切至P3近景，P3看着P1，嘴角微动问：“OK, why are there so many?（好吧，为什么有这么多？）”"
+  },
+  {
+   "t": 100.2,
+   "end": 105.7,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] 切至P1中景，P1把吉他横架在桌沿前，身体前倾，右手在空中向下比划着说：“You know how sea turtles have like a shit-ton of babies because most of them die on their way down to the water?（你知道海龟为什么一次要生一大堆小海龟吗，因为绝大多数在爬向海里的路上就死了？）”期间切至P3近景，P3一动不动地看着P1。"
+  },
+  {
+   "t": 105.8,
+   "end": 109.0,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] 切回P1近景，P1抱着吉他仰起下巴说：“Peter just wants to make sure that his money makes it to the ocean.（彼得只是想确保他的钱能顺利进到海里。）”说完右手扫了一下吉他弦。"
+  },
+  {
+   "t": 109.2,
+   "end": 116.7,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] P1右手在空中比划着，随后靠回椅背继续说：“But it seems like you got your shit together. A lot of these guys come in here and they can do all the engineering stuff, and they get all hung up on technicalities.（但看起来你挺有条理的。很多来这儿的人都能搞定工程上的事，但他们一头扎进技术细节里出不来。）”期间切至P3近景，P3低头翻文件，左手抬到嘴边，目光抬起看向P1。"
+  },
+  {
+   "t": 116.7,
+   "end": 120.0,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] 切回P1近景，P1看着P3说：“They can't just tell you what their vision for the company is.（他们连自己对公司的愿景是什么都说不清楚。）”随后画面在P1一声短促的轻笑/吸气声中结束。[参考字幕119.8–122.0的“Those guys are so fucked.”在本段120秒内未出现。]"
+  },
+  {
+   "t": 120.0,
+   "end": 122.0,
+   "type": "shot",
+   "who": "P1",
+   "text": "[画面] 过肩中近景：P1坐在黑色皮椅上怀抱电吉他，右侧前景为P3虚焦的肩背与头部；室内自然光从P1后方窗户照入。P1看着P3方向，嘴角上扬露出牙齿。"
+  },
+  {
+   "t": 120.0,
+   "end": 122.0,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] P1（确定）笑着说：“Those guys are so fucked.”（那些家伙真没用），尾音拉长。"
+  },
+  {
+   "t": 122.0,
+   "end": 124.0,
+   "type": "shot",
+   "who": "P3",
+   "text": "[画面] 切至反打过肩中景：P3坐在桌前低头翻看文件，双手整理纸张，左侧前景为P1虚焦的头部。"
+  },
+  {
+   "t": 122.2,
+   "end": 124.8,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] P1（画外起声，4.0秒切回P1中近景）说：“It's like you need both halves of the brain, right?”（就好比你需要大脑的左右两半球，对吧？）"
+  },
+  {
+   "t": 124.8,
+   "end": 128.5,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] P1说：“The Jobs and the Wozniak. The Ying and the Yang.”（乔布斯和沃兹尼亚克。Ying和Yang。）说话时右手离开吉他向前摊掌比划两次，说到“and”时张大嘴。"
+  },
+  {
+   "t": 128.0,
+   "end": 130.8,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[画面+原声] 8.0秒切至P3中景，P3低头翻动一页纸；约8.5秒画外响起一声电吉他拨弦声。P3未抬头，声音偏轻地说：“Oh, I think it's, uh, Yin.”（哦，我想是，呃，Yin。）"
+  },
+  {
+   "t": 131.0,
+   "end": 134.5,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] 切回P1中近景。P1微微歪头抬眉，语调上扬问：“Yin?”（Yin？）画外P3应道：“Yeah.”（对。）约14.0秒前景有白色纸张晃过，P1笑着继续问：“Like Yin and Yan?”（像Yin和Yan？）"
+  },
+  {
+   "t": 135.0,
+   "end": 137.0,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切至P3中景。P3抬头看向P1，双手在桌面上方微微抬起比划，说：“No, uh, like Yin and Yang.”（不，呃，像Yin和Yang。）"
+  },
+  {
+   "t": 137.0,
+   "end": 140.5,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] 切回P1中近景。P1闭眼轻笑并轻微摇头，说：“No, it's Ying and Yang, they're opposites.”（不，是Ying和Yang，它们是反义词。）"
+  },
+  {
+   "t": 140.0,
+   "end": 143.8,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[画面+原声] 20.0秒切至P3中近景，P3微张着嘴静静看向P1方向；20.5秒P1画外起声，21.5秒切回P1身体微向前倾，说：“So, Pied Piper, drop it on me. What is it?”（那么，Pied Piper，跟我说说。它到底是什么？）"
+  },
+  {
+   "t": 144.0,
+   "end": 146.8,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切至P3中近景。P3眨眼，视线先下移再抬起，双手微微抬起比划，说：“Um, well, we started off as a music app.”（嗯，我们一开始是个音乐应用。）"
+  },
+  {
+   "t": 146.8,
+   "end": 147.8,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] 切至P1中近景，P1嘴角微扬，说：“Yuck.”（真土/恶心。）"
+  },
+  {
+   "t": 147.8,
+   "end": 151.0,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切至P3中景，P3看向P1后低头拿起桌上一支笔，说：“Yeah. Gross. Ugh.”（是，挺糟糕。呃。）约29.0秒起画外响起几声电吉他弹奏声，P3短促地笑了一声。"
+  },
+  {
+   "t": 151.2,
+   "end": 153.8,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] P3继续说：“But, uh, we've, uh, we've pivoted since then.”（但，呃，我们之后就做了调整。）"
+  },
+  {
+   "t": 154.0,
+   "end": 155.8,
+   "type": "dialogue",
+   "who": "P1",
+   "text": "[原声+画面] 切至P1中近景，P1抬眉、嘴唇微拢，说：“Uh-oh. To what?”（哦哟。调整成什么？）"
+  },
+  {
+   "t": 156.0,
+   "end": 168.5,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切至P3中近景。P3平视前方说：“Well, our Weissman scores are consistently high across all media, audio, video, metadata.”（我们的Weissman评分在所有媒体上都很高，音频、视频、元数据。）约39.0秒起画外电吉他弹奏声渐起。41.2秒P3眨眼低头接着说：“Actually, that's not true. We've had some trouble encoding 3D video. I think it's because the pixels change value differently than conventional...”（其实也不是。我们在3D视频编码方面遇到点麻烦。我认为是因为像素值变化与传统模式不同……）"
+  },
+  {
+   "t": 167.5,
+   "end": 175.5,
+   "type": "music",
+   "who": "P1",
+   "text": "[原声] 响亮失真的电吉他独奏声在画外骤然响起，打断了P3未说完的句子，并持续至55.5秒。"
+  },
+  {
+   "t": 169.0,
+   "end": 171.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切至办公室全景：左侧为带木质立柱的大落地窗，室内摆放并悬挂多把吉他。P1坐在大办公桌后低头弹奏电吉他，P3坐在桌对面棕色皮扶手椅上看着P1。"
+  },
+  {
+   "t": 171.0,
+   "end": 175.5,
+   "type": "shot",
+   "who": "P1",
+   "text": "[画面] 51.0秒切至P3手持笔静默注视P1方向的中近景；52.0秒切至P1前景中近景，P1歪头闭眼专注弹吉他，P3在右侧背景虚焦处身体微动并微张嘴。"
+  },
+  {
+   "t": 176.0,
+   "end": 186.5,
+   "type": "scene",
+   "who": "",
+   "text": "[画面+原声] 切至3D动画片头：俯拍微缩城市模型，镜头推进并右移，建筑上可见SGI、Intel、eBay、MySpace、Twitter、YouTube、Google、Facebook、Oracle、HP、Yahoo、Hooli等标识及黄色施工塔吊。节奏明快的摇滚器乐曲响起，64.5秒起夹杂人声喊叫“Yeah!”。"
+  },
+  {
+   "t": 182.0,
+   "end": 186.5,
+   "type": "text",
+   "who": "",
+   "text": "[画面] 建筑群上方升起红色立体文字「SILICON VALLEY」。"
+  },
+  {
+   "t": 186.5,
+   "end": 193.0,
+   "type": "scene",
+   "who": "",
+   "text": "[画面] 切至明亮的开放式办公区中景：P5（酒红Polo衫）侧背对镜头站于白板前，P4（黑蓝短袖、蓝运动裤）面向P5站在右侧，左下前景坐着戴眼镜穿绿衣的男子（P7）。墙上白板写有「DCT FILTER BANK」等字样与流程图，右侧移动白板画满连线图。"
+  },
+  {
+   "t": 186.5,
+   "end": 187.9,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4伸出右手指向左侧白板，说：“Just look at the flow diagram, man.”（好好看看这个流程图，哥们。注：参考字幕作dude，原声听感近man。）"
+  },
+  {
+   "t": 187.9,
+   "end": 190.6,
+   "type": "dialogue",
+   "who": "P5",
+   "text": "[原声+画面] P5语速较快地说：“No, the filter bank is part of the prediction loop.”（不，滤波器组是预测环的一部分。）"
+  },
+  {
+   "t": 190.6,
+   "end": 193.0,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] P4双手摊开，重音落在lossless上：“What are you talking about? This is lossless compression.”（你在说什么？这可是无损压缩。）"
+  },
+  {
+   "t": 193.0,
+   "end": 196.0,
+   "type": "shot",
+   "who": "P6",
+   "text": "[画面] 切至办公区全景，摆满电脑桌，右侧柱子挂着印有「nucleus」与「hooli」的竖幅。P6（蓝红条纹开衫、红T恤，手持蓝白色大号饮料杯）坐在滑轮办公椅上，从前景左侧向右滑过。"
+  },
+  {
+   "t": 194.5,
+   "end": 196.5,
+   "type": "dialogue",
+   "who": "P5",
+   "text": "[原声+画面] P5转身面向前景，朝P6摊手喊道：“Oh, hey, Big Head, you were there.”（哦，嘿，Big Head，那时候你也在场。）由此确认对白中称呼P6为「Big Head」。"
+  },
+  {
+   "t": 197.0,
+   "end": 199.2,
+   "type": "dialogue",
+   "who": "P5",
+   "text": "[原声+画面] 76.0秒切至P6停下椅子转向白板方向；77.0秒切回P4、P5方向，P5双手叉腰后伸左手比划，问：“Why did Richard use a DCT filter bank?”（理查德为什么用DCT滤波器组？对白出现名字Richard，本段画面未确认对应人物。）"
+  },
+  {
+   "t": 201.0,
+   "end": 209.4,
+   "type": "dialogue",
+   "who": "P6",
+   "text": "[原声+画面] 切至P6坐在滑轮椅上的中全景，停顿片刻后P6语调平缓地说：“Oh... um... Not really sure. Richard tried to explain some of this stuff, but a lot of it I didn't really understand, so I'd kinda just nod and smile, you know?”（哦……嗯……不太确定。理查德试着解释过其中一些东西，但大部分我都没听明白，所以我就只是点头微笑，你知道吧？）84.0–86.5秒切至P4、P5站立注视P6的镜头，86.5秒切回P6中近景，P6边说边轻微点头微笑。"
+  },
+  {
+   "t": 209.8,
+   "end": 213.5,
+   "type": "dialogue",
+   "who": "P4",
+   "text": "[原声+画面] 切至P4中近景，P4左手持白板笔指向右侧白板上的连线图，说：“Can you at least help us figure out this insane DFT spider web he's using?”（你至少能帮我们弄明白他用的这个疯狂的DFT蜘蛛网吗？）"
+  },
+  {
+   "t": 213.5,
+   "end": 218.0,
+   "type": "silence",
+   "who": "P6",
+   "text": "[画面+原声] 切至P6中近景，无人说话（仅有办公室轻微环境音）。P6保持微笑，轻轻吸了一下鼻子，微微点头。"
+  },
+  {
+   "t": 218.0,
+   "end": 221.2,
+   "type": "dialogue",
+   "who": "P5",
+   "text": "[原声+画面] 切至P5、P4中景。P5看着P6，停顿一下后抬起左手问：“Dude... do you understand any of this?”（哥们……这些东西你懂哪个吗？）"
+  },
+  {
+   "t": 221.2,
+   "end": 224.5,
+   "type": "expression",
+   "who": "P6",
+   "text": "[画面+原声] 切回P6中近景，P6发出短促轻笑声，仍保持微笑轻微点头，未回答。约103.5秒起节奏明快的配乐响起。"
+  },
+  {
+   "t": 224.5,
+   "end": 226.5,
+   "type": "scene",
+   "who": "",
+   "text": "[画面+原声] 切至日间室外全景：一栋单层住宅，门前草坪停着一辆彩色涂鸦车和一辆蓝色车，路边放着一黑一蓝两个垃圾桶。配乐持续。"
+  },
+  {
+   "t": 226.5,
+   "end": 228.0,
+   "type": "dialogue",
+   "who": "P8",
+   "text": "[原声+画面] 切至明亮的厨房中近景，配乐停止。P8（黑发中分、戴黑框眼镜、穿蓝灰条纹连帽卫衣）看向镜头右前方，说：“I eat the fish.”（我吃了鱼。）"
+  },
+  {
+   "t": 228.0,
+   "end": 230.0,
+   "type": "dialogue",
+   "who": "P9",
+   "text": "[画面+原声] 切至暖黄色暗光客厅全景，透过墙上长方形窗口可见亮灯厨房内P8与P9相对站立；客厅左侧P10坐在黄色沙发上吃东西，P12站起向右走，右侧P11在茶几旁下棋。P9（画外起声，窗内可见其开口）说：“I understand you eat the fish.”（我知道你吃了鱼。）"
+  },
+  {
+   "t": 230.0,
+   "end": 232.0,
+   "type": "dialogue",
+   "who": "P9",
+   "text": "[原声+画面] 切至厨房内双人中景，P9（金棕色卷发、络腮胡、深棕开衫）右手抬起比划，重音落在clean上：“But when you clean the fish,”（但你清理鱼的时候，）"
+  },
+  {
+   "t": 232.0,
+   "end": 235.2,
+   "type": "dialogue",
+   "who": "P9",
+   "text": "[原声+画面] 切至厨房稍宽双人景，P9右手指向右侧水槽，说：“you can't just leave the fish head and guts and shit in the sink.”（你不能就把鱼头、内脏什么的留在水槽里。）113.5秒切至水槽特写：左侧不锈钢盆内有一条剖开带血迹的鱼头鱼骨，右侧白色砧板上散落带血内脏，水龙头旁放着洗洁精和海绵。"
+  },
+  {
+   "t": 235.2,
+   "end": 237.4,
+   "type": "dialogue",
+   "who": "P9",
+   "text": "[原声+画面] 切回厨房双人中景，P9继续说：“Because the whole house smells like a bait station.”（因为整间房子闻起来像鱼饵站。）"
+  },
+  {
+   "t": 237.4,
+   "end": 239.0,
+   "type": "dialogue",
+   "who": "P9",
+   "text": "[原声+画面] 切至P8中近景，P8微张着嘴注视P9方向，面部基本无变化。P9画外说：“So you gotta put it in the trash,”（所以你得把它放进垃圾桶，）"
+  },
+  {
+   "t": 239.0,
+   "end": 240.0,
+   "type": "dialogue",
+   "who": "P9",
+   "text": "[原声+画面] 切回P9中景，P9接着说：“and then take the...”（然后把……），话未说完视频于120.0秒截断。"
+  },
+  {
+   "t": 240.0,
+   "end": 241.2,
+   "type": "dialogue",
+   "who": "P9",
+   "text": "[原声+画面] 厨房内，中近景越过画面左侧P8的右肩拍向P9；右侧窗户透入强光。P9右手微抬、拇指竖起，面向P8平缓说道：“...trash out.”（……垃圾拿出去。），重音落在“out”。"
+  },
+  {
+   "t": 241.8,
+   "end": 243.0,
+   "type": "dialogue",
+   "who": "P9",
+   "text": "[原声+画面] P9视线略向下移后再看向P8，语速放慢、音量略降：“Do you understand?”（你明白吗？）"
+  },
+  {
+   "t": 243.1,
+   "end": 245.9,
+   "type": "dialogue",
+   "who": "P8",
+   "text": "[原声+画面] 切至P8中近景，面向画面右前方，背景冰箱贴有纸张与磁贴且处于虚焦。P8停顿片刻、眨眼后缓缓开口，带有口音：“Yes. I eat the fish.”（是的。我吃了鱼。）"
+  },
+  {
+   "t": 245.9,
+   "end": 247.3,
+   "type": "dialogue",
+   "who": "P9",
+   "text": "[原声+画面] 切回越过P8肩部拍向P9。P9双眼略微睁大，右手手指捏合抬起，提高音量喊道：“Motherfuck!”（操！）"
+  },
+  {
+   "t": 247.3,
+   "end": 248.5,
+   "type": "action",
+   "who": "P9",
+   "text": "[原声+画面] P9迅速向右转身走出画面右侧，可听见脚步声；P8向左转头望向P9离开的方向。"
+  },
+  {
+   "t": 248.5,
+   "end": 251.8,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[画面+原声] 切至客厅，室内光线较暗偏暖，后方门洞与传菜窗透出明亮的黄色厨房。中景跟拍P3在客厅内从右向左踱步，双手来回抛接一个绿色小球；后方厨房内P8从左向右走过。P3语速较快地说：“Do you know how awkward it is to not be able to describe your own company?”（你知道没法描述自己的公司有多尴尬吗？）"
+  },
+  {
+   "t": 251.8,
+   "end": 252.8,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[画面+原声] 切至客厅中全景：P3在画面左侧持绿球走动，P11坐在后方百叶窗前，P10背对镜头坐在右侧橙黄色沙发上，两人隔着放有棋盘的木质茶几相对而坐。P3继续说：“Like, I built Pied Piper...”（比如我做了Pied Piper……）"
+  },
+  {
+   "t": 252.8,
+   "end": 257.6,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切回中景跟拍P3在厨房传菜窗前来回踱步（棕色墙面贴有红底女厕样式人像标牌），边抛接绿球边做手势：“...and you can see it, but I can't really describe to you what it is, you know, even though I kind of know where I'm going.”（……你能看见它，但我没法真的向你描述它是什么，你知道的，尽管我大概知道我要去哪儿。）"
+  },
+  {
+   "t": 257.6,
+   "end": 262.3,
+   "type": "dialogue",
+   "who": "P11",
+   "text": "[原声+画面] 切至越过画面右侧前景P10肩部拍向P11的中近景，P11身后为百叶窗与亮着蓝色界面的电脑屏幕。P11低头看着棋盘，语气平淡地说：“You do realize we quit working on our apps to work for you, right? Shouldn't you more than...”（你确实意识到我们放弃做自己的应用来给你干活了，对吧？你不该不只是……）"
+  },
+  {
+   "t": 262.3,
+   "end": 264.6,
+   "type": "dialogue",
+   "who": "P11",
+   "text": "[原声+画面] P11抬头望向画面左上方（P3方向），双眉微抬，重音落在“kind of”：“...kind of know where you're going?”（……大概知道你要去哪儿吧？）"
+  },
+  {
+   "t": 264.6,
+   "end": 266.8,
+   "type": "dialogue",
+   "who": "P11",
+   "text": "[原声+画面] 切回P3在传菜窗前踱步并抛接绿球的中景，P11画外继续说：“Because that's basically what the CEO does.”（因为那基本上就是CEO干的事。）"
+  },
+  {
+   "t": 266.8,
+   "end": 269.6,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] P3停步转向P11，语速很快地回答：“I do.”（我知道。）随后垂眼抿嘴停顿；28.5秒切至P11抬头注视P3、嘴微张的镜头，P3画外压低声音补了一句：“Sort of.”（算是吧。）"
+  },
+  {
+   "t": 269.7,
+   "end": 272.5,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切至P10坐在橙黄色沙发上的中近景（左侧前景为虚焦的P11条纹衣袖），P10低头看着右手拿着的黄色带红斑圆状物体。P3画外说：“OK, it's like trying to tell someone how to get somewhere...”（好吧，这就像试着告诉别人怎么去某个地方……）"
+  },
+  {
+   "t": 272.5,
+   "end": 279.1,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切回P3站在传菜窗前的中景，双手交替拿球并比划，语速较快：“...even though you don't really know the exact address. Right? Like, how do you do that? Because you can't just say, 'Go to 415 Elm Street,' because you don't even know what that is. Right?”（……尽管你其实不知道确切地址。对吧？比如，你该怎么做？因为你不能直接说“去榆树街415号”，因为你甚至不知道那是什么。对吧？）"
+  },
+  {
+   "t": 279.1,
+   "end": 283.2,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] P3左手抬至左侧太阳穴附近，随后向前平伸再向右拐做指路手势：“So you have to say, you know, 'Go straight down that big road and take a right at the weird thing.'”（所以你只能说，你知道的，“沿着那条大路直走，在那个诡异的东西那儿右拐。”）"
+  },
+  {
+   "t": 283.2,
+   "end": 284.5,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切至P11抬头望向P3、头微侧、表情平静；P3画外继续说：“But you can't describe what the weird thing is...”（但你没法描述那个诡异的东西是什么……）"
+  },
+  {
+   "t": 284.5,
+   "end": 288.4,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切回P3中景，他双手举至头部两侧、食指向上指（左手握着绿球）：“...because you just know it as a weird thing, you know, in your head. You always have.”（……因为你只知道它是个诡异的东西，你知道的，在你脑子里。一直以来都是。）"
+  },
+  {
+   "t": 288.4,
+   "end": 291.1,
+   "type": "dialogue",
+   "who": "P10",
+   "text": "[原声+画面] 切至P10中近景，P10抬头望向画面右侧（P3方向），声音低平地说：“Is that weird thing in your head an aneurysm?”（你脑子里那个诡异的东西是动脉瘤吗？）"
+  },
+  {
+   "t": 291.1,
+   "end": 294.0,
+   "type": "dialogue",
+   "who": "P11",
+   "text": "[原声+画面] 切至客厅中全景，P3站在左侧，P11居中坐着，P10背对镜头坐在右侧。P11身体略向后靠，抬头对P3说：“Richard, I'm just gonna recap for a second, um...”（Richard，我稍微总结一下，嗯……）（对白确认P3被称为Richard）"
+  },
+  {
+   "t": 294.0,
+   "end": 297.8,
+   "type": "dialogue",
+   "who": "P11",
+   "text": "[原声+画面] 切至茶几另一侧的反打全景：P10在左、P11在右、P3居中站在传菜窗前。P3将绿球高抛接住后弯腰坐到左侧扶手椅上。P11继续说：“...you turned down ten million dollars to be able to develop something that you...”（……你拒绝了一千万美元，就为了开发一个你……）"
+  },
+  {
+   "t": 297.8,
+   "end": 299.8,
+   "type": "dialogue",
+   "who": "P11",
+   "text": "[原声+画面] 切至P10中近景，P10举起右手的黄色物体端详片刻后抬眼看向前方。P11画外继续说：“...as the head of the company...”（……作为公司负责人……）"
+  },
+  {
+   "t": 299.8,
+   "end": 302.6,
+   "type": "dialogue",
+   "who": "P11",
+   "text": "[原声+画面] 切至客厅中全景，P3已坐在左侧棕色扶手椅上，身体前倾、低头双手握着绿球。P11右手指向P3说：“...can't even describe to another human being?”（……甚至没法向另一个人类描述的东西？）"
+  },
+  {
+   "t": 303.1,
+   "end": 305.5,
+   "type": "dialogue",
+   "who": "P11",
+   "text": "[原声+画面] 短暂停顿后，P11右手掌心向上朝P3伸出，平缓地说：“I say this only to motivate you.”（我说这些只是为了激励你。）"
+  },
+  {
+   "t": 305.5,
+   "end": 306.8,
+   "type": "music",
+   "who": "P3",
+   "text": "[画面+原声] 切至P3坐姿中近景，P3抬头望向P11方向，嘴微张、眨眼，未说话。约65.7秒起，带鼓点节奏的轻快电子配乐响起。"
+  },
+  {
+   "t": 306.8,
+   "end": 313.8,
+   "type": "text",
+   "who": "",
+   "text": "[画面] 切至办公区走廊，镜头向右横移经过一间玻璃隔断办公室门口。门左侧墙面铭牌写有文字：“GARY IRVING / HUMAN RESOURCES / hooli”。办公室内，P13坐在办公桌后面对左侧电脑屏幕，P6背对镜头坐在白色椅子上。配乐在约73.5秒淡出。"
+  },
+  {
+   "t": 307.1,
+   "end": 313.8,
+   "type": "dialogue",
+   "who": "P13",
+   "text": "[原声+画面] P13一边看着屏幕操作鼠标一边以平稳语气对P6说：“OK, so I have been instructed to remove you from the list of employees assigned to the Nucleus project.”（好的，我接到指示，将你从分配到Nucleus项目的员工名单中移除。）"
+  },
+  {
+   "t": 313.8,
+   "end": 315.0,
+   "type": "text",
+   "who": "P6",
+   "text": "[画面] 切至P6坐姿中近景，身后为灰色文件柜，左侧柜面贴有两张橙黑配色海报，分别可见文字“PATIENCE REAPS THE GREATEST REWARDS”及部分被遮挡的“Those who wait are surpassed by those who hustle”。P6眨眼静听。"
+  },
+  {
+   "t": 315.0,
+   "end": 322.0,
+   "type": "dialogue",
+   "who": "P13",
+   "text": "[原声+画面] 切至P13办公桌中景：前景透明桌牌写有“GARY IRVING”（与门牌对应，位于P13桌前），旁侧深蓝黑色保温杯印有“hooli”，身后墙面挂有人群插画，左侧有阳光照入。P13看着屏幕继续说，随后转头看向P6：“You will no longer receive any Nucleus-related communications, uh, file reports, or attend any Nucleus meetings.”（你将不再收到任何与Nucleus相关的通讯、呃、提交报告，或参加任何Nucleus会议。）"
+  },
+  {
+   "t": 322.0,
+   "end": 323.3,
+   "type": "dialogue",
+   "who": "P13",
+   "text": "[原声+画面] P13停顿片刻，看着P6问：“Any questions?”（有什么问题吗？）"
+  },
+  {
+   "t": 323.3,
+   "end": 327.3,
+   "type": "dialogue",
+   "who": "P6",
+   "text": "[原声+画面] 切至P6中近景，他眨眼、视线略向下移再看回P13，轻声回答：“Uh, no. That's... that's pretty clear.”（呃，没有。这……这很清楚。）"
+  },
+  {
+   "t": 327.3,
+   "end": 328.8,
+   "type": "dialogue",
+   "who": "P13",
+   "text": "[原声+画面] 切至P13，他短暂微笑，手碰了一下桌面文件并转头看回电脑屏幕，说：“Great.”（很好。）"
+  },
+  {
+   "t": 328.8,
+   "end": 331.3,
+   "type": "dialogue",
+   "who": "P6",
+   "text": "[原声+画面] 切至P6，他看着P13问：“Am I being reassigned to something else?”（我会被重新分配到其他项目吗？）"
+  },
+  {
+   "t": 331.3,
+   "end": 335.6,
+   "type": "dialogue",
+   "who": "P13",
+   "text": "[原声+画面] 切至P13，他看着屏幕点击鼠标，语速缓慢地说，说到“No”时转头看向P6：“Not that I am aware of. At this time. No.”（据我所知没有。目前没有。不。）"
+  },
+  {
+   "t": 335.6,
+   "end": 340.8,
+   "type": "dialogue",
+   "who": "P6",
+   "text": "[原声+画面] 切至P6，他眉头皱起，右手略摊开，语速加快、音调升高：“Wait, so then am I being fired? Because I have a three-year contract and my stock options don't fully vest until after my three...”（等等，那我是被解雇了吗？因为我有三年合同，而且我的股票期权要到我三年之后才完全归属……）（后半句与P13打断重叠）"
+  },
+  {
+   "t": 340.5,
+   "end": 343.1,
+   "type": "dialogue",
+   "who": "P13",
+   "text": "[原声+画面] 切至P13，他迅速抬起双手掌心朝前做拦停手势，面带微笑大声打断P6：“Whoa, whoa, whoa, whoa, whoa. Nobody's being fired. OK?”（哇，哇，哇，哇，哇。没人被解雇。好吗？）"
+  },
+  {
+   "t": 343.1,
+   "end": 347.6,
+   "type": "dialogue",
+   "who": "P13",
+   "text": "[原声+画面] P13双手落回桌面后再次摊开，微笑点头说：“Look, a contract is a contract, you know. You've got a contract...”（听着，合同就是合同，你知道的。你有合同……）105.8秒切至P6微皱眉头倾听。"
+  },
+  {
+   "t": 347.6,
+   "end": 351.5,
+   "type": "dialogue",
+   "who": "P13",
+   "text": "[原声+画面] 切回P13，他双手反复比划，重音落在“contracts”：“...and I've got a contract. We all have contracts.”（……我也有合同。我们都有合同。）"
+  },
+  {
+   "t": 351.5,
+   "end": 355.4,
+   "type": "dialogue",
+   "who": "P13",
+   "text": "[原声+画面] P13身体略微前倾，双手在身前比划：“And-and-and here at Hooli, uh, contracts are honored.”（而、而、而且在Hooli这里，呃，合同是受到尊重的。）"
+  },
+  {
+   "t": 355.4,
+   "end": 357.7,
+   "type": "dialogue",
+   "who": "P13",
+   "text": "[原声+画面] 切至P6更近的近景，他双眉微锁注视前方；P13画外继续说：“Um... yours and mine...”（嗯……你的和我的……）"
+  },
+  {
+   "t": 357.7,
+   "end": 360.0,
+   "type": "dialogue",
+   "who": "P13",
+   "text": "[原声+画面] 切至P13近景，他看着P6说：“Everybody's. So...”（每个人的。所以……）"
+  },
+  {
+   "t": 360.0,
+   "end": 362.8,
+   "type": "dialogue",
+   "who": "P13",
+   "text": "[原声+画面] 室内办公室中近景，P13坐在办公桌后，身后白墙挂着一幅彩色人群画。P13直视前方说道：“Um... have I made that perfectly clear?”（呃……我说得够清楚了吗？），句尾音调上扬。"
+  },
+  {
+   "t": 363.0,
+   "end": 363.5,
+   "type": "shot",
+   "who": "P6",
+   "text": "[画面] 切至中景，P6坐在灰色金属文件柜前，左侧柜门贴有橙色标语牌，可见文字“PATIENCE REAPS THE GREATEST REWARDS”及部分被P6肩膀遮挡的“Those who... are surpassed... those who hur...”。"
+  },
+  {
+   "t": 363.0,
+   "end": 364.8,
+   "type": "dialogue",
+   "who": "P6",
+   "text": "[原声+画面] P6看着前方，声音平稳说道：“Yeah, no, that's clear.”（嗯，没有，清楚了。）"
+  },
+  {
+   "t": 365.8,
+   "end": 370.8,
+   "type": "dialogue",
+   "who": "P6",
+   "text": "[原声+画面] P6停顿约一秒后继续说：“But when I come into work tomorrow, what do I...”停顿约一秒后拉长尾音说：“...do?”（但我明天来上班的时候，我应该……做什么呢？）。"
+  },
+  {
+   "t": 371.0,
+   "end": 372.5,
+   "type": "shot",
+   "who": "P13",
+   "text": "[画面] 切至斜侧中景，P13坐在办公桌后，画面左侧有电脑显示器、印有“hooli”字样的深蓝色保温杯，前景桌面有透明桌牌，可见文字“GARY IRVING”。P13双手十指相抵放在桌上，先转头看向左侧显示器方向。"
+  },
+  {
+   "t": 372.5,
+   "end": 375.8,
+   "type": "dialogue",
+   "who": "P13",
+   "text": "[原声+画面] P13转头面向前方，语气平稳说道：“That is unclear.”停顿约一秒后补充：“At this time.”（这一点还不清楚。目前来说。）。"
+  },
+  {
+   "t": 376.0,
+   "end": 377.5,
+   "type": "expression",
+   "who": "P6",
+   "text": "[画面] 切回P6中景，P6保持坐姿直视前方，嘴微张，未说话。"
+  },
+  {
+   "t": 377.5,
+   "end": 380.5,
+   "type": "scene",
+   "who": "",
+   "text": "[画面+原声] 切至夜间室外全景，彩灯装饰的拱形舞台与棕榈树造型灯饰亮起，多名身穿古罗马风格长袍的人在高台上走动；节奏明快的电子舞曲响起并持续贯穿后续派对场景。"
+  },
+  {
+   "t": 380.5,
+   "end": 384.5,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切至室内派对大厅，蓝紫与暖黄灯光交错，远景DJ台旁立有三尊金色女性雕像柱，前景有白色雕像，身穿古罗马风格服装的宾客端着酒杯交谈；随后镜头向左横摇扫过人群。"
+  },
+  {
+   "t": 384.5,
+   "end": 387.4,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[画面+原声] 中景倒退跟拍，P10、P11、P9、P3四人并排向前走：P10穿黑色无袖上衣、左肩披黑布，P11穿白T恤披白布，P9在后方披米白色布，P3身裹白色床单式布料、左肩裸露；右侧立牌可见文字“ORACLE OF DELPHI”。P3边走边低声说：“Shoulda worn more than my underwear and a bed sheet.”（真不该只穿内裤和裹着床单就来。）"
+  },
+  {
+   "t": 387.5,
+   "end": 389.5,
+   "type": "dialogue",
+   "who": "P10",
+   "text": "[原声+画面] 切至侧面近景，P10转头看向P3，P11也转头看P3。P10开口道：“Underwear? Pussy.”（内裤？娘炮。）"
+  },
+  {
+   "t": 389.6,
+   "end": 394.3,
+   "type": "dialogue",
+   "who": "P9",
+   "text": "[原声+画面] 切回正面中景，P9说道：“Yeah, I'm with him. This is the type of evening that requires free-balling.”（没错，我同意他。这种夜晚就该不穿内裤放风。）说话期间P10向左转身走出画面，P3短暂抱臂后垂下双手，转头看向右侧。"
+  },
+  {
+   "t": 395.0,
+   "end": 398.8,
+   "type": "dialogue",
+   "who": "P11",
+   "text": "[原声+画面] 两名穿浅色古罗马风格服饰的女性从左侧经过，P11视线随之左移，发出“Oh...”声后说道：“I'm gonna take my underwear off too.”（我也要把内裤脱掉。），随即向左走开，留P3独自站在原地。"
+  },
+  {
+   "t": 399.0,
+   "end": 401.0,
+   "type": "dialogue",
+   "who": "P14",
+   "text": "[原声+画面] 切至中景，P14从一尊白色络腮胡男性雕像旁走来，右手持高脚酒杯，左手拿小物件，面向镜头方向提高音量喊道：“Richard! Hey, you made it!”（理查德！嘿，你来了！），确认P3被称为Richard。"
+  },
+  {
+   "t": 401.0,
+   "end": 403.5,
+   "type": "dialogue",
+   "who": "P14",
+   "text": "[原声+画面] 切至P3中景，P3双手交叠在身前，嘴角上扬微笑，P14走入画面右前景，开口道：“So...”P3轻声应了一声“Mm-hmm.”。"
+  },
+  {
+   "t": 403.5,
+   "end": 408.8,
+   "type": "dialogue",
+   "who": "P14",
+   "text": "[原声+画面] 切至过P3左肩的镜头对准P14，P14说道：“Peter met with LaFlamme today and signed the paperwork, which means Pied Piper is officially launched.”（彼得今天见了拉弗兰梅并签了文件，这意味着“魔笛手”正式启动了。）"
+  },
+  {
+   "t": 409.0,
+   "end": 412.8,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切至过P14右肩的镜头对准P3，P3先短暂低头再看向P14，问道：“Uh, why didn't you tell me about all the other compression plays Peter was seeding?”（呃，为什么你没告诉我彼得还在投资其他所有压缩软件项目？）"
+  },
+  {
+   "t": 413.0,
+   "end": 416.8,
+   "type": "dialogue",
+   "who": "P14",
+   "text": "[原声+画面] 切至过P3肩的P14近景，P14眨眼停顿片刻后说：“What? No... Because it's nothing you need to worry about.”（什么？没有……因为那些根本不需要你操心。）"
+  },
+  {
+   "t": 417.0,
+   "end": 419.8,
+   "type": "dialogue",
+   "who": "P14",
+   "text": "[原声+画面] 切至过P14肩的P3近景，P14画外继续说道：“Because none of those other companies have your vision.”（因为其他那些公司都没有你的眼界。）P3低头用双手拉了拉胸前白布边缘。"
+  },
+  {
+   "t": 420.0,
+   "end": 421.5,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] P3抬头看向P14，声音略带迟疑地问：“Uh, my... my vision?”（呃，我的……我的眼界？）"
+  },
+  {
+   "t": 421.5,
+   "end": 425.8,
+   "type": "dialogue",
+   "who": "P14",
+   "text": "[原声+画面] 切至P14中近景，P14说道：“Exactly. Speaking of which, Peter really wants you to come in on Friday to chat about big picture stuff.”（没错。说到这个，彼得非常希望你周五过来聊聊大局方向的事。）"
+  },
+  {
+   "t": 425.8,
+   "end": 427.5,
+   "type": "dialogue",
+   "who": "P14",
+   "text": "[原声+画面] 切至P3中近景，P14画外补充道：“You know, lay out your vision in broad strokes.”（你知道的，大致勾勒一下你的愿景。）"
+  },
+  {
+   "t": 427.6,
+   "end": 433.5,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] P3低头又抬头，语速略急地说道：“Broad strokes... for the vision of the... Well, uh, Pied Piper is a compression and we all know that. So we don't need to...”（大致勾勒……关于愿景的……嗯，呃，“魔笛手”是个压缩软件，我们都知道。所以我们不需要……）"
+  },
+  {
+   "t": 433.5,
+   "end": 437.0,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切至P14近景，她嘴唇微抿看着P3。P3画外继续说：“...talk about that, but I could because I'm the CEO.”（……谈那个，但我也可以谈，因为我是CEO。）"
+  },
+  {
+   "t": 437.2,
+   "end": 441.5,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切回P3近景，P3抬起左手、拇指与其余手指捏合做手势，断续说道：“Pied Piper takes the data... and... smaller.”（“魔笛手”把数据……然后……变小。）"
+  },
+  {
+   "t": 441.5,
+   "end": 443.5,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切至P14近景，她嘴微张、双眉轻蹙。P3画外继续说：“To smaller form. And also...”（变成更小的形式。而且还有……）"
+  },
+  {
+   "t": 443.5,
+   "end": 448.5,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切回P3近景，P3闭眼片刻后继续说道：“...there's more. It compresses the data overall...”（……还有更多。它把所有数据整体压缩……）"
+  },
+  {
+   "t": 448.5,
+   "end": 451.5,
+   "type": "dialogue",
+   "who": "P14",
+   "text": "[原声+画面] 切至P14，她视线转向右侧，此时P15从她身后走过；P14转身迈向P15，边走边对P3说：“Excuse me. See you Friday.”随即朝P15方向喊道：“Hi, Tom!”（失陪一下。周五见。嗨，汤姆！）。"
+  },
+  {
+   "t": 451.5,
+   "end": 455.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[原声+画面] 切至P3独自站立，随后拉远为中景，一名手持圆盾的宾客从前景走过并撞到P3，P3身体微倾发出一声“Ohhh...”。"
+  },
+  {
+   "t": 455.0,
+   "end": 459.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 镜头向右横摇，掠过前景白色雕像与多名手持酒杯的派对宾客。"
+  },
+  {
+   "t": 459.0,
+   "end": 461.2,
+   "type": "dialogue",
+   "who": "P11",
+   "text": "[原声+画面] 切至近景，P3仰头大口喝下高脚杯中的深红色饮品，画面左侧的P11看着他说道：“Richard, pace yourself, buddy.”（理查德，慢点喝，伙计。）"
+  },
+  {
+   "t": 462.0,
+   "end": 465.8,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] P3放下酒杯，皱眉咧嘴后转向P11说道：“You know... I wish this was Roman times. You know?”（你知道吗……我真希望现在是罗马时代。你知道吗？）"
+  },
+  {
+   "t": 466.0,
+   "end": 467.8,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切至中景，P10（左，手持酒杯）与P11（中，手持酒杯）并排站立，P3背影在右前景。P3继续说道：“Life was simpler back then.”（那时候生活简单多了。）"
+  },
+  {
+   "t": 468.0,
+   "end": 470.2,
+   "type": "dialogue",
+   "who": "P11",
+   "text": "[原声+画面] P11看着P3平淡回道：“Simpler for you, I would have been a slave.”（对你来说更简单，我那时候就只能当奴隶了。）"
+  },
+  {
+   "t": 470.5,
+   "end": 471.8,
+   "type": "dialogue",
+   "who": "P10",
+   "text": "[原声+画面] P10放下酒杯，转头看向P11说道：“There's still time.”（现在还来得及。）P11随即转头看向P10。"
+  },
+  {
+   "t": 472.0,
+   "end": 473.5,
+   "type": "gaze",
+   "who": "P3",
+   "text": "[画面] 切至P3近景，P3低头看着手中的酒杯，P11在左侧。"
+  },
+  {
+   "t": 473.5,
+   "end": 476.5,
+   "type": "dialogue",
+   "who": "P16",
+   "text": "[原声+画面] 切至中景，P16从左侧走到P3面前，P17跟在P16身后。P16笑着对P3说：“Cool costume. Where'd you get it?”（很酷的装扮。你在哪弄的？）"
+  },
+  {
+   "t": 476.5,
+   "end": 480.0,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切至四人同框中景（从左到右依次为P16、P10、P11、P3），P10与P11注视着P16和P3；P3张嘴迟疑片刻发出“Um...”声（参考字幕末尾“我床上 / my bed”在本段120秒结束前尚未说出）。"
+  },
+  {
+   "t": 480.0,
+   "end": 481.1,
+   "type": "scene",
+   "who": "",
+   "text": "[画面] 室内派对现场，暖色与蓝紫色灯光交错。中景，左起P16（背侧朝镜）、P10、P11、P3站成半圈，P3、P10、P11均手持装有红棕色液体的高脚杯。"
+  },
+  {
+   "t": 480.0,
+   "end": 481.1,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] P3开口说：「Uh, my bed.」（呃，我床上。）背景有持续的电子派对音乐和人群嘈杂声。"
+  },
+  {
+   "t": 480.8,
+   "end": 481.5,
+   "type": "action",
+   "who": "",
+   "text": "[画面] 一名背对镜头的深色身影从画面右前方走过，短暂遮挡中央人物。"
+  },
+  {
+   "t": 481.4,
+   "end": 482.6,
+   "type": "dialogue",
+   "who": "P16",
+   "text": "[原声+画面] P16（画外起声）笑着说：「You're funny!」（你真逗！）切镜至P3过肩中近景（P16后脑在左前景），P3嘴微张看向P16，低声回了一句：「Oh.」（哦。）"
+  },
+  {
+   "t": 482.8,
+   "end": 483.6,
+   "type": "expression",
+   "who": "P11",
+   "text": "[画面] 切镜至P11过肩中近景，P11嘴角微扬看向左侧P16方向；画外有女性笑声。"
+  },
+  {
+   "t": 483.8,
+   "end": 485.5,
+   "type": "dialogue",
+   "who": "P16",
+   "text": "[原声+画面] 切镜至P16过肩中近景（P3右肩在右前景），P16抬起右手轻拍一下P3胸前，微笑着说：「I'm Brooke, and this is my friend Anastasia.」（我叫布鲁克，这是我朋友阿纳斯塔西娅。）说到后半句时P16转头看向右侧。由此确认P16自称Brooke，其介绍身旁的P17为Anastasia。"
+  },
+  {
+   "t": 485.6,
+   "end": 487.1,
+   "type": "dialogue",
+   "who": "P17",
+   "text": "[原声+画面] 切镜至P17中近景，P17露齿微笑看向右方，说：「Hi.」（你好。）"
+  },
+  {
+   "t": 487.1,
+   "end": 488.6,
+   "type": "silence",
+   "who": "",
+   "text": "[画面] 切镜回四人中景（左起P16、P10、P11、P3），背景音乐持续，约一秒半无人说话，P10、P11、P3均看向左侧。"
+  },
+  {
+   "t": 488.6,
+   "end": 490.6,
+   "type": "dialogue",
+   "who": "P11",
+   "text": "[原声+画面] 切镜至P11中近景，P11看向左侧微笑着说：「Hi. What's up, guys?」（你好。你们好吗？）"
+  },
+  {
+   "t": 490.6,
+   "end": 491.7,
+   "type": "expression",
+   "who": "P16",
+   "text": "[画面] 切镜至P16与P17两人中近景，两人看向右方，P16微笑，P17露齿大笑。"
+  },
+  {
+   "t": 491.7,
+   "end": 494.5,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切镜至P3中近景（P16头部在左前景），P3略微皱眉、眨眼，语带结巴地说：「Uh, so-so-so, how do you know Peter Gregory?」（呃，所以……你们是怎么认识彼得·格里高利的？）"
+  },
+  {
+   "t": 494.5,
+   "end": 495.9,
+   "type": "dialogue",
+   "who": "P16",
+   "text": "[原声+画面] 切镜至P16与P17两人中近景，P16看向右方回答：「Oh, through work.」（哦，因为工作的关系。）画外有男性低声应和：「Mm-hmm.」（嗯哼。）"
+  },
+  {
+   "t": 496.5,
+   "end": 498.0,
+   "type": "dialogue",
+   "who": "P17",
+   "text": "[原声+画面] P17笑着接话：「We're actresses.」（我们是演员。）背景中一名戴眼镜、穿红色单肩服饰的男性从右向左走过。"
+  },
+  {
+   "t": 498.0,
+   "end": 501.8,
+   "type": "dialogue",
+   "who": "P11",
+   "text": "[原声+画面] 切镜至五人中景（左起P17、P16、P10、P11、P3）。P3轻笑说：「Cool.」（真酷。）紧接着P11笑着问：「Uh, what-what type of actressing you work?」（呃，你们做哪一种演员工作？）"
+  },
+  {
+   "t": 501.8,
+   "end": 503.3,
+   "type": "dialogue",
+   "who": "P16",
+   "text": "[原声+画面] 切镜至P16中近景，P16微笑着说：「Oh, we're working right now.」（哦，我们现在就在工作。）"
+  },
+  {
+   "t": 503.3,
+   "end": 505.5,
+   "type": "dialogue",
+   "who": "P16",
+   "text": "[原声+画面] 切镜至P11中近景，P11眨眼，嘴角笑容收起，视线保持朝左。画外P16继续说：「Our startup sources actors to parties to liven things up...」（我们公司为派对提供演员来活跃气氛……）"
+  },
+  {
+   "t": 505.5,
+   "end": 509.8,
+   "type": "dialogue",
+   "who": "P16",
+   "text": "[原声+画面] 切镜回P16中近景，P16保持微笑继续说：「...and get into conversations with guests and be interested in them.」（……主动跟来宾搭讪，并对他们表示好感。）"
+  },
+  {
+   "t": 509.8,
+   "end": 511.5,
+   "type": "expression",
+   "who": "P11",
+   "text": "[画面] 切镜至P11中近景，P11嘴微张，沉默约一秒半看着左侧。"
+  },
+  {
+   "t": 511.5,
+   "end": 514.4,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切镜至P16中近景，P16露齿微笑；随后切镜至P10中近景（P17侧脸在左前景），P10举起高脚杯喝了一口。期间画外P3拉长声音说：「Oh. Neat.」（哦。真不赖。）"
+  },
+  {
+   "t": 514.4,
+   "end": 515.9,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切镜至P3中近景，P3皱眉眨眼问：「So, uh, who else is paid to be here?」（那呃，这里还有谁是拿钱来这儿的？）"
+  },
+  {
+   "t": 515.9,
+   "end": 519.5,
+   "type": "dialogue",
+   "who": "P16",
+   "text": "[原声+画面] 先切至P11中近景（P11看向左侧），再切至P16中近景（P17在右后方）。P16微笑着回答：「Pretty much anyone that's over a seven is with us...」（基本上任何长相七分以上的都是我们的人……）"
+  },
+  {
+   "t": 519.5,
+   "end": 521.8,
+   "type": "dialogue",
+   "who": "P16",
+   "text": "[原声+画面] 切镜至P3中近景，P3视线略微下移看向手中酒杯，嘴微张低声说「Oh.」（哦。）同时画外P16继续说：「...and anyone that's under a three is a guest.」（……三分以下的都是来宾。）"
+  },
+  {
+   "t": 521.8,
+   "end": 524.6,
+   "type": "dialogue",
+   "who": "P16",
+   "text": "[原声+画面] 切镜至四人中景（P16、P10、P11、P3），随后切至五人侧后方中景，P10转身向右后方走开离开人群。P16说：「It's a really fun job. Plus, um...」（这工作很有意思。而且，嗯……）"
+  },
+  {
+   "t": 524.6,
+   "end": 526.5,
+   "type": "dialogue",
+   "who": "P16",
+   "text": "[原声+画面] 切镜至P16中近景（P11、P3在其身后），P16抬起右手向右上方挥手，微笑着说：「I get to work with my boyfriend.」（我能跟我男朋友一块儿工作。）"
+  },
+  {
+   "t": 526.5,
+   "end": 528.8,
+   "type": "action",
+   "who": "P18",
+   "text": "[画面] 切镜至人群中一名深色短发、戴金色月桂叶头饰、穿深色无袖古罗马盔甲风格服饰的男性（P18），P18站在一名穿红头巾女性身旁，微笑着朝镜头方向抬起右手挥了挥。"
+  },
+  {
+   "t": 528.8,
+   "end": 530.2,
+   "type": "sound",
+   "who": "P3",
+   "text": "[原声+画面] 切镜至P3中近景，P16从左前景转身离开，P3低头举杯喝了一口。同时画外响起麦克风啸叫声、节奏更强的鼓点音乐以及人群欢呼声。"
+  },
+  {
+   "t": 530.2,
+   "end": 532.0,
+   "type": "dialogue",
+   "who": "P19",
+   "text": "[原声+画面] 切镜至舞台远景，蓝色幕布前立着三尊金色人像柱，一名DJ站在左侧带笔记本电脑的台后，一名光头、戴墨镜、穿黑色西装礼服配黑色领结的男性（P19）站在台前手持无线麦克风，高声喊道：「Yo, yo, party people, y'all ready to get crazy?」（哟，哟，派对的朋友们，你们准备好狂欢了吗？）台下人群欢呼。"
+  },
+  {
+   "t": 532.0,
+   "end": 534.8,
+   "type": "dialogue",
+   "who": "P11",
+   "text": "[原声+画面] 切镜至P10、P11、P3三人并排中景，三人均看向左前方舞台方向，P3正在喝酒。P11转头问P10：「Is that Flo Rida?」（那是佛罗·里达吗？）P10目光未移，面无表情地回答：「No idea.」（不清楚。）前景有一名宾客走过。"
+  },
+  {
+   "t": 534.8,
+   "end": 537.8,
+   "type": "dialogue",
+   "who": "P19",
+   "text": "[原声+画面] 切镜至舞台P19中近景，P19一手持麦、一手配合节奏挥舞，喊道：「Y'all ready to take this party to a whole 'nother level?」（你们准备好把这场派对推向新高度了吗？）"
+  },
+  {
+   "t": 537.8,
+   "end": 538.8,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切镜至P10、P11、P3三人中景，前景有宾客举手欢呼，三人站立不动，P3继续喝酒。"
+  },
+  {
+   "t": 538.8,
+   "end": 543.0,
+   "type": "dialogue",
+   "who": "P19",
+   "text": "[原声+画面] 切镜回舞台P19中近景，P19边做手势边喊道：「It's time to meet the original OG Gangster, cash money mobster.」（现在是时候见见元老级黑帮老大、吸金大亨。）"
+  },
+  {
+   "t": 543.0,
+   "end": 545.2,
+   "type": "dialogue",
+   "who": "P19",
+   "text": "[原声+画面] 切镜至P10、P11、P3中景（周围人群举手欢呼），P11与P3对视一眼并露齿微笑，P10表情不变。画外P19喊道：「Y'all put your hands together for my brother!」（大家热烈鼓掌欢迎我的兄弟！）"
+  },
+  {
+   "t": 545.2,
+   "end": 550.8,
+   "type": "dialogue",
+   "who": "P19",
+   "text": "[原声+画面] 切镜回舞台P19中近景，P19挥动右手高声喊道：「The illest, the chillest, Emperor of Rome, Big Pete Gregory!」（最厉害的、最酷的、罗马皇帝，大彼得·格里高利！）音乐鼓点加强，人群欢呼声大作。"
+  },
+  {
+   "t": 550.8,
+   "end": 557.8,
+   "type": "action",
+   "who": "P20",
+   "text": "[画面] 切镜至人群上方，随后切至舞台方向全景。一顶金色装饰的红色轿椅被数名头戴黑红羽饰古罗马头盔、赤裸上身的男性抬着在人群中前行并抬至舞台边。轿椅上坐着一名棕色短发、戴金色月桂叶头饰、穿白色长袍外搭金色胸甲与紫色披风的男性（P20），双手横握一把带剑鞘的道具剑放在腿上，面无表情。由此对应P19此前介绍的Big Pete Gregory。台下人群举手鼓掌欢呼。"
+  },
+  {
+   "t": 557.8,
+   "end": 560.2,
+   "type": "dialogue",
+   "who": "P10",
+   "text": "[原声+画面] 切镜至P10与P11中近景，两人看着舞台方向。P10嘴微张，平静地问：「He is the illest and the chillest?」（他是最厉害、最酷的？）"
+  },
+  {
+   "t": 560.2,
+   "end": 565.4,
+   "type": "action",
+   "who": "P20",
+   "text": "[画面] 切镜回舞台全景，抬轿人将轿椅放下，P20在轿椅上起身；随后切至低角度中景，两名头戴羽饰头盔、赤裸上身的抬轿男性伸手扶住P20的双臂，搀扶P20走下轿椅。"
+  },
+  {
+   "t": 565.4,
+   "end": 568.0,
+   "type": "dialogue",
+   "who": "P19",
+   "text": "[原声+画面] 切镜回舞台全景，P19举起右手指向P20，喊道：「Big Pete Gregory!」（大彼得·格里高利！）随后两名抬轿人将轿椅抬离舞台。"
+  },
+  {
+   "t": 568.0,
+   "end": 573.0,
+   "type": "action",
+   "who": "P20",
+   "text": "[原声+画面] P19走上前与P20握手，并将手持麦克风递给P20，随后退到舞台右侧。一名抬轿人接过P20手中的道具剑离开。P20走到舞台中央面向台下，人群欢呼与掌声逐渐减弱，背景音乐停止。"
+  },
+  {
+   "t": 573.0,
+   "end": 576.8,
+   "type": "dialogue",
+   "who": "P20",
+   "text": "[原声+画面] 切镜至P20中近景（蓝幕与金色人像柱在身后），P20右手握麦，抿嘴略作停顿，台下声音平息。随后P20举起麦克风，语速缓慢、语调平直地说：「Thank you, Florida.」（谢谢，佛罗里达。）"
+  },
+  {
+   "t": 576.8,
+   "end": 583.5,
+   "type": "dialogue",
+   "who": "P20",
+   "text": "[原声+画面] 切镜至舞台全景（台下观众背影在前景），P19站在舞台右侧。P20缓慢说道：「Welcome to the Peter Gregory Foundation's Fourth Annual Orgy of Caring.」（欢迎来到彼得·格里高利基金会第四届年度慈善狂欢派对。）话音落时台下有一名男性喊了一声「All right!」（好耶！）"
+  },
+  {
+   "t": 583.5,
+   "end": 587.5,
+   "type": "dialogue",
+   "who": "P20",
+   "text": "[原声+画面] 切镜至P20中近景，P20停顿后平直地说：「The first three were... fine.」（前三次都……还不错。）话音落后，台下响起几声零星的掌声和一声尖细的欢呼「Woo!」。"
+  },
+  {
+   "t": 587.5,
+   "end": 591.8,
+   "type": "dialogue",
+   "who": "P20",
+   "text": "[原声+画面] 切镜回舞台全景，P20站立不动，缓慢地说：「I hope... that you enjoy the party.」（我希望……你们享受这场派对。）"
+  },
+  {
+   "t": 591.8,
+   "end": 599.5,
+   "type": "dialogue",
+   "who": "P20",
+   "text": "[原声+画面] 切镜回P20中近景，P20继续以缓慢、断续的语调说：「There is... a second bar in back... where the line is much shorter.」（后面……还有第二个吧台……那里的队短得多。）"
+  },
+  {
+   "t": 599.5,
+   "end": 600.0,
+   "type": "dialogue",
+   "who": "P20",
+   "text": "[原声+画面] P20接着说：「Thank you...」（谢谢……）视频在120.0秒结束，后半句未出现。"
+  },
+  {
+   "t": 600.0,
+   "end": 601.5,
+   "type": "dialogue",
+   "who": "P20",
+   "text": "[原声+画面] 舞台中近景，蓝色幕布与两尊金色人像柱前，P20手持无线麦克风面向右前方说：“Thank you. I'm finished now.”（谢谢，我说完了。），说完放下麦克风转身向右走去。"
+  },
+  {
+   "t": 601.2,
+   "end": 602.8,
+   "type": "action",
+   "who": "P19",
+   "text": "[原声+画面] 画外响起掌声与欢呼声。P19从右侧幕后走上舞台，走向中央；P20从右侧走出画面。"
+  },
+  {
+   "t": 602.8,
+   "end": 605.2,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切至台下中景，背景为其他宾客与暖色、蓝紫色灯光。P10（左）、P11（中）、P3（右）并排站立，三人均手持高脚杯。"
+  },
+  {
+   "t": 603.1,
+   "end": 604.5,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] P3转头面向P11说：“That was very abrupt.”（结束得也太生硬了吧。），说完转回面向舞台方向并抿起嘴唇；P11面带微笑点头，P10面朝前方未说话。"
+  },
+  {
+   "t": 605.2,
+   "end": 612.8,
+   "type": "scene",
+   "who": "P19",
+   "text": "[原声+画面] 切至舞台，重低音鼓点与说唱伴奏音乐响起，镜头由近景拉至全景。P19在舞台中央手持麦克风说唱（可辨歌词含“Yeah, I'm a new man, baby... blueprint, baby”），四名穿金色短裙、戴黑色长手套的女性伴舞与右侧一名穿黑色无袖服饰的女性随节奏舞动，左侧台后有一名DJ操作设备。前景为黑色剪影状观众，多人举手摇摆，舞台上方蓝、红、橙色灯光闪烁。"
+  },
+  {
+   "t": 613.0,
+   "end": 615.0,
+   "type": "dialogue",
+   "who": "P11",
+   "text": "[原声+画面] 切回台下三人中景。P11面向舞台说：“So this is a rap concert?”（所以这是个说唱音乐会？），P10面朝前方答：“Yep.”（没错。）同时P3举起高脚杯喝了一口，随后放下酒杯低头看了一眼。"
+  },
+  {
+   "t": 615.6,
+   "end": 620.3,
+   "type": "shot",
+   "who": "P19",
+   "text": "[原声+画面] 切回舞台全景，说唱音乐持续，P19继续演唱，伴舞在舞台中央围拢舞动，台下观众举手随节奏摇摆。"
+  },
+  {
+   "t": 620.3,
+   "end": 622.0,
+   "type": "dialogue",
+   "who": "P11",
+   "text": "[原声+画面] 切回台下三人中景，P11抬起右手指向舞台方向，睁大眼睛提高音量说：“Holy shit, look at Erlich!”（我靠，快看埃利希！）P10与P3随他所指望向舞台方向。"
+  },
+  {
+   "t": 622.0,
+   "end": 623.4,
+   "type": "action",
+   "who": "P21",
+   "text": "[画面] 切至舞台近景，P21站在P22身旁，双手握拳在胸前快速摆动跳舞，P22在一旁随节奏扭动。结合前一句P11对白“look at Erlich”与紧接切镜，确认对应：P21—Erlich（埃利希）。"
+  },
+  {
+   "t": 623.4,
+   "end": 625.1,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切至P3近景，P3望向舞台方向说：“How the fuck did he get up there?”（他特么是怎么跑上去的？）"
+  },
+  {
+   "t": 625.1,
+   "end": 627.7,
+   "type": "action",
+   "who": "P21",
+   "text": "[画面] 切回舞台近景，P21在P22身后继续大幅度摆臂、扭腰跳舞，P22在立式麦克风前高举双臂摇摆并大笑，P19站在画面左侧边缘。"
+  },
+  {
+   "t": 627.7,
+   "end": 629.8,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切至P3近景，P3抬起左手指向舞台方向，张嘴说：“Man, see, that's what I wish I had.”（看看人家，那才是我想要的。）"
+  },
+  {
+   "t": 629.8,
+   "end": 631.6,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切至三人中景，P3转向P11与P10，右手在胸前比划着说：“It's like I don't have any, um...”（我觉得自己没……），P11与P10面朝P3听着。"
+  },
+  {
+   "t": 631.6,
+   "end": 634.9,
+   "type": "dialogue",
+   "who": "P11",
+   "text": "[原声+画面] 切至P11与P3双人近景。P11插话答：“Game.”（没戏。）P3立刻抬手指向P11，提高音量说：“Game, yes! That's it.”（没戏，就是这个！）"
+  },
+  {
+   "t": 634.9,
+   "end": 644.5,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 镜头在三人中景与P3近景间切换，P3边比划边说：“You know, I always knew I was missing something, and then someone explained to me the concept of game, I remember very distinctly thinking, 'That's what I don't have. Game.'”（我总觉得自己缺点什么东西，后来有人告诉我有戏是什么意思，我当时就真切地意识到，“我就是没有戏。”）说完P3仰头喝了一大口酒，P11看着P3，P10在一旁也举杯喝了一口。"
+  },
+  {
+   "t": 645.5,
+   "end": 649.6,
+   "type": "action",
+   "who": "P23",
+   "text": "[原声+画面] P23端着放有多个酒杯的托盘从画面右侧前景走过。经过P3身前时，P3向前凑近并抬手，两人险些相撞，P3低头小声说：“Sorry.”（不好意思。）P23未停留，径直向左侧走出画面。"
+  },
+  {
+   "t": 649.6,
+   "end": 652.0,
+   "type": "action",
+   "who": "P21",
+   "text": "[原声+画面] 切回舞台近景，音乐持续，P21在P22身后高举双臂左右晃动跳舞，P22在麦克风前随节奏舞动。"
+  },
+  {
+   "t": 652.0,
+   "end": 654.8,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] 切回P3近景，P3仰头将高脚杯里的酒一饮而尽，背景虚化处P10站在左后方。"
+  },
+  {
+   "t": 654.8,
+   "end": 656.8,
+   "type": "text",
+   "who": "",
+   "text": "[原声+画面] 场景切换，音乐戛然而止，转为安静室内环境，随后响起手机铃声与震动声。画面为平放在浅蓝色床单上的黑色智能手机特写，屏幕显示来电界面，可读文字为“Unknown Caller”（未知来电），下方有红色“Decline”与绿色“Answer”按钮。"
+  },
+  {
+   "t": 656.8,
+   "end": 660.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[原声+画面] 切至俯拍近景，P3侧躺在灰色枕头上，身上盖着黄色毛毯，手机在左侧枕边持续响铃震动。P3皱眉发出一声低沉哼声，右手抬起揉了揉脸。"
+  },
+  {
+   "t": 660.0,
+   "end": 662.6,
+   "type": "scene",
+   "who": "P3",
+   "text": "[画面] 切至卧室全景，白天自然光从右侧照入。P3躺在带书桌的高架床上铺，掀开黄色毛毯翻身，露出仍裹在身上的白色床单式布料；下方书桌摆放杂物，右侧衣柜门半开。"
+  },
+  {
+   "t": 662.6,
+   "end": 666.8,
+   "type": "action",
+   "who": "P3",
+   "text": "[原声+画面] 切回俯拍近景，P3仰面躺着发出长叹声，右手伸向左侧抓起手机，用左手手指滑动屏幕接听并将手机贴到左耳边。"
+  },
+  {
+   "t": 666.8,
+   "end": 668.0,
+   "type": "scene",
+   "who": "P24",
+   "text": "[原声+画面] 切至一间光线明亮的办公室全景，背景为落地窗与三把立在架子上的吉他/贝斯，右侧有一尊金色半身人体模型。P24仰靠在黑色办公椅上，双脚搭在桌上，右手握着黑色座机听筒贴在耳边。画外传出P3微弱的声音：“Hello?”（喂？）"
+  },
+  {
+   "t": 668.0,
+   "end": 675.5,
+   "type": "dialogue",
+   "who": "P24",
+   "text": "[原声+画面] P24语速较快、语调轻快地说：“What's up, Richie Rich? Great seeing you last night, buddy. Just wanted to let you know I had my associate draft up everything like we talked about and it is all good.”（你好吗，土豪理奇？真高兴昨晚见到你了。我就是想通知你，我已经让同事按我们说的起草好文件了，一切都没问题。）"
+  },
+  {
+   "t": 675.5,
+   "end": 683.8,
+   "type": "dialogue",
+   "who": "P24",
+   "text": "[原声+画面] 切至P24中近景，P24坐直身体，左手在桌上笔记本电脑与电话机旁比划敲击，继续说：“Just emailed you the board consent which appoints your new board member, so just print it, sign it, get it to Gregory to sign and it is donezo.”（我刚把董事会决议发给你，包括对新董事会成员的任命，打印出来签好字，再让格里高利签字就搞掂了。）对白中出现名字“Gregory”（格里高利），未在画面中出现。"
+  },
+  {
+   "t": 683.8,
+   "end": 686.5,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切回卧室上铺P3近景，P3侧躺着握手机贴在耳边，皱起眉头，声音沙哑停顿着说：“Uh, new—new board member? What?”（呃，什么新董事会成员？）"
+  },
+  {
+   "t": 686.5,
+   "end": 688.5,
+   "type": "dialogue",
+   "who": "P24",
+   "text": "[原声+画面] 切回办公室P24中近景，P24说：“It's in the PDF, you'll see.”（都在PDF文件里，自己看。），同时抬头看向画面左侧并挥手。"
+  },
+  {
+   "t": 688.5,
+   "end": 691.2,
+   "type": "dialogue",
+   "who": "P24",
+   "text": "[原声+画面] 切至办公室全景，前景左侧出现P25走进门内。P24站起身，一边解开裤腰皮带扣一边对着电话说：“All right, homey, I gotta go. My enema guy is here.”（小家伙，我得挂了，给我灌肠的来了。）"
+  },
+  {
+   "t": 691.2,
+   "end": 693.8,
+   "type": "dialogue",
+   "who": "P24",
+   "text": "[原声+画面] 切回卧室上铺仰拍中景，P3听着电话，画外听筒传来P24的声音：“Gary! Namaste!”（加里！欢迎！），随后通话结束。结合前一句与P25入室，确认对应：P25—Gary（加里）。"
+  },
+  {
+   "t": 693.8,
+   "end": 696.0,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] P3撑起身子半坐起来，双手拿着手机点按屏幕查看。"
+  },
+  {
+   "t": 696.0,
+   "end": 699.8,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切至P3近景，P3低头盯着手机屏幕，低声念道：“Pied Piper Incorporated amended board of directors...”（魔笛手公司变更了董事会成员……）"
+  },
+  {
+   "t": 699.8,
+   "end": 702.0,
+   "type": "text",
+   "who": "P3",
+   "text": "[原声+画面] 切至过肩特写，P3双手拿着黑色手机，屏幕上显示文档内容，可读文字为：“Pied Piper Inc. amended board of directors: Richard Hendricks, Peter Gregory, Erlich Bachman”。画外P3念出：“Richard Hendricks, Peter Gregory...”（理查德·亨德里克斯，彼得·格里高利……）"
+  },
+  {
+   "t": 702.0,
+   "end": 707.0,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 切回P3近景，P3读出：“Erlich Bachman?”（埃利希·巴赫曼？），语调上扬并停顿约一秒，随后慢慢抬头望向前方，嘴唇微张，低声说：“Oh, my God.”（我的天啊。）"
+  },
+  {
+   "t": 707.0,
+   "end": 708.5,
+   "type": "sound",
+   "who": "",
+   "text": "[原声] 画外传来敲门声与开门声。"
+  },
+  {
+   "t": 708.5,
+   "end": 710.7,
+   "type": "dialogue",
+   "who": "P21",
+   "text": "[原声+画面] 切至卧室门口中景，P21（此时穿黑色高领长袖上衣、灰色长裤）推门走进房间，双手端着一个深色托盘，托盘上放着一杯橙汁、一盘食物和一瓶深色糖浆瓶。P21面带微笑仰头望向上铺说：“Is Sleeping Beauty awake yet?”（睡美人起床了吗？）"
+  },
+  {
+   "t": 710.7,
+   "end": 712.5,
+   "type": "dialogue",
+   "who": "P21",
+   "text": "[原声+画面] 切至卧室全景，P21端着托盘朝高架床走去，边走边说：“Yes, she is.”（看来起床了。）P3坐在上铺低头看着P21。"
+  },
+  {
+   "t": 712.5,
+   "end": 716.8,
+   "type": "dialogue",
+   "who": "P21",
+   "text": "[原声+画面] P21走到床边说：“Oh, boy. Here, I brought you something for your stomach.”（来，我给你弄了点吃的。），并抬手将托盘放到上铺床沿，P3伸手接住。"
+  },
+  {
+   "t": 716.8,
+   "end": 720.0,
+   "type": "dialogue",
+   "who": "P21",
+   "text": "[原声+画面] P21站在床边，左手扶着床沿，继续说：“Be forewarned, the orange juice has vodka...”（对了，橙汁里加了伏特加……），视频在“vodka”处截断。"
+  },
+  {
+   "t": 720.0,
+   "end": 722.5,
+   "type": "scene",
+   "who": "",
+   "text": "[画面] 室内卧室，自然光。高架床上铺左侧躺着裹白色布料的 P3，床边右侧站着穿黑色高领长袖上衣的 P21；床边托盘上放着一杯橙汁和一瓶深红色瓶装液体。"
+  },
+  {
+   "t": 720.0,
+   "end": 720.5,
+   "type": "dialogue",
+   "who": "P21",
+   "text": "[原声+画面] P21 嘴唇闭合收尾，可听见上一句尾音 \"...in it.\"（参考字幕显示前文为「对了 橙汁里加了伏特加 / Be forewarned, the orange juice has vodka in it.」）。"
+  },
+  {
+   "t": 720.6,
+   "end": 722.2,
+   "type": "dialogue",
+   "who": "P21",
+   "text": "[原声+画面] P21 语气平缓地说：\"Little hair of the dog.\"（以毒攻毒。）说完低头微张嘴，发出低沉笑声。"
+  },
+  {
+   "t": 722.5,
+   "end": 726.8,
+   "type": "shot",
+   "who": "P3",
+   "text": "[画面] 切中近景单人镜头，拍躺在高架床上铺的 P3，背景白墙上贴着一张模糊小图。P3 双眼紧闭，头微向后仰。"
+  },
+  {
+   "t": 723.3,
+   "end": 726.7,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] P3 闭着眼开口，语速慢、声音低沉略哑：\"What exactly happened last night, from your side?\"（昨晚到底发生了什么，从你这边看？）"
+  },
+  {
+   "t": 726.8,
+   "end": 728.0,
+   "type": "shot",
+   "who": "P21",
+   "text": "[画面] 切回 P21 中近景，前景虚化着橙汁杯和深红色瓶子。"
+  },
+  {
+   "t": 726.8,
+   "end": 728.0,
+   "type": "dialogue",
+   "who": "P21",
+   "text": "[原声+画面] P21 抬眼看向 P3，开头加重语气说：\"We happened, Richard.\"（是我们一起做的，理查德。）据此确认 P3—Richard（来源：P21 对 P3 的直接称呼）。"
+  },
+  {
+   "t": 727.8,
+   "end": 728.7,
+   "type": "expression",
+   "who": "P3",
+   "text": "[画面] 切 P3 中近景，P3 睁开眼向下看向 P21，抿紧嘴唇，嘴角微向下撇。"
+  },
+  {
+   "t": 728.1,
+   "end": 731.0,
+   "type": "dialogue",
+   "who": "P21",
+   "text": "[原声+画面] 8.7 秒切回 P21，P21 语速平稳地继续说：\"And the best part is, we can relive it whenever we want to.\"（最棒的是，我们想什么时候重温都可以。）说完嘴角上扬。"
+  },
+  {
+   "t": 731.0,
+   "end": 732.5,
+   "type": "action",
+   "who": "P21",
+   "text": "[画面] 切低机位双人中景，P3 在左上方床铺上，P21 在右下方，墙上贴着红黑配色海报并夹着一盏白色小灯。P21 从下方举起一部黑色智能手机，双手横向握持并点按屏幕。"
+  },
+  {
+   "t": 732.5,
+   "end": 734.0,
+   "type": "sound",
+   "who": "P21",
+   "text": "[原声+画面] 切 P21 中近景，手机传出嘈杂笑声与音乐声；P21 咧嘴笑，将手机递向 P3 方向。"
+  },
+  {
+   "t": 734.0,
+   "end": 740.5,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切手机屏幕特写，一只手横向捏着手机左边缘，背景是浅蓝色床单。手机屏幕内播放一段晃动的手持夜场视频，灯光昏暗闪烁，画面中是戴着绿色叶饰、裹着白布的 P21 与 P3。"
+  },
+  {
+   "t": 734.3,
+   "end": 736.7,
+   "type": "dialogue",
+   "who": "P21",
+   "text": "[原声+画面] 手机视频中的 P21 凑近镜头高声喊道：\"We're two halves of the same brain!\"（我们就像大脑的左右半球！）背景伴有喧闹音乐。"
+  },
+  {
+   "t": 736.7,
+   "end": 739.2,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] 手机视频中的 P3 张大嘴高声喊道：\"Whoa! You complete me!\"（哇！你是我的另一半！）音调高亢拉长。"
+  },
+  {
+   "t": 739.2,
+   "end": 740.5,
+   "type": "dialogue",
+   "who": "P21",
+   "text": "[原声+画面] 手机视频画面剧烈晃动，视频中的 P21 压低声音说：\"Don't ever say that again. Do you understand me?\"（这话你永远不许提，听懂了吗？）"
+  },
+  {
+   "t": 740.5,
+   "end": 743.8,
+   "type": "expression",
+   "who": "P3",
+   "text": "[画面] 切双人中景，P21 举着手机面向 P3，咧嘴大笑；P3 皱眉睁大眼盯着手机屏幕，嘴微张。"
+  },
+  {
+   "t": 742.2,
+   "end": 743.8,
+   "type": "dialogue",
+   "who": "P21",
+   "text": "[原声] 手机视频内继续传出 P21 低沉的声音：\"I will beat the shit out of you.\"（否则我打死你。）"
+  },
+  {
+   "t": 743.8,
+   "end": 746.8,
+   "type": "dialogue",
+   "who": "P19",
+   "text": "[原声+画面] 切回手机屏幕特写，屏幕内出现穿黑西装、白衬衫、黑领结、戴墨镜的光头男性 P19，周围有女子簇拥。24.1–25.4 秒 P19 凑近镜头急促地说：\"Ayo, get that camera out my face.\"（哎哟，把那镜头从我脸上拿开。）25.4–26.8 秒画面晃暗，视频中一男声（似 P21）说 \"Come on, Mr. R...\"（别这样，R先生...），同时画外 P19 重叠大喊 \"Get that camera out my face!\"（把镜头从我脸上拿开！）"
+  },
+  {
+   "t": 746.8,
+   "end": 748.6,
+   "type": "dialogue",
+   "who": "P21",
+   "text": "[原声+画面] 切 P3 与 P21 双人中近景，P3 垂眼看下方，P21 笑着低头操作手机；27.8–28.5 秒 P21 说：\"Look at this part.\"（看这段。）"
+  },
+  {
+   "t": 748.6,
+   "end": 768.0,
+   "type": "scene",
+   "who": "",
+   "text": "[画面] 画面全屏切入派对现场，暖黄与蓝紫灯光闪烁，背景有一尊高大的白色男性裸体雕塑，左侧后方有人在台后操作设备。手持广角近景仰拍，画面持续晃动；戴叶饰、裹白布的 P3 在前，同样装扮的 P21 在右后方，P3 左手搭在 P21 肩上。背景响着节奏强烈的舞曲音乐。"
+  },
+  {
+   "t": 748.8,
+   "end": 752.0,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] P3 转头看一眼 P21 又面向镜头，大声说：\"I'm asking this fat, beautiful man\"（我邀请这位胖……美男），P21 在旁张嘴大笑。"
+  },
+  {
+   "t": 752.0,
+   "end": 757.8,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] P3 环顾四周并仰头看向身后白色雕塑，P21 也跟着仰头大笑；P3 继续高声说：\"in front of God and the Flo Rida and this white, weird cocaine statue\"（在上帝、Flo Rida 和这座白色诡异的可卡因雕塑面前）。"
+  },
+  {
+   "t": 758.2,
+   "end": 761.8,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] P3 凑近镜头，加重语气说：\"to be on the Pied Piper board of directors.\"（加入 Pied Piper 董事会。）"
+  },
+  {
+   "t": 761.8,
+   "end": 765.2,
+   "type": "dialogue",
+   "who": "P21",
+   "text": "[原声+画面] P21 睁大眼随即高声大喊：\"Yes! A thousand times, yes!\"（好！一千个好！）44.0 秒起 P3 笑着转头大喊 \"He's doin' it!\"（他答应了！），两人互相拥抱晃动。"
+  },
+  {
+   "t": 765.2,
+   "end": 768.0,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] P21 伸手与 P3 握手并喊 \"Shake on it.\"（来握个手。）；P3 凑近镜头张大嘴拉长声音喊 \"It's a deal!\"（说定了！）。"
+  },
+  {
+   "t": 768.0,
+   "end": 768.8,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] 切回卧室，中近景拍床上的 P3。P3 抬起右手捂住双眼和额头，前景可见 P21 的手将手机收回。"
+  },
+  {
+   "t": 768.8,
+   "end": 772.8,
+   "type": "dialogue",
+   "who": "P21",
+   "text": "[原声+画面] 切 P21 中近景，P21 笑着看向 P3，语速较快地说：\"Plus, we have this for the Pied Piper documentary that we're eventually gonna make.\"（还有，我们以后拍 Pied Piper 纪录片时可以用上这段。）"
+  },
+  {
+   "t": 772.8,
+   "end": 776.0,
+   "type": "dialogue",
+   "who": "P21",
+   "text": "[原声+画面] 切双人低机位中景，P3 右手扶着太阳穴皱眉看着 P21。P21 微笑着放慢语速说：\"We're making history together,\"，停顿约半秒后说 \"partner.\"（我们正在一起创造历史，合伙人。）"
+  },
+  {
+   "t": 776.0,
+   "end": 778.8,
+   "type": "action",
+   "who": "P3",
+   "text": "[画面] P3 缓缓转头看向右侧上方并呼出一口长气；P21 伸手到床边，随后转头看向 P3。"
+  },
+  {
+   "t": 778.8,
+   "end": 780.8,
+   "type": "dialogue",
+   "who": "P3",
+   "text": "[原声+画面] P3 转回视线看向 P21，声音低平地问：\"Are you dressed like Steve Jobs?\"（你穿得像史蒂夫·乔布斯吗？）"
+  },
+  {
+   "t": 781.0,
+   "end": 782.5,
+   "type": "dialogue",
+   "who": "P21",
+   "text": "[原声+画面] 先切 P21 低头看自己衣服的近景，随即切双人全景（可见整个高架床、下铺墙上的多张海报与照片及右侧敞开的衣柜）。P21 站在床边，双手微张低头看自己的黑色高领上衣，说：\"Oh, am I?\"（哦，有吗？）"
+  },
+  {
+   "t": 782.5,
+   "end": 786.8,
+   "type": "dialogue",
+   "who": "P21",
+   "text": "[原声+画面] P21 双手在身前十指轻触合拢，抬头面向前方，语气平稳地说：\"Well, I suppose Steve and I always have shared a similar aesthetic.\"（嗯，我想史蒂夫和我一直有着相似的审美。）"
+  },
+  {
+   "t": 786.8,
+   "end": 790.0,
+   "type": "music",
+   "who": "",
+   "text": "[原声+画面] 带贝斯与鼓点的轻快节奏背景音乐进入。P21 保持双手合拢姿势转身向左走出画面，P3 侧卧在床上目送他离开。"
+  },
+  {
+   "t": 790.0,
+   "end": 792.0,
+   "type": "scene",
+   "who": "",
+   "text": "[画面] 切室外日景大远景，阳光充足，轻快节奏音乐持续。一栋红砖配大面积玻璃幕墙的现代办公楼，楼体上方挂着巨大的蓝色立体字招牌 \"hooli\"（左侧有一根绿色长条斜靠在字母 h 上）。楼前广场有几名行人站立或走动，配有黄色遮阳伞和棕榈树。"
+  },
+  {
+   "t": 792.0,
+   "end": 798.0,
+   "type": "action",
+   "who": "P26",
+   "text": "[画面] 切中远景，办公楼玻璃门外侧红砖墙边摆着一排垃圾分类箱，玻璃窗上贴着蓝绿色像素风 \"hooli\" 图案。P26 走来，将手中蓝色餐盘倒扣倾倒进垃圾箱，再把餐盘叠放到箱顶，随后转身向前走。"
+  },
+  {
+   "t": 798.0,
+   "end": 802.5,
+   "type": "action",
+   "who": "P26",
+   "text": "[画面] 一个紫红色小球从上方掉落在 P26 脚边弹起滚开。P26 停步低头看球，左右张望后弯腰将球捡起拿在手里。"
+  },
+  {
+   "t": 802.5,
+   "end": 805.0,
+   "type": "dialogue",
+   "who": "P27",
+   "text": "[原声+画面] 切高机位俯拍镜头，拍广场地面上的 P26，画面上方可见两张白色户外圆桌与座椅。画外上方传来一声 \"Hey!\"（嘿！），P26 抬头向上看。"
+  },
+  {
+   "t": 805.0,
+   "end": 807.0,
+   "type": "dialogue",
+   "who": "P27",
+   "text": "[原声+画面] 切低机位仰拍建筑顶部红砖矮墙，P27 探出上半身向下看，喊道：\"Little help?\"（帮个忙呗？）"
+  },
+  {
+   "t": 807.0,
+   "end": 809.0,
+   "type": "dialogue",
+   "who": "P26",
+   "text": "[原声+画面] 切回地面 P26 侧面全身中景，P26 仰头看着上方，举起拿球的右手点头应道：\"Oh, yeah. OK.\"（哦，好，行。）"
+  },
+  {
+   "t": 809.0,
+   "end": 813.5,
+   "type": "action",
+   "who": "P26",
+   "text": "[画面] 切远景，可见建筑红砖墙、大玻璃窗与三根白色斜立柱，右下角有带字母 \"h\" 标志的灰色指示牌。P26 站在楼下将球向上抛出，球飞向高处后撞到上层墙面弹落回地面。"
+  },
+  {
+   "t": 813.5,
+   "end": 816.0,
+   "type": "gaze",
+   "who": "P26",
+   "text": "[画面] 切近景，前景是两名坐在蓝色户外桌旁用笔记本电脑和吃东西的女性；背景玻璃门前，P26 停步朝前景右侧方向看了一眼。"
+  },
+  {
+   "t": 816.0,
+   "end": 821.0,
+   "type": "action",
+   "who": "P26",
+   "text": "[画面] 切回垃圾箱旁中远景，P26 走回原地弯腰再次捡起地上的小球，随后转身推开左侧玻璃门走进大楼内部。"
+  },
+  {
+   "t": 821.0,
+   "end": 824.8,
+   "type": "scene",
+   "who": "",
+   "text": "[原声+画面] 切至楼顶天台室外日景，背景音乐停止，转为微弱户外环境音。前景右侧虚化着 P28 的背影，左手拿着一个银色易拉罐；中景是灰白色天窗顶棚与红砖墙，左侧一扇灰色铁门被推开，P26 推门走上天台。"
+  },
+  {
+   "t": 824.8,
+   "end": 827.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切天台全景。天台四周有红砖矮墙与白色遮阳顶棚，摆着烧烤架、几把办公转椅和折叠沙滩椅。P27 站在左侧抱臂看着门的方向；P28 坐在烧烤架旁的办公椅上；P29 弯腰在黑色箱子旁拿东西；P30 坐在右侧折叠椅上。"
+  },
+  {
+   "t": 827.0,
+   "end": 829.0,
+   "type": "dialogue",
+   "who": "P26",
+   "text": "[原声+画面] P26 走过天窗向 P27 走去，切中景。107.5 秒 P26 伸手将小球递给 P27 说：\"Here you go.\"（给你。）；P27 接过球说：\"Thanks, man.\"（谢了，伙计。）"
+  },
+  {
+   "t": 829.2,
+   "end": 832.5,
+   "type": "dialogue",
+   "who": "P26",
+   "text": "[原声+画面] 切双人中近景（红砖墙背景）。P26 边说边抬右手轻指自己右肩：\"Sorry about the throw. Bursitis.\"（抱歉刚才没扔上来，滑囊炎。）P27 低头看手中的球，点头回了一声：\"Yeah.\"（嗯。）"
+  },
+  {
+   "t": 832.5,
+   "end": 838.5,
+   "type": "dialogue",
+   "who": "P26",
+   "text": "[原声+画面] 切天台全景，P26 与 P27 站在左侧，P28、P29、P30 坐在椅子上看向他们。113.0–116.5 秒 P26 问：\"Uh, so, you guys having a meeting up here?\"（呃，你们在这儿开会吗？）116.5–118.5 秒坐着的几人方向传来几声轻笑，P27 也低头轻笑。"
+  },
+  {
+   "t": 838.5,
+   "end": 840.0,
+   "type": "dialogue",
+   "who": "P27",
+   "text": "[原声+画面] 切 P27 中近景（左侧前景带到 P26 侧脸），P27 笑着摇头开口说：\"No...\"（不……）（话音在 120 秒截断）。"
+  },
+  {
+   "t": 840.0,
+   "end": 840.8,
+   "type": "shot",
+   "who": "P27",
+   "text": "[画面] 天台户外阴天自然光，中近景；P27位于画面右侧面朝左微笑，双手在腹前拿着红蓝带子，P26左侧背影在前景虚化。"
+  },
+  {
+   "t": 840.0,
+   "end": 840.8,
+   "type": "dialogue",
+   "who": "P28",
+   "text": "[原声] 画外男声说：“Not exactly.”（不，不完全是。）"
+  },
+  {
+   "t": 840.8,
+   "end": 843.8,
+   "type": "shot",
+   "who": "P28",
+   "text": "[画面] 切过肩中近景，P26红袖背影在左前景虚化，P28坐在办公椅上，右手握着蓝银色易拉罐靠在扶手旁，左手搭在腿上，看向左前方。"
+  },
+  {
+   "t": 841.0,
+   "end": 843.8,
+   "type": "dialogue",
+   "who": "P28",
+   "text": "[原声+画面] P28说：“We're all currently, uh... unassigned.”（我们现在都……没分配工作。）在“uh”后停顿约0.5秒。"
+  },
+  {
+   "t": 843.8,
+   "end": 844.7,
+   "type": "action",
+   "who": "P29",
+   "text": "[画面] 切中景，P29坐在办公椅上，右手举起深色瓶子仰头喝了一口，左侧前景可见另一人跷起的腿与鞋底。"
+  },
+  {
+   "t": 844.7,
+   "end": 845.8,
+   "type": "dialogue",
+   "who": "P28",
+   "text": "[原声+画面] 切回P28过肩中近景，P28微抬下巴看向左侧问：“How about you?”（你呢？）"
+  },
+  {
+   "t": 845.8,
+   "end": 846.8,
+   "type": "dialogue",
+   "who": "P26",
+   "text": "[原声+画面] 切双人中景，P26与P27站在红砖墙前。P26看向右侧，右手微抬摊开，说：“Yeah, unassigned.”（是啊，没分配工作。）"
+  },
+  {
+   "t": 846.8,
+   "end": 848.8,
+   "type": "shot",
+   "who": "",
+   "text": "[原声+画面] 切天台全景，P26、P27站于左侧，P28、P29坐于中左和中右办公椅，P30坐于最右侧折叠椅，前景下方有屋顶天窗。P28与P29方向传出几声笑声及附和“Yeah.”“There you go.”。"
+  },
+  {
+   "t": 848.8,
+   "end": 850.8,
+   "type": "dialogue",
+   "who": "P26",
+   "text": "[原声+画面] 切回P26、P27双人中景。P26说：“That's cool.”（挺好的。），随后抿嘴，视线移向P27又移回前方；画外有低声附和“Yeah.”。"
+  },
+  {
+   "t": 850.8,
+   "end": 851.8,
+   "type": "scene",
+   "who": "",
+   "text": "[原声+画面] 切白天住宅外景全景，一栋平房前有草坪，左侧停着彩绘涂鸦车，右侧停着蓝色旅行车；可听见轻微鸟鸣与户外环境声。"
+  },
+  {
+   "t": 851.8,
+   "end": 853.8,
+   "type": "scene",
+   "who": "P32",
+   "text": "[画面] 切室内厨房双人中景，黄色墙面，白天自然光；P31在左、P32在右，位于操作台后。P32举起棕色玻璃瓶喝了一口。"
+  },
+  {
+   "t": 852.0,
+   "end": 853.8,
+   "type": "dialogue",
+   "who": "P31",
+   "text": "[原声+画面] P31看向右前方，语速较快地说：“How could you put Erlich on the board? What were you thinking?”（你怎么能让埃利希进董事会？你在想什么呢？）"
+  },
+  {
+   "t": 853.8,
+   "end": 855.3,
+   "type": "action",
+   "who": "P33",
+   "text": "[原声+画面] 切过肩中近景，P31背影在左前景虚化；P33站在白色橱柜前，双手提着白色滤水壶往透明玻璃杯中倒水，低头看杯子，可听见清晰倒水声。"
+  },
+  {
+   "t": 855.3,
+   "end": 859.8,
+   "type": "dialogue",
+   "who": "P32",
+   "text": "[原声+画面] 切回P31、P32双人中景。P32放下玻璃瓶，直视右前方，语调低平地说：“You don't put someone inside the company on the board. Then he and Peter Gregory can vote you out.”（你不能让公司内部的人进董事会。这样他和彼得·格里高利就能投票把你赶出去。）右侧前景可见P33倒完水后移开水壶。"
+  },
+  {
+   "t": 859.8,
+   "end": 862.0,
+   "type": "dialogue",
+   "who": "P31",
+   "text": "[原声+画面] 切回P33过肩中近景，P33放下滤水壶，左手拿起玻璃杯。画外P31说：“Yeah, you gotta find an outsider you trust...”（对，你得找个你信任的外人……）"
+  },
+  {
+   "t": 862.0,
+   "end": 863.8,
+   "type": "dialogue",
+   "who": "P31",
+   "text": "[原声+画面] 切回P31、P32双人中景，P31接完上句：“...like your Mom.”（……比如你妈。）"
+  },
+  {
+   "t": 864.0,
+   "end": 868.0,
+   "type": "dialogue",
+   "who": "P32",
+   "text": "[原声+画面] P32手握玻璃瓶直视前方，停顿片刻后说：“I'd put Erlich on the board before my mom.”（我宁可让埃利希进董事会也不会让我妈进。），停顿约1秒后补一句：“Backstabbing bitch.”（背后捅刀子的贱人。）"
+  },
+  {
+   "t": 868.0,
+   "end": 870.8,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切回P33过肩中近景，P33喝水后放下杯子，抬眼看向P31方向，声音略哑地说：“Guys, I was drunk, OK?”（伙计们，我当时喝多了，好吗？）"
+  },
+  {
+   "t": 870.8,
+   "end": 875.5,
+   "type": "dialogue",
+   "who": "P31",
+   "text": "[原声+画面] 切回P31、P32双人中景，P32举瓶喝酒。P31盯着右前方说：“You know, I half-jokingly said to Gilfoyle last night: 'It looks like Richard is going to suck Erlich's dick.'”（我昨晚还跟吉尔弗约尔半开玩笑地说：“理查德看起来要给埃利希吹箫了。”）"
+  },
+  {
+   "t": 875.5,
+   "end": 877.8,
+   "type": "dialogue",
+   "who": "P31",
+   "text": "[原声+画面] 切回P33过肩中近景，P33低眼举起玻璃杯喝水。画外P31接着说：“But that would be reasonable compared to this.”（但跟现在这事一比那都算合理了。）"
+  },
+  {
+   "t": 877.8,
+   "end": 880.8,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声+画面] 切厨房门框中景，P34双手插裤袋站在门边看向画内右侧，说：“Richard, um...”随后切厨房全景（P33靠在右侧台边转头看向门口，P34背影在左前景虚化），P34续说：“...could I speak to you?”（理查德，呃……我能跟你说句话吗？），再切回P34中近景。此处对白与视线确认 P33—Richard（理查德）。"
+  },
+  {
+   "t": 880.8,
+   "end": 884.5,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切回P33过肩中近景，P33长呼一口气，低头放下水杯，说：“OK. Yeah.”（好吧，行。），随后转身向画面左侧走去。"
+  },
+  {
+   "t": 884.5,
+   "end": 888.5,
+   "type": "action",
+   "who": "P34",
+   "text": "[原声+画面] 切门框中景，P33从前景背影走过P34身旁进入后方房间；P34双手插袋先看向厨房内，右手短暂抽出微抬一下后转身跟出，伴随清晰脚步声。"
+  },
+  {
+   "t": 888.5,
+   "end": 892.0,
+   "type": "dialogue",
+   "who": "P31",
+   "text": "[原声+画面] 切回厨房P31、P32双人中景，两人望向门口方向。P31说：“He's the least cool guy I've ever met.”（他是我见过最没劲的人。），说完转头看向P32，P32仍望着门口。"
+  },
+  {
+   "t": 892.0,
+   "end": 897.5,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声+画面] 切室内客厅双人全景，光线较暗，后方门口透入暖光；P33坐在左侧沙发扶手上低头双手握杯，P34站在右侧石砌壁炉前双手微摊。P34说：“I heard about what's been happening.”停顿后说：“I have to say, I'm a little disappointed.”（我听说了发生的事。我得说，我有点失望。）"
+  },
+  {
+   "t": 897.8,
+   "end": 900.0,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] P33低着头说：“Yeah, I don't... I don't know what I was thinking.”（是啊，我……我不知道我当时在想什么。）"
+  },
+  {
+   "t": 900.0,
+   "end": 905.5,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声+画面] 切过肩中近景（P33后脑在左下前景虚化，石柱在左），拍P34正面。P34皱眉、嘴角微撇，说：“Yes. I mean, um, is there a reason I wasn't invited to the party?”（是啊，我是说，呃，有什么原因没请我去派对吗？）"
+  },
+  {
+   "t": 905.5,
+   "end": 908.0,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声+画面] 切反打过肩中近景，P33抬眼看着P34；画外P34起声“Is there some sense that...”，随即切回P34正面皱眉说完：“...I'm not part of the gang?”（是不是觉得我不是团队一员？）"
+  },
+  {
+   "t": 908.0,
+   "end": 910.8,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切回P33正面过肩中近景，P33眨眼微张嘴，抬右手摸了一下脸颊，说：“What? Uh, Jared...”（什么？呃，贾里德……）。此处对白与视线确认 P34—Jared（贾里德）。"
+  },
+  {
+   "t": 910.8,
+   "end": 914.5,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切回P34正面过肩中近景，P34微张嘴看着P33。画外P33说：“Of course not. It was just an oversight.”（当然不是，只是疏忽忘了。）"
+  },
+  {
+   "t": 914.5,
+   "end": 917.0,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切回P33正面中景，P33右手摸着右耳侧与下巴，说：“I mean, we weren't even sure if we were gonna go.”（我是说，我们自己当时都不确定去不去。）"
+  },
+  {
+   "t": 917.0,
+   "end": 922.8,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声+画面] 切回P34正面过肩中近景，P34点头说：“Uh-huh. And what was it like there? Were there gelatin shots?”（嗯哼。那边什么样？有果冻酒吗？），句尾语调上扬。"
+  },
+  {
+   "t": 922.8,
+   "end": 929.0,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切回P33正面中景，P33双手捧着玻璃杯放在腿上摇头说：“No. No, uh, it was stupid and loud. Uh, honestly, you're better off.”（没有，没有，呃，又蠢又吵。说实话，你没去更好。），末尾轻笑一声。"
+  },
+  {
+   "t": 929.0,
+   "end": 936.5,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声+画面] 切回P34正面过肩中近景，P34嘴角短暂上扬后收起，说：“I suppose. I had a fine night. I... I had some palak paneer and I watched a documentary about Liberia.”（也许吧。我昨晚过得挺好。我……我吃了菠菜芝士，看了部关于利比亚的纪录片。）画外P33轻哼一声“Mm.”。"
+  },
+  {
+   "t": 936.5,
+   "end": 944.5,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声+画面] 切回P33正面中景，P33举杯喝水，画外P34起声“But then I woke up to this, um...”，随即切回P34正面皱眉接着说：“...unexpected development. Do you... do you really want Erlich on the board? Because I'll support you...”（……意外进展。你……你真的想让埃利希进董事会吗？因为我会支持你……）"
+  },
+  {
+   "t": 944.5,
+   "end": 947.0,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切回P33正面中景，P33放下杯子打断P34说：“No, no. I don't. At all.”（不，不，我不想，一点也不。）"
+  },
+  {
+   "t": 947.0,
+   "end": 949.0,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切回P34正面过肩中近景，P34听着，随后向画面右侧转头看了一眼。画外P33说：“I was just drunk.”（我只是喝多了。）"
+  },
+  {
+   "t": 949.0,
+   "end": 954.0,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切回P33正面中景，P33抬右手擦了下嘴角，仰头看向P34，语调略急促地说：“I don't know how to get out of it. I mean, what am I going to say to Peter Gregory?”（我不知道怎么脱身。我是说，我该怎么跟彼得·格里高利说？）"
+  },
+  {
+   "t": 954.0,
+   "end": 959.9,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声+画面] 切回P34正面过肩中近景，P34看着P33，语速平稳地说：“Well, if you don't sign the documents, and you don't give them to Peter Gregory, then it won't happen. Simple as that.”（好吧，如果你不在文件上签字，也不拿给彼得·格里高利，那就不会发生。就这么简单。）"
+  },
+  {
+   "t": 960.0,
+   "end": 964.2,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 室内客厅中近景，光线偏暗，左侧百叶窗透入自然光。P33坐在画面左侧，抬头看向右侧；P34站在画面右侧，仅露出左臂和绿马甲衣角。"
+  },
+  {
+   "t": 960.5,
+   "end": 964.2,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] P33抬头看着右侧说：“Really? I... Wow. OK.”（真的？我……哇，好吧。）语调先微升后放轻，中间有停顿；说完低头轻吐一口气。"
+  },
+  {
+   "t": 965.4,
+   "end": 967.6,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] P33低头呼气后说：“That is a relief, Jared. Thanks.”（那可松了口气，Jared，谢谢。）（由对白确认 P34 名字为 Jared）。"
+  },
+  {
+   "t": 966.5,
+   "end": 968.8,
+   "type": "shot",
+   "who": "P34",
+   "text": "[画面] 切至P34中近景，P33背影在前景左下角虚焦，背景为石砌壁炉与室内墙面。P34站着看向P33，嘴唇微抿。"
+  },
+  {
+   "t": 968.8,
+   "end": 971.8,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切回P33中近景，P33低头深吸一口气，随后低声说：“I'm... I'm glad you're around, you know?”（我……幸亏有你在，你知道吗？）"
+  },
+  {
+   "t": 972.0,
+   "end": 975.5,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声+画面] 切至P34中近景，P34微微抬头，嘴角扬起，语调平稳地说：“Well, keep that in mind for future parties.”（那以后办派对时记着点就行。）"
+  },
+  {
+   "t": 975.0,
+   "end": 977.4,
+   "type": "shot",
+   "who": "P33",
+   "text": "[画面+原声] 切至P33中近景，P33低头抿嘴轻笑一声；15.8秒切至客厅全景，P33坐在沙发扶手上，P34站在右侧壁炉前，背景可见双屏电脑与门口纸箱。"
+  },
+  {
+   "t": 977.5,
+   "end": 980.1,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] P33坐在扶手上说：“Honestly, sometimes we forget you're here.”（说实话，有时我们会忘了你在这儿。）19.6秒切至P33中景，P33抬头看向右侧站着的P34。"
+  },
+  {
+   "t": 980.1,
+   "end": 982.6,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] 画外传来一男性大声喊道：“You guys, company photo time out back. Let's go!”（大伙儿，到后院拍公司合照了，快点！）21.5秒切至P33与P34背面中景，两人同时转头朝画外声音方向看去。"
+  },
+  {
+   "t": 982.8,
+   "end": 986.5,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] 切至室外后院泳池边全景，日光充足。P35背对镜头站在前景，挥手示意泳池边的P32移动，说：“Uh, Gilfoyle, OK, off to the center a little bit, like your personality.”（呃，Gilfoyle，好，往中间偏一点，就像你的性格一样。）（由对白确认 P32 名字为 Gilfoyle）。右侧P31正低头用双手整理领口扣子。"
+  },
+  {
+   "t": 986.5,
+   "end": 990.3,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] 切至P35全景，他站在三脚架相机旁面向泳池摆手，说：“No, no, no, no. Dinesh, leave it unbuttoned. We want you to look like shit.”（不不不不，Dinesh，别系扣子，我们要你看起来邋遢点。）（由对白确认 P31 名字为 Dinesh）。28.0秒切至P32与P31中景，P31停下系扣子的手，将领口敞开。"
+  },
+  {
+   "t": 990.5,
+   "end": 992.2,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] 切至P35低头调整三脚架相机的中景，他说：“Makes for a better 'before' photo.”（这样更有“成名之前”对比照的效果。）"
+  },
+  {
+   "t": 992.3,
+   "end": 993.7,
+   "type": "dialogue",
+   "who": "P31",
+   "text": "[原声+画面] 切至P32与P31中景，P31双手叉腰后放下，看向P35方向说：“But you're wearing a jacket.”（但你穿了西装外套。）"
+  },
+  {
+   "t": 994.0,
+   "end": 996.1,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] 切至P35全景（P32背影在左侧前景），P35操作相机并说：“Yeah, because I'm the genius marketer.”（对，因为我是天才营销大师。）"
+  },
+  {
+   "t": 996.0,
+   "end": 998.0,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[画面+原声] 切至后院屋门，P34推门走出，P33跟在后面走出，P34回头看了一眼P33。同时P35画外说：“Not a code freak like you guys.”（不是你们这帮代码怪人。）"
+  },
+  {
+   "t": 998.0,
+   "end": 1001.9,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] 切回P35全景，P35低头指了指自己脚上的凉鞋，随后继续调试相机，说：“Besides, I'm wearing sandals so I am iconoclasting a little bit.”（再说了，我穿着凉鞋，所以我还是有点反传统的。）"
+  },
+  {
+   "t": 1002.0,
+   "end": 1005.3,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] 切至P35近景，他抬头看向屋门方向；42.5秒切至P34与P33站在门外。P35说：“Oh, good. Jared. Ugh. What the fuck is with that vest?”（哦，太好了，Jared。呃，你穿的什么破马甲？）说完快步走向P34。"
+  },
+  {
+   "t": 1005.0,
+   "end": 1011.6,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] 切至泳池边全景，P32双臂抱胸站着，P31站其右侧。P35拉着P34胳膊将他带到P31右侧并往后推了半步，说：“Right over here, as if you're sort of a late addition that may not stick around for the entire duration of the company.”（就站这儿，显得你像是后来才加入的，而且可能不会在公司待到最后。）"
+  },
+  {
+   "t": 1011.6,
+   "end": 1014.3,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] P35转身伸手引导P33站到队伍最右侧，说：“And then, Richard. There you go. The man of the hour.”（然后，Richard，站这儿。今天的风云人物。）（由对白确认 P33 名字为 Richard）。53.0秒切至P31、P34、P33中近景，P35从前景走过。"
+  },
+  {
+   "t": 1014.4,
+   "end": 1020.1,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] 切至P35与P32中近景（右侧前景虚焦可见相机），P35站到P32左侧，深吸一口气并双手整理西装前襟，说：“OK. We'll take a few like this, and then... just Richard and I.”（好，我们先这样拍几张，然后……就只拍Richard和我。）P32双臂抱胸面无表情。"
+  },
+  {
+   "t": 1019.8,
+   "end": 1025.3,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] 切至P33中近景（P34在左后方），P33微张嘴看向P35方向；61.5秒切至P35特写。P35语速放慢说：“Because at the end of the day, people only want to see a picture of the board members.”（因为说到底，人们只想看董事会成员的照片。）说完抿嘴点头。"
+  },
+  {
+   "t": 1025.5,
+   "end": 1031.8,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切至P33中近景，响起相机定时器的规律“嘀——嘀——”声。P33眨眼停顿多次，轻声说：“It... Actually, it's, um... you're not gonna be a board member.”（那个……其实，呃……你不会是董事会成员。）"
+  },
+  {
+   "t": 1032.0,
+   "end": 1033.2,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] 切至相机取景器视角（四周带黑框，底部有绿色参数“250”、“8.0”、“320”、“147”及红点）。五人并排站在泳池前（左起P35、P32、P31、P34、P33）。P35立刻转头看向P33，提高音量问：“What?”（什么？）P32、P31也转头侧目。"
+  },
+  {
+   "t": 1033.2,
+   "end": 1035.3,
+   "type": "sound",
+   "who": "",
+   "text": "[原声+画面] 相机定时器“嘀嘀嘀”提示音加快，75.0秒画面瞬间白屏闪烁，伴随快门“咔嚓”声。"
+  },
+  {
+   "t": 1035.5,
+   "end": 1039.8,
+   "type": "dialogue",
+   "who": "P28",
+   "text": "[画面+原声] 切至室外天台全景，柔和轻快的背景音乐响起。五人围坐成圈：左起P27、P26（背对镜头）、P28（背后为烧烤架和瓶子）、P29、P30（腿搭在另一把办公椅上，膝上放蓝色笔记本电脑）。P28说：“I'm in year three of a five-year deal, and, Matt, you got what, like three years left?”（我的五年合同已经到第三年了，Matt，你还剩大概三年吧？）（由对白确认 P27 名字为 Matt）。"
+  },
+  {
+   "t": 1039.5,
+   "end": 1040.5,
+   "type": "dialogue",
+   "who": "P27",
+   "text": "[原声+画面] 切至P27中近景（P26背影在左侧前景），P27低头微微点头，轻声应道：“Yeah.”（嗯。）"
+  },
+  {
+   "t": 1040.5,
+   "end": 1045.2,
+   "type": "dialogue",
+   "who": "P28",
+   "text": "[原声+画面] 切至P26中近景，P26看向右侧P28；82.0秒切至P28中近景（手持蓝银色易拉罐）。P28说：“We all got acquired by Hooli, when we didn't work out, none of us got reassigned,”（我们都是被Hooli收购进来的，当我们不合适时，没人被重新分配，）"
+  },
+  {
+   "t": 1044.5,
+   "end": 1053.3,
+   "type": "dialogue",
+   "who": "P28",
+   "text": "[原声+画面] 84.5秒切至P30（低头看电脑）与P29（靠在椅背上手持深色瓶子）中景；87.0秒切回P28中近景，P28边说边笑：“'cause, uh, Gavin believes in this Japanese form of management where, uh, not being assigned is the most shameful outcome.”（因为，呃，Gavin信奉那种日式管理模式，呃，不被分配工作是最耻辱的结果。）（对白中出现名字 Gavin，画面无对应人物）。"
+  },
+  {
+   "t": 1053.0,
+   "end": 1055.6,
+   "type": "action",
+   "who": "P29",
+   "text": "[画面+原声] 切至P30与P29中景，P29笑着仰头喝了一口瓶中饮料；94.5秒切至P27中近景，P27低头轻笑，现场响起几人笑声。"
+  },
+  {
+   "t": 1055.8,
+   "end": 1057.6,
+   "type": "dialogue",
+   "who": "P26",
+   "text": "[原声+画面] 切至P26中近景，P26看向前方说：“Yeah, it does feel uncomfortable.”（是啊，感觉确实挺别扭的。）"
+  },
+  {
+   "t": 1057.5,
+   "end": 1060.3,
+   "type": "dialogue",
+   "who": "P27",
+   "text": "[原声+画面] 切至P27中景（P26背影在左），P27翘着二郎腿坐在办公椅上说：“Nah, give it a week or two, you'll get, like, numb to it.”（不会，过个一两周，你就会麻木了。）"
+  },
+  {
+   "t": 1060.0,
+   "end": 1062.1,
+   "type": "dialogue",
+   "who": "P26",
+   "text": "[原声+画面] 切至P26中近景，P26看向P28方向问：“Well, why are you guys still coming in?”（那你们还天天来上班干嘛？）"
+  },
+  {
+   "t": 1062.0,
+   "end": 1064.0,
+   "type": "dialogue",
+   "who": "P28",
+   "text": "[原声+画面] 切至P28中近景，P28看着P26，重读两个词说：“Rest and vest.”（歇着拿归属期权。）"
+  },
+  {
+   "t": 1064.0,
+   "end": 1071.5,
+   "type": "dialogue",
+   "who": "P26",
+   "text": "[原声+画面] 切至P26中近景，P26停顿后抬起右手比划着说：“Oh... 'cause in order to fully vest your options, you've gotta wait until your contracts are up. I get it.”（哦……因为要让期权完全归属，你们得等到合同到期。我懂了。）"
+  },
+  {
+   "t": 1071.0,
+   "end": 1074.4,
+   "type": "dialogue",
+   "who": "P27",
+   "text": "[原声+画面] 切至P27中近景，P27先低头后抬头看向P26，说：“You catch on slow. You'll fit right in here.”（你反应挺慢的。你在这儿会很合群的。）"
+  },
+  {
+   "t": 1074.2,
+   "end": 1077.5,
+   "type": "dialogue",
+   "who": "P28",
+   "text": "[原声+画面] 切至天台五人全景，P28身体前倾站起身说：“Lunch? Arby's on El Camino? I'll drive.”（吃午饭吗？去El Camino那家的Arby's？我开车。）"
+  },
+  {
+   "t": 1077.2,
+   "end": 1079.8,
+   "type": "dialogue",
+   "who": "P27",
+   "text": "[原声+画面] 切至P27中近景，P27放下翘着的腿，俯身准备起身说：“Nah, let's walk. It'll take longer.”（别，走着去吧。花的时间长点。）119.2秒切至P26中近景，P26看向P27方向，片段结束。"
+  },
+  {
+   "t": 1080.0,
+   "end": 1081.6,
+   "type": "shot",
+   "who": "P26",
+   "text": "[画面] 室外红砖墙前中近景，P26 坐在黑色扶手椅上，头转向画面右侧；随后穿浅卡其色外套的身影从前景自右向左走过遮挡画面。"
+  },
+  {
+   "t": 1080.0,
+   "end": 1081.5,
+   "type": "dialogue",
+   "who": "",
+   "text": "[原声] 画外男声（说话者未确认，平缓语调）：“Gotta do something to fill the day, right?”（总得找点事做，对吧？）"
+  },
+  {
+   "t": 1081.7,
+   "end": 1083.9,
+   "type": "scene",
+   "who": "",
+   "text": "[画面] 切至室内透过厨房窗框与深色碗架拍摄室外后院的中景。前景碗碟剪影遮挡下半部，P35 站在左侧面向右，P33 站在右侧面向左。"
+  },
+  {
+   "t": 1081.8,
+   "end": 1083.9,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] P33 抬起双手并向前挥动，提高音量、重音落在“drunk”和“advantage”上：“I was drunk! You took advantage of me!”（我当时喝醉了！你借机利用我！）"
+  },
+  {
+   "t": 1084.0,
+   "end": 1086.5,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切至室外向室内厨房窗口拍摄的中景。窗格与前景洗碗架、锅碗遮挡下部；P32 站在左后方，P31 俯身探头在下方中央，P34 站在右侧，三人均朝窗外方向看。"
+  },
+  {
+   "t": 1084.0,
+   "end": 1086.5,
+   "type": "dialogue",
+   "who": "P32",
+   "text": "[原声+画面] P32 语调平缓低沉地说：“Man, they are really going at it.”（天哪，他俩真是火力全开啊。）背景中持续传来室外模糊的争吵男声。"
+  },
+  {
+   "t": 1086.6,
+   "end": 1090.5,
+   "type": "shot",
+   "who": "P34",
+   "text": "[画面] 切至室内近景，前景右侧为深色模糊人影肩背，P34 位于画面中左，微侧头看向右前景。"
+  },
+  {
+   "t": 1086.6,
+   "end": 1090.5,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声+画面] P34 轻声开口，中间有短暂停顿：“So, um... last night, what was the girl situation?”（这个，嗯……昨晚上的姑娘们情况如何？）背景仍有室外争吵声。"
+  },
+  {
+   "t": 1090.6,
+   "end": 1091.5,
+   "type": "dialogue",
+   "who": "P31",
+   "text": "[原声+画面] 切至透过碗架缝隙拍摄的 P31 特写，P31 皱眉看向右侧，噘嘴发出长嘘声：“Shhh...”"
+  },
+  {
+   "t": 1091.5,
+   "end": 1095.4,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切回室内透过厨房窗框与碗架看后院的中景，P35 与 P33 面对面站立。"
+  },
+  {
+   "t": 1091.5,
+   "end": 1093.8,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] P35 抬起左手在身前挥了一下，大声说：“And after all I've given up for this company.”（在我为这家公司放弃了这么多之后。）"
+  },
+  {
+   "t": 1093.9,
+   "end": 1095.4,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] P33 身体前倾、头向前伸，提高声调反问：“Oh, what have you given up?”（哦，你倒说说你放弃了什么？）"
+  },
+  {
+   "t": 1095.5,
+   "end": 1097.4,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切至室外泳池边中景，P35 站在左侧背对镜头，P33 站在右侧正面朝左，背景为蓝色泳池与白色围栏。"
+  },
+  {
+   "t": 1095.5,
+   "end": 1099.0,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] 镜头切至过 P33 肩拍 P35 的中近景。P35 语速较快、逐项列举：“I owned ten percent of Dinesh's app, ten percent of Gilfoyle's app.”（我拥有迪尼希软件的百分之十，吉尔弗约尔软件的百分之十。）对白中出现名字“Dinesh”和“Gilfoyle”，画面未对应到具体人物。"
+  },
+  {
+   "t": 1099.0,
+   "end": 1101.3,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] P35 继续说：“Multiple potential streams of income.”（多重潜在收入来源。）其间切至过 P35 肩拍 P33 的中近景，P33 低头、嘴唇抿紧。"
+  },
+  {
+   "t": 1101.4,
+   "end": 1106.9,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] 切回过 P33 肩拍 P35 的中近景。P35 提高音量、重音落在“hundred percent”上：“Not to mention that a hundred percent of the team that you have, were all guys that I recruited for this house.”（更别提你手下百分之百的团队成员，全都是我招进这栋房子里的。）"
+  },
+  {
+   "t": 1107.0,
+   "end": 1108.5,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] P35 略微停顿后说：“That must be worth something to me.”（这对我来说总得值点什么吧。）"
+  },
+  {
+   "t": 1108.4,
+   "end": 1110.9,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切至过 P35 肩拍 P33 的中近景。P33 紧接着提高音量喊道：“It is! Ten percent of Pied Piper!”（是有啊！魔笛手的百分之十！）"
+  },
+  {
+   "t": 1111.0,
+   "end": 1116.0,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] 切回过 P33 肩拍 P35 的中近景。P35 咬紧牙关后张口大声说，中间略微放快语速插入一句，随后加重语气：“For which I forewent, yes, that's a real word, one million dollars!”（为此我放弃了——对，这是个真词——整整一百万美元！）P33 画外发出一声短促的“Mmm”。"
+  },
+  {
+   "t": 1116.1,
+   "end": 1117.4,
+   "type": "expression",
+   "who": "P33",
+   "text": "[画面] 切至过 P35 肩拍 P33 的中近景。P33 双臂抱在胸前，嘴角抿起向一侧微扬，看着 P35。"
+  },
+  {
+   "t": 1116.2,
+   "end": 1118.6,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] 镜头切回 P35 中近景，P35 直视 P33 说：“I supported you, Richard. I bet on you.”（我支持过你，理查德。我把宝押在你身上。）此处由 P35 当面称呼确认 P33—Richard。"
+  },
+  {
+   "t": 1118.9,
+   "end": 1122.7,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] P35 语调逐步升高，最后一个词破音高喊：“And now you're just gonna give me a seat on the board, only to retract that offer?!”（而现在你给了我董事会的一个席位，又要把那个提议收回去？！）"
+  },
+  {
+   "t": 1122.8,
+   "end": 1124.9,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切至 P33 中近景。P33 放下抱胸的双臂，双手张开举到肩部高度，大声喊：“I can't even remember doing that!”（我根本不记得我那么做过！）"
+  },
+  {
+   "t": 1125.0,
+   "end": 1128.6,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] 切至 P35 中近景。P35 一边从外套右侧口袋掏出黑色手机、双手握持点按屏幕，一边说：“Oh, really? Well, do you remember this particular dick-bag I got on video?”（哦，真的吗？那你记得我用视频录下来的这个混蛋吗？）"
+  },
+  {
+   "t": 1129.0,
+   "end": 1130.5,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] P35 低头看着手机屏幕滑按，说：“Because you did.”（因为你就是说过。）切至 P33 中近景，P33 双臂抱胸，嘴唇抿成一条线，眼睛睁大盯着 P35。"
+  },
+  {
+   "t": 1131.8,
+   "end": 1133.1,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] P33 侧头叹了口气，放低音量说：“Put it away.”（收起来吧。）"
+  },
+  {
+   "t": 1133.3,
+   "end": 1134.5,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] 切回 P35 中近景，P35 继续低头用右手食指快速点击手机屏幕，说：“It's right here.”（就在这儿。）"
+  },
+  {
+   "t": 1134.6,
+   "end": 1137.5,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] P35 持续点按屏幕未停；切至 P33 中近景，P33 眨眼、摇头。约 56.4 秒 P35 低声嘟囔：“Goddammit.”（该死。）"
+  },
+  {
+   "t": 1137.4,
+   "end": 1138.5,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] P33 看着 P35 说：“I've seen the video.”（我看过那个视频了。）"
+  },
+  {
+   "t": 1138.5,
+   "end": 1140.1,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] 切至 P35 中近景，P35 仍盯着手机，语速加快：“It's the wrong album, just give me a sec—”（进错相册了，等我一秒——）"
+  },
+  {
+   "t": 1140.1,
+   "end": 1141.6,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] P35 突然停下操作，将手机收回右侧口袋，猛地抬头大吼：“You know what? Fuck it!”（算了！去他妈的！）切至 P33 中近景，P33 眨眼并闭眼片刻。"
+  },
+  {
+   "t": 1141.7,
+   "end": 1148.5,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] 切回 P35 中近景，P35 抬起右手食指在空中随着重音上下点动，高声连珠炮似地说：“You offering me a position on this board and reneging it is a perfect example of you having no vision, no balls, and no game!”（你给了我董事会职位又反悔，这完美证明了你没眼界、没种、也没本事！）说完后镜头切至两人中景，P33 低头看向地面。"
+  },
+  {
+   "t": 1149.0,
+   "end": 1150.5,
+   "type": "dialogue",
+   "who": "P32",
+   "text": "[原声+画面] 切至室内近景，前景左侧为深色模糊人影，P32 位于画面右侧，先看向窗外再转头看向左前景，平缓地说：“Maybe he did blow him.”（也许他确实给他口交了。）背景仍有室外模糊喊声。"
+  },
+  {
+   "t": 1151.0,
+   "end": 1154.0,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声+画面] 切至室内 P34 侧面近景。P34 抬起右手捏住自己领口，看着右侧，轻声缓慢地说：“Well, love and hate... it's all passion.”（嗯，爱与恨……都是激情。）背景仍有室外模糊争吵声。"
+  },
+  {
+   "t": 1154.2,
+   "end": 1157.5,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] 切回室外后院中景，P35 边高声说话边开始脱下棕色灯芯绒西装外套：“And if that's the kind of company you wanna run, well, then, fine!”（如果那就是你想经营的公司，那好吧！）"
+  },
+  {
+   "t": 1157.5,
+   "end": 1160.2,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] P35 将脱下的棕色外套向右下方一甩扔出画面，继续高声说：“God help you. 'Cause I sure as hell ain't!”（老天保佑你吧，因为我绝对不会帮你！）P33 站着未动，低头抿嘴。"
+  },
+  {
+   "t": 1160.3,
+   "end": 1162.0,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切至后院较宽中景，P35 双手抓起黑色高领上衣的袖口与下摆，开始往上拉扯试图脱衣。P33 站在前景背对镜头，困惑地问：“Uh, what are you doing?”（呃，你在干什么？）"
+  },
+  {
+   "t": 1162.0,
+   "end": 1163.4,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] P35 把黑色上衣拉过头顶蒙住脸，双臂在头顶胡乱挥动卡在衣袖里，闷声喊：“You give your loyalty to somebody—”（你把忠诚交给某人——）"
+  },
+  {
+   "t": 1163.4,
+   "end": 1164.8,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] P33 上前一步伸手碰向 P35 的衣服，说：“Let me help you.”（我帮你。）P35 立刻甩开手臂大喊：“Don't touch!”（别碰！）P33 退回原位，抿嘴看着 P35。"
+  },
+  {
+   "t": 1165.0,
+   "end": 1167.8,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] P35 仍被黑衣蒙住头，抬起左手臂露出部分光裸侧胸，高声喊：“I can do it myself!”（我自己能行！）P33 举起右手微摊，低声说：“All right.”（好吧。）随后转身走开出画。"
+  },
+  {
+   "t": 1167.9,
+   "end": 1171.1,
+   "type": "action",
+   "who": "P35",
+   "text": "[画面] 中近景，P35 独自在原地双手拉扯套在头上的黑色高领上衣，最终把领口向下拉回，重新露出了脸和凌乱的卷发，衣服又穿回身上。"
+  },
+  {
+   "t": 1171.2,
+   "end": 1174.3,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] P35 喘着气向左看了一眼，喊道：“I just put it back on! Goddammit!”（我又把它穿回去了！该死！）"
+  },
+  {
+   "t": 1172.5,
+   "end": 1176.5,
+   "type": "music",
+   "who": "",
+   "text": "[原声] 带有鼓点与电吉他的节奏音乐渐入。"
+  },
+  {
+   "t": 1174.5,
+   "end": 1176.0,
+   "type": "scene",
+   "who": "",
+   "text": "[画面] 切至室外日间住宅外景远景：一栋带草坪和灌木的单层平房，左侧停着一辆彩绘绿黄色汽车，右侧停着一辆深蓝色旅行车。"
+  },
+  {
+   "t": 1176.1,
+   "end": 1177.9,
+   "type": "scene",
+   "who": "",
+   "text": "[画面] 切至室内客厅暖光中景。P34（穿浅蓝色长袖衬衫）与 P33（穿深绿色圆领毛衣、内搭格纹衬衫）坐在桌旁，桌上放着多台打开的笔记本电脑和一罐红牛饮料；背景远处有两名模糊人影站在桌旁。"
+  },
+  {
+   "t": 1176.6,
+   "end": 1177.9,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 音乐渐弱停止。P33 看着自己面前的笔记本电脑（屏幕上隐约可见蓝白色标志与文字），对 P34 说：“Okay, uh, read that back to me.”（好，呃，再给我念一遍。）"
+  },
+  {
+   "t": 1178.0,
+   "end": 1180.8,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声+画面] 切至桌前双人中近景。P34 看着自己的笔记本屏幕，平稳朗读：“Pied Piper's mission is to bring its unique compression algorithm to a variety—”（魔笛手的使命是将它独特的压缩算法带给各种——）P33 在一旁敲击键盘。"
+  },
+  {
+   "t": 1180.8,
+   "end": 1184.7,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] 镜头切至过 P33、P34 拍向后方石砌壁炉旁的中景，焦点转移至走来的两人：P35（换穿黑色开衫、灰底紫青波浪图案T恤、卡其色短裤）走在前面，P36（浅棕色短发年轻男性，穿灰色拉链开衫、黑白横条纹上衣、深蓝长裤）跟在身后。P35 提高音量打断 P34，边走边说：“One thing you should know about living in this house is I do not tolerate substance abuse.”（住在这栋房子里有一件事你得知道，那就是我绝不容忍滥用药物。）期间切至 P33 与 P34 抬头看去的反应镜头。"
+  },
+  {
+   "t": 1184.8,
+   "end": 1187.6,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] 切至石砌壁炉前中景，P35 与 P36 站定。P35 面向 P36 说，重音落在“drinking”和“lying”上：“There's no drinking and lying in this house.”（这栋房子里不许酗酒和撒谎。）随后切至 P33 低头继续看电脑、P34 仍抬头注视的镜头。"
+  },
+  {
+   "t": 1188.0,
+   "end": 1190.7,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] 切回 P35 与 P36 中景。P35 双手交握在腹前，先看向 P36 再转头看向 P33 方向：“I should have made that more clear to some of the current residents.”（我本该跟现在住在这里的某些人把这点说得更清楚些。）"
+  },
+  {
+   "t": 1190.7,
+   "end": 1192.8,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] 切至 P33 近景，P33 低头看着桌面。P35 画外接着说：“Like this one.”（比如这位。）随后切至 P35 走到 P33 身后、右手朝 P33 方向挥了一下，说：“Don't mind him.”（别管他。）P33 用左手托住下巴。"
+  },
+  {
+   "t": 1192.9,
+   "end": 1195.8,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] P35 站在 P33 身后，先转头看向右侧站着的 P36，再转回头说：“He'll be gone soon when his company cakes its pants.”（等他的公司一败涂地，他很快就会走人了。）P33 低头手扶嘴唇未抬头。"
+  },
+  {
+   "t": 1196.0,
+   "end": 1199.7,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声+画面] 切至 P33 与 P34 中近景，P33 单手托腮低头，P34 抬头看着 P35；随后切至 P35 近景，背景有彩色小灯串。P35 看向画外右侧（P36 方向）说：“Hopefully, Jurgen, you'll be able to bring a more positive element to the house.”（希望你能，尤根，给这栋房子带来些更积极的元素。）此处由 P35 对 P36 的称呼确认 P36—Jurgen。"
+  },
+  {
+   "t": 1200.0,
+   "end": 1203.5,
+   "type": "shot",
+   "who": "P35",
+   "text": "[画面] 室内暖光环境，中近景。P35位于画面中左，P36位于右后方，背景是木质橱柜与客厅。P35面向右前方说话后向右转身移动，P36跟随其后。"
+  },
+  {
+   "t": 1200.0,
+   "end": 1201.5,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声] P35说：\"Let me show you the room I'm offering.\"（让我带你看看我提供的房间。）"
+  },
+  {
+   "t": 1201.5,
+   "end": 1205.4,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声] P35边走边说：\"Some of his stuff is still in there, but, as I mentioned, it will soon be gone.\"（他的一些东西还在里面，但如我所说，很快就会搬走。）"
+  },
+  {
+   "t": 1203.5,
+   "end": 1208.8,
+   "type": "shot",
+   "who": "P33",
+   "text": "[画面] 焦点移至前景坐着的P33近景，P35与P36在虚焦背景中从P33身后走过。远处虚焦背景可见两人俯身在桌边活动。P33低头看前方，随后抬眼向左上方看了一眼，抿嘴并微动下颌。"
+  },
+  {
+   "t": 1205.7,
+   "end": 1208.8,
+   "type": "dialogue",
+   "who": "P35",
+   "text": "[原声] P35走过P33身后并移至画外，放慢语速重读说：\"Once his company cakes its pants.\"（等他的公司一败涂地之后。）"
+  },
+  {
+   "t": 1209.0,
+   "end": 1211.5,
+   "type": "action",
+   "who": "P34",
+   "text": "[画面] 切至P34近景，前景左侧有显示器边缘遮挡。P33进入画面右侧，低头并用右手扶住额头。P34看向P33，双手在胸前抬起并轻压。"
+  },
+  {
+   "t": 1209.8,
+   "end": 1211.5,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声] P34轻声说：\"It's OK. Just take a breath.\"（没关系，深呼吸一下。）"
+  },
+  {
+   "t": 1211.8,
+   "end": 1216.0,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切回P33近景（P34在左前景虚焦背影）。P33放下手看着面前的笔记本电脑，语速较快地说：\"It's fine. I'm fine. Uh, we just... Let's get through this. OK, so, read this back to me.\"（没关系，我很好。呃，我们只是……先把它过完吧。好，再给我念一遍。）"
+  },
+  {
+   "t": 1216.0,
+   "end": 1217.2,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声+画面] 切至桌面侧面中景，P34与P33并排坐在电脑前。P34低头念道：\"OK. Pied Piper's mission...\"（好的，“魔笛手”的使命……）同时后方门廊处P37走进室内。"
+  },
+  {
+   "t": 1216.8,
+   "end": 1219.9,
+   "type": "dialogue",
+   "who": "P37",
+   "text": "[原声+画面] P37打断P34说话：\"Hey, guys. Hope you don't mind, the front door was just open.\"（伙计们，希望你们不介意，前门正好开着。）镜头切P33抬头看向门口，再切P37站在门口通道处的中景，P34扭头看向P37。"
+  },
+  {
+   "t": 1220.0,
+   "end": 1222.2,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切P33近景，P33张嘴停顿约一秒后看着P37方向说：\"Hi, Big Head. What's up?\"（嗨，大头，怎么了？）对白将P37称为Big Head（大头）。"
+  },
+  {
+   "t": 1222.4,
+   "end": 1228.8,
+   "type": "dialogue",
+   "who": "P37",
+   "text": "[原声+画面] 切三人中景，P37边走向桌子边说：\"Honestly? Nothing. I've just been sitting around all day, not working. It's weird, you know?\"（说实话？没什么。我整天就这么闲坐着，不工作。感觉真奇怪，你知道吗？）"
+  },
+  {
+   "t": 1226.5,
+   "end": 1231.5,
+   "type": "action",
+   "who": "P37",
+   "text": "[原声+画面] P37绕到P33右侧坐下，拿起桌上一个透明塑料球形迷宫玩具。P33侧头看了一眼P37，轻声说\"Yeah.\"（是啊），随后叹了一口气转回电脑前，P34也转回电脑前。"
+  },
+  {
+   "t": 1231.5,
+   "end": 1233.8,
+   "type": "sound",
+   "who": "P37",
+   "text": "[原声+画面] 切侧面中景，P37位于右前景双手转动透明迷宫球，发出塑料小球滚动与碰撞的咔哒声。三人短暂无人说话，P33再次叹气。"
+  },
+  {
+   "t": 1233.9,
+   "end": 1236.2,
+   "type": "dialogue",
+   "who": "P37",
+   "text": "[原声+画面] 切正面三人中景，P37低头看着手中的迷宫球说：\"So, what's up with you guys?\"（那，你们怎么样了？）"
+  },
+  {
+   "t": 1236.5,
+   "end": 1243.0,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切侧面近景，P37在右前景虚焦转动迷宫球，P33居中，P34在左后。P33边看电脑边说：\"We're just sort of... We're getting ready for this big Peter Gregory meeting. And we have... we have a lot of work to do, so...\"（我们只是在……我们在准备和彼得·格里高利的重要会议。而且我们……我们还有好多工作要做，所以……）期间P34抬手轻触嘴唇并微微点头。"
+  },
+  {
+   "t": 1244.3,
+   "end": 1246.9,
+   "type": "dialogue",
+   "who": "P37",
+   "text": "[原声+画面] 切P37近景（P33在左前景虚焦），P37低头紧盯转动的迷宫球，语速缓慢地说：\"Cool. Very cool.\"（酷。非常酷。）"
+  },
+  {
+   "t": 1247.0,
+   "end": 1249.2,
+   "type": "sound",
+   "who": "",
+   "text": "[原声+画面] 切P33与P34镜头，迷宫球持续发出滚动碰撞声。P33低头不语，P34抬头看向迷宫球方向后低头看电脑。"
+  },
+  {
+   "t": 1249.3,
+   "end": 1256.4,
+   "type": "dialogue",
+   "who": "P37",
+   "text": "[原声+画面] 切P37近景，P37盯着手中的迷宫球对P33说：\"You know, Richard, the irony is that if you had taken the ten million, you'd be kicking back with a ton of money right now and I'd still be working.\"（你知道吗，理查德，讽刺的是，如果你当时接受了那一千万，你现在就能拿着大把的钱逍遥自在，而我还得继续工作。）对白将P33称为Richard（理查德）。期间镜头切至P33抿嘴、脸颊微鼓，P34在后方注视P33。"
+  },
+  {
+   "t": 1256.4,
+   "end": 1263.2,
+   "type": "dialogue",
+   "who": "P37",
+   "text": "[原声+画面] 切P37近景（左前景P33单手托着脸颊），P37边转迷宫球边说：\"But you didn't, obviously. And now I've got nothing to do, I'm rolling in it, and you're working your ass off.\"（但你显然没有。所以现在我无所事事，大把进账，而你却累死累活。）期间切P33撑脸低头不动，P34低头看电脑。"
+  },
+  {
+   "t": 1264.7,
+   "end": 1266.0,
+   "type": "dialogue",
+   "who": "P37",
+   "text": "[原声+画面] P37略微吸气后说：\"Life's funny, isn't it?\"（生活真有意思，不是吗？）"
+  },
+  {
+   "t": 1266.0,
+   "end": 1268.4,
+   "type": "silence",
+   "who": "",
+   "text": "[原声+画面] 依次切P34近景与P33近景，两人均低头沉默，只有迷宫球滚动碰撞声持续。"
+  },
+  {
+   "t": 1268.5,
+   "end": 1272.3,
+   "type": "dialogue",
+   "who": "P37",
+   "text": "[原声+画面] 切P37近景，P37转动迷宫球说：\"You guys want to walk to Arby's, maybe grab a bite, play a little hacky sack, some—\"（你们想走路去阿贝家吗，顺便吃点东西，踢会儿毽子，或者——）"
+  },
+  {
+   "t": 1270.0,
+   "end": 1273.0,
+   "type": "action",
+   "who": "P33",
+   "text": "[原声+画面] 左前景的P33双手捂了一下脸后放下，突然伸出右手从P37手中拿走迷宫球，伸臂放到桌子最右侧，发出重响。P37的话被打断，双手停在半空。"
+  },
+  {
+   "t": 1273.0,
+   "end": 1275.8,
+   "type": "silence",
+   "who": "P37",
+   "text": "[画面] 切侧面中景与正面近景，P33的手仍按在迷宫球上，P34抬头看着。P37停顿约两秒，抬头看向P33，无人说话。"
+  },
+  {
+   "t": 1276.0,
+   "end": 1284.8,
+   "type": "dialogue",
+   "who": "P37",
+   "text": "[原声+画面] P37说：\"Yeah. I should probably get back to work, anyway. I mean, you know, not work, exactly, I don't... I don't work. But, you know, just get back to Hooli.\"（好吧。反正我也许该回去工作了。我是说，你知道，确切说不算工作，我并……我并不工作。不过，你知道，就是回“互利”去。）同时P37起身绕过P33身后走向门口，P34抬头目送并微微抬手致意。"
+  },
+  {
+   "t": 1286.5,
+   "end": 1290.7,
+   "type": "dialogue",
+   "who": "P37",
+   "text": "[原声+画面] P37走至画外，声音渐远：\"Sit around all day and get paid a bunch of money to do nothing. You know, weird.\"（整天坐在那儿无所事事，却拿一大笔钱。你知道，真奇怪。）镜头停在P33近景，P33微微呼气并低头看电脑。"
+  },
+  {
+   "t": 1290.8,
+   "end": 1315.0,
+   "type": "music",
+   "who": "",
+   "text": "[原声] 带有明显节奏感的低音贝斯与鼓点背景音乐响起，随后持续铺垫至115秒左右渐停。"
+  },
+  {
+   "t": 1291.0,
+   "end": 1293.0,
+   "type": "scene",
+   "who": "",
+   "text": "[画面] 切至室外日景固定镜头：一栋浅灰色现代玻璃幕墙与遮阳百叶建筑，前景有绿植和棕榈树干，阳光明亮。"
+  },
+  {
+   "t": 1293.0,
+   "end": 1294.5,
+   "type": "scene",
+   "who": "",
+   "text": "[画面] 切至室内办公室宽景：暖色调光线，靠墙有摆满书籍的白色书架，右侧为红砖墙与落地窗。P38站在办公桌旁弯腰与坐在桌后的P39交谈。"
+  },
+  {
+   "t": 1294.5,
+   "end": 1298.1,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声+画面] 切至室内等候区双人中景：米白色高背单人椅与双人沙发成直角摆放，中间是圆形小茶几，墙上挂两幅紫色线条画。P33（换穿蓝色圆领卫衣内搭灰衬衫）坐在左侧单人椅上双手交握；P34（换穿浅蓝白细格纹衬衫、卡其裤）坐在右侧沙发上身体前倾，问：\"You ready? You know what you're going to say? You want to run it by me?\"（准备好了吗？知道自己要说什么吗？要先跟我过一遍吗？）"
+  },
+  {
+   "t": 1298.1,
+   "end": 1302.8,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切P33正面中近景（P34右前景背影虚焦），随后推近至P33近景。P33摇头，语速加快地说：\"Uh, no, no. I got this. Fuck Erlich. You know, I turned down ten million dollars to build this thing.\"（呃，不用，不用。我能搞定。去他的埃利希。你知道，我拒绝了一千万美元就为了做出这个东西。）"
+  },
+  {
+   "t": 1303.0,
+   "end": 1307.0,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] P33深吸一口气，停顿约一秒后提高重音说：\"You want vision, I will show you fucking vision.\"（你想要眼界，我就给你看看他妈的什么是眼界。）"
+  },
+  {
+   "t": 1307.0,
+   "end": 1313.9,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声+画面] 切P34近景（P33左前景虚焦），P34嘴角微扬、身体前倾看着P33说：\"I like this new angry side to you.\"（我喜欢你这崭新的愤怒一面。）停顿约一秒后继续说：\"Being around angry people relaxes me, because I know where I stand.\"（待在愤怒的人身边会让我觉得放松，因为我知道自己处在什么位置。）"
+  },
+  {
+   "t": 1314.0,
+   "end": 1316.2,
+   "type": "action",
+   "who": "P33",
+   "text": "[原声+画面] 切P33正面中近景，背景音乐停止。P33低头，抬起右手伸到嘴边用手指抠了抠牙齿，发出轻微咂嘴声。"
+  },
+  {
+   "t": 1316.2,
+   "end": 1320.0,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] P33放下手抬头看着P34说：\"Oh, shoot. I think I got something stuck in my teeth.\"（哦，该死。我觉得好像有东西卡在我牙里了。）切回双人中景，P33双手撑腿起身并说：\"I'm just gonna go to the bathroom, check it out. I'll—\"（我去趟洗手间看一下。我——）画面在120.0秒结束。"
+  },
+  {
+   "t": 1320.0,
+   "end": 1321.5,
+   "type": "action",
+   "who": "P33",
+   "text": "[画面] 室内休息区中景，固定机位，暖色调灯光。画面左侧为浅米色高背单人扶手椅，右侧为浅米色双人沙发，前方摆有圆形茶几，墙上挂着两幅蓝灰底白色线条画。P33 从单人扶手椅起身，快步向画面左侧走去并出画。"
+  },
+  {
+   "t": 1320.0,
+   "end": 1320.8,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声] P33 一边起身走动一边快速说道：“I'll be back in a sec.”（马上就回来。）"
+  },
+  {
+   "t": 1320.0,
+   "end": 1324.5,
+   "type": "gaze",
+   "who": "P34",
+   "text": "[画面] P34 坐在右侧双人沙发上，双手交握放于腿前，转头看向画面左侧 P33 离去的方向。"
+  },
+  {
+   "t": 1322.0,
+   "end": 1324.5,
+   "type": "sound",
+   "who": "",
+   "text": "[原声] 画面外传来脚步声，随后在约 3.5 至 4.5 秒传来开门声和关门声。"
+  },
+  {
+   "t": 1325.0,
+   "end": 1345.0,
+   "type": "music",
+   "who": "",
+   "text": "[原声] 轻快、有节奏感的电子与吉他配乐渐入，持续至约 25.0 秒渐弱退出。"
+  },
+  {
+   "t": 1325.5,
+   "end": 1334.5,
+   "type": "action",
+   "who": "P34",
+   "text": "[画面] 画面保持同一固定机位，其间出现两次叠化转场（约 5.5–6.0 秒与 9.5–10.5 秒）。P34 始终坐在沙发上，先低头摆弄手指，随后抬头向左侧看了一眼，之后伸手将茶几上一个棕色盖罐旁的小物件端起又放回。"
+  },
+  {
+   "t": 1334.5,
+   "end": 1336.5,
+   "type": "action",
+   "who": "P34",
+   "text": "[画面] P34 从双人沙发站起身，向画面左侧走去并出画。"
+  },
+  {
+   "t": 1336.5,
+   "end": 1337.5,
+   "type": "action",
+   "who": "P34",
+   "text": "[原声+画面] 切至冷白光走廊近景，P34 站在贴有白色三角形男士标识的洗手间门前，抬起右手敲门两下，发出“咚咚”声。"
+  },
+  {
+   "t": 1337.5,
+   "end": 1340.6,
+   "type": "shot",
+   "who": "P34",
+   "text": "[画面] 切至走廊侧面中景，走廊尽头有一扇木门。P34 双手交握垂于身前，身体前倾贴近洗手间门。"
+  },
+  {
+   "t": 1338.6,
+   "end": 1340.6,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声] P34 贴近门开口，音量中等、尾音略微上扬：“Richard, it's Jared. Are you OK?”（理查德，我是贾里德，你还好吗？）（由此确认 P34 自称 Jared/贾里德，门内对象被称为 Richard/理查德。）"
+  },
+  {
+   "t": 1341.5,
+   "end": 1344.5,
+   "type": "action",
+   "who": "P34",
+   "text": "[原声+画面] 门内传来闷响与动静；22.5 秒切至 P34 侧面近景，他低头看了一眼门把手方向，随后抬头再次贴近门。"
+  },
+  {
+   "t": 1344.5,
+   "end": 1347.5,
+   "type": "scene",
+   "who": "P34",
+   "text": "[原声+画面] 切至男洗手间内部中景，墙面呈黄绿色，装有干手器与擦手纸盒。门被推开，发出轻微吱呀声，背景中持续响起清晰的水流声。P34 探头张望后走进洗手间。"
+  },
+  {
+   "t": 1347.5,
+   "end": 1349.5,
+   "type": "action",
+   "who": "P33",
+   "text": "[原声+画面] 切至洗手台斜侧面中全景，大面镜子映出洗手台。P33 站在右侧洗手池前，上身穿蓝色卫衣，下身未穿长裤，只穿黑白格纹平角内裤和白色袜子，黑色运动鞋放在右侧隔间旁的地上。P33 双手在开着水龙头的池中搓洗一条深色长裤，水声持续。"
+  },
+  {
+   "t": 1349.5,
+   "end": 1354.9,
+   "type": "proximity",
+   "who": "P34",
+   "text": "[画面] 切至过肩中景，前景右侧为 P33 的蓝色背影，背景左侧为走进来的 P34。P34 停在金属垃圾桶旁，与 P33 保持一段距离，双手自然垂于身侧后微微抬起。"
+  },
+  {
+   "t": 1350.5,
+   "end": 1354.9,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声] P34 语速较慢、中间短暂停顿，语气平缓地问：“Hey buddy. What's, uh... what's going on here?”（老兄，这是……怎么了？）"
+  },
+  {
+   "t": 1355.0,
+   "end": 1360.7,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切至洗手台斜侧面中全景（前景左侧有 P34 肩部虚焦遮挡），镜子映出 P33 正面。P33 转头看向 P34，语速急促地说：“I thought I had something in my teeth, but when I looked over, right? I looked in the mirror like this,”（我觉得牙齿里卡了东西，但当我转头看的时候，对吧？我像这样凑近镜子看，）——说话时身体前倾凑近镜子，双手在嘴边比划。"
+  },
+  {
+   "t": 1360.8,
+   "end": 1367.8,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] P33 边说边把胯部往台面边贴了一下，语速依然很快：“um, my pants, they hit the countertop, and it must have had some water on there, right? So I got a spot on my pants, kinda looked like I pissed myself like a big baby.”（呃，我的裤子碰到了洗手台，上面肯定有水，对不对？所以我的裤子上湿了一块，看起来就像我像个大宝宝一样尿裤子了。）尾句带出一声短促的笑气音。"
+  },
+  {
+   "t": 1367.8,
+   "end": 1373.7,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] P33 双手按动池中的湿裤子，伴随水声继续急促地说：“So what I did was, I just took off all my pants and I put it in the water just to make it all completely wet. You know, that way I figured no one would really notice.”（所以我做的就是，干脆把裤子全脱了，放进水里让它全部浸湿。你知道，我想这样就没人会真的注意到了。）"
+  },
+  {
+   "t": 1373.7,
+   "end": 1377.0,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 54.0 秒切至反打中景（P34 站在背景左侧双手交握），54.8 秒切至 P33 近景。P33 转头看着 P34 快速说道：“You know, it wouldn't be as bad. I've got it under control. I've sorted it out. We're good.”（这样就不会那么糟。一切都在掌握之中。我搞定了。我们没事。）说完嘴唇紧抿又微张，急促换气。"
+  },
+  {
+   "t": 1377.0,
+   "end": 1381.0,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声+画面] 切至 P34 中景，他站在原地微微摊开双手，语速平缓地说：“Yes. So you felt this wouldn't look as bad.”（是的。所以你觉得这样看起来不会那么糟。）"
+  },
+  {
+   "t": 1380.5,
+   "end": 1383.1,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声+画面] 切至 P33 中全景（前景左侧为 P34 肩手虚焦），P33 双手撑在洗手台边，低头看池子又抬头看 P34。P34 说：“Understood.”（我明白。）P33 立即接话：“Yeah.”（没错。）"
+  },
+  {
+   "t": 1383.5,
+   "end": 1390.5,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声+画面] 切至 P34 中近景，镜头随他向前迈步微微推进。P34 边走近边微微歪头，双手在身前轻摊，语气温和、尾音上扬地说：“But, Richard, um... Consider that maybe this might not be the best choice for the meeting?”（但是，理查德，呃……有没有想过，穿成这样也许不是去开会的最佳选择？）（P34 面对 P33 称呼其为 Richard，确认 P33 为理查德。）"
+  },
+  {
+   "t": 1390.5,
+   "end": 1393.7,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切至 P33 侧面近景（前景左侧为 P34 背影）。P33 低头看了一眼洗手池里的裤子，又缓缓抬头，嘴微张，发出深长呼气声，声音发虚地拉长说道：“Yeah. Holy...”（是啊。我操……）"
+  },
+  {
+   "t": 1393.7,
+   "end": 1398.0,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 73.7 秒切至 P34 中近景，他看着 P33，双手在身前微微摩挲手指；75.5 秒切至镜中近景，P33 看着镜子双眉微蹙、嘴微张；76.5 秒切回 P34 近景，77.5 秒切至 P33 过肩近景。其间 P33 说：“What the fuck am I doing? I can't go like this to the meeting.”（我他妈这是在干什么？我不能穿成这样去开会。）"
+  },
+  {
+   "t": 1399.2,
+   "end": 1400.5,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] P33 转向 P34，呼吸急促、眼神直视前方说：“Jared. I have no vision.”（贾里德，我完全没有视野/眼界。）"
+  },
+  {
+   "t": 1400.5,
+   "end": 1404.2,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声+画面] 切至 P34 过肩近景，他看着 P33，语气平稳地说：“Yes, you do.”（不，你有。）略作停顿后继续：“I believe in you...”（我相信你……）"
+  },
+  {
+   "t": 1403.5,
+   "end": 1409.2,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切至 P33 过肩近景（前景左侧为 P34 背影）。P33 睁大眼睛、呼吸急促，打断 P34，声音颤抖且音量提高：“No, no, I literally have no vision. All I see is stars and swirls. I cannot see right now.”（不，不，我是字面意义上看不见东西了。我眼前全是星星和漩涡。我现在什么都看不见。）"
+  },
+  {
+   "t": 1409.0,
+   "end": 1411.5,
+   "type": "action",
+   "who": "P33",
+   "text": "[原声+画面] P33 双膝发软向下跪倒，P34 迅速上前伸手扶住他的手臂，同时语速加快地说：“OK, OK, let's get your pants on and...”（好吧，好吧，咱们先把你的裤子穿上，然后……）"
+  },
+  {
+   "t": 1411.0,
+   "end": 1413.4,
+   "type": "dialogue",
+   "who": "P38",
+   "text": "[原声+画面] 切至洗手间中全景，P33 跪趴在洗手台前的灰色地毯上，P34 蹲身扶了他一下。91.5 秒门外传来敲门声，随后响起女性画外音（随后确认为 P38）：“Richard? Jared? You in there?”（理查德？贾里德？你们在里面吗？）（注：参考字幕顺序为“贾里德 理查德”，原声为“Richard? Jared?”。）P34 随即起身快步走向门口。"
+  },
+  {
+   "t": 1413.5,
+   "end": 1416.0,
+   "type": "action",
+   "who": "P33",
+   "text": "[原声+画面] 切至俯拍近景，P33 俯身趴在灰色条纹地毯上，额头抵地，双手伏在头两侧，发出低沉拖长的呻吟声。"
+  },
+  {
+   "t": 1416.0,
+   "end": 1421.5,
+   "type": "dialogue",
+   "who": "P38",
+   "text": "[原声+画面] 96.0 秒切至门缝特写，P34 拉开一道窄门缝露出半张脸；96.5 秒切至门外 P38 近景（前景右侧为 P34 虚焦肩部）。P38 先是张嘴露出笑容，随即收起笑容，语速轻快地说：“Hey, uh, there's some weather over the ocean, so Peter would love to get started. You guys ready?”（嗨，呃，海上有点天气状况，所以彼得想赶紧开始。你们准备好了吗？）（提及名字 Peter/彼得，本段未见对应人物。）背景中隐约可听见 P33 断续的低哼声。"
+  },
+  {
+   "t": 1421.0,
+   "end": 1425.0,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声+画面] 101.0 秒切回门缝里的 P34 特写，他眨了一下眼，随即挤出露齿笑，语气轻快地回答：“Yep. All good. Be there in a jiffy.”（是的。一切都好。马上就到。）103.5 秒切回门缝外的 P38，她说：“OK.”（好的。）随后门被关上，104.5 秒传来关门声。"
+  },
+  {
+   "t": 1425.5,
+   "end": 1428.4,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切至洗手间低机位全景。P33 仍双膝跪地、额头贴在灰色地毯上，双手平铺在头两侧，黑色运动鞋放在右侧地上。P34 从门口走近并蹲在 P33 身旁。P33 贴着地毯闷声说：“Jared, I'm on a carpet in a bathroom.”（贾里德，我趴在洗手间的地毯上。）"
+  },
+  {
+   "t": 1428.9,
+   "end": 1436.5,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声+画面] P34 蹲在 P33 身旁，双手在身前轻动，开口说道：“Yeah, OK. Um, I know this isn't the best thing to say to someone having a panic attack, but we need to hurry here.”（好吧，行。呃，我知道对一个正在恐慌发作的人说这个不太合适，但我们这儿得抓紧时间了。）其间 112.5 秒切至 P33 紧闭双眼的侧脸特写，114.5 秒切至 P34 正面近景，他眉头微蹙、眼神向下看着 P33。"
+  },
+  {
+   "t": 1436.5,
+   "end": 1440.0,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声+画面] 切至室内门口低角度仰拍，镜头随两人步伐向上摇起。木门推开，P33 与 P34 并肩快步走出。画面可见 P33 此时穿着卡其色长裤与黑色运动鞋（上身仍为蓝色卫衣），P34 穿着深灰色长裤与棕色皮鞋（上身仍为浅蓝白细格纹衬衫）。P34 问：“Doing OK?”（还好吗？）P33 答：“Yes, much better.”（是的，好多了。）"
+  },
+  {
+   "t": 1440.0,
+   "end": 1441.2,
+   "type": "dialogue",
+   "who": "P39",
+   "text": "[原声] P39（先画外后入画）说：\"Nope. Worse.\"（没有，更糟了。）"
+  },
+  {
+   "t": 1440.0,
+   "end": 1440.8,
+   "type": "action",
+   "who": "P33, P34",
+   "text": "[画面] 室内大厅，双扇木门前。P33与P34并排朝前走，P33看向前方，P34转头看向P33。"
+  },
+  {
+   "t": 1440.8,
+   "end": 1442.0,
+   "type": "action",
+   "who": "P39",
+   "text": "[画面] 切镜，大厅休息区，背景为红砖墙、木门与两幅抽象线条画。P39从白色高背沙发上起身，左手将杂志放回圆茶几，朝镜头方向走去。"
+  },
+  {
+   "t": 1442.0,
+   "end": 1442.8,
+   "type": "expression",
+   "who": "P33",
+   "text": "[画面] 切至P33正面近景，他停下脚步，低头抿嘴。"
+  },
+  {
+   "t": 1442.8,
+   "end": 1443.5,
+   "type": "proximity",
+   "who": "P39, P33",
+   "text": "[画面] 切至P33左肩后的过肩镜头，P39走近并停在P33对面，两人面对面站立。"
+  },
+  {
+   "t": 1443.3,
+   "end": 1445.7,
+   "type": "dialogue",
+   "who": "P39",
+   "text": "[原声+画面] P39直视P33说：\"Richard, you're gonna listen to me if you know what's good for you.\"（理查德，如果你知道什么对你好的话，就听我说。）语气低沉直接。"
+  },
+  {
+   "t": 1445.7,
+   "end": 1446.2,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] P33（背对镜头）插话：\"Erlich.\"（埃利希。）（确认P39在本段被称为Erlich。）"
+  },
+  {
+   "t": 1446.2,
+   "end": 1452.1,
+   "type": "dialogue",
+   "who": "P39",
+   "text": "[原声+画面] P39继续说：\"I may have been wrong about being a board member, and I may be wrong about being the Steve Jobs in our relationship.\"（也许我错在想当董事会成员，也许我错在想当我们关系里的史蒂夫·乔布斯。）"
+  },
+  {
+   "t": 1447.0,
+   "end": 1478.0,
+   "type": "music",
+   "who": "",
+   "text": "[原声] 轻柔的钢琴背景音乐响起，持续至约38秒左右淡出。"
+  },
+  {
+   "t": 1452.1,
+   "end": 1455.1,
+   "type": "dialogue",
+   "who": "P39",
+   "text": "[原声+画面] 切至P39右肩后的过肩近景，P33抬头看向P39、嘴微张；P39（画外）说：\"But I do know this, you are the Steve Wozniak.\"（但我很确定这一点，你就是史蒂夫·沃兹尼亚克。）"
+  },
+  {
+   "t": 1455.1,
+   "end": 1458.2,
+   "type": "dialogue",
+   "who": "P39",
+   "text": "[原声+画面] 切回P39中近景，P39视线短暂向右侧一瞥再转回P33，说：\"And no Woz should go into a meeting like that alone.\"（而没有哪个沃兹应该独自走进那样的会议。）"
+  },
+  {
+   "t": 1458.8,
+   "end": 1460.0,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切至P33近景，他看着P39开口：\"No, actually I...\"（不，其实我……）话被打断。"
+  },
+  {
+   "t": 1459.8,
+   "end": 1467.4,
+   "type": "dialogue",
+   "who": "P39",
+   "text": "[原声+画面] 切回P39近景，他接话打断：\"So if you'll just let me come in, then I won't speak. And I just think you should have somebody in there who will actually have your back.\"（所以如果你让我进去，我就不说话。我只是觉得你应该有个真正支持你的人在里面。）中间约26秒切至P33近景，P33低头听着；随后切回P39，P39抿嘴微抬嘴角。"
+  },
+  {
+   "t": 1468.8,
+   "end": 1471.7,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 先切至三人中景（P33在左，P34居中双手交握在身前，P39在右），再切P33近景。P33说：\"Okay, no, I... Erlich, I want you to be in there.\"（好吧，不，我……埃利希，我希望你在里面。）"
+  },
+  {
+   "t": 1472.0,
+   "end": 1473.2,
+   "type": "dialogue",
+   "who": "P39",
+   "text": "[原声+画面] 切至P39近景，P39停顿后问：\"Okay... Wait, what?\"（好吧……等等，什么？）"
+  },
+  {
+   "t": 1473.3,
+   "end": 1477.6,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切至P33近景（约36秒切回三人中景），P33语速较快地说：\"Yes, and I need you to do all the talking because I feel like if I do, I'm gonna puke all over Peter Gregory.\"（是的，而且我需要你来负责全部发言，因为我觉得如果我讲，我会吐彼得·格里高利一身。）（对白提及名字Peter Gregory，暂未对应到画面人物。）"
+  },
+  {
+   "t": 1477.6,
+   "end": 1482.2,
+   "type": "dialogue",
+   "who": "P39",
+   "text": "[原声+画面] 切至P39近景，P39说：\"Oh, okay. Wow. That was easier than I... All the talking?\"（哦，好的。哇。这比我想的容易……全部发言？）最后一句略作停顿、语调上扬。"
+  },
+  {
+   "t": 1482.5,
+   "end": 1484.6,
+   "type": "text",
+   "who": "P38",
+   "text": "[画面] 切至玻璃隔断门处，P38推开玻璃门走出。画面左侧桌上的电脑屏幕显示文字「RAVIGA CAPITAL MANAGEMENT」。"
+  },
+  {
+   "t": 1482.9,
+   "end": 1484.6,
+   "type": "dialogue",
+   "who": "P38",
+   "text": "[原声+画面] P38看着大厅方向说：\"Oh, Erlich, you're here too?\"（哦，埃利希，你也来了？）随后切大厅全景，P33、P34、P39同时转头看向P38方向。"
+  },
+  {
+   "t": 1485.4,
+   "end": 1487.4,
+   "type": "dialogue",
+   "who": "P38",
+   "text": "[原声+画面] 切回P38近景，她抬起右手拇指向身后办公室方向指了一下，说：\"Okay, come on in, guys.\"（好了，进来吧，伙计们。）"
+  },
+  {
+   "t": 1487.4,
+   "end": 1489.8,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声+画面] 切回大厅三人全景。P33抬左手挠了挠脸颊。P34微抬双手说：\"Um, I'm going to stay here, I think, because I look absurd.\"（呃，我想我还是留在这儿吧，因为我看起来很滑稽。）"
+  },
+  {
+   "t": 1490.0,
+   "end": 1493.3,
+   "type": "dialogue",
+   "who": "P33, P34",
+   "text": "[原声+画面] 切至P33近景，他转头看向P34停顿约两秒，转回前方说：\"Yeah.\"（是的。）P34（画外）接：\"Yeah, okay.\"（是啊，好吧。）"
+  },
+  {
+   "t": 1493.5,
+   "end": 1498.5,
+   "type": "dialogue",
+   "who": "P33, P39",
+   "text": "[原声+画面] 正面跟拍镜头，P33与P39并排朝镜头方向走向办公室，P34留在后方原地。P33侧头问：\"So what are you gonna say?\"（那你打算怎么说？）P39直视前方答：\"Fuck, I don't know.\"（操，我不知道。）两人走出画面，P33轻叹一声。"
+  },
+  {
+   "t": 1499.0,
+   "end": 1503.8,
+   "type": "action",
+   "who": "P34",
+   "text": "[画面+原声] 镜头停留在后方的P34身上，他双手垂在身侧站直，深吸一口气后呼出，低头看了看自己露出脚踝的较短裤腿，双手提了提裤腿/裤腰，转身向右侧走去。轻柔背景音乐响起。"
+  },
+  {
+   "t": 1503.8,
+   "end": 1509.3,
+   "type": "shot",
+   "who": "P40, P39",
+   "text": "[画面] 切入办公室内部。镜头从前景虚化的P39后脑勺向右平移，对焦到坐在办公桌后的P40，背景是摆满书籍和文件夹的白色书架。"
+  },
+  {
+   "t": 1504.0,
+   "end": 1509.3,
+   "type": "dialogue",
+   "who": "P39",
+   "text": "[原声] P39（画外）说：\"Today's user wants access to all of their files from all of their devices, instantly.\"（如今的用户想要从他们所有的设备上即时访问所有文件。）"
+  },
+  {
+   "t": 1509.3,
+   "end": 1511.4,
+   "type": "dialogue",
+   "who": "P39",
+   "text": "[原声+画面] 切至P33与P39双人中景，两人并排坐在桌前。P33在左后方双手交握在腿上低头听着；P39在右前方双手比划着说：\"That's why cloud-based is the Holy Grail.\"（这就是为什么云端是圣杯。）"
+  },
+  {
+   "t": 1511.6,
+   "end": 1518.2,
+   "type": "dialogue",
+   "who": "P39",
+   "text": "[原声+画面] 切至P39侧面近景，镜头缓慢向右环绕，前景短暂被暗色人物轮廓遮挡后恢复清晰。P39说：\"Now Dropbox is winning, but when it comes to audio and video files, they might as well be called Dripbox.\"（现在Dropbox占了上风，但说到音频和视频文件，他们干脆叫Dripbox算了。）背景节奏感音乐逐渐增强。"
+  },
+  {
+   "t": 1518.2,
+   "end": 1520.0,
+   "type": "expression",
+   "who": "P40",
+   "text": "[原声+画面] 切至P40近景，他嘴角扬起笑了一下，发出短促轻笑声（\"Heh\"）。"
+  },
+  {
+   "t": 1520.4,
+   "end": 1529.8,
+   "type": "dialogue",
+   "who": "P39",
+   "text": "[原声+画面] 依次切过P33近景（目光向前、轻微点头）、P39近景、P38近景（坐在桌边安静注视说话方向、微微抿嘴）与P33近景（目光低垂）。P39说：\"Using our platform, Pied Piper users would be able to compress all of their files to the point where they truly can access them instantly.\"（使用我们的平台，Pied Piper的用户可以将他们的所有文件压缩到真正能够即时访问的程度。）"
+  },
+  {
+   "t": 1530.5,
+   "end": 1536.7,
+   "type": "dialogue",
+   "who": "P39",
+   "text": "[原声+画面] 切回P39近景，镜头继续缓慢移动，前景短暂被桌上的银色笔记本电脑屏幕遮挡。P39说：\"We control the pipe, they just use it. That's the vision in Richard Hendricks' head.\"（我们控制管道，他们只管使用。这就是理查德·亨德里克斯脑中的愿景。）（对白给出P33全名Richard Hendricks。）"
+  },
+  {
+   "t": 1537.0,
+   "end": 1546.8,
+   "type": "silence",
+   "who": "",
+   "text": "[原声] 背景音乐停止，办公室内无人说话，仅剩微弱环境底噪。"
+  },
+  {
+   "t": 1538.5,
+   "end": 1546.8,
+   "type": "action",
+   "who": "P40, P33, P39, P38",
+   "text": "[画面] 依次切镜：P40坐在桌后静看前方无明显动作；切至P33与P39双人中景，两人坐在堆满文件与图纸的桌后，P33抬起右手食指比划一下后放回桌上双手交握，P39转头看了P33一眼再转回前方；切回P40静坐近景；切至P38近景，她先低头看桌面，随后抬眼看向P40方向。"
+  },
+  {
+   "t": 1547.0,
+   "end": 1548.2,
+   "type": "dialogue",
+   "who": "P40",
+   "text": "[原声+画面] 切至P40近景，P40语调平缓地说：\"Sure.\"（行 / 当然。）"
+  },
+  {
+   "t": 1548.8,
+   "end": 1550.5,
+   "type": "dialogue",
+   "who": "P40",
+   "text": "[原声+画面] 切至P33与P39双人中景，P33张嘴吸了口气；P40（画外）接着说：\"Sounds fine.\"（听起来不错。）"
+  },
+  {
+   "t": 1551.5,
+   "end": 1560.0,
+   "type": "dialogue",
+   "who": "P40",
+   "text": "[原声+画面] 切至P40近景，他视线先转向一侧再转回前方，说：\"Oh, I received an email from Ron LaFlamme saying that this gentleman is going...\"（哦，我收到一封罗恩·拉弗兰梅的邮件，说这位先生将要……）说到\"this gentleman\"时重音停顿，视频在\"is going\"处结束。"
+  },
+  {
+   "t": 1560.0,
+   "end": 1561.8,
+   "type": "shot",
+   "who": "P40",
+   "text": "[画面] 室内办公室近景过肩镜头，前景右侧为虚化的深色衣肩；P40坐在摆满书籍的书架前的办公桌后，暖色调室内光。"
+  },
+  {
+   "t": 1560.0,
+   "end": 1561.8,
+   "type": "dialogue",
+   "who": "P40",
+   "text": "[原声+画面] P40看着前方说：\"...be our third board member?\"（“……成为我们的第三位董事会成员？”），话语从片段开头切入，重音在\"third\"，句尾语调上扬。"
+  },
+  {
+   "t": 1561.8,
+   "end": 1562.5,
+   "type": "shot",
+   "who": "P39",
+   "text": "[画面] 切至P39近景，前景左侧虚化，背景为红砖墙与暗色窗帘；P39微微张嘴，视线朝向画面左侧下方。"
+  },
+  {
+   "t": 1562.5,
+   "end": 1565.8,
+   "type": "action",
+   "who": "P33",
+   "text": "[画面] 切至P33近景，背景为虚化的红砖与窗外绿植；P33低头看着桌面，嘴唇微张，停顿约两秒后抬头看向画面左侧前方。"
+  },
+  {
+   "t": 1564.5,
+   "end": 1568.0,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] P33先发出拉长的迟疑音\"Uh...\"（“呃……”），抬头后轻声说：\"Yes. Yes.\"（“是的。是的。”），两个词之间略有停顿。"
+  },
+  {
+   "t": 1568.2,
+   "end": 1571.5,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] P33接着说：\"Uh, Erlich helped me with all this stuff. He's very talented.\"（“呃，埃利希帮我做了所有这些事。他很有才华。”），语速较快；说话间10.5切至P39近景，P39微抿嘴唇、轻微点头。"
+  },
+  {
+   "t": 1571.5,
+   "end": 1573.4,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切回P33近景，P33低头吸气后再抬头说：\"I need him as a partner.\"（“我需要他做合伙人。”），说完抿住嘴唇。"
+  },
+  {
+   "t": 1573.4,
+   "end": 1575.5,
+   "type": "gaze",
+   "who": "P39",
+   "text": "[画面] 切至P39近景，P39先垂眼看向桌面，随后抬头看向画面左侧。"
+  },
+  {
+   "t": 1574.5,
+   "end": 1587.0,
+   "type": "music",
+   "who": "",
+   "text": "[原声] 轻柔的吉他拨弦配乐进入，持续至27秒左右停止。"
+  },
+  {
+   "t": 1575.5,
+   "end": 1578.5,
+   "type": "dialogue",
+   "who": "P40",
+   "text": "[原声+画面] 切至P40中近景，右侧前景为P39虚化背影；P40看着前方简短地说：\"Fine.\"（“好吧。”），语气平淡，随后身体微倾，伸出左手向桌面远处操作（手部被前景遮挡）。"
+  },
+  {
+   "t": 1578.5,
+   "end": 1581.0,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切至P33与P39双人中景，两人并排坐在堆满文件夹与纸卷的办公桌对面，背景是红砖墙与落地窗，前景左侧为P40的椅背；P33双手交握放在桌沿，先看左侧再转头看P39，P39坐姿笔直面向前方。"
+  },
+  {
+   "t": 1581.0,
+   "end": 1582.5,
+   "type": "expression",
+   "who": "P39",
+   "text": "[画面] 切至P39近景，P39微微张嘴，嘴角轻抬，看向画面左侧。"
+  },
+  {
+   "t": 1582.5,
+   "end": 1586.8,
+   "type": "dialogue",
+   "who": "P40",
+   "text": "[原声+画面] 切回P40中近景，P40左手仍搭在桌面远处，转头看向P33与P39方向，25.0平缓地说：\"It's OK for you to leave now.\"（“你们现在可以走了。”）。"
+  },
+  {
+   "t": 1586.8,
+   "end": 1590.5,
+   "type": "action",
+   "who": "P33",
+   "text": "[原声+画面] 切回双人中景，配乐停止；P33抬起双手摊开一下，随即与P39同时起身，P33说：\"All right, OK.\"（“好的，行。”），两人转身朝办公室门方向走去，脚步声可闻。"
+  },
+  {
+   "t": 1590.5,
+   "end": 1593.5,
+   "type": "action",
+   "who": "",
+   "text": "[画面] 切至两人背影跟拍，P33与P39走到红砖墙旁的门廊处，停在墙上挂着的一幅木框照片前。"
+  },
+  {
+   "t": 1593.5,
+   "end": 1597.5,
+   "type": "shot",
+   "who": "",
+   "text": "[画面] 切至墙上木框照片特写：照片中四名年轻男性站在三台旧式电脑显示器后，左二为深棕色偏分短发、穿深色外套内搭白衬衫的年轻男子（外貌近似P40），其余三人分别穿深色衬衫、黑色T恤和浅蓝色Polo衫；36.0镜头切至照片更近的特写。"
+  },
+  {
+   "t": 1594.0,
+   "end": 1596.0,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 一只手从画面右下方伸入指向照片，画外可辨为P33的声音问：\"Wait, is that you and Gavin Belson?\"（“等等，那是你和盖文·贝尔森吗？”），语调上扬；对白出现名字Gavin Belson，但未明确指出对应照片中哪一人。"
+  },
+  {
+   "t": 1597.5,
+   "end": 1600.8,
+   "type": "dialogue",
+   "who": "P40",
+   "text": "[原声+画面] 切回办公桌后的P40中近景，P40直视前方平缓地说：\"Yes. It's an old photograph.\"（“是的。那是张老照片。”），两句之间有明显停顿。"
+  },
+  {
+   "t": 1600.8,
+   "end": 1602.8,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切至门廊处的P33与P39中景，前景左侧有浅色虚化遮挡，玻璃门外可见\"RAVIGA CAPITAL...\"字样；P33侧身回头看向办公室方向问：\"Were you guys friends?\"（“你们以前是朋友吗？”）。"
+  },
+  {
+   "t": 1602.8,
+   "end": 1607.2,
+   "type": "dialogue",
+   "who": "P40",
+   "text": "[原声+画面] 切回P40中近景，P40看着前方说：\"I thought so.\"（“我曾经那么认为。”），停顿约两秒、微抿嘴唇后，46.3说：\"Good-bye.\"（“再见。”）。"
+  },
+  {
+   "t": 1607.2,
+   "end": 1610.8,
+   "type": "scene",
+   "who": "",
+   "text": "[原声+画面] 切回门廊处，P33与P39转身拉开玻璃门走出办公室；48.5切至办公室外接待区，门框碰撞声可闻，左侧前台电脑屏幕显示\"RAVIGA CAPITAL MANAGEMENT\"字样，P39先走出门，P33紧随其后。"
+  },
+  {
+   "t": 1610.8,
+   "end": 1612.1,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声+画面] 切至接待区另一侧，P34从两扇棕色木门前快步迎面走来，边走边问：\"How'd it go?\"（“会议怎么样？”）。"
+  },
+  {
+   "t": 1612.1,
+   "end": 1615.8,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切至P33与P39并排站立中景（前景左侧为P34虚化肩背）；P33先面向P34再转向P39，语速较快、音量提高地说：\"That was amazing. I mean, that was like everything in my head, but, like, clear.\"（“那太棒了。我是说，就像把我脑子里的东西都说出来了，而且很清晰。”），说话时摊开双手。"
+  },
+  {
+   "t": 1615.8,
+   "end": 1618.0,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 55.8切至P39近景，P39嘴角微扬、轻微点头；56.5切至P33近景，P33皱眉问：\"Did you just make that up on the spot?\"（“你是临场现编的吗？”），尾音上扬。"
+  },
+  {
+   "t": 1618.0,
+   "end": 1621.2,
+   "type": "dialogue",
+   "who": "P39",
+   "text": "[原声+画面] 切至P39近景，P39先答：\"Yeah.\"（“是啊。”），低头停顿约一秒后接着说：\"We should probably write some of it down.\"（“我们也许应该把其中一些记下来。”）。"
+  },
+  {
+   "t": 1621.2,
+   "end": 1629.5,
+   "type": "dialogue",
+   "who": "P33",
+   "text": "[原声+画面] 切回P33与P39面对面站立的双人中景；P33双手比划、语速略急地说：\"Yeah. Well, look, I gotta be honest, I mean, I can't tell you how much this means. I mean, you really saved my ass even after I was such a dick to you.\"（“是啊。听着，我得说实话，我无法形容这有多重要。即使我之前对你那么混蛋，你还是救了我一命。”）；约67秒起P33左手按在自己腹部。"
+  },
+  {
+   "t": 1625.0,
+   "end": 1635.5,
+   "type": "music",
+   "who": "",
+   "text": "[原声] 轻柔的吉他配乐再次进入，持续至75.5突然中断。"
+  },
+  {
+   "t": 1629.5,
+   "end": 1631.8,
+   "type": "dialogue",
+   "who": "P34",
+   "text": "[原声+画面] 切至三人中景，P34站在P39（左）与P33（右）之间后方，微笑着摊开双手说：\"You're making up!\"（“你们和好了！”）；P39紧接着转向P33说：\"What else could I do, Richard?\"（“我还能怎么办呢，理查德？”），声音与P34尾音略有重叠。"
+  },
+  {
+   "t": 1631.8,
+   "end": 1633.5,
+   "type": "dialogue",
+   "who": "P39",
+   "text": "[原声+画面] 切至P39近景，P39直视前方说：\"You're my Wozniak.\"（“你是我的沃兹尼亚克。”）。"
+  },
+  {
+   "t": 1633.5,
+   "end": 1634.5,
+   "type": "expression",
+   "who": "P33",
+   "text": "[原声+画面] 切至P33近景，P33抿嘴睁大眼睛看着前方，喉部微动，可闻一声轻微的反胃闷响。"
+  },
+  {
+   "t": 1634.5,
+   "end": 1636.5,
+   "type": "action",
+   "who": "P39",
+   "text": "[原声+画面] 切回P39近景，P39说：\"And I will always be—\"（“而我会永远做你的——”）；话未说完，75.5一团白色液体从画面外迎面喷溅到P39的脸部、胡须和深棕色T恤胸口，伴随喷吐声，配乐戛然而止，P39闭眼张嘴、身体微仰。"
+  },
+  {
+   "t": 1636.5,
+   "end": 1638.5,
+   "type": "expression",
+   "who": "P34",
+   "text": "[画面] 切至P34近景，P34先张嘴呆立，随即皱眉闭眼、面部紧缩并略微偏头。"
+  },
+  {
+   "t": 1638.5,
+   "end": 1639.8,
+   "type": "action",
+   "who": "P33",
+   "text": "[原声+画面] 切至P33近景，P33抬起右手捂住自己的嘴，发出一声闷响。"
+  },
+  {
+   "t": 1639.8,
+   "end": 1641.2,
+   "type": "dialogue",
+   "who": "P39",
+   "text": "[原声+画面] 切至P39近景，P39低头看着满是白色呕吐物的胸口，双手抬起张开在身前，大声喊：\"Motherfu—\"（“妈了个——”），话音未落画面骤然切黑。"
+  },
+  {
+   "t": 1641.2,
+   "end": 1680.0,
+   "type": "text",
+   "who": "",
+   "text": "[原声+画面] 画面切为纯黑底，节奏强烈的电子鼓点与合成器片尾曲立刻进入并持续至片段结束；黑底上依次出现黄色片尾演职员字幕（包括\"DIRECTED BY MAGGIE CAREY\"、\"WRITTEN BY RON WEINER\"、\"CREATED BY MIKE JUDGE & JOHN ALTSCHULER & DAVE KRINSKY\"及主演、制作人员名单）。"
+  },
+  {
+   "t": 1680.0,
+   "end": 1705.8,
+   "type": "music",
+   "who": "",
+   "text": "[原声] 带有鼓点、合成器与旋律线的器乐配乐从开头持续播放，至约25.8秒收尾结束。"
+  },
+  {
+   "t": 1680.0,
+   "end": 1684.8,
+   "type": "text",
+   "who": "",
+   "text": "[画面] 黑底黄字演职员表依次切屏显示：MUSIC BY JEFF CARDONI、MUSIC SUPERVISORS JASON ALEXANDER & RUDY CHUNG；STAFF WRITERS MATTEO BORGHESE & ROB TURBOVSKY AND JESSICA GAO；STORY EDITOR CARSON MELL；TECHNICAL CONSULTANTS（VINITH MISRA等）；CONSULTANTS（PATRICK S. CHUNG等）。"
+  },
+  {
+   "t": 1684.8,
+   "end": 1699.8,
+   "type": "text",
+   "who": "",
+   "text": "[画面] 黑底黄字两栏式制作人员名单按约每秒一屏的节奏连续切屏显示，涵盖摄影、录音、化妆、服装、外景、道具、美术、布景、施工、特效、机械、交通、制片、财务、选角、助理、剧本统筹、后期、调色、混音、剧照与餐饮等部门。"
+  },
+  {
+   "t": 1699.8,
+   "end": 1700.8,
+   "type": "text",
+   "who": "",
+   "text": "[画面] 黑底黄字显示剧集人物事件纯属虚构声明及“Copyright ©2014 Home Box Office, Inc.”版权文字，下方附“DOLBY DIGITAL”及工会徽标。"
+  },
+  {
+   "t": 1700.8,
+   "end": 1701.8,
+   "type": "text",
+   "who": "",
+   "text": "[画面] 黑底显示绿灰斜条方块标志与文字“judgmental films”。"
+  },
+  {
+   "t": 1701.8,
+   "end": 1702.8,
+   "type": "text",
+   "who": "",
+   "text": "[画面] 切为浅米白色背景，中央为黑色简笔画人脸，下方印有黑色文字“alec berg.”。"
+  },
+  {
+   "t": 1702.8,
+   "end": 1704.5,
+   "type": "text",
+   "who": "",
+   "text": "[画面] 切回黑底，显示带有灰棕色齿轮图案的文字“ALTSCHULER KRINSKY WORKS”。"
+  },
+  {
+   "t": 1704.5,
+   "end": 1705.8,
+   "type": "text",
+   "who": "",
+   "text": "[画面] 黑底显示银色立体数字“3”，中部横穿写有“ARTS”的黄边白色椭圆，下方为文字“ENTERTAINMENT”。"
+  },
+  {
+   "t": 1705.8,
+   "end": 1706.3,
+   "type": "scene",
+   "who": "",
+   "text": "[画面] 画面切至纯黑。"
+  },
+  {
+   "t": 1706.3,
+   "end": 1709.0,
+   "type": "text",
+   "who": "",
+   "text": "[原声+画面] 黑底浮现白色文字“THIS HAS BEEN A PRESENTATION OF HOME BOX OFFICE”，背景逐渐转为灰白色雪花噪点纹理；原声响起低沉持续的电子嗡鸣声，随后叠加电视雪花噪点声。"
+  },
+  {
+   "t": 1709.0,
+   "end": 1709.3,
+   "type": "sound",
+   "who": "",
+   "text": "[原声+画面] 响起一声短促的开关咔哒声，画面随即切回纯黑。"
+  },
+  {
+   "t": 1709.3,
+   "end": 1710.0,
+   "type": "silence",
+   "who": "",
+   "text": "[原声+画面] 画面保持纯黑，所有声音停止直至片段结束。"
+  }
+ ],
+ "chunks": [
+  {
+   "chunk": 0,
+   "t0": 0,
+   "dur": 120,
+   "files": [
+    "v_0.mp4"
+   ],
+   "in": 49485,
+   "out": 7928,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 37,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 98.2
+  },
+  {
+   "chunk": 1,
+   "t0": 120,
+   "dur": 120,
+   "files": [
+    "v_120.mp4"
+   ],
+   "in": 30841,
+   "out": 13142,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 41,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 100.9
+  },
+  {
+   "chunk": 2,
+   "t0": 240,
+   "dur": 120,
+   "files": [
+    "v_240.mp4"
+   ],
+   "in": 31435,
+   "out": 13391,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 40,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 108.1
+  },
+  {
+   "chunk": 3,
+   "t0": 360,
+   "dur": 120,
+   "files": [
+    "v_360.mp4"
+   ],
+   "in": 30900,
+   "out": 11251,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 38,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 104.1
+  },
+  {
+   "chunk": 4,
+   "t0": 480,
+   "dur": 120,
+   "files": [
+    "v_480.mp4"
+   ],
+   "in": 36037,
+   "out": 13642,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 44,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 125.3
+  },
+  {
+   "chunk": 5,
+   "t0": 600,
+   "dur": 120,
+   "files": [
+    "v_600.mp4"
+   ],
+   "in": 37097,
+   "out": 13679,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 38,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 122.9
+  },
+  {
+   "chunk": 6,
+   "t0": 720,
+   "dur": 120,
+   "files": [
+    "v_720.mp4"
+   ],
+   "in": 34553,
+   "out": 15427,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 48,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 116.4
+  },
+  {
+   "chunk": 7,
+   "t0": 840,
+   "dur": 120,
+   "files": [
+    "v_840.mp4"
+   ],
+   "in": 49935,
+   "out": 12225,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 39,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 93.9
+  },
+  {
+   "chunk": 8,
+   "t0": 960,
+   "dur": 120,
+   "files": [
+    "v_960.mp4"
+   ],
+   "in": 31390,
+   "out": 13555,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 37,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 98.1
+  },
+  {
+   "chunk": 9,
+   "t0": 1080,
+   "dur": 120,
+   "files": [
+    "v_1080.mp4"
+   ],
+   "in": 21099,
+   "out": 8037,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 53,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 89.2
+  },
+  {
+   "chunk": 10,
+   "t0": 1200,
+   "dur": 120,
+   "files": [
+    "v_1200.mp4"
+   ],
+   "in": 17820,
+   "out": 12864,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 36,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 111.3
+  },
+  {
+   "chunk": 11,
+   "t0": 1320,
+   "dur": 120,
+   "files": [
+    "v_1320.mp4"
+   ],
+   "in": 17715,
+   "out": 13384,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 35,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 107.1
+  },
+  {
+   "chunk": 12,
+   "t0": 1440,
+   "dur": 120,
+   "files": [
+    "v_1440.mp4"
+   ],
+   "in": 34809,
+   "out": 10487,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 36,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 89.9
+  },
+  {
+   "chunk": 13,
+   "t0": 1560,
+   "dur": 120,
+   "files": [
+    "v_1560.mp4"
+   ],
+   "in": 15523,
+   "out": 10322,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 35,
+   "dropped": 0,
+   "gaps": [
+    [
+     1641.2,
+     1680
+    ]
+   ],
+   "secs": 84.3
+  },
+  {
+   "chunk": 14,
+   "t0": 1680,
+   "dur": 30,
+   "files": [
+    "v_1680.mp4"
+   ],
+   "in": 5579,
+   "out": 2687,
+   "usd": 0,
+   "status": "SUCCESS",
+   "ok": true,
+   "n": 12,
+   "dropped": 0,
+   "gaps": [],
+   "secs": 44.4
+  }
+ ],
+ "roster": [
+  {
+   "label": "P33",
+   "look": "浅棕色卷发男性，穿蓝色圆领长袖卫衣内搭浅灰色扣子衬衫、卡其色长裤；本段对白中被称为Richard"
+  },
+  {
+   "label": "P34",
+   "look": "深色短发男性，穿浅蓝白细格纹长袖扣子衬衫内搭白T恤、深灰色较短长裤（露出脚踝）与棕色皮鞋"
+  },
+  {
+   "label": "P39",
+   "look": "浅棕色及肩卷发、留胡须男性，穿深棕色长袖亨利领T恤、军绿色多袋长裤；本段对白中被称为Erlich"
+  },
+  {
+   "label": "P40",
+   "look": "深棕色偏分短发男性，穿米色西装外套内搭白色扣子衬衫，坐在办公室书架前的办公桌后"
+  }
+ ],
+ "complete": true
+}

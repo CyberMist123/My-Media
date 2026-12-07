@@ -1,0 +1,559 @@
+{
+  "entries": [
+    {
+      "t": "0.0",
+      "type": "shot",
+      "text": "中景双人镜头。穿连帽衫男子在右侧，大头在左侧背向侧立。背景为白色柱子与栏杆外的树梢与天空。自然日光。"
+    },
+    {
+      "t": "0.1",
+      "type": "expression",
+      "text": "穿连帽衫男子嘴角带笑，眼睛半眯着看着大头，手中摆弄着魔方。",
+      "who": "穿连帽衫男子"
+    },
+    {
+      "t": "1.0",
+      "type": "shot",
+      "text": "切至中景。黑发中分微胖男子陷坐在办公椅上，右侧前景留有大头的红色衣袖边缘，背景为红砖墙与烧烤架。"
+    },
+    {
+      "t": "1.2",
+      "type": "dialogue",
+      "text": "We're all currently... unassigned.（我们现在都没工作可做。）语气松弛，略带迟疑停顿。",
+      "who": "黑发中分微胖男子"
+    },
+    {
+      "t": "1.8",
+      "type": "action",
+      "text": "黑发中分微胖男子左手搭在腿上，右手握着一罐蓝色易拉罐饮料，斜靠在椅背上微晃。",
+      "who": "黑发中分微胖男子"
+    },
+    {
+      "t": "3.5",
+      "type": "shot",
+      "text": "切至中景。戴浅色夹克男子靠坐办公椅，双腿岔开，左手把一罐深色饮料送到嘴边仰头饮用。"
+    },
+    {
+      "t": "5.0",
+      "type": "shot",
+      "text": "切回黑发中分微胖男子的中景单人镜头。"
+    },
+    {
+      "t": "5.2",
+      "type": "dialogue",
+      "text": "How about you?（你呢？）语气随和微扬。",
+      "who": "黑发中分微胖男子"
+    },
+    {
+      "t": "5.8",
+      "type": "shot",
+      "text": "切至大头与穿连帽衫男子的双人中景，背景为红砖墙。"
+    },
+    {
+      "t": "6.0",
+      "type": "dialogue",
+      "text": "Yeah. Unassigned.（我也是，没工作。）语调平淡平缓。",
+      "who": "大头"
+    },
+    {
+      "t": "6.5",
+      "type": "shot",
+      "text": "切至远景俯视全景。楼顶露台，大头和穿连帽衫男子站立在左侧，三名男子坐在办公椅和折叠椅上围成半圈，中间散落着几把空办公椅与背包。"
+    },
+    {
+      "t": "7.0",
+      "type": "sound",
+      "text": "坐在折叠椅上的男子轻微笑了笑，发出含混的「Yeah」附和声。"
+    },
+    {
+      "t": "8.5",
+      "type": "shot",
+      "text": "切回大头与穿连帽衫男子的中景。"
+    },
+    {
+      "t": "8.8",
+      "type": "dialogue",
+      "text": "That's cool.（也没啥。）嘴角微动，轻声说道。",
+      "who": "穿连帽衫男子"
+    },
+    {
+      "t": "9.8",
+      "type": "gaze",
+      "text": "大头视线低垂后又看向穿连帽衫男子，穿连帽衫男子低头看手中的魔方。",
+      "who": "大头"
+    },
+    {
+      "t": "10.8",
+      "type": "scene",
+      "text": "切至日间室外。平视远景，拍一栋单层平房住宅（孵化器别墅），屋前停着喷涂有「Pied Piper」彩绘的黄色面包车与一辆蓝色旅行车，草坪上落着枯叶。"
+    },
+    {
+      "t": "11.8",
+      "type": "scene",
+      "text": "切至室内厨房。暖黄墙面，室内日光充足。"
+    },
+    {
+      "t": "11.9",
+      "type": "shot",
+      "text": "厨房内中景。左侧丹尼斯穿红白条纹翻领衫靠在吧台灶台前，中间吉尔弗约尔穿格子衬衫低头喝瓶装啤酒，右侧前景有理查德的侧影和透明滤水壶边缘。"
+    },
+    {
+      "t": "12.0",
+      "type": "dialogue",
+      "text": "How could you put Erlich on the board?（你怎么能让埃利希进董事会？）语气急促质问，音量提高。",
+      "who": "丹尼斯"
+    },
+    {
+      "t": "13.6",
+      "type": "shot",
+      "text": "正反打切至理查德单人中景。理查德穿蓝色长袖衬衫，左侧留有丹尼斯的黑色头发后脑勺。理查德正单手提着白色把手的滤水壶往玻璃杯里倒水。"
+    },
+    {
+      "t": "13.8",
+      "type": "dialogue",
+      "text": "What were you thinking?（你想什么呢？）语调急促继续追问。",
+      "who": "丹尼斯"
+    },
+    {
+      "t": "14.2",
+      "type": "expression",
+      "text": "理查德眼睑下垂看着杯子，眉心收紧，嘴唇微张，表情带着困顿与焦躁。",
+      "who": "理查德"
+    },
+    {
+      "t": "15.0",
+      "type": "shot",
+      "text": "切回丹尼斯与吉尔弗约尔双人中景。理查德端着水壶在右侧画框边缘倾倒。"
+    },
+    {
+      "t": "15.3",
+      "type": "dialogue",
+      "text": "You don't put someone inside the company on the board.（你不能让同公司的人进董事会。）语调严肃平静，声音平稳。",
+      "who": "吉尔弗约尔"
+    },
+    {
+      "t": "17.8",
+      "type": "dialogue",
+      "text": "Then he and Peter Gregory can vote you out.（这样他和彼得就能投票把你赶出去。）目光紧紧盯着右侧的理查德。",
+      "who": "吉尔弗约尔"
+    },
+    {
+      "t": "19.8",
+      "type": "shot",
+      "text": "切至理查德中景。他把倒好水的玻璃杯放在台面上，收回水壶。"
+    },
+    {
+      "t": "20.1",
+      "type": "dialogue",
+      "text": "Yeah. You gotta find an outsider you trust. Like your Mom.（要找个你能信任的外人，比如你妈。）丹尼斯在画外接话，语速加快。",
+      "who": "丹尼斯"
+    },
+    {
+      "t": "22.5",
+      "type": "shot",
+      "text": "切至吉尔弗约尔和丹尼斯中景。吉尔弗约尔手里转动啤酒瓶，丹尼斯双臂撑在灶台前侧身看着理查德。"
+    },
+    {
+      "t": "23.8",
+      "type": "dialogue",
+      "text": "I'd put Erlich on the board before my mom.（我宁可要埃利希也不要我妈。）面无表情，声调低沉平板。",
+      "who": "吉尔弗约尔"
+    },
+    {
+      "t": "26.0",
+      "type": "dialogue",
+      "text": "Backstabbing bitch.（背后捅刀子的贱人。）吉尔弗约尔咬字很轻，眼睛直视前方。",
+      "who": "吉尔弗约尔"
+    },
+    {
+      "t": "27.8",
+      "type": "shot",
+      "text": "切回理查德中景。理查德右手端起水杯，侧头面向丹尼斯与吉尔弗约尔方向。"
+    },
+    {
+      "t": "28.5",
+      "type": "dialogue",
+      "text": "Guys, I was drunk, OK?（我喝多了好吗？）声音扬起，带着急躁与自辩语气。",
+      "who": "理查德"
+    },
+    {
+      "t": "30.5",
+      "type": "shot",
+      "text": "切回丹尼斯与吉尔弗约尔中景。"
+    },
+    {
+      "t": "30.8",
+      "type": "dialogue",
+      "text": "You know, I half-jokingly said to Gilfoyle last night:（我昨晚还和吉尔弗约尔半开玩笑地说：）丹尼斯双手微抬比划手势。",
+      "who": "丹尼斯"
+    },
+    {
+      "t": "31.5",
+      "type": "action",
+      "text": "吉尔弗约尔仰头将啤酒瓶口含在嘴里咽下一口酒。",
+      "who": "吉尔弗约尔"
+    },
+    {
+      "t": "33.0",
+      "type": "dialogue",
+      "text": "\"It looks like Richard is going to suck Erlich's dick.\"（\"理查德好像要给埃利希吹箫哎。\"）丹尼斯表情认真地模仿台词。",
+      "who": "丹尼斯"
+    },
+    {
+      "t": "35.0",
+      "type": "dialogue",
+      "text": "But that would be reasonable compared to this.（跟现在一比也不算什么了。）丹尼斯摇了摇头，嘴角一撇。",
+      "who": "丹尼斯"
+    },
+    {
+      "t": "35.6",
+      "type": "shot",
+      "text": "切回理查德中景。理查德把水杯举到唇边喝了一大口水，喉结上下滚动。"
+    },
+    {
+      "t": "37.5",
+      "type": "shot",
+      "text": "切至过道门框中远景。贾里德身穿绿色抓绒马甲、格子衬衫，手插在裤兜，静静站在门边柱子旁看着厨房方向。"
+    },
+    {
+      "t": "38.0",
+      "type": "dialogue",
+      "text": "Richard, um, could I speak to you?（理查德，能说句话吗？）语调轻柔克制，带着试探。",
+      "who": "贾里德"
+    },
+    {
+      "t": "38.8",
+      "type": "shot",
+      "text": "过肩反打。镜头穿过贾里德的肩膀虚影，拍摄厨房内三人：丹尼斯靠灶台，吉尔弗约尔拿酒瓶，理查德靠在吧台杯子旁，三人动作停顿齐齐转头看向贾里德。"
+    },
+    {
+      "t": "40.0",
+      "type": "shot",
+      "text": "切至贾里德单人中近景。贾里德站在木门框边，表情拘谨，嘴唇紧闭微微蹙眉。",
+      "who": "贾里德"
+    },
+    {
+      "t": "40.8",
+      "type": "shot",
+      "text": "切回理查德中景。理查德放低水杯，长长吐出一口气，耸了耸肩。",
+      "who": "理查德"
+    },
+    {
+      "t": "41.5",
+      "type": "dialogue",
+      "text": "OK. Yeah.（好吧。）声音微弱无奈，喉咙发出叹息。",
+      "who": "理查德"
+    },
+    {
+      "t": "43.5",
+      "type": "action",
+      "text": "理查德放下玻璃水杯，转身走出厨房吧台区域，往过道走去。",
+      "who": "理查德"
+    },
+    {
+      "t": "44.5",
+      "type": "shot",
+      "text": "切至客厅与过道过道景。贾里德站在门旁侧身等待，理查德背对镜头从厨房走出来，两人在门前错身走过客厅。"
+    },
+    {
+      "t": "46.0",
+      "type": "proximity",
+      "text": "理查德快步走在前面进入客厅，贾里德从后方两步开外跟上，两人朝客厅壁炉方向走去。"
+    },
+    {
+      "t": "48.0",
+      "type": "action",
+      "text": "贾里德左手习惯性地按了按自己的皮带扣，跟随理查德转向客厅中央。",
+      "who": "贾里德"
+    },
+    {
+      "t": "48.8",
+      "type": "shot",
+      "text": "切回厨房双人中景。丹尼斯和吉尔弗约尔注视着两人离去的背影。"
+    },
+    {
+      "t": "49.5",
+      "type": "dialogue",
+      "text": "He's the least cool guy I've ever met.（他是我见过最没劲的人。）声音压低，语气笃定。",
+      "who": "丹尼斯"
+    },
+    {
+      "t": "51.8",
+      "type": "shot",
+      "text": "切至客厅全景。右侧为石头砌成的大壁炉，阳光斜照在木地板和茶几上。理查德在左侧红色沙发扶手上坐下，手搭在膝盖上；贾里德站立在右侧面对他。"
+    },
+    {
+      "t": "52.2",
+      "type": "dialogue",
+      "text": "I heard about what's been happening.（我听说了昨晚的事。）双手在身前轻微摊开，神态认真。",
+      "who": "贾里德"
+    },
+    {
+      "t": "54.2",
+      "type": "dialogue",
+      "text": "I have to say, I'm a little disappointed.（坦白说我有点失望。）略微停顿，语速平稳放慢。",
+      "who": "贾里德"
+    },
+    {
+      "t": "57.8",
+      "type": "expression",
+      "text": "理查德低头看着地板，随后抬头快速瞥了一眼贾里德，眼神回避。",
+      "who": "理查德"
+    },
+    {
+      "t": "58.2",
+      "type": "dialogue",
+      "text": "Yeah, I don't... I don't know what I was thinking.（我也不知道我当时在想什么。）语气沮丧自责，语速磕绊。",
+      "who": "理查德"
+    },
+    {
+      "t": "60.0",
+      "type": "shot",
+      "text": "切至过肩镜头，从理查德后脑勺侧面拍贾里德特写。贾里德站在石壁炉前，侧光打在脸庞右侧。"
+    },
+    {
+      "t": "60.5",
+      "type": "dialogue",
+      "text": "Yes. I mean, um,（是啊，我是说，）表情迟疑，嘴唇轻抿。",
+      "who": "贾里德"
+    },
+    {
+      "t": "62.0",
+      "type": "dialogue",
+      "text": "is there a reason I wasn't invited to the party?（为什么没请我去派对呢？）语速稍慢，眉头紧拧成困惑的神情。",
+      "who": "贾里德"
+    },
+    {
+      "t": "65.5",
+      "type": "shot",
+      "text": "正打切至理查德单人中近景。右侧前景微露贾里德的格子衬衫袖子。"
+    },
+    {
+      "t": "66.0",
+      "type": "dialogue",
+      "text": "Is there some sense that I'm not part of the gang?（难道我不是团队一员吗？）贾里德画外音发问，带着委屈的鼻音。",
+      "who": "贾里德"
+    },
+    {
+      "t": "67.5",
+      "type": "expression",
+      "text": "理查德愣住，眼神从局促转为错愕，嘴巴微微半张。",
+      "who": "理查德"
+    },
+    {
+      "t": "68.2",
+      "type": "dialogue",
+      "text": "What? Uh, Jared.（什么，贾里德？）有些结巴，措手不及。",
+      "who": "理查德"
+    },
+    {
+      "t": "69.5",
+      "type": "action",
+      "text": "理查德抬起右手食指挠了挠眼眶和额角，目光转向一旁。",
+      "who": "理查德"
+    },
+    {
+      "t": "70.5",
+      "type": "shot",
+      "text": "切回贾里德单人近景。贾里德站在壁炉旁紧盯着理查德，下颌微微收紧。"
+    },
+    {
+      "t": "71.0",
+      "type": "dialogue",
+      "text": "Of course not. It was just an oversight.（当然是，我只是不小心忘了。）理查德在画外快速补充解释。",
+      "who": "理查德"
+    },
+    {
+      "t": "74.5",
+      "type": "shot",
+      "text": "切回理查德中近景。理查德坐在沙发扶手上，右手抬起摸了摸自己的脖颈侧面。"
+    },
+    {
+      "t": "75.2",
+      "type": "dialogue",
+      "text": "I mean, we weren't even sure if we were gonna go.（我们自己还在犹豫去不去。）急于掩饰般地辩解，眨眼加快。",
+      "who": "理查德"
+    },
+    {
+      "t": "77.5",
+      "type": "shot",
+      "text": "切回贾里德近景。"
+    },
+    {
+      "t": "78.0",
+      "type": "dialogue",
+      "text": "Uh-huh. And what was it like there?（那边什么样？）语气平静中带着探究，下巴微微一抬。",
+      "who": "贾里德"
+    },
+    {
+      "t": "80.8",
+      "type": "dialogue",
+      "text": "Were there gelatin shots?（有低酒精饮料吗？）眼神透出几分期待与认真。",
+      "who": "贾里德"
+    },
+    {
+      "t": "82.5",
+      "type": "shot",
+      "text": "切至中景双人镜头。理查德坐在沙发边手里捏着水杯，贾里德在右侧站着垂手看他。"
+    },
+    {
+      "t": "83.0",
+      "type": "dialogue",
+      "text": "No. No, uh, it was stupid and loud.（没有，很蠢也很吵。）连连摇头否认。",
+      "who": "理查德"
+    },
+    {
+      "t": "87.0",
+      "type": "dialogue",
+      "text": "Uh, honestly, you're better off.（说实话，幸亏你没去。）理查德撇了一下嘴角轻笑一声。",
+      "who": "理查德"
+    },
+    {
+      "t": "88.8",
+      "type": "shot",
+      "text": "切回贾里德近景。"
+    },
+    {
+      "t": "89.2",
+      "type": "dialogue",
+      "text": "I suppose. I had a fine night.（也许吧，我昨晚过得挺好。）自言自语般地点头。",
+      "who": "贾里德"
+    },
+    {
+      "t": "91.8",
+      "type": "dialogue",
+      "text": "I... I had some palak paneer（吃了菠菜芝士）略微回想，口音细碎清晰。",
+      "who": "贾里德"
+    },
+    {
+      "t": "93.8",
+      "type": "dialogue",
+      "text": "and I watched a documentary about Liberia.（看了部讲利比亚的纪录片。）一本正经地陈述日常生活细节。",
+      "who": "贾里德"
+    },
+    {
+      "t": "96.5",
+      "type": "shot",
+      "text": "切至理查德中近景。理查德端起水杯将剩余的水喝尽。"
+    },
+    {
+      "t": "97.0",
+      "type": "dialogue",
+      "text": "But then I woke up to this, um, unexpected development.（结果醒来就听说了这个意外进展。）贾里德画外音语气一转，转为严肃。",
+      "who": "贾里德"
+    },
+    {
+      "t": "99.0",
+      "type": "shot",
+      "text": "切回贾里德近景。贾里德目光沉重地低垂看着坐在下方的理查德。"
+    },
+    {
+      "t": "100.8",
+      "type": "dialogue",
+      "text": "Do you...do you really want Erlich on the board?（你真想让埃利希进董事会吗？）连问两次，语气深切关切。",
+      "who": "贾里德"
+    },
+    {
+      "t": "103.8",
+      "type": "dialogue",
+      "text": "Because I'll support you...（我是支持你的——）往前倾身，两手摊开表达顺从。",
+      "who": "贾里德"
+    },
+    {
+      "t": "104.5",
+      "type": "shot",
+      "text": "切至理查德中近景。理查德立刻打断贾里德的话。"
+    },
+    {
+      "t": "104.8",
+      "type": "dialogue",
+      "text": "- No. I don't. At all.（不想，一点也不。）抢话否定，声音坚定干脆。",
+      "who": "理查德"
+    },
+    {
+      "t": "106.8",
+      "type": "shot",
+      "text": "切回贾里德近景。贾里德专注倾听，眉头依然微蹙。"
+    },
+    {
+      "t": "107.0",
+      "type": "dialogue",
+      "text": "I was just drunk.（我就是喝多了。）理查德在画外痛苦地解释。",
+      "who": "理查德"
+    },
+    {
+      "t": "108.5",
+      "type": "shot",
+      "text": "切回理查德中景。他用右手握拳抵在嘴唇上，神情烦躁。"
+    },
+    {
+      "t": "110.0",
+      "type": "dialogue",
+      "text": "I don't know how to get out of it.（我不知道该怎么解决。）声音压低，充满无助。",
+      "who": "理查德"
+    },
+    {
+      "t": "112.0",
+      "type": "dialogue",
+      "text": "I mean, what am I going to say to Peter Gregory?（我怎么跟彼得·格里高利说啊？）两手抬起在胸前焦急地比划。",
+      "who": "理查德"
+    },
+    {
+      "t": "114.0",
+      "type": "shot",
+      "text": "切回贾里德近景。贾里德神态恢复冷静，下巴略扬，眼神直视理查德。"
+    },
+    {
+      "t": "114.8",
+      "type": "dialogue",
+      "text": "Well, if you don't sign the documents,（你不在文件上面签字，）语气条理分明，沉着平缓。",
+      "who": "贾里德"
+    },
+    {
+      "t": "116.8",
+      "type": "dialogue",
+      "text": "and you don't give them to Peter Gregory,（也不拿给彼得·格里高利看，）继续分条列出逻辑。",
+      "who": "贾里德"
+    },
+    {
+      "t": "118.2",
+      "type": "dialogue",
+      "text": "then it won't happen. Simple as that.（不就没问题了，多简单。）双眉微微一扬，唇角抿平。",
+      "who": "贾里德"
+    }
+  ],
+  "roster": [
+    {
+      "label": "理查德",
+      "look": "卷发瘦削程序员，身穿深蓝色长袖衬衫、卡其色长裤"
+    },
+    {
+      "label": "大头",
+      "look": "留棕色微卷及颈短发，穿红灰拼色插肩长袖T恤和工装裤，戴Hooli胸卡"
+    },
+    {
+      "label": "穿连帽衫男子",
+      "look": "浅棕短发年轻男子，穿卡其棕色连帽卫衣，手里摆弄三阶魔方"
+    },
+    {
+      "label": "黑发中分微胖男子",
+      "look": "黑色中分厚刘海发型，穿米灰色拉链外套、牛仔裤，靠坐在轮式办公椅上"
+    },
+    {
+      "label": "戴浅色夹克男子",
+      "look": "短棕发男子，穿浅卡其色连帽夹克与深色长裤，坐办公椅喝饮料"
+    },
+    {
+      "label": "丹尼斯",
+      "look": "南亚裔面孔程序员，黑色短发，身穿红粉白条纹翻领针织衫"
+    },
+    {
+      "label": "吉尔弗约尔",
+      "look": "留及肩棕发、戴黑框眼镜与络腮胡，身穿黑灰格子长袖衬衫，常手握啤酒瓶"
+    },
+    {
+      "label": "贾里德",
+      "look": "高瘦白人男子，留整齐偏分深发，穿墨绿色抓绒马甲与蓝绿细格纹衬衫"
+    }
+  ]
+}
